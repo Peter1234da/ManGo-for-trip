@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>小众目的地</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-page); color: var(--ink); font-family: var(--font-sans);">
+
+  <div class="mg-topbar" style="padding-top: 12px;">
+    <div class="mg-topbar__lead"><a href="Main.dc.html" class="mg-icon-btn mg-press" aria-label="返回"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></div>
+    <div style="font-size: 16px; line-height: 20px; font-weight: 600;">发现</div>
+    <div class="mg-topbar__trail"><button class="mg-icon-btn mg-press" type="button" aria-label="搜索目的地"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></button></div>
+  </div>
+
+  <div style="padding: 8px 16px 14px;">
+    <div style="font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -0.2px;">人少，好到，值得去</div>
+    <div style="font-size: 14px; line-height: 20px; color: var(--ink-muted); margin-top: 4px;">按你的偏好挑的，每一条都有出处</div>
+  </div>
+
+  <div style="display: flex; gap: 6px; padding: 0 16px 16px;">
+    <button class="mg-chip is-on" type="button">人少</button>
+    <button class="mg-chip" type="button">周末可达</button>
+    <button class="mg-chip" type="button">海边</button>
+    <button class="mg-chip" type="button">古镇</button>
+    <button class="mg-chip" type="button">徒步</button>
+  </div>
+
+  <div style="flex: 1; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 0 16px;">
+
+    <div style="border-radius: var(--radius-card); background: var(--fill-100); padding: 16px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="display: flex; align-items: flex-start; gap: 12px;">
+        <div style="flex: 1; min-width: 0;">
+          <div style="font-size: 18px; line-height: 24px; font-weight: 600;">沙溪古镇</div>
+          <div style="font-size: 12px; line-height: 16px; color: var(--ink-muted);">云南 · 大理剑川 · 从大理开车约 2.5 小时</div>
+        </div>
+        <button class="mg-icon-btn mg-icon-btn--plain mg-press" type="button" aria-label="收藏" style="color: var(--ink); margin: -8px -8px 0 0;"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></button>
+      </div>
+      <div style="font-size: 14px; line-height: 20px;">茶马古道上的老集市，周五赶集。比大理古城安静得多，适合住一晚慢慢逛。</div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-muted);">人流
+          <span style="display: inline-flex; gap: 3px;"><i style="width: 14px; height: 6px; border-radius: 999px; background: var(--ink);"></i><i style="width: 14px; height: 6px; border-radius: 999px; background: var(--fill-200);"></i><i style="width: 14px; height: 6px; border-radius: 999px; background: var(--fill-200);"></i><i style="width: 14px; height: 6px; border-radius: 999px; background: var(--fill-200);"></i></span>
+          很少</span>
+        <span style="flex: 1;"></span>
+        <a href="Place.dc.html" style="font-size: 12px; color: var(--ink-muted); text-decoration: underline; text-underline-offset: 3px;">3 个来源</a>
+        <a href="Chat.dc.html" class="mg-press" style="height: 32px; padding: 0 14px; border-radius: 999px; display: inline-flex; align-items: center; background: var(--emphasis); color: var(--on-emphasis); font-size: 14px; font-weight: 500;">排进行程</a>
+      </div>
+    </div>
+
+    <div style="border-radius: var(--radius-card); background: var(--fill-100); padding: 16px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="display: flex; align-items: flex-start; gap: 12px;">
+        <div style="flex: 1; min-width: 0;">
+          <div style="font-size: 18px; line-height: 24px; font-weight: 600;">霞浦 · 北岐滩涂</div>
+          <div style="font-size: 12px; line-height: 16px; color: var(--ink-muted);">福建 · 宁德 · 动车到霞浦站后打车</div>
+        </div>
+        <button class="mg-icon-btn mg-icon-btn--plain mg-press" type="button" aria-label="收藏" style="color: var(--ink); margin: -8px -8px 0 0;"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></button>
+      </div>
+      <div style="font-size: 14px; line-height: 20px;">滩涂日出很出片。避开摄影团扎堆的季节，工作日去几乎包场。</div>
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-muted);">人流
+          <span style="display: inline-flex; gap: 3px;"><i style="width: 14px; height: 6px; border-radius: 999px; background: var(--ink);"></i><i style="width: 14px; height: 6px; border-radius: 999px; background: var(--ink);"></i><i style="width: 14px; height: 6px; border-radius: 999px; background: var(--fill-200);"></i><i style="width: 14px; height: 6px; border-radius: 999px; background: var(--fill-200);"></i></span>
+          看季节</span>
+        <span style="flex: 1;"></span>
+        <a href="Place.dc.html" style="font-size: 12px; color: var(--ink-muted); text-decoration: underline; text-underline-offset: 3px;">5 个来源</a>
+        <a href="Chat.dc.html" class="mg-press" style="height: 32px; padding: 0 14px; border-radius: 999px; display: inline-flex; align-items: center; background: var(--emphasis); color: var(--on-emphasis); font-size: 14px; font-weight: 500;">排进行程</a>
+      </div>
+    </div>
+
+    <div style="border-radius: var(--radius-card); background: var(--fill-100); padding: 16px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="display: flex; align-items: flex-start; gap: 12px;">
+        <div style="flex: 1; min-width: 0;">
+          <div style="font-size: 18px; line-height: 24px; font-weight: 600;">和顺古镇</div>
+          <div style="font-size: 12px; line-height: 16px; color: var(--ink-muted);">云南 · 保山腾冲 · 腾冲机场 20 分钟</div>
+        </div>
+        <button class="mg-icon-btn mg-icon-btn--plain mg-press" type="button" aria-label="收藏" style="color: var(--ink); margin: -8px -8px 0 0;"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></button>
+      </div>
+      <div style="font-size: 14px; line-height: 20px;">侨乡老宅和图书馆，配上附近的温泉，适合不想赶路的两天。</div>
+    </div>
+  </div>
+
+  <div style="padding: 12px 16px 24px;">
+    <div class="mg-composer">
+      <button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="更多功能"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      <input class="mg-composer__input" placeholder="还想找什么样的地方？" aria-label="描述想去的地方">
+      <button class="mg-icon-btn mg-icon-btn--solid mg-send mg-press" type="button" aria-label="语音对话"><svg class="mg-icon mg-send__voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 10.5v3M8.25 7.5v9M12 4.5v15M15.75 7.5v9M19.5 10.5v3"/></svg><svg class="mg-icon mg-send__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg></button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

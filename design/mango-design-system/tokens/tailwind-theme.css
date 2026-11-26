@@ -1,0 +1,41 @@
+/* Tailwind v4 theme for ManGo!. In app/globals.css, after @import "tailwindcss";:
+   @import "../design/mango-design-system/tokens/tokens.css";
+   @import "../design/mango-design-system/tokens/tailwind-theme.css";
+   Gives utilities like bg-mg-emphasis text-mg-ink rounded-mg-bubble ease-mg-spring duration-[var(--mg-dur-base)] shadow-mg-float. */
+@theme inline {
+  --color-mg-bg-page: var(--mg-bg-page);
+  --color-mg-bg-sheet: var(--mg-bg-sheet);
+  --color-mg-surface: var(--mg-surface);
+  --color-mg-fill-100: var(--mg-fill-100);
+  --color-mg-fill-200: var(--mg-fill-200);
+  --color-mg-hairline: var(--mg-hairline);
+  --color-mg-ink: var(--mg-ink);
+  --color-mg-ink-muted: var(--mg-ink-muted);
+  --color-mg-ink-subtle: var(--mg-ink-subtle);
+  --color-mg-emphasis: var(--mg-emphasis);
+  --color-mg-on-emphasis: var(--mg-on-emphasis);
+  --color-mg-accent: var(--mg-accent);
+  --color-mg-on-accent: var(--mg-on-accent);
+  --color-mg-knob: var(--mg-knob);
+  --color-mg-glass: var(--mg-glass);
+  --color-mg-scrim: var(--mg-scrim);
+  --color-mg-mango: var(--mg-mango);
+  --color-mg-mango-deep: var(--mg-mango-deep);
+  --color-mg-mango-cream: var(--mg-mango-cream);
+  --color-mg-leaf: var(--mg-leaf);
+  --color-mg-danger: var(--mg-danger);
+  --radius-mg-item: var(--mg-radius-item);
+  --radius-mg-card: var(--mg-radius-card);
+  --radius-mg-bubble: var(--mg-radius-bubble);
+  --radius-mg-popover: var(--mg-radius-popover);
+  --radius-mg-sheet: var(--mg-radius-sheet);
+  --radius-mg-pill: var(--mg-radius-pill);
+  --shadow-mg-float: var(--mg-shadow-float);
+  --shadow-mg-popover: var(--mg-shadow-popover);
+  --shadow-mg-knob: var(--mg-shadow-knob);
+  --ease-mg-out: var(--mg-ease-out);
+  --ease-mg-spring: var(--mg-ease-spring);
+  --ease-mg-sheet: var(--mg-ease-sheet);
+  --ease-mg-in: var(--mg-ease-in);
+  --font-mg: var(--mg-font-sans);
+}

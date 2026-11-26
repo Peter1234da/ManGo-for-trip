@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "url": "https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9701.html",
+      "title": "文化和旅游部：大理非遗体验路线（必要摘录与整理摘要）",
+      "sourceType": "official",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "publishedAt": "2026-02-06",
+      "collectedAt": "2026-11-02",
+      "placeIds": ["cn-yn-dali-oldtown", "cn-yn-dali-xizhou"],
+      "content": "原文必要摘录：漫步喜洲古镇，参观严家大院\n整理摘要（非逐字原文）：文旅部发布的云南大理非遗路线将大理古城和喜洲古镇列为体验节点。大理古城部分涉及白族民居彩绘及有专业指导的扎染体验；喜洲部分涉及传统住宅参观、稻田景色和当地饮食。可作为建筑、手工艺、美食和慢游的候选依据。该页没有证明无障碍条件、老人适宜性、当前客流或预约余量。",
+      "facts": [{"placeId":"cn-yn-dali-xizhou","kind":"features","text":"文旅部路线将喜洲古镇漫步和严家大院参观列为体验。","quote":"漫步喜洲古镇，参观严家大院"}]
+    },
+    {
+      "url": "https://www.ctgii.com/scenic/holiday/967",
+      "title": "中旅国际：大理洱海生态廊道（必要摘录与整理摘要）",
+      "sourceType": "operator",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "collectedAt": "2026-11-02",
+      "placeIds": ["cn-yn-dali-longkan", "cn-yn-dali-caicun"],
+      "content": "原文必要摘录：龙龛码头、才村码头\n整理摘要（非逐字原文）：中旅国际的大理洱海生态廊道介绍列出这两个沿途地点，描述了湖景、白族村落和苍山景观。页面还列有观光车运营信息，可作为减少连续步行的交通候选线索，但具体上下车点、班次、费用、季节划分、无障碍条件及出行当天服务均须另行核对。不能从廊道整体介绍推断每一个码头具有相同设施。",
+      "facts": []
+    }
+  ]
+}

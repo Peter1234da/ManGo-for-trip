@@ -1,0 +1,162 @@
+[
+ {
+  "placeId": "cn-yn-lijiang-oldtown",
+  "name": "丽江古城",
+  "city": "丽江"
+ },
+ {
+  "placeId": "cn-yn-lijiang-zhongyi-market",
+  "name": "丽江古城-古城忠义市场",
+  "city": "丽江"
+ },
+ {
+  "placeId": "cn-yn-lijiang-city-museum",
+  "name": "丽江市博物院",
+  "city": "丽江"
+ },
+ {
+  "placeId": "cn-mct-5a-552",
+  "name": "丽江市玉龙雪山景区",
+  "city": "丽江"
+ },
+ {
+  "placeId": "cn-yn-lijiang-shuhe",
+  "name": "束河古镇",
+  "city": "丽江"
+ },
+ {
+  "placeId": "cn-yn-lijiang-baisha-murals-museum",
+  "name": "玉龙县白沙壁画博物馆",
+  "city": "丽江"
+ },
+ {
+  "placeId": "cn-yn-lijiang-baisha",
+  "name": "白沙古镇",
+  "city": "丽江"
+ },
+ {
+  "placeId": "cn-yn-lijiang-heilongtan",
+  "name": "黑龙潭",
+  "city": "丽江"
+ },
+ {
+  "placeId": "cn-mct-5a-457",
+  "name": "保山市火山热海旅游区",
+  "city": "保山"
+ },
+ {
+  "placeId": "cn-mct-5a-26445",
+  "name": "腾冲市和顺古镇景区",
+  "city": "保山"
+ },
+ {
+  "placeId": "cn-yn-tengchong-volcano-park",
+  "name": "腾冲火山公园",
+  "city": "保山"
+ },
+ {
+  "placeId": "cn-yn-tengchong-rehai",
+  "name": "腾冲热海景区",
+  "city": "保山"
+ },
+ {
+  "placeId": "cn-yn-dali-zhoucheng",
+  "name": "周城",
+  "city": "大理"
+ },
+ {
+  "placeId": "cn-yn-dali-xizhou",
+  "name": "喜洲古镇",
+  "city": "大理"
+ },
+ {
+  "placeId": "cn-yn-dali-oldtown",
+  "name": "大理古城",
+  "city": "大理"
+ },
+ {
+  "placeId": "cn-yn-dali-city-museum",
+  "name": "大理市博物馆",
+  "city": "大理"
+ },
+ {
+  "placeId": "cn-yn-dali-three-pagodas",
+  "name": "崇圣寺三塔文化旅游区",
+  "city": "大理"
+ },
+ {
+  "placeId": "cn-yn-dali-caicun",
+  "name": "才村码头",
+  "city": "大理"
+ },
+ {
+  "placeId": "cn-yn-dali-erhai-corridor",
+  "name": "洱海生态廊道",
+  "city": "大理"
+ },
+ {
+  "placeId": "cn-yn-dali-longkan",
+  "name": "龙龛码头",
+  "city": "大理"
+ },
+ {
+  "placeId": "cn-mct-5a-451",
+  "name": "文山州普者黑旅游景区",
+  "city": "文山"
+ },
+ {
+  "placeId": "cn-yn-kunming-ethnic-village",
+  "name": "云南民族村",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-yn-kunming-yunnan-museum",
+  "name": "云南省博物馆",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-yn-kunming-railway-museum",
+  "name": "云南铁路博物馆",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-mct-5a-480",
+  "name": "昆明市昆明世博园景区",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-mct-5a-563",
+  "name": "昆明市石林风景区",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-yn-kunming-oldstreet",
+  "name": "昆明老街",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-yn-kunming-haigeng-park",
+  "name": "海埂公园",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-yn-kunming-haigeng-dam",
+  "name": "海埂大坝",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-yn-kunming-cuihu",
+  "name": "翠湖公园",
+  "city": "昆明"
+ },
+ {
+  "placeId": "cn-mct-5a-539",
+  "name": "西双版纳州中科院西双版纳热带植物园",
+  "city": "西双版纳"
+ },
+ {
+  "placeId": "cn-mct-5a-494",
+  "name": "迪庆州普达措国家公园",
+  "city": "迪庆"
+ }
+]

@@ -1,0 +1,860 @@
+{
+  "places": [
+    {
+      "id": "cn-local-qinghai-ff935186688b94f4",
+      "name": "大通县边麻沟花海景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-0b5de75f4b6d4af7",
+      "name": "青海多巴国家高原体育训练基地",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-778482e75c2a5be8",
+      "name": "河湟文化博物馆",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "海东市河湟文化博物馆景区"
+      ]
+    },
+    {
+      "id": "cn-local-qinghai-abc365d050a8ceb3",
+      "name": "乐都区卯寨景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-10c6cb990881936f",
+      "name": "大柴旦翡翠湖景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-703801f4f66b0b11",
+      "name": "格尔木察尔汗盐湖景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4a7af697959c3d03",
+      "name": "贵德县清清黄河景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-bcb8ae37495e492c",
+      "name": "海晏县达玉民俗村景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "海晏县达玉民俗村"
+      ]
+    },
+    {
+      "id": "cn-local-qinghai-17853adac780dc91",
+      "name": "玉树市勒巴沟—文成公主庙景区",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-115f8b26ee8ed1d9",
+      "name": "班玛县红军沟景区",
+      "city": "果洛",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-f83b6252e659b254",
+      "name": "泽库和日生态旅游景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-f7d8f981516954a5",
+      "name": "青海•生物多样性城市会客厅景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-27d1d4fd788516ef",
+      "name": "西宁夏都博汇温泉水乐园景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4de503c670d5d0a8",
+      "name": "大通县木易春杜鹃花景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-fce2f350b3f483d4",
+      "name": "湟中区包勒麦草乐园景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-9e89558543aaf822",
+      "name": "平安区石碑瑞丰生态旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-e04755a8b4ac3422",
+      "name": "乐都区花果山休闲旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-8a36136adfa2ccca",
+      "name": "循化县冈拉梅朵旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-f7ae7772e2b5bbef",
+      "name": "循化县乙日亥花海景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-0b82052d39ee7ba6",
+      "name": "互助县松多生态文化旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-736ac7006fc88bec",
+      "name": "化隆县阿河滩地质文化村旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-ed4eb5db305ed467",
+      "name": "茫崖艾肯泉景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-9a14dea10647586a",
+      "name": "德令哈农垦文化博物馆景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-0bc43c76d7bf21e2",
+      "name": "德令哈天文科普馆景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-ef0eefea109d4d0f",
+      "name": "中国·青海清洁能源利用展示馆景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4c5942c04ece9e32",
+      "name": "贵德藏蜜工业旅游景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4e12c21675db1991",
+      "name": "同德县石藏丹霞景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-7e7391e103650e6c",
+      "name": "同德县尕儿干景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4225fce4808eb949",
+      "name": "贵南县直亥景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-8b2c6d0d904fc9fb",
+      "name": "门源照壁山景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-5349fab610249edf",
+      "name": "海晏县文迦牧场景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "文迦牧场景区"
+      ]
+    },
+    {
+      "id": "cn-local-qinghai-b3646b396c0e1401",
+      "name": "祁连县祁华锦秀峨堡古城驿站景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-92f65e1f1ce1a170",
+      "name": "玉树市相古生态旅游景区",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-500d0ad8a9806ac9",
+      "name": "同仁市加吾乡在那东山顶上景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-8ec5eef116c9afc2",
+      "name": "同仁市仁俊热贡艺术传习院景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-d136c858626398bd",
+      "name": "同仁市扎毛村乡村旅游景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-52c70a3171a27184",
+      "name": "尖扎县昂拉千户府景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-eac4ae6833b421ae",
+      "name": "青海洮河源国家湿地公园景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-606e8c7b247d3a6c",
+      "name": "西宁市体育公园",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-bbe945554a18a3b1",
+      "name": "湟源县宗家沟文化旅游景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-bed57173a5492650",
+      "name": "民和喇家考古遗址公园",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-97552b10bdaacdd2",
+      "name": "撒拉尔故里-民俗文化园",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-b31f394fb79b8291",
+      "name": "民和七里花海景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-677739075e555009",
+      "name": "贵德县国家地质公园景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-1ba109026953bf79",
+      "name": "门源县祁连山生态牧场",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-92109c899c285a8e",
+      "name": "湟中区印象云谷川小镇",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-eb5bb491b52abfc4",
+      "name": "湟源县小高陵乡村旅游基地",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-097be5ac384e9dbc",
+      "name": "湟源县树莓山庄景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-25dbc9257492a340",
+      "name": "民和县禹王峡景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-28c5a28f43de7726",
+      "name": "民和牡丹产业文化博览园",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-7a43420d76f7ab61",
+      "name": "乐都区卧龙谷景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-8ba2b8097d36c671",
+      "name": "乐都区洪水镇樱桃观光园景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-fb4986e1853f22c9",
+      "name": "乐都区药草台景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-04be66e5764b21f8",
+      "name": "循化县孟达山生态花海旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-e78316f6bfe1f41d",
+      "name": "互助磨尔沟高原生态观光景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4948d4dc304e0d88",
+      "name": "化隆县黄河绿洲生态旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-8db639f25ded53fc",
+      "name": "贵德县美地花田景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-f46e7ab87de7e35f",
+      "name": "海晏县金银滩水上乐园",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-60648f377048b284",
+      "name": "同仁市热贡龙树画苑",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-abd711890dafc081",
+      "name": "河南县柯生乡双鱼湖景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-d534102a4d3567e5",
+      "name": "河南蒙古族自治县黄河南蒙古历史文化博物馆",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "黄河南蒙古历史文化博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-qinghai-1c19d887bfe0db37",
+      "name": "黄南州热贡艺术博物馆",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-713b81d26f5786a0",
+      "name": "泽库县泽曲湿地景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-51a22e662cd36b9b",
+      "name": "泽库县多杰宗景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-6eddbcd5cf029b89",
+      "name": "尖扎县能科景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-5e3d301bc2876457",
+      "name": "海北州同宝山景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-35b7c8d6a926645d",
+      "name": "海北州高原生态畜牧业科技示范园",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-bed24254c5893f89",
+      "name": "门源县旱台民兵连连史馆",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-c16e6d7f0595da27",
+      "name": "门源县鱼儿山景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-65e855d2ab34feca",
+      "name": "祁连县红西路军解放军二军纪念苑",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-535c0f31014da289",
+      "name": "祁连县水世界雪域温泉度假仙境",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-cc32452f91c2b6f0",
+      "name": "刚察县仓央嘉措文化广场",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-bbe1f6e371311ae6",
+      "name": "刚察县西山遗址公园",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-c6c82e560f56e6fc",
+      "name": "海晏县达玉温泉景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-8bc8db53e7aa6cc9",
+      "name": "海晏县西海星墅景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-9c18c41ac9f3b092",
+      "name": "千紫缘农业科技博览园旅游景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-5860d9f886ae81dc",
+      "name": "化隆雄先岗山生态旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-5c0879c0f359da49",
+      "name": "岗什卡景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "祁连山·岗什卡景区"
+      ]
+    },
+    {
+      "id": "cn-local-qinghai-e49b6ab19a81d2f9",
+      "name": "甘河城市郊野公园景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-cb915796f4b792fe",
+      "name": "格尔木六子湖生态文化景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-0547e1271a200414",
+      "name": "西海温泉景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-b3fe7e1b3066eb76",
+      "name": "祁连天境圣湖景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-a518253400033d60",
+      "name": "共和阿客敦巴九曲里景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-56f029711fb9daf3",
+      "name": "恰恰湾沙滩旅游度假村",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-ecbc6cdb682bd08f",
+      "name": "久治县女儿湾景区",
+      "city": "果洛",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-db8970abfe092cf7",
+      "name": "甘德县噶·智格尔自然风景区",
+      "city": "果洛",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-eef59baeb4595afb",
+      "name": "尖扎县坎布拉景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-0a3e911e1b791895",
+      "name": "湟中区云上群加旅游景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-13d104cba862d323",
+      "name": "互助县班彦生态文化旅游景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-98255e3940afb64e",
+      "name": "贵德县贵德古城旅游景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-f4c79d6cc1ede5bc",
+      "name": "刚察县果洛藏贡麻村旅游景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-212c1905cc68afaf",
+      "name": "茫崖市黑独山旅游景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-487445ea28b66b63",
+      "name": "都兰县彩虹丹霞·星之谷旅游景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-a30bb02ffdf97cb2",
+      "name": "玛沁县雪山1959旅游景区",
+      "city": "果洛",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    }
+  ]
+}

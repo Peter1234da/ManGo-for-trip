@@ -1,0 +1,4840 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-1325",
+      "name": "贵阳市花溪区青岩古镇景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "花溪区青岩古镇景区",
+        "贵阳市花溪青岩古镇景区"
+      ]
+    },
+    {
+      "id": "cn-local-guizhou-8ea38aaa7aba61fa",
+      "name": "贵阳市乌当万象温泉景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c83b5a95a5c90420",
+      "name": "贵阳市白云泉湖公园景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-96a9a1048f5212e1",
+      "name": "贵阳市乌当乐湾国际温泉旅游区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7a43b6d693d2d245",
+      "name": "贵阳市双龙多彩贵州“风景眼”文化创意园景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f7b3a6e064e428cd",
+      "name": "贵阳市修文黔贵六广温泉旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a645e4322fd0cf39",
+      "name": "贵阳市清镇乡愁贵州景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5f08c1194c98f20d",
+      "name": "贵安云漫湖休闲旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ebfe69af060966f8",
+      "name": "贵阳市修文阳明文化园旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ed0fd48b947ef7e0",
+      "name": "贵阳市清镇时光贵州旅游区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0d92c8e7035c41c5",
+      "name": "贵阳市双龙多彩贵州旅游区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-41abbed5221c37fa",
+      "name": "贵阳市息烽集中营革命历史纪念馆景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6b451f9f460902da",
+      "name": "贵阳市蓬莱仙界·白云休闲农业旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4498be63aa0dcabe",
+      "name": "贵阳市花溪湿地公园(孔学堂)景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-954ff79aec11388f",
+      "name": "贵阳市开阳白马峪旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e487e3365ed7256a",
+      "name": "贵阳市修文桃源河旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-60dfa313c929f7bd",
+      "name": "贵阳市乌当贵御温泉旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-31f6760dbd1efa37",
+      "name": "贵阳市花溪区天河潭景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9e01d2909c8aad82",
+      "name": "贵阳市开阳南江大峡谷景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0a5c3a5f125abfe8",
+      "name": "贵阳市乌当保利国际温泉景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d242755e1665e22c",
+      "name": "贵阳市修文野生动物园",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-61b96bcc465a5ca2",
+      "name": "贵阳市云岩黔灵山公园旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3722a401bf718a43",
+      "name": "贵阳市乌当羊昌·花画小镇旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-01332dcebc6994ac",
+      "name": "贵阳市清镇四季贵州景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-aac5516151a74a26",
+      "name": "贵阳市观山湖区贵州省地质博物馆景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-303ea7da9ead089b",
+      "name": "贵阳市息烽县南山天沐温泉度假区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-508f07e7dcca5a6c",
+      "name": "贵阳市南明区贵阳药用植物园景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8ea01a5f03da790a",
+      "name": "贵阳市观山湖区汽车乐园景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3f5b3f86a1b165e8",
+      "name": "贵阳市花溪区石门锦绣田园景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4bea24eb1e2ef825",
+      "name": "贵阳市开阳县猴耳天坑景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cb171734644289d8",
+      "name": "贵阳市修文县浅山牧场",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9d920afb13c26c1a",
+      "name": "乌当区惠诚烘焙乐园景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-acd644a710d02ba8",
+      "name": "贵阳市云岩区阳明祠景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-66ebaf5a103140b5",
+      "name": "贵阳市乌当天海美术馆景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cbb2e822508ed840",
+      "name": "贵阳市花溪龙井村景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d7c2d10bc24a7f3f",
+      "name": "贵阳市花溪板桥艺术村景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2366b0fb28415de6",
+      "name": "贵阳市花溪夜郎谷景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b9d8880a97501fe9",
+      "name": "贵阳市花溪高坡扰绕景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-528723e3ef1bf8c2",
+      "name": "贵阳市南明甲秀楼景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8fa61bc5103bddc8",
+      "name": "贵阳市南明河滨公园景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0bf833aedc361b01",
+      "name": "贵阳市双龙森林公园景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-598dd21fb7c13c83",
+      "name": "贵阳市息烽县南山驿站景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-efbb3dc8b950373e",
+      "name": "贵阳市观山湖区天籁九州文化旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-76793cefaef84094",
+      "name": "贵阳市南明花果园旅游景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-34d5b4f7d3a27ae7",
+      "name": "贵阳市花溪山王庙村景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7bb9b5ae3aacde3b",
+      "name": "贵阳市清镇恐龙小镇景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-37491a718faa3ae5",
+      "name": "贵阳市云岩区文昌阁景区",
+      "city": "贵阳",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1291",
+      "name": "遵义市赤水市赤水丹霞旅游区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "赤水市赤水丹霞旅游区",
+        "遵义市赤水丹霞旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guizhou-a8b673b64c9f4d35",
+      "name": "遵义市播州洪关太阳坪景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3ace5ce37ee2cbd1",
+      "name": "遵义市赤水丙安古镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9e6886ef5881a48e",
+      "name": "遵义市绥阳清溪峡景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-72cc601dae093dad",
+      "name": "遵义市桐梓水银河大峡谷旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0667b6cbdf1e02a6",
+      "name": "遵义市播州苟坝红色旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a3f99a9cc56508cc",
+      "name": "遵义市正安桃花源记景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-efec88c596358a35",
+      "name": "遵义市汇川海龙屯旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d5d668a1b779e31e",
+      "name": "遵义市绥阳红果树旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a5eecb8d5df50794",
+      "name": "遵义市桐梓杉坪旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d7100addd09d7f56",
+      "name": "遵义市绥阳双门峡旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0bde09bb21fda9b8",
+      "name": "遵义市习水土城古镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-07cf5eab48929bf2",
+      "name": "遵义市赤水四洞沟旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-87c10fb0f5d73cf8",
+      "name": "遵义市仁怀茅台酒镇旅游区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1074021555e837ba",
+      "name": "遵义市绥阳双河洞旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2623b32be0406c06",
+      "name": "遵义市习水中国丹霞谷景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-611b58e088f0f82b",
+      "name": "遵义市习水四渡赤水纪念馆景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5d5766dab7ef3d41",
+      "name": "遵义市湄潭茶海生态园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7db5f72ea86fbc0a",
+      "name": "遵义市务川仡佬文化旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8925811730a1263e",
+      "name": "遵义市凤冈茶海之心景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e634b238a0f3319c",
+      "name": "遵义市仁怀茅台中国酒文化城景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2b74eaf1dd54a5a8",
+      "name": "遵义市新蒲水上大天门旅游景区(云门囤景区)",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b39122d47b857e25",
+      "name": "遵义市赤水竹海景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-82f198d60ff46410",
+      "name": "遵义市余庆飞龙寨景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ab5186621674d4cd",
+      "name": "遵义市汇川娄山关景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-eb599f2805c6c589",
+      "name": "遵义市湄潭天下第一壶茶文化旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e713d074226fb80e",
+      "name": "遵义市遵义会议会址旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-25d5a0803e5647b2",
+      "name": "遵义市正安吉他文化产业园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4060cba4cc52d1aa",
+      "name": "遵义市桐梓小西湖旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bcc21c30dd22514d",
+      "name": "遵义市仁怀市夜郎酒谷景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-214c983619d41d9b",
+      "name": "遵义市习水县贵州习酒酒谷景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4ea15f4534c26fda",
+      "name": "遵义市仁怀百年黔庄旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-759ec4079444aaa3",
+      "name": "遵义市仁怀市贵州酒仙洞景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a21af954802c188c",
+      "name": "遵义市仁怀市贵州美酒河景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b9c1bff590471373",
+      "name": "遵义市赤水白云山景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8750140cdbf33f64",
+      "name": "遵义市道真民族体育公园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0c0e7839aa1d395c",
+      "name": "遵义市道真玉龙谷田园综合体景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-caf62603d49b6a42",
+      "name": "遵义市凤冈茶寿山旅游度假景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-90f8acd86405821a",
+      "name": "遵义市凤冈长碛古寨景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9ea5cb93ffc22d85",
+      "name": "遵义市红花岗遵义盆景小镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4be5b21914257e09",
+      "name": "遵义市红花岗贵州万胜药业工业旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6e81dfeaa98e101c",
+      "name": "遵义市红花岗拓路士绳攀基地景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5cb8eec4dc7c86cf",
+      "name": "遵义市湄潭乾艺梅园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-33292f3a695f0e55",
+      "name": "遵义市湄潭石家寨传统村落景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ae122c5bb3b02b6d",
+      "name": "遵义市仁怀贵州国台酒业文化体验景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-389f4bbf8c6c8de9",
+      "name": "遵义市桐梓南天门旅游度假景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ce3ae4ab8003e758",
+      "name": "遵义市桐梓太白古镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6ba40c08ea2a7cc8",
+      "name": "遵义市余庆敖溪土司古镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d6a0c0ecf5859678",
+      "name": "遵义市播州同怡影苑景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-41d96c68cbb5fe9f",
+      "name": "遵义市正安九道水景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ddc829ec48d81d84",
+      "name": "遵义市习水箐山公园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1575c9c7c11d2282",
+      "name": "遵义市习水文昌公园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-df40f86d00210c40",
+      "name": "遵义市播州花茂旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-224ebcfe483fbf05",
+      "name": "遵义市播州大发天渠景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bdb9d04cca76650d",
+      "name": "遵义市赤水戈千崖景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-62e0019f24b0247c",
+      "name": "遵义市赤水红石野谷景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6b1560eab1bb5438",
+      "name": "遵义市赤水曾氏晒醋景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c6e770f020bb76f3",
+      "name": "遵义市道真中华仡佬文化园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b0a4a042413cc8eb",
+      "name": "遵义市凤冈知青文化园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-98ac14edacdeeb0a",
+      "name": "遵义市湄潭七彩部落旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e4a7b9b6cb8476f1",
+      "name": "遵义市仁怀国台酒庄景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-88eddcbf1fee9e9e",
+      "name": "遵义市仁怀合马羊肉小镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-452df4a70ba4f500",
+      "name": "遵义市绥阳万佛洞旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d9c2c79aae8d76c9",
+      "name": "遵义市绥阳卧龙湖旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8a49d6bb86d6ac0e",
+      "name": "遵义市桐梓盐道古镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-59f1ee8a9970d2c7",
+      "name": "遵义市务川仡佬文化博物馆景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e20bc674d863052d",
+      "name": "遵义市务川桃符旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2155fb9f6a87503e",
+      "name": "遵义市习水仙源天池公园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0694402573b2c0de",
+      "name": "遵义市余庆第三地生态园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-464dc9eac73767a5",
+      "name": "遵义市余庆坊·河滨旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-131551984eed885a",
+      "name": "遵义市仁怀红色长干山景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e5a7361f1d67fa39",
+      "name": "遵义市仁怀神采八卦园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-edf21d9fef7ee6fd",
+      "name": "遵义市凤冈九龙景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2672c7068b39f137",
+      "name": "遵义市红花岗百草园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-864fa052d8afd363",
+      "name": "遵义市红花岗深溪莲池湿地公园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ef8fd5fcd0ffccf7",
+      "name": "遵义市桐梓夜郎水寨旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-61f7b813fa99282e",
+      "name": "遵义市桐梓红苗风情旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f5a62f2d38991c74",
+      "name": "遵义市桐梓官仓农旅养生旅游区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-92353d1bf1af3c2c",
+      "name": "遵义市桐梓尧龙山旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cea8618aeb2b4c5f",
+      "name": "遵义市习水女红军纪念馆景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8bc05167599d320b",
+      "name": "遵义市习水宋窖博物馆旅游区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ccf3515ae6a1d2f6",
+      "name": "遵义市习水土河荷塘苗乡景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-584d860dc6adf316",
+      "name": "遵义市习水石门乡村休闲谷景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-247f23b39bfdbdd8",
+      "name": "遵义市习水中国杉王景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f0d423309770ccb1",
+      "name": "遵义市正安北郊湖公园旅游区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a2e75e249cdd7e0e",
+      "name": "遵义市赤水望云峰景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f3808458f17cf9e2",
+      "name": "遵义市桐梓古夜郎旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-29e00ba56a4f9f48",
+      "name": "遵义市桐梓圆满贯旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f074933393bb5c07",
+      "name": "遵义市正安水车坝景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6dd5f0f3d7ca6a90",
+      "name": "遵义市仁怀茅台金酱生态酒庄景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4c32fe5bc15fd863",
+      "name": "遵义市红花岗思达·遵义乐园旅游区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2e9d49669d069b09",
+      "name": "遵义市绥阳鸣泉谷生态旅游区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-de07736cf0538e52",
+      "name": "遵义市汇川国际温泉旅游区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-96b9d52b93394a86",
+      "name": "遵义市仁怀中国酒都酱酒文化纪念馆景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c0dd7ffa4673e2d5",
+      "name": "遵义市余庆大乌江景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4bc0e153d9c38ec4",
+      "name": "遵义市绥阳观音岩生态景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-54e66c9a39f7f210",
+      "name": "遵义市仁怀盐津河旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-45727fce35b952a6",
+      "name": "遵义市绥阳汇善谷养生温泉景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-72d16c7fb9ecc52a",
+      "name": "遵义市播州枫香温泉旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d94093e9c5aa7aaa",
+      "name": "遵义市赤水市大同古镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d0b5934c9abaf94d",
+      "name": "遵义市凤冈县玛瑙山营盘遗址景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4061b1680398b87a",
+      "name": "遵义市务川县田村故事里景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-33a7d2c81f239bb2",
+      "name": "遵义市正安县桐梓垭乡村旅游景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-18f893f1b00f044d",
+      "name": "遵义市桐梓兴茂康养旅游度假景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c0517e0968e05e11",
+      "name": "遵义市汇川区贵州珍酒酒旅融合产业园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b75b06ee9760acef",
+      "name": "遵义市赤水市国家赤水竹产业示范园区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1322e2c9c3281562",
+      "name": "遵义市仁怀市贵州西苗故里景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-21129424170d0dda",
+      "name": "遵义市仁怀市怀庄酒庄景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7f1d36ee2aead8e7",
+      "name": "遵义仁怀市贵州民族酒文化博览园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b66c12d28858baa5",
+      "name": "遵义市湄潭县永兴古镇景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7c98c0adb0a7f77a",
+      "name": "遵义赤水市天鹅堡·天岛湖景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2a33542628b5a9d0",
+      "name": "遵义市赤水市贵福酒庄景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7cb3758a6c673d74",
+      "name": "遵义市新蒲新区贵州贤酒酒旅融合文化园景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ca2739885d5b78ec",
+      "name": "遵义市湄潭县中国茶海景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d55ca4bbe24a72a8",
+      "name": "遵义市赤水远明中厚酒文化景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cf950b9a5790148d",
+      "name": "遵义市凤冈县柏梓顶景区",
+      "city": "遵义",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-467c943934f0f89e",
+      "name": "六盘水市盘州市胜境温泉大健康国际旅游休闲度假区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4d4a0c6a2297a496",
+      "name": "六枝瀑布源龙井布依风情景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-87d0a5dab4329399",
+      "name": "六盘水市六枝牂牁江景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ce3905ab533b67a8",
+      "name": "六盘水市六枝迴龙溪康养休闲度假旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d66e82ee174a10c5",
+      "name": "六盘水市钟山贵州三线建设博物馆景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-33987bb389759144",
+      "name": "六盘水市水城百车河景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-143a9fe41fdf0a28",
+      "name": "六盘水市钟山梅花山旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c5be47367c7532a3",
+      "name": "六盘水市盘州乌蒙大草原景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-240fb17024ee6db7",
+      "name": "六盘水市钟山韭菜坪旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fd5620ac5b876e32",
+      "name": "六盘水市盘州哒啦仙谷旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2aa0ac43dcdbd6a7",
+      "name": "六盘水市盘州妥乐古银杏旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-099c4785814f3111",
+      "name": "六盘水市水城玉舍森林旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1e192e25745cda18",
+      "name": "六盘水市盘州娘娘山旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-04991648a5295420",
+      "name": "六盘水市六枝郎岱古镇生态文化旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7c41f2f6b2445a84",
+      "name": "六盘水市六枝岩脚面博园旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f9b79538b52c2bf2",
+      "name": "六盘水市水城贵州初好农业园景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-73917be881c880c1",
+      "name": "六盘水市水城春康养旅游度假景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-476d1246bb83caea",
+      "name": "六盘水市盘州市盘州·西冲玉带旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cb7410f78217bcd6",
+      "name": "六盘水盘州市刺梨产研中心景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-38c849a8e742bd04",
+      "name": "六盘水钟山区荷城景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bd1c160f7aadb5d7",
+      "name": "六盘水市盘州大洞竹海旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-787a4aa007ff5eaa",
+      "name": "六盘水市盘州九龙潭旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cabd223e86ce3c02",
+      "name": "六盘水凉都高原比女街生态园景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0a657fe236870ea9",
+      "name": "六盘水市钟山月照养生谷旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bcaef4568f9d3c50",
+      "name": "贵州省六盘水市钟山明湖湿地公园",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c92c7925ea26cfb2",
+      "name": "六盘水市钟山大河堡旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e449d2d3ebd533bc",
+      "name": "六盘水市盘州古驿胜境景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d585227dfbaa2fbb",
+      "name": "六盘水市水城米箩景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f31631a5b2c4b31c",
+      "name": "六盘水钟山区凉都记忆-三线文化创意小镇景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-30b641369fe644a1",
+      "name": "六盘水盘州红二红六军团盘县会议会址旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3cb7273bdaca6ddc",
+      "name": "六盘水盘州671三线文化主题园旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-215b2da932b660f0",
+      "name": "六盘水市水城区北盘江畔桃花源景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ca1383148386fb08",
+      "name": "六盘水六枝大用生态观光园旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e75666616c240108",
+      "name": "六盘水盘州岩博酒业基地旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e542880d005f3658",
+      "name": "六盘水水城天门传统古村落旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-29a75685524f8579",
+      "name": "六盘水六枝梭戛生态博物馆旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fd0efc13b0ade4a5",
+      "name": "六盘水盘州“盘县火腿”非遗博物馆旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e5833b90026709f9",
+      "name": "六盘水市水城滴水岩景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b3c43e621ac8c2fa",
+      "name": "六盘水市水城猴儿关景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3e7dc4200f672df9",
+      "name": "六盘水六枝记忆·三线文化产业园旅游景区",
+      "city": "六盘水",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1386",
+      "name": "安顺市黄果树瀑布景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "黄果树瀑布景区",
+        "安顺市黄果树旅游景区",
+        "黄果树",
+        "黄果树景区",
+        "黄果树瀑布"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1370",
+      "name": "安顺市西秀区龙宫景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "西秀区龙宫景区",
+        "安顺市龙宫旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guizhou-c3577adca1e45076",
+      "name": "安顺市平坝塘约旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cbd7132603aa1384",
+      "name": "安顺市关岭古生物化石群旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a47a97af90039b52",
+      "name": "安顺市平坝小河湾美丽乡村旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5af39eeefd2b2d65",
+      "name": "安顺市镇宁高荡千年布依古寨旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ae1c4a9ca3771a9c",
+      "name": "安顺市西秀虹山湖旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c72dd6b0fc5a287b",
+      "name": "安顺市平坝区天龙屯堡景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9584280517c3854f",
+      "name": "安顺市紫云格凸河户外休闲旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5d77d77c0afa82bf",
+      "name": "安顺市经开贵州多彩万象旅游综合体",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6db196cea13cbb50",
+      "name": "安顺市西秀旧州生态文化旅游古镇景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-61adcf118b339c76",
+      "name": "安顺市西秀区云峰屯堡景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8a89dc906f41dc38",
+      "name": "安顺市镇宁县夜郎洞景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9376415775fe0f3c",
+      "name": "安顺市普定黔山秀水旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-969f391947117b10",
+      "name": "安顺市关岭九仙旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f27e6cce6932b7fe",
+      "name": "安顺市西秀岚山旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c4363db6769aa0e9",
+      "name": "安顺市普定猫洞阿龙谷旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3729f40f33f9aae7",
+      "name": "安顺市普定普屯坝旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fdab548f372dfa11",
+      "name": "安顺市关岭顶云纪念园旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-38e8c3774c214a9d",
+      "name": "安顺市关岭至野旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-07633214a012d344",
+      "name": "安顺市紫云同合旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8d3f1da28085d987",
+      "name": "安顺市西秀九龙山旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9acda2080cfb9e32",
+      "name": "安顺市普定沙湾旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-512cb47ab72c80b2",
+      "name": "安顺市镇宁山水茂良旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-11b3ef8e8713d9db",
+      "name": "安顺市关岭花江大峡谷旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c64c17595922168c",
+      "name": "安顺市经开神骏生态文旅小镇景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-78f640a4cc057857",
+      "name": "安顺市普定农耕庄园旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8075227f32490293",
+      "name": "安顺市关岭木城丽水旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-594940db29a3a5e4",
+      "name": "安顺市关岭永宁明清古镇景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c78cfc0a1a1560fb",
+      "name": "安顺市关岭落叶康养旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ed306d25b0b5b8fa",
+      "name": "安顺市西秀龙青旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b2a2e1abdd50edb5",
+      "name": "安顺市镇宁红旗湖公园旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e1e45070cb42e82e",
+      "name": "安顺市经开娄湖旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c96f22c525862449",
+      "name": "安顺市西秀大西桥镇鲍家屯旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a82c0618917a1d59",
+      "name": "安顺市西秀药王谷旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ba66c86277e8cb3f",
+      "name": "安顺市平坝黎阳航空小镇旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-576fbf7dc8d71158",
+      "name": "安顺市关岭黄果树奇遇岭旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fbd35923fd45c80b",
+      "name": "安顺市西秀苗岭屯堡古镇",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8d373ba216c617d5",
+      "name": "安顺市西秀区大黑村旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0c1deddcbfd7521f",
+      "name": "安顺市平坝飞虎山旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d71b01e6c35f7cef",
+      "name": "安顺市镇宁马鞍山红色旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-189a42b3d13cf8db",
+      "name": "安顺市镇宁大寨布依风情旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9b0e287d03a46b29",
+      "name": "安顺市关岭上甲布依古寨旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-47d3f8f6095da934",
+      "name": "安顺市经开三合苗寨风情旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-86cb1c0e6ba98caf",
+      "name": "安顺市普定水井陌上荷塘旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e08f544743249b2c",
+      "name": "安顺市关岭苗阿爹工业旅游观光园",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-491a1f4e290c6a05",
+      "name": "安顺市关岭馥远茶旅融合旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-258755a79c92adc9",
+      "name": "安顺市西秀瀑布茶业庄园旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a798b405a2e81afc",
+      "name": "安顺市镇宁弄染结盟文化旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-337858a3ff288bc9",
+      "name": "安顺市紫云黄鹤营旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-982111089b629f69",
+      "name": "安顺市普定马官文昌阁旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b800bfc2ff1ad6c2",
+      "name": "安顺市镇宁新苑十九孔桥旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-df0d5ab0ceae3f8c",
+      "name": "安顺市紫云海子民族文化园旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-38d9e11d0685d44c",
+      "name": "安顺市紫云羊场红色文化园旅游景区",
+      "city": "安顺",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1354",
+      "name": "毕节市黔西县百里杜鹃景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "黔西县百里杜鹃景区",
+        "毕节市百里杜鹃景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26326",
+      "name": "毕节市织金洞景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "织金洞景区"
+      ]
+    },
+    {
+      "id": "cn-local-guizhou-513255f7015cdb3e",
+      "name": "毕节市百里杜鹃方家坪景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8b78073e85ff3afc",
+      "name": "毕节市大方油杉河景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a8d0e19f11c712f3",
+      "name": "毕节市大方九洞天景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4cffaddd9688fe59",
+      "name": "毕节市金海湖旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9df49ff7ec95d3df",
+      "name": "毕节市黔西中果河旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e762814bdfb6e5e9",
+      "name": "毕节市大方奢香古镇景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-85dc6a2f32064821",
+      "name": "毕节市赫章阿西里西韭菜坪旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7084fde1dc19f45b",
+      "name": "毕节市七星关拱拢坪旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5e898812c4c957db",
+      "name": "毕节市大方慕俄格古彝文化旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-41e79b61843824b6",
+      "name": "毕节市赫章阿西里西二台坡景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b3563b9ab2d75274",
+      "name": "毕节市七星关鸡鸣三省景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-86e9627c557ca7d5",
+      "name": "毕节市百里杜鹃彝山花谷景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7354fbdb6177ec77",
+      "name": "毕节市金海湖新区金海神泉景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ebf3adee4b46e94c",
+      "name": "毕节市赫章阿西里西千年杜鹃景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d90c7ec281ed3ed7",
+      "name": "毕节市百里杜鹃汇镜花卉科技园景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8707a7b41a799529",
+      "name": "毕节市金沙安底温泉景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ea510cc46cbcfe06",
+      "name": "毕节市七星关毕节酒厂文化旅游区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b34ad3507f972c7f",
+      "name": "毕节市纳雍总溪河旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-20c056ed0ac17183",
+      "name": "毕节市黔西金街休闲旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-08614e2b5fcb8828",
+      "name": "毕节市威宁百草坪旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ca025311c3b6495f",
+      "name": "毕节市威宁龙河乡村生态旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f099d7a049451919",
+      "name": "毕节市威宁凤山旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bd885106d7ee0845",
+      "name": "毕节市织金乌蒙利民生态茶场景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8ec17e74f4aaaa2a",
+      "name": "毕节市纳雍九洞十八河旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-da152b08db0ffe1e",
+      "name": "毕节市百里杜鹃花田酒肆景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cd9b08f72e3a8a30",
+      "name": "毕节市织金凤凰生态旅游区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a479b0d27dce4607",
+      "name": "毕节市七星关区七星南山景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e86bc31d2af2a882",
+      "name": "毕节市七星关同心文化旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-99e952f1cdd97fbd",
+      "name": "毕节市大方童话五凤旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9c8d78553c738368",
+      "name": "毕节市金沙酱酒文化旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-579e6ed84fe449b6",
+      "name": "毕节市百里杜鹃千年紫薇园景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-80cd006b80db2270",
+      "name": "毕节市金海湖上小河村白族民俗旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-60ad0f2514ace2bd",
+      "name": "毕节市金沙县千鼓山景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8f5599b848acd19f",
+      "name": "毕节市七星关山水园旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8b18bfb91d008cfa",
+      "name": "毕节市黔西鸭池河旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-be0c87d8fd0990f9",
+      "name": "毕节市黔西大关盐号旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-35b16366a57006e8",
+      "name": "毕节市威宁黔韵紫海旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1da855774ee4c9ad",
+      "name": "毕节市黔西水西泰丰园景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5c1adc1746205b1f",
+      "name": "毕节市黔西灵博山象祠景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ace4df3625371cb5",
+      "name": "毕节市大方县凤山玫瑰谷景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ca63b04f6c961383",
+      "name": "毕节市金沙锦绣西洛梦幻田园旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b967fb874fe90c8d",
+      "name": "毕节市大方县印象木寨旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-07d4cda115d12e89",
+      "name": "毕节市大方县清虚洞旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5d8f34afb9474041",
+      "name": "毕节市赫章九股水温泉旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cebdbb7628e6f917",
+      "name": "毕节市七星关区青山玫瑰庄园景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a9ddebbfdb48fec8",
+      "name": "毕节市黔西月亮湾旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a227e7f5d24b76c1",
+      "name": "毕节市七星关砂锅寨乡村旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-704a1a5f27b8a31a",
+      "name": "毕节市七星关盛丰农业科技示范园旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1e6d8f55314aff15",
+      "name": "毕节市黔西柳岸水乡旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6a726c0fa846a8c7",
+      "name": "毕节市黔西林泉海子乡村旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2fe6a7b53d86ecb9",
+      "name": "毕节市纳雍枪杆岩红色生态旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3d7b6a003b60442f",
+      "name": "毕节市威宁草海泰丰现代农业科技示范园景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e3b2445a418a68a6",
+      "name": "毕节市百里杜鹃米底河景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4814136600444518",
+      "name": "毕节市纳雍大坪箐景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8f0fc7b70a53e0ff",
+      "name": "毕节市金沙西鄕季滨江布依旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0b413747774224f7",
+      "name": "毕节市金沙县玉簪花云海景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f52841308ac454d3",
+      "name": "毕节市金沙县老木孔伏击战景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-80857285b02bf307",
+      "name": "毕节市威宁啊嘎乡村生态旅游景区",
+      "city": "毕节",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1313",
+      "name": "铜仁市江口县梵净山旅游区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "江口县梵净山旅游区",
+        "铜仁市梵净山旅游景区",
+        "梵净山",
+        "梵净山旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guizhou-fa52b268eb9c3df3",
+      "name": "铜仁市碧江大明边城旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-65d2a9cc6af9d5e4",
+      "name": "铜仁市江口亚木沟景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c747fd71cead0f42",
+      "name": "铜仁市江口云舍景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-64b43210a0ad7d53",
+      "name": "铜仁市石阡夜郎古泉旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2ab3248c64d28786",
+      "name": "铜仁市思南温泉-石林旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e4d98de1f209961a",
+      "name": "铜仁市万山朱砂古镇景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-05c7893cff9e4b35",
+      "name": "铜仁市松桃苗族自治县苗王城景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a861cc7ee379c492",
+      "name": "铜仁市万山区九丰农业博览园景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2f112ec3f2f3d414",
+      "name": "铜仁市沿河乌江黎芝峡旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-66360740ff3df5ae",
+      "name": "铜仁市德江五彩洋山河旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9fa41c8aed8e506a",
+      "name": "铜仁市沿河南庄旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a0649c30ae82efd3",
+      "name": "铜仁市玉屏侗乡风情园景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-569a4db82459eb67",
+      "name": "铜仁市碧江中南门历史文化旅游区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-67ef19c9cf699cc9",
+      "name": "铜仁市碧江百花渡旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-35b1b35ab14dc9dc",
+      "name": "铜仁市德江白果坨湿地公园旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ffc2481bf2206ac2",
+      "name": "铜仁市江口农夫山泉工业旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3bb8d979b27cef99",
+      "name": "铜仁市思南郝家湾旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1814f2fc3f79198f",
+      "name": "铜仁市松桃苗族自治县潜龙洞景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d7222059dede754f",
+      "name": "铜仁市玉屏茶花泉旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-613fef36acc629ac",
+      "name": "铜仁市碧江红董旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bee45b3ad74b4f7c",
+      "name": "铜仁市印江县大圣墩景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-67c9003cdbffc09f",
+      "name": "铜仁市印江县博物馆景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bca9badb7e64b5ef",
+      "name": "铜仁市德江枫香溪会议会址旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-de97b06d386fb0df",
+      "name": "铜仁市德江县黔北工委旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-876474aeab0629bc",
+      "name": "铜仁市石阡佛顶山温泉小镇旅游景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-36014d77e1b5f09f",
+      "name": "铜仁市碧江九龙洞景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-84ea6edf9be62363",
+      "name": "铜仁市松桃县欧百川故居陈列馆景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a96824f9f3e5c071",
+      "name": "铜仁市印江土家族苗族自治县木黄会师纪念馆景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-44d5da8369dcd258",
+      "name": "铜仁市松桃县铜仁大峡谷景区",
+      "city": "铜仁",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1300",
+      "name": "黔东南州镇远县镇远古城旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "镇远县镇远古城旅游景区",
+        "黔东南州镇远古城旅游景区",
+        "镇远古城"
+      ]
+    },
+    {
+      "id": "cn-local-guizhou-3c03b7be6ccc36b2",
+      "name": "黔东南州黎平翘街旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6827621952381634",
+      "name": "黔东南州麻江蓝莓生态旅游区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-824282672d2d3cf6",
+      "name": "黔东南州黄平旧州古城旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f3d689936d140794",
+      "name": "黔东南州镇远下㵲阳河景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c58bf09701c06b7e",
+      "name": "黔东南州丹寨万达旅游小镇景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3da7dffb05e45deb",
+      "name": "黔东南州锦屏隆里古城旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-de7e761efa06373f",
+      "name": "黔东南州从江岜沙原生态苗族文化旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4d5eb02687523d1e",
+      "name": "黔东南州剑河温泉文化旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-dd1458ed9fd2070e",
+      "name": "黔东南州凯里下司古镇景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1c0e97c7fe8028aa",
+      "name": "黔东南州雷山郎德旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-328db7679a6f6c27",
+      "name": "黔东南州施秉杉木河景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-07d3200fe4226dba",
+      "name": "黔东南州黎平肇兴侗文化旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5fec22a871b10679",
+      "name": "黔东南州施秉云台山旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1147319ead499d1e",
+      "name": "黔东南州雷山西江千户苗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cd17927bd84f638a",
+      "name": "黔东南州镇远高过河景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-71b0c319ba6c3ab3",
+      "name": "黔东南州台江施洞苗族文化旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-66cf47ffd0a68690",
+      "name": "黔东南州榕江乐里侗乡旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e72bb862b80015ef",
+      "name": "黔东南州天柱三门塘景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e3a701f5a62832fe",
+      "name": "黔东南州三穗贵洞景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b6b6eb63d14f122e",
+      "name": "黔东南州岑巩龙鳌河景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2e75997f4664ed3c",
+      "name": "黔东南州麻江同龢状元府景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1020550f9314d612",
+      "name": "黔东南州从江加榜梯田景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7c3501ae7952ed31",
+      "name": "黔东南州凯里文化创意产业园景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-67da597c2a57259c",
+      "name": "黔东南州黎平佳所侗寨旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f12e8c62898e5275",
+      "name": "黔东南州黄平浪洞森林温泉景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d80e474d815924d9",
+      "name": "黔东南州榕江古州古街文化旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-adf1736d263e6367",
+      "name": "黔东南天柱功夫村旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8c931513779bc94e",
+      "name": "黔东南州从江党郎红景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7c0ee4471eba700d",
+      "name": "黔东南州从江大歹景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-806c06c483b9d36c",
+      "name": "黔东南州凯里青曼苗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2a276615aa8e311f",
+      "name": "黔东南州麻江瑶韵河坝景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8854e4e48e807a5f",
+      "name": "黔东南州麻江乌羊麻苗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f85af196738831b1",
+      "name": "黔东南州麻江药谷江村景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cfb4306733555002",
+      "name": "黔东南州岑巩红豆杉景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5b9e44433d9018c8",
+      "name": "黔东南州岑巩木召生态休闲度假旅游区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b3d6487029d58561",
+      "name": "黔东南州从江四联景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8ebb869822f35743",
+      "name": "黔东南州从江高华瑶浴谷景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8156b407c9d1116f",
+      "name": "黔东南州施秉高碑田园旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-546adb1b1d27af02",
+      "name": "黔东南州锦屏茅坪木商古镇景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-46475635c1a2183d",
+      "name": "黔东南州凯里南花苗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-dfa59917856072cb",
+      "name": "黔东南州台江世外桃源交宫旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a6bfdc28877b099c",
+      "name": "贵州省黔东南州锦屏雷屯景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9783e5b39333454f",
+      "name": "黔东南州锦屏文斗苗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5eeff6cedf234a39",
+      "name": "黔东南州黎平黄岗侗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b0592e0d1553da4a",
+      "name": "黔东南州黎平四寨侗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6dc0deb795160895",
+      "name": "黔东南州榕江苗疆古驿小丹江旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-05d2d2a0558cb4f4",
+      "name": "黔东南州岑巩玉门洞景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ac380e60e868ea21",
+      "name": "黔东南州施秉都市森林康养基地旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e2541a884ea1ea54",
+      "name": "黔东南州剑河仰阿莎文化旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9f333c3ae384fe0c",
+      "name": "黔东南州剑河革东镇屯州石板苗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7f7d17d842c1508a",
+      "name": "黔东南州麻江马鞍山生态体育公园景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1fb44e6ecab1df22",
+      "name": "黔东南州台江锦绣长滩景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-10313111c135f7cc",
+      "name": "黔东南州台江红阳万亩草场景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ee7622f78b336f27",
+      "name": "黔东南州丹寨石桥古法造纸文化旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cad84215ee2557f9",
+      "name": "黔东南州雷山大塘景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9d21d05174109cf2",
+      "name": "黔东南州榕江大利侗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-947f88762ee7e9c5",
+      "name": "黔东南州三穗颇洞农业体验园景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a0248ccde558d44c",
+      "name": "黔东南州凯里苗侗风情园景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a493dc2bcd1e64e7",
+      "name": "黔东南州黄平野洞河旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3b5b01425b117829",
+      "name": "黔东南州施秉上㵲阳河旅游景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-254897f28e477bb7",
+      "name": "黔东南州剑河华润希望小镇景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c77dd53a43892d3f",
+      "name": "黔东南州丹寨卡拉景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1d11841b08909fb1",
+      "name": "黔东南州从江占里侗寨景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ea5eeed2c799dccb",
+      "name": "黔东南州台江台盘乡村篮球文化景区",
+      "city": "黔东南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1336",
+      "name": "黔南布依族苗族自治州荔波县樟江景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "荔波县樟江景区",
+        "黔南州荔波樟江旅游景区",
+        "荔波樟江景区"
+      ]
+    },
+    {
+      "id": "cn-local-guizhou-5c0511a49e6868d8",
+      "name": "黔南州龙里油画大草原旅游区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7945a416643fee7b",
+      "name": "黔南州贵定金海雪山景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b31af33ff333886d",
+      "name": "黔南州惠水好花红乡村旅游区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d50053d83da2c10e",
+      "name": "黔南州都匀茶文化影视小镇景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f2551bc886d88fb6",
+      "name": "黔南州平塘中国天眼景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d1ce6f2167d4d2d8",
+      "name": "黔南州福泉古城文化旅游景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-038ea5fb17993d8b",
+      "name": "黔南州龙里中铁双龙镇巫山峡谷旅游区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ed74c39d51ac7d8b",
+      "name": "黔南州都匀杉木湖景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bbbdfbd51bc8d129",
+      "name": "黔南州瓮安草塘千年古邑旅游区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f3ba305e7c399b2f",
+      "name": "黔南州平塘掌布“藏字石”景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-12162ec4f8718201",
+      "name": "黔南州荔波瑶山古寨景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bda8f187e883ed8a",
+      "name": "黔南州罗甸红水河景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f3413b711dca761e",
+      "name": "黔南州独山天洞景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f90a9d99b1c35929",
+      "name": "黔南州三都咕噜景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a7bd35b8fc106697",
+      "name": "黔南州平塘天空之桥景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8e03713cc7166e2a",
+      "name": "黔南州长顺神泉谷休闲旅游区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-19b9dbbe6a51eaeb",
+      "name": "黔南州都匀巨升影视旅游小镇景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-2151f9fe2dc1d3ce",
+      "name": "黔南州荔波水葩水寨景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b6b93e2a77ef00f8",
+      "name": "黔南州龙里云从朵花温泉景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f016405ca3cd2fbb",
+      "name": "黔南州都匀足球小镇景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-159a7cc4a0b29eb5",
+      "name": "黔南州长顺广顺州署文化景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-dbacd886bfdd992a",
+      "name": "黔南州长顺河坝生态体育公园景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fcb5c6554e298032",
+      "name": "黔南州龙里水乡旅游生态城景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ea6aeb9cd6693b8d",
+      "name": "黔南州惠水咕噜云岭景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-05caf7c39c706a5a",
+      "name": "黔南州龙里摩都娱购景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-dde8997b49a9e0fc",
+      "name": "黔南州三都雪花湖马尾绣小镇景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-43175eba62e1df27",
+      "name": "黔南州瓮安建中茶旅小镇景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4fff5b4fdbf9fc8f",
+      "name": "黔南州都匀东方记忆景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-32e8eaec48044c4a",
+      "name": "黔南州都匀黔南职院研学旅游景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7a8b3552f742a415",
+      "name": "黔南州荔波万亩梅原景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-76e07ab6f6e4a70f",
+      "name": "黔南州荔波布洛亚景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5fe6d6364ba35927",
+      "name": "黔南州龙里贾托山风景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4c6b0cb9e45af50b",
+      "name": "黔南州长顺凤凰坝乡村休闲旅游区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-451be44df775b636",
+      "name": "黔南州荔波恩铭故里景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8331fba6ba2b4c4e",
+      "name": "黔南州荔波寨票渔隐民宿景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-29d75018648a2b38",
+      "name": "黔南州平塘甲茶景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-379294f65cc841cd",
+      "name": "黔南州龙里十里刺梨沟景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-01febae7bf968c3a",
+      "name": "黔南州荔波瑶麓青瑶古风园景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bbe051b57701fe03",
+      "name": "黔南州平塘六硐景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f54e14aa3e535b0b",
+      "name": "黔南州贵定云雾茶乡旅游景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fb1fccbb981b4040",
+      "name": "黔南州荔波佳荣大土苗寨景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5dba86e1a45d0180",
+      "name": "黔南州荔波梦柳布依风情小镇景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fc5efef35873adb9",
+      "name": "黔南州龙里孔雀寨景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-44b2623365f7c763",
+      "name": "黔南州瓮安朱家山景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5189e98719b0b6d5",
+      "name": "黔南州都匀青云湖景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4f7920b7ccb43466",
+      "name": "黔南州福泉双谷生态体育公园旅游区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0104016fc3fed28a",
+      "name": "黔南州龙里大草原景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-407173415492baf2",
+      "name": "黔南州福泉黄丝旅游景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b0e2dd0ea691c1a7",
+      "name": "黔南州荔波古镇景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-094d7ad4c70c13e2",
+      "name": "黔南州龙里龙架山景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-608b3a7d76dace66",
+      "name": "黔南州独山深河桥抗战遗址景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a5e1831192ee6fc8",
+      "name": "黔南州都匀文峰园景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7ebab4f93d9b68af",
+      "name": "黔南州都匀斗篷山景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fe3d4068834d1544",
+      "name": "黔南州长顺杜鹃湖景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-844cb341a8ce328a",
+      "name": "黔南州平塘天坑群景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-03b8a884dfc4d921",
+      "name": "黔南州都匀匀酒景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-0ad32df871d8b94d",
+      "name": "黔南州独山拉然景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-5010e2713bfa8572",
+      "name": "黔南州三都高硐景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-63c1369cec0473a2",
+      "name": "黔南州贵定山王果工业旅游景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-24d923a444486581",
+      "name": "黔南州都匀三江堰景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-bb5807d76dacf1bb",
+      "name": "黔南州三都“贵州村马”景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-acedeec4fdc1d3e6",
+      "name": "黔南州惠水九龙山景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a7b5cacbe432a62c",
+      "name": "黔南州贵定腊利梯田景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9bcf2238f9954418",
+      "name": "黔南州罗甸麻怀景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-40cd36203e9cbb7b",
+      "name": "黔南州贵定苗姑娘工业旅游景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-803fd8e21e167856",
+      "name": "黔南州贵定民族文化大观园景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3523d04235cb006c",
+      "name": "黔南州罗甸上隆寓农山谷旅游景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6d96d20db2f28d75",
+      "name": "黔南州长顺姆丽迷奇景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e8bae3241527298a",
+      "name": "黔南州平塘县牙舟陶文化产业园景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-46881f79c9d1ff2e",
+      "name": "黔南州平塘县卡蒲毛南风情园景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-fa3b1a62207053f9",
+      "name": "黔南州都匀东山公园景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26560",
+      "name": "黔西南州万峰林景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "万峰林景区",
+        "黔西南州兴义万峰林景区"
+      ]
+    },
+    {
+      "id": "cn-local-guizhou-9569bc9c2f8ee65a",
+      "name": "黔西南州晴隆阿妹戚托小镇景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-54637638eb8f329d",
+      "name": "黔西南州义龙山地旅游运动休闲博览园景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6ecdb57c8572fb33",
+      "name": "黔西南州普安茶文化生态旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-a113e79942727e35",
+      "name": "黔西南州安龙招堤旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4ae8fb95170a53db",
+      "name": "黔西南州兴义万峰湖旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-02059b1ba0d4eeb0",
+      "name": "黔西南州兴义贵州醇景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-69934993fdc3392f",
+      "name": "黔西南州兴仁放马坪景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b4c20c28b87c700e",
+      "name": "黔西南州晴隆史迪威·24道拐旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-9d5cffe419439e96",
+      "name": "黔西南州贞丰三岔河旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e9bd1320ec801408",
+      "name": "黔西南州兴义马岭河峡谷景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-88c9f5fa4c530f2e",
+      "name": "黔西南州贞丰双玉峰景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-ab7d2b6d74649631",
+      "name": "黔西南州义龙云屯生态体育公园旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c096ca1ce5dde3cc",
+      "name": "黔西南州贞丰北盘江大峡谷景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c098091513c93a38",
+      "name": "黔西南州册亨万重山景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7de1ce8a44cf8ab8",
+      "name": "黔西南州兴义贵州龙地质公园博物馆景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b7b0e4685e27a4e6",
+      "name": "黔西南州贞丰古城景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-22435a3d613d97b8",
+      "name": "黔西南州兴义玉皇顶景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-c983fff145b620e4",
+      "name": "黔西南州兴仁东湖湿地公园景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-1d748a7e7eb7805b",
+      "name": "黔西南州安龙明十八先生墓景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-686e7b7ff1a5680a",
+      "name": "黔西南州普安白水瀑布景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-991879a927e6086d",
+      "name": "黔西南州册亨香蕉大数据产业园景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f5e80661d2235aab",
+      "name": "黔西南州望谟郊纳·紫茶小镇景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-b346c3f60d15e4a4",
+      "name": "黔西南州望谟卡法连队遗址景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-caa5bf4fdc8ae966",
+      "name": "黔西南州望谟油迈山脊上的瑶寨景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e9d59ef972c8a967",
+      "name": "黔西南州北盘江热带果林景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3ad977bf244e7410",
+      "name": "黔西南州册亨板万布依古寨景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4567a25e53d58e69",
+      "name": "黔西南州兴义泥凼石林景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7bb1ba2288efe581",
+      "name": "黔西南州普安森林温泉景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d0ab091eac1ac50a",
+      "name": "黔西南州望谟蔗香滨湖康养小镇旅游区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-86f53863831d8339",
+      "name": "黔西南州义龙楼纳景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-6492f0470fab84ad",
+      "name": "黔西南州兴义雨补鲁天坑景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-36acf94d9c62b074",
+      "name": "黔西南州兴义山地旅游暨户外运动大会会址旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8c2099c342c572c1",
+      "name": "黔西南州安龙山地户外运动示范公园景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-4a0b046d8c4f7e0c",
+      "name": "黔西南州望谟新屯布依寨景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-08970f508702f4d0",
+      "name": "黔西南州兴仁鲤鱼坝景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8ab130c33522a42f",
+      "name": "黔西南州兴义刘氏庄园景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-abf783599ba3de57",
+      "name": "黔西南州兴义何应钦故居旅游区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e33a4dfd0fe0a83e",
+      "name": "黔西南州册亨陂鼐古寨景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-dd2f33a03262a846",
+      "name": "黔西南州兴义兜兰产业博览园景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-e6d047a0b01cda9a",
+      "name": "黔西南州兴义威舍红色文化旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-d83473b64cf02730",
+      "name": "黔西南州贞丰小花江景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-7cd5ddd603dae38c",
+      "name": "黔西南州册亨布依博物馆景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-8513a7747ffae22c",
+      "name": "黔西南州望谟桑郎七星旅游景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-f7eabc1eb3039798",
+      "name": "黔西南州安龙博物馆景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-cb7c4a9a87371c2f",
+      "name": "黔西南州安龙打凼景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-3b4a5c90c931500b",
+      "name": "黔西南州兴义市峰林布依景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guizhou-eb5f441a140fded5",
+      "name": "黔西南州兴义穿云洞景区",
+      "city": "黔西南",
+      "province": "贵州",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-gz-libo-xiaoqikong",
+      "name": "荔波小七孔景区",
+      "city": "黔南",
+      "province": "贵州",
+      "district": "荔波县",
+      "adcode": null,
+      "aliases": [
+        "小七孔景区",
+        "小七孔"
+      ]
+    }
+  ]
+}

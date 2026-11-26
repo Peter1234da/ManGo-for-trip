@@ -1,0 +1,94 @@
+{
+  "collectionRun": "2026-11-03-initial",
+  "importEligible": false,
+  "sources": [
+    {
+      "url": "https://www.yndali.gov.cn/dlsrmzf/c106753/pc/content/1983796641411469312/content_1983796641411469312.html",
+      "title": "《大理市大理古城南编制单元详细规划》批后公告",
+      "sourceType": "official",
+      "author": null,
+      "publishedAt": null,
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [],
+      "city": "大理",
+      "locations": [
+        "大理古城南编制单元"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "规划批准时间2024-05-13；当前住宿供给与设施待查。",
+      "topics": [
+        "accommodation_area"
+      ],
+      "content": "原文必要摘录：北至白鹤溪，南至黑龙溪，西至大理大学，东至大丽路。\n整理摘要（非逐字原文）：政府公告将古城南规划区定位为承接古城周边居住配套及休闲度假等功能的区域。正文记载2024-05-13获批，不能把该批复日当网页发布日期。这里只能支持区域定位，不证明酒店已经建成、具体住宿性价比、安静程度或接送条件。该片区超出当前准确景点目录，保存待关联，不借用大理古城编号。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "proposedPlaces": [
+        {
+          "city": "大理",
+          "name": "大理古城南编制单元",
+          "aliases": [
+            "古城南片区（描述性名称）"
+          ],
+          "evidence": "正文范围四至及服务古城周边的区域定位"
+        }
+      ],
+      "collectionStatus": "pending_place_association",
+      "canonicalUrl": "https://www.yndali.gov.cn/dlsrmzf/c106753/pc/content/1983796641411469312/content_1983796641411469312.html",
+      "contentFingerprint": "sha256:732e5ec73a37028b28e893be4a91187c3c0ef194c6c492ac2eaf6d2efe9769d7",
+      "evidenceFingerprint": "sha256:4c3d649f8aa23f0cb259e63dbe1d33f0a846bb64c177c07c00b92de3f6f52b45",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    },
+    {
+      "url": "https://www.yndali.gov.cn/dlsrmzf/c103380/pc/content/1985989376943951872/content_1985989376943951872.html",
+      "title": "旅游资源（龙尾关街区待关联依据）",
+      "sourceType": "official",
+      "author": null,
+      "publishedAt": null,
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [],
+      "city": "大理",
+      "locations": [
+        "大理市龙尾关街区"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "无发布日期与明确有效期；仅作目录候选身份依据。",
+      "topics": [
+        "identity"
+      ],
+      "content": "原文必要摘录：大理古城、喜洲古镇、龙尾关街区\n整理摘要（非逐字原文）：大理市政府旅游资源页将龙尾关街区与大理古城、喜洲古镇并列为历史文化街区。当前知识景点目录没有龙尾关，保存为基础身份候选，不套用大理古城编号。来源未给地址细节、开放与收费规则；同名定位、周边交通和住宿区域仍需补充。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "proposedPlaces": [
+        {
+          "city": "大理",
+          "name": "龙尾关街区",
+          "aliases": [],
+          "evidence": "政府旅游资源正文直接列名；别名未核实，不推定"
+        }
+      ],
+      "collectionStatus": "pending_place_association",
+      "canonicalUrl": "https://www.yndali.gov.cn/dlsrmzf/c103380/pc/content/1985989376943951872/content_1985989376943951872.html",
+      "contentFingerprint": "sha256:8dae78d28ab95841016bb2bff65905220ebc19367bc865108756d922fa614145",
+      "evidenceFingerprint": "sha256:412a14cfe8c7534e6a338cacf9dd9f1f7f44e59ae2f2e15cde6450c516ee2aa9",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    }
+  ]
+}

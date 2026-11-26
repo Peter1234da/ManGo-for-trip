@@ -1,0 +1,38 @@
+{
+  "run": "2026-11-09-daily",
+  "sources": [
+    {
+      "url": "https://www.kunming.cn/news/c/2026-11-07/14085073.shtml",
+      "canonicalUrl": "https://www.kunming.cn/news/c/2026-11-07/14085073.shtml",
+      "title": "昆明公交观鸥专线：海埂大坝两条地铁接驳线",
+      "sourceType": "other",
+      "author": "昆明日报记者杨官荣，昆明信息港刊载",
+      "publishedAt": "2026-11-07T09:42:58+08:00",
+      "collectedAt": "2026-11-09T11:30:10.687385+08:00",
+      "validFrom": "2026-11-07",
+      "validUntil": null,
+      "city": "昆明",
+      "locations": [
+        "云南省昆明市海埂大坝及大坝、迎海路地铁接驳线路"
+      ],
+      "placeIds": [
+        "cn-yn-kunming-haigeng-dam"
+      ],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：11月7日起，昆明公交集团有限责任公司开行3条免费公交接驳观鸥专线。\n整理摘要（非逐字原文）：昆明日报记者发表于昆明信息港的报道指，2026—2027观鸥季周末与法定节假日现场领卡免费乘车。与海埂大坝相关的两条循环线均为9:00—17:00：其一从地铁大坝站A口出发，途经海埂大坝和新河村；其二从地铁迎海路站A口出发，途经渔户村地铁站、观景路及海埂大坝停车场。第三条连接西部汽车站与融创文旅城，与海埂大坝并非同一线路，此资料不绑定第三条作为大坝交通。报道未提供观鸥季终止日和发车间隔，实际运营、站点变化需向公交运营方复核。",
+      "contentFingerprint": "sha256:da23bf56593f5ed123b04cacffe2c71ce76b154fc1dcc1d825c782527a0a117e",
+      "acquisition": {
+        "method": "web.run open",
+        "collectedAt": "2026-11-09T11:30:10.687385+08:00",
+        "scope": "必要短引文与独立摘要；非全文"
+      },
+      "applicability": "仅报道2026—2027观鸥季周末法定节假日；结束日、班隔未知，实况需运营方确认。",
+      "collectionStatus": "local_ready_verified",
+      "catalogMatchBasis": "2026-11-09本地places接口核对",
+      "sourceId": "ks-cfe0122769c99b23ea7b45be9a0fa36f0060ce0c"
+    }
+  ],
+  "importStatus": "local_ready_verified"
+}

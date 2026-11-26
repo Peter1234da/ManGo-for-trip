@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>首页 · 功能菜单</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-page); color: var(--ink); font-family: var(--font-sans);">
+
+  <div style="padding: 12px 16px;">
+    <a href="Profile.dc.html" class="mg-press" aria-label="个人主页" style="width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; background: var(--mango-cream); box-shadow: var(--shadow-float); color: var(--on-emphasis); font-size: 15px; font-weight: 600;">S</a>
+  </div>
+
+  <div style="flex: 1; display: grid; place-items: center; padding: 0 24px 48px;">
+    <div class="mg-hero">
+      <mango-bot static="" state="idle"></mango-bot>
+      <h1 class="mg-hero__greet">Sanbollz，这回想去哪？</h1>
+      <p class="mg-hero__sub">说一个地方、一段假期，或者只是一种心情。</p>
+    </div>
+  </div>
+
+  <div class="mg-popover" data-in="" role="menu" style="left: 16px; bottom: 24px; width: 236px; z-index: 3;">
+    <a href="Discover.dc.html" class="mg-menu-item" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.1 6.4 6.4 2.1-6.4 2.1L12 20.5l-2.1-6.4L3.5 12l6.4-2.1z"/></svg><span>发现目的地</span></a>
+    <a href="Chat.dc.html" class="mg-menu-item" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4.5L3.5 6.5v13L9 17.5l6 2 5.5-2v-13L15 6.5 9 4.5zM9 4.5v13M15 6.5v13"/></svg><span>新建行程</span></a>
+    <a href="Today.dc.html" class="mg-menu-item" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>今天的行程</span></a>
+    <button class="mg-menu-item" type="button" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.5-2h5.6l1.5 2h2.2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="12.5" r="3.5"/></svg><span>拍照识别景点</span></button>
+    <button class="mg-menu-item" type="button" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4.5 3.5 3 3-2.5 4.5 4"/></svg><span>上传截图或文件</span></button>
+    <button class="mg-menu-item" type="button" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>定时提醒</span></button>
+  </div>
+
+  <div style="padding: 0 16px 24px;">
+    <div class="mg-composer">
+      <a href="Main.dc.html" class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" aria-label="收起功能菜单" aria-expanded="true" style="opacity: 0;"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+      <input class="mg-composer__input" placeholder="想去哪儿，直接说" aria-label="消息">
+      <a href="Chat.dc.html" class="mg-icon-btn mg-icon-btn--solid mg-send mg-press" aria-label="语音对话"><svg class="mg-icon mg-send__voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 10.5v3M8.25 7.5v9M12 4.5v15M15.75 7.5v9M19.5 10.5v3"/></svg><svg class="mg-icon mg-send__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

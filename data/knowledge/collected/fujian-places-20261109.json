@@ -1,0 +1,5056 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-690",
+      "name": "福州市三坊七巷景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "鼓楼区",
+      "adcode": null,
+      "aliases": [
+        "三坊七巷景区",
+        "福州市三坊七巷历史文化街区景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-786",
+      "name": "厦门市鼓浪屿风景名胜区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "思明区",
+      "adcode": null,
+      "aliases": [
+        "鼓浪屿风景名胜区",
+        "厦门市鼓浪屿旅游区",
+        "鼓浪屿",
+        "厦门鼓浪屿"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26436",
+      "name": "厦门市厦门园林植物园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "思明区",
+      "adcode": null,
+      "aliases": [
+        "厦门园林植物园景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-743",
+      "name": "宁德市(白水洋•鸳鸯溪)旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "屏南县",
+      "adcode": null,
+      "aliases": [
+        "(白水洋•鸳鸯溪)旅游景区",
+        "宁德市屏南县白水洋·鸳鸯溪旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-701",
+      "name": "宁德市太姥山旅游区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": [
+        "太姥山旅游区",
+        "宁德市福鼎太姥山风景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-655",
+      "name": "莆田市湄洲岛妈祖文化旅游区",
+      "city": "莆田",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "湄洲岛妈祖文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-731",
+      "name": "泉州市清源山风景名胜区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "丰泽区",
+      "adcode": null,
+      "aliases": [
+        "清源山风景名胜区",
+        "泉州市清源山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-753",
+      "name": "福建土楼(永定•南靖)旅游景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "福建土楼(永定·南靖)旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-670",
+      "name": "龙岩市古田旅游区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": [
+        "古田旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26557",
+      "name": "龙岩市冠豸山景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": [
+        "冠豸山景区",
+        "龙岩市冠豸山风景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-763",
+      "name": "三明市泰宁风景旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": [
+        "泰宁风景旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-775",
+      "name": "南平市武夷山风景名胜区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": [
+        "武夷山风景名胜区",
+        "武夷山",
+        "武夷山风景区"
+      ]
+    },
+    {
+      "id": "cn-local-fujian-afd3f095af1eb328",
+      "name": "福州国家森林公园景区(福州植物园)",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f116ff06695e3a7e",
+      "name": "鼓山旅游景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b6f01e8cc2046aad",
+      "name": "船政文化景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "马尾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-26e734006e535405",
+      "name": "青云山景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ad43465bc7406bde",
+      "name": "石竹山景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1370bfc1b82c2b59",
+      "name": "永泰云顶景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7fe4cc6a4e1c9887",
+      "name": "贵安新天地休闲旅游度假区景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "连江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fa2b90ed6153e657",
+      "name": "连江溪山休闲旅游度假村景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "连江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5143abade02f09c3",
+      "name": "罗源湾海洋世界景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "罗源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d3db7e7759400a1f",
+      "name": "永泰百漈沟景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-df02777afb493078",
+      "name": "永泰欧乐堡海洋世界景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a0afe740df644b14",
+      "name": "福清瑞岩山景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0fb056d53fa44da2",
+      "name": "福建长乐闽江河口国家湿地公园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "长乐区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-335950d30f1d38ff",
+      "name": "上下杭文化休闲旅游景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "台江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-afea1f33159236a7",
+      "name": "闽越水镇景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽侯县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9ad6b02a87e0379f",
+      "name": "集美鳌园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "集美区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b0b710ce303f2433",
+      "name": "厦门市日月谷温泉主题公园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "海沧区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e280ab8135cc84b0",
+      "name": "厦门市天竺山森林公园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "海沧区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9fb057cf1ea817b4",
+      "name": "胡里山炮台景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "思明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-812b6bb72809b5e3",
+      "name": "园林博览苑景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "集美区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a018b337772942ca",
+      "name": "北辰山旅游景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "同安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3138fbd237296c1f",
+      "name": "方特梦幻王国景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "同安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c5bc1b8ecd2c4e18",
+      "name": "诚毅科技探索中心景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "集美区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-40ec88938e0d5e92",
+      "name": "老院子民俗文化风情园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "集美区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-289e0fae1e3161bd",
+      "name": "惠和石文化园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "湖里区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-47a825bda017dee9",
+      "name": "灵玲国际马戏城景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "集美区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-cdd7c3ecfe79986a",
+      "name": "周宁县鲤鱼溪·九龙漈旅游区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "周宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-cb763bae71cb37ad",
+      "name": "福安市白云山景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ad8453a628653988",
+      "name": "柘荣县鸳鸯草场景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-61321688fc771c73",
+      "name": "古田县翠屏湖景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d82ad7fe0b77cafa",
+      "name": "福鼎市牛郎岗景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-80c07523caff0560",
+      "name": "莆田市工艺美术城景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "荔城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2dfc448d7661c1f3",
+      "name": "九龙谷生态旅游景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "城厢区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4d4208d776e25a4f",
+      "name": "九鲤湖旅游区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f2209440abefc3b5",
+      "name": "莆田瑞云山森林公园景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "涵江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4f6b42311f7d5d59",
+      "name": "莆田绶溪公园景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "城厢区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7d584dec0a6f7e08",
+      "name": "泉州开元寺景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "鲤城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f3f82fdff422996e",
+      "name": "安溪清水岩旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "安溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-337026a6aceae9ca",
+      "name": "牛姆林生态旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-20f5432ec493bd12",
+      "name": "崇武古城景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "惠安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b5a6aed6c5bfa0e2",
+      "name": "石牛山景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "德化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d552a193d8867442",
+      "name": "福建中国闽台缘博物馆",
+      "city": "泉州",
+      "province": "福建",
+      "district": "丰泽区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5d56b21b09a2108e",
+      "name": "九仙山景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "德化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d8b9a1057c3907be",
+      "name": "泉州市博物馆",
+      "city": "泉州",
+      "province": "福建",
+      "district": "丰泽区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-cf5e7d705e103847",
+      "name": "源和1916创意产业园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "鲤城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e0192500b6f09950",
+      "name": "五店市传统文化旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-150748ff5a1c0b45",
+      "name": "安平桥(五里桥)景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ec5c4b03e7317428",
+      "name": "北溪文苑生态旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-003d3ae357aabed3",
+      "name": "宝盖山景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "石狮市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-517a49c1b8a5ba32",
+      "name": "溪禾山铁观音文化园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "安溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e7ed8396618605e3",
+      "name": "云龙谷景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "德化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e3cf970c8597810d",
+      "name": "梧林传统村落景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e8bc4c9a786cbb32",
+      "name": "泉州八仙过海欧乐堡景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "台商投资区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6eafc0cb722c71f5",
+      "name": "英良石材自然历史博物馆景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "南安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2b3629a2d9784442",
+      "name": "风动石景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "东山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d9c1e344174da8e8",
+      "name": "天福茶博物院景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "漳浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-386356c4b5e339ba",
+      "name": "三平景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "平和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8800d3ebf8dc3dab",
+      "name": "东南花都花博园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "漳浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7af0f8a6e957b7fb",
+      "name": "漳州滨海火山国家地质公园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "漳浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-276ceeaaed306ab5",
+      "name": "云洞岩景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "龙文区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-49f45be516b9c17d",
+      "name": "福建土楼(华安)旅游区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "华安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e56377fb48652d25",
+      "name": "金汤湾旅游区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "云霄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0df6e0cc38480cd3",
+      "name": "马銮湾景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "东山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0e39ec8a11be4f4b",
+      "name": "天福“唐山过台湾”石雕园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "漳浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6f7ae84ea5726cc0",
+      "name": "十里蓝山景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "长泰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-385a3289953ce1a3",
+      "name": "官畲景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "华安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-775867ab05c8901f",
+      "name": "高峰谷景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "平和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-10f60661348605ea",
+      "name": "天柱山欢乐大世界景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "长泰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bf4aaffdb0eb10ae",
+      "name": "龙硿洞景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d33b7b9627012860",
+      "name": "长汀红色旧址群景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3c314afdf7a2bfbe",
+      "name": "培田古村落景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-40fa1fe7a1da1b81",
+      "name": "梅花山·华南虎园生态旅游景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d5f9a9685321ed3c",
+      "name": "武平县梁野山景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c2120bda00bc212b",
+      "name": "毛泽东才溪乡调查旧址景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a9a2cba12bbcebbe",
+      "name": "永定天子温泉旅游度假区景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e9a36f3134efef3a",
+      "name": "武平县狮岩景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b507a9d2cbe49440",
+      "name": "武平县千鹭湖景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a7423c45ef405059",
+      "name": "三洲汀江国家湿地公园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-881b135d363a0ebe",
+      "name": "永安市桃源洞--鳞隐石林景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bdfe35365b9a198f",
+      "name": "三明瑞云山风景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "三元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0454275fa03cdc36",
+      "name": "三元格氏栲景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "三元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-36078d3e9ee46319",
+      "name": "沙县小吃文化城景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "沙县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8224d87009117016",
+      "name": "将乐玉华洞景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "将乐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-839018fc19da2c80",
+      "name": "建宁中央苏区反“围剿”纪念园景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "建宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-abdbb468fea243b2",
+      "name": "建宁闽江源生态旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "建宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5f49ab7dd501c32f",
+      "name": "宁化客家祖地景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "宁化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ba23315e7a2cea9d",
+      "name": "清流天芳悦潭生态旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "清流县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a471f250b7737b0f",
+      "name": "泰宁明清园景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b37f803d347ed590",
+      "name": "尤溪县“侠天下”景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8892e3fcf60a582d",
+      "name": "尤溪朱子文化园景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b6444e54d03b15b2",
+      "name": "尤溪桂峰古民居景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a3dabf040eeff0ec",
+      "name": "大田大仙峰“茶美人”景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "大田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b9da39f6137d2054",
+      "name": "尤溪九阜山生态旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-845af1281082afad",
+      "name": "三明市万寿岩文旅小镇景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "三元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a3865e8495ff2df0",
+      "name": "永安槐南安贞堡景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-862493f453f97907",
+      "name": "尤溪古溪星河休闲旅游度假区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-017eceb55a5e67b2",
+      "name": "建宁客坊乡水尾红色小镇景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "建宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ac013bf0982ff648",
+      "name": "泰宁九龙潭生态旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5adbfafac0fa0cf4",
+      "name": "明溪滴水岩红色旅游景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "明溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4b51d32370469be6",
+      "name": "福建三钢工业旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "三元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-addf3c28dc181492",
+      "name": "宁化县天鹅洞景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "宁化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f15c0d7eaacd9636",
+      "name": "武夷山大安源旅游景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-21b9c222a2b9cac6",
+      "name": "溪源峡谷旅游区",
+      "city": "南平",
+      "province": "福建",
+      "district": "延平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-693e50617d1449a6",
+      "name": "天成奇峡旅游区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-32b6051729fd63fa",
+      "name": "云灵山旅游景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6d6f405572666c27",
+      "name": "和平古镇景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-481d050bc19e68a0",
+      "name": "武夷山市茶博园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-32c280ccaa099772",
+      "name": "武夷山市自遊小镇汽车主题乐园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5db301883b6ae8f9",
+      "name": "武夷香江茗苑景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-73eb86095e5085f4",
+      "name": "建阳武夷花花世界景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f9de440e1503dd21",
+      "name": "浦城县中国包酒文化博览园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "浦城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2efff4601e60e029",
+      "name": "邵武市金坑红色旅游景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-73d5b356bfe3564d",
+      "name": "顺昌县洋口红色旅游小镇景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "顺昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3f30f0589af36396",
+      "name": "政和县中国白茶小镇·石圳湾景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "政和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c054c650df0a8b2e",
+      "name": "松溪县梅口埠旅游景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "松溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8b634f0d74743846",
+      "name": "平潭坛南湾—海坛古城旅游区",
+      "city": "平潭",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ea7f5b6c78c8a441",
+      "name": "平潭68海里景区",
+      "city": "平潭",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-11d3895b9da5b559",
+      "name": "冰心文学馆景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "长乐区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ed1c88166c80e0ac",
+      "name": "春伦茉莉花文化创意产业园区景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "仓山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3a7ad64f57a62027",
+      "name": "灵石山国家森林公园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4fe943d33a915d6c",
+      "name": "三叠井国家森林公园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽侯县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b6923a1036478b2c",
+      "name": "长乐猴屿洞天岩景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "长乐区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-87b49a6823e71aab",
+      "name": "东壁岛旅游度假区景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0dd8a12c34278972",
+      "name": "罗源畲山水景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "罗源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-57940caeee9def9e",
+      "name": "源脉温泉园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "鼓楼区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a00e63865dd29bd8",
+      "name": "闽清宏琳厝景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽清县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-efabb98220759cfc",
+      "name": "金鸡山公园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4a86729e7373a519",
+      "name": "中国寿山石馆景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bd3bf3ea367b335f",
+      "name": "汇雅温泉休闲旅游度假村景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-507a4e4074215650",
+      "name": "福清后溪旅游区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-839b18f521c85a1c",
+      "name": "闽都民俗园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽侯县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0c0c62e021df57c1",
+      "name": "福建豪业七叠温泉景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽清县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6e22edff8296648e",
+      "name": "贵安温泉旅游度假村景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "连江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b3ddf8525df1896e",
+      "name": "寿山石古矿洞景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d68de32d3e68b763",
+      "name": "东关寨文化旅游区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6d3683039d0cbd9b",
+      "name": "福州西湖景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "鼓楼区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ba2e1f26fc3336cb",
+      "name": "屏山公园(镇海楼)景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "鼓楼区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f5e3a76fb92e5c42",
+      "name": "罗汉里红色旅游景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e1c68fe3bf7026b5",
+      "name": "永阳文化中心景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fac420c37db9ff4d",
+      "name": "福州日溪峡谷瀑布景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-976b06f7c263f0b6",
+      "name": "永鸿文化旅游城景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bc7ed15f38510287",
+      "name": "福建凤翔首邑温泉旅游度假村景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽侯县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-06036d63013ad2a5",
+      "name": "福州烟台山景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "仓山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d9a8a21cf2f712bf",
+      "name": "福山郊野公园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "鼓楼区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b2df061b9a1c391a",
+      "name": "贝里蟹谷景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "连江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6d25deb9d528a704",
+      "name": "春伦生态茶园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-46b1b6007a8b116c",
+      "name": "九野小镇景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽清县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-240a3a6e397c81c4",
+      "name": "永泰赤壁景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9773893b085f39f1",
+      "name": "永泰天门山风景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-debfbc97bc33c52b",
+      "name": "平流尾地质公园景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "连江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-297b576be317d118",
+      "name": "飞云峡景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3d6be5151ce8cc3a",
+      "name": "厦门奥林匹克博物馆景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "思明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a64820f291819f7f",
+      "name": "大嶝小镇·台湾免税公园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "翔安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-05d1180c00ee85e5",
+      "name": "古龙酱文化园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "同安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-683852798c6033ba",
+      "name": "同安影视城景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "同安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b7f28cffbe0ffdd7",
+      "name": "双龙潭生态运动景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "集美区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-791e633b1724ee06",
+      "name": "英雄三岛战地观光园景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "翔安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fd132292e7f31f17",
+      "name": "三都澳斗姆景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "蕉城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e713821afd7af903",
+      "name": "柘荣县东狮山景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fff0d769815a738d",
+      "name": "霍童古镇景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "蕉城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-858b0a066e7a46c4",
+      "name": "柘荣县九龙井景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0c8063395a31e31d",
+      "name": "上金贝中华畲家寨景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "蕉城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4340ad2b168a3392",
+      "name": "周宁县陈峭景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "周宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-675daf08db7e254c",
+      "name": "福安市穆云畲族乡生态旅游区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-28e343d1cbd47779",
+      "name": "福安市廉村景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1c40d3d6d701650e",
+      "name": "洋中古镇景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "蕉城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-23b77ddf943199d9",
+      "name": "寿宁县西浦景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "寿宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ede632e1ba238c47",
+      "name": "九鲤溪瀑景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7bb92f1261a10405",
+      "name": "古田县蘑菇部落生态旅游区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9b2261d46220e5b2",
+      "name": "霞浦县杨家溪景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7ae991ec21e80c08",
+      "name": "柏柱洋红色经典旅游区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0036fd45b4548dd2",
+      "name": "小梨洋旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "屏南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-47bfcf1a1d2c117b",
+      "name": "屏南县漈头古村落旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "屏南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c962d69adf818ebf",
+      "name": "周宁县云门畲族景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "周宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7be8c6eddd4d99f0",
+      "name": "古田县金翼之家景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c8860dc62ecb3278",
+      "name": "屏南县北墘文化景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "屏南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1b4aca49ed7ea282",
+      "name": "屏南县双溪古镇景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "屏南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3f467777c7ac7e7a",
+      "name": "周宁县苏家山旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "周宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bca7e6ae653c700d",
+      "name": "屏南县漈下古村文化旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "屏南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ed049753e87b398b",
+      "name": "周宁县石门山·楼坪旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "周宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ab70b6ba0e254353",
+      "name": "寿宁县难忘下党红色旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "寿宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bd6829360f80bca6",
+      "name": "寿宁县云上花田旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "寿宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3e410594ccce1113",
+      "name": "福鼎市柏洋文化旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1fbef2b6577b4d3a",
+      "name": "宁德霞浦县玉潭樱花谷景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0f8a959757e75680",
+      "name": "宁德市锂电新能源景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d24c75ee50ea886d",
+      "name": "霞浦县罗汉溪生态景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5f1b546931509087",
+      "name": "霞浦县半月里景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-de793af6fb3e93d4",
+      "name": "霞浦县大京旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9140fe0f9dbe1cd2",
+      "name": "古田县前洋中国韵村景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-df687400442880e4",
+      "name": "福鼎市绿雪芽白茶庄园景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3acdeacb2fc6dce0",
+      "name": "古田县钱来山景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-aec8df7af3b72aaf",
+      "name": "桃花溪红色旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "蕉城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-793eebc85f754bef",
+      "name": "古田县杉洋·文武古镇旅游区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-01f8180822d208c2",
+      "name": "柘荣县靴岭尾文创田园景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3f527b1ebfbca09b",
+      "name": "御庄园温泉度假村景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "城厢区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a25efba559f8b458",
+      "name": "海峡艺雕旅游城景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5f4d6aacd3a456dd",
+      "name": "莆田市后黄景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "荔城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fa39d878b5febea2",
+      "name": "岭下美丽乡村景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "城厢区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c042da7c51c0f25b",
+      "name": "环球工艺城景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bd483e9c4961f58e",
+      "name": "天云洞景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c9771d4d0d6fc30b",
+      "name": "麦斜岩景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e79f37023ddf3695",
+      "name": "后海渔村景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b95e8267e36b064c",
+      "name": "马院人家景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "城厢区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f5f30d270f64a62c",
+      "name": "贤良港天后祖祠景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7120257d974e6c3b",
+      "name": "闽中司令部纪念园景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "涵江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-aff44a822ced5544",
+      "name": "仙水洋风景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": [
+        "莆田市仙游仙水洋景区"
+      ]
+    },
+    {
+      "id": "cn-local-fujian-7d280d6fba48535a",
+      "name": "绿源名贵植物园景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8fabb12f717885d9",
+      "name": "南日九重山风景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d68bfb6a855f3662",
+      "name": "汀港山景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-70a032568cda932b",
+      "name": "土海湿地景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e284f344076f4c96",
+      "name": "菜溪岩风景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-636279623e36ae99",
+      "name": "九龙山景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a737040a29695e7b",
+      "name": "兴化府历史文化街区景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "荔城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8250fafebf011131",
+      "name": "百威啤酒博物馆景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "涵江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f49ae41f4a191936",
+      "name": "凤山景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "安溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0cd6a1c9ff06deee",
+      "name": "灵应旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "南安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b613dfa35e28c81c",
+      "name": "百丈岩旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-57a8b7fc3ad9d36d",
+      "name": "仙洞普济景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9a0e98f99cdf4344",
+      "name": "魁星岩旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8e13e9a2c2ec345f",
+      "name": "乌髻岩旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c1bbb6f756034e11",
+      "name": "围头战地文化渔村景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-28d0a7aa68553dc8",
+      "name": "灵源山旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ae35d0d303ec888d",
+      "name": "洪恩岩旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "安溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-521ac33571150832",
+      "name": "凤山文化旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "南安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7a1435db17e1745d",
+      "name": "净峰寺旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "惠安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3743f22da01d9757",
+      "name": "仙境天柱山旅游景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "南安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2b8e5397d34ff3ef",
+      "name": "雪山生态旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9f3d3d08850a80f4",
+      "name": "泉州森林公园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "丰泽区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-483dcd2593ac5461",
+      "name": "叶飞故里红色旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "南安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-aed78bd166c141f7",
+      "name": "郑成功文化旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "南安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ef250f677f1a8cf0",
+      "name": "志闽生态旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "安溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-feacd5310282acd4",
+      "name": "仙公山景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "洛江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4951df8f72bcd325",
+      "name": "七匹狼中国男装博物馆景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e486210cf9c00a54",
+      "name": "顺美陶瓷文化世界景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "德化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-30b546c1a1622e5d",
+      "name": "永宁古卫城景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "石狮市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4c47ce13a8c02472",
+      "name": "晋江经验馆",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a28ecb309270dac1",
+      "name": "福建省世茂海上丝绸之路博物馆",
+      "city": "泉州",
+      "province": "福建",
+      "district": "石狮市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e093b0fafd9269ad",
+      "name": "国心绿谷生态茶庄园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "安溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7815bfc851774a77",
+      "name": "晋江市博物馆",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2237be7ecc2c7eeb",
+      "name": "安娜茶油文化产业园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "德化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-076b9dab4e024601",
+      "name": "龙鹏艺术馆",
+      "city": "泉州",
+      "province": "福建",
+      "district": "德化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-11da97906b6afe46",
+      "name": "晋江市科技馆",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-31294e5e92b29104",
+      "name": "晋江泉洲海洋公园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "晋江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-eba0bf129d754205",
+      "name": "南安清境桃源旅游景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "南安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-050064ff00f7a63f",
+      "name": "惠安雕艺文创园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "惠安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-934e3a187da87a8f",
+      "name": "永春侨新老醋文创园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a2625851c0eb2e28",
+      "name": "九侯山景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "诏安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-932a213c5364ce27",
+      "name": "龙佳生态温泉山庄旅游区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "台商投资区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a19da1cc3ae06f2b",
+      "name": "HOORAY欢乐岛景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-52c6d6b3ecfc2fa0",
+      "name": "鹭凯生态庄园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "龙海区",
+      "adcode": null,
+      "aliases": [
+        "漳州市龙海鹭凯生态庄园景区"
+      ]
+    },
+    {
+      "id": "cn-local-fujian-e1671279fee607c0",
+      "name": "科岭红色旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "南靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bc6b84aa66d900bd",
+      "name": "龙美湾旅游区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "漳浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0e98b657e8d287de",
+      "name": "福建省海丝钟表博物馆景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "龙文区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-81463b33945191e6",
+      "name": "白塘湾旅游区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "龙海区",
+      "adcode": null,
+      "aliases": [
+        "漳州市龙海白塘湾景区"
+      ]
+    },
+    {
+      "id": "cn-local-fujian-b00612a05c5a727a",
+      "name": "林语堂文化旅游区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "芗城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-25d8770036270cee",
+      "name": "漳州市博物馆景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c7e4d9659dd7a1a4",
+      "name": "长泰文庙景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "长泰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-952deee70aabba51",
+      "name": "田中赋景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "南靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a2a4f2c8fafa1b37",
+      "name": "东门屿景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "东山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-49347556621ae85d",
+      "name": "灵通山景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "平和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7543883dccb86727",
+      "name": "翡翠湾滨海景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "漳浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2504495d9220522d",
+      "name": "闽粤第一城景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "诏安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3a87be85b327fb11",
+      "name": "山哈坪水景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "华安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-08555706c0fc1a70",
+      "name": "荔枝海生态文化园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9b1457e80d527420",
+      "name": "蜗牛村景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "龙海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b125371352955781",
+      "name": "奇趣谷景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "长泰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d906cd2bc8f25b5e",
+      "name": "中央苏区(闽西)革命历史博物馆",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-82bd9ecb25b3db4e",
+      "name": "永定县下洋中川古村落景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-20408c8c62b3ff9b",
+      "name": "武平县文博园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bb70d238c5a9e95c",
+      "name": "金砂红色旧址群景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bcc1a1f049774c66",
+      "name": "李氏大宗祠文化旅游区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8bfddc10ff0d1f4c",
+      "name": "竹贯古村落景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3886b98b7ae55fde",
+      "name": "东肖红色旧址群景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3c28c8b7d4adfc28",
+      "name": "汀江源龙门景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3db4362283ea4674",
+      "name": "漳平象湖红色革命旧址群景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "漳平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d0aef5a90505e71c",
+      "name": "培斜福海龙乡景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fc6a081d62273546",
+      "name": "星光生态旅游度假区景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-da80b93eba4aaa75",
+      "name": "刘亚楼将军故居景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f51b8088ea82b3f4",
+      "name": "杨成武将军故居景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-299745be63e80da3",
+      "name": "永定下洋坤雅农业生态观光园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b1174766e1101280",
+      "name": "永定燕子岩旅游景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b0743054c8785806",
+      "name": "永定客家古镇文化旅游区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-943ecfeefaee5bb6",
+      "name": "永定西陂天后宫景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a0377270ada8f01e",
+      "name": "福建土楼自然博物馆",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-495f8cb71134c6cd",
+      "name": "福建紫金山旅游区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c99608bf83695c28",
+      "name": "永定泽东楼景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-df0d6887292e6e22",
+      "name": "永定区南华山旅游景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-53d8abd1e53a6e50",
+      "name": "福建土楼·南江景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0d7ceb791ff5d9eb",
+      "name": "永定客家博览园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-590c0b2a7793b10b",
+      "name": "武平平桥翠柳城市森林公园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-413dd40ece5bacce",
+      "name": "永福樱花茶旅景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "漳平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ae8bb7e0174771d4",
+      "name": "古田(吴地)红军小镇景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9c17f640b966d60b",
+      "name": "七彩蓝田生态农业休闲观光园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-27d0191d483f8352",
+      "name": "连城豸下莲乡文旅度假区景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3f6480d9e63e0b11",
+      "name": "连城松毛岭战地遗址红色景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-141dba96c1b5cb7b",
+      "name": "连城兰花博览园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-17b4b89b7cb9d014",
+      "name": "上杭观音井百果园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b47daf2c519741cd",
+      "name": "上杭汀江绿道景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-12f5e4a201035a23",
+      "name": "连城县博物馆",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a98af3756c220f48",
+      "name": "萱和谷景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7414aa0502bdd6cc",
+      "name": "上杭县客家缘景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-393def356c27f08f",
+      "name": "长汀县中央红军长征出发地景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-76b6715786ddb693",
+      "name": "漳平水乡茶汇景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "漳平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d96bdf1773aaa307",
+      "name": "富溪大峡谷景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-cb037cdcd5a28dd9",
+      "name": "永定龙湖景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-43d339213efe2cfe",
+      "name": "牛牯扑红色景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "永定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4abbc9a0cfb8d850",
+      "name": "傅连暲将军故居景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fea4b5dc78e8a18d",
+      "name": "新泉整训红色旅游区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b4436d92efec4942",
+      "name": "萨瓦迪卡泰式风情温泉度假村景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-59e7d1f318d46ab7",
+      "name": "松毛岭·雲山红杜鹃旅游景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-329a93a1b967d65c",
+      "name": "客家山寨丁屋岭景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-aed63ef60d98e97f",
+      "name": "四堡雕版印刷古镇旅游区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f577ae77297a06e9",
+      "name": "四角井历史文化街区景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-dca04dab50adbcbc",
+      "name": "古韵东湖旅游景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "漳平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-53818685a0b038aa",
+      "name": "龙岩洞景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f6acab890672dfed",
+      "name": "中央苏区金融街景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-906ffa1fd80d07ec",
+      "name": "红四军入闽第一村景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ba187f0222b38464",
+      "name": "张地生态康养旅游景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-53ed5bbd73368b22",
+      "name": "江一真故居景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b38912f83ccad61f",
+      "name": "连城县清水天一温泉旅游区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "连城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-75d80994f6c5953b",
+      "name": "水上茶乡九鹏溪景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "漳平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-09302aa752c31014",
+      "name": "武平百家大院景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-abb77bd434d4e115",
+      "name": "三洲古镇景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b014168b67432acb",
+      "name": "红军入闽第一站·长汀红军园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "长汀县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5a1dc85736190409",
+      "name": "玉龙峡景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "新罗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-09a4f27ca1668bbe",
+      "name": "上杭红色大连景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ef7ab67cee67e88f",
+      "name": "武平县上湖战斗纪念园景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-11b49d96a0b00cbe",
+      "name": "漳平水韵圆潭旅游景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "漳平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a6fab209d12e3d9b",
+      "name": "大田县桃源里旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "大田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f83be2f0dcbc3275",
+      "name": "尤溪枕头山森林旅游景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5b366f538a489915",
+      "name": "建宁修竹荷苑景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "建宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-63849ba80de6265f",
+      "name": "永安霞鹤生态农庄景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2ef53d7722c33627",
+      "name": "永安甘乳岩·玉带龙泉生态景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7da5e2b56b56dd3b",
+      "name": "清流中华桂花文化园景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "清流县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c1036ba84b674a3f",
+      "name": "沙县生态新城湿地公园景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "沙县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2436dd8fce39810f",
+      "name": "三明市清枫谷旅游景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "三元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2653f151989ad83f",
+      "name": "永安市青水畲寨景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-df3002699a3da2a3",
+      "name": "明溪县御帘古村旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "明溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fcb94e58b44c4ccc",
+      "name": "大田灵动济阳景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "大田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a1f21ab86d3ef8ea",
+      "name": "尤溪半山三诚文化旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c6dfbce8a498b321",
+      "name": "泰宁耕读李家旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c8f8d779ad0a0a9c",
+      "name": "大田五龙山生态旅游景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "大田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0bf7aa8b2bb6e867",
+      "name": "宁化革命纪念园景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "宁化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-aa5736158127ef69",
+      "name": "沙县荷山红军旅游景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "沙县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-43226cb9e8184ff6",
+      "name": "大田五彩大石景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "大田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-012894c2e21c672d",
+      "name": "清流县冷泉小镇旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "清流县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8aebbf18e6d5e2ba",
+      "name": "尤溪联合梯田景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-72fcd0b93918eb20",
+      "name": "清流赖坊古镇景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "清流县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bc3163b4e063f906",
+      "name": "永安贡川古镇景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2db61f6b59bb774d",
+      "name": "清流林畲红色小镇景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "清流县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e2f40bc43898919b",
+      "name": "尤溪坂面闽中红军旧址景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-22c29ba10e7d877e",
+      "name": "将乐常青旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "将乐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c9d1cbf5e905dabc",
+      "name": "尤溪口渔乐小镇景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b535b2f1f821aa3f",
+      "name": "沙县七峰叠翠景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "沙县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6e8a03878da160e8",
+      "name": "将乐蛟湖景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "将乐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0e43d5c95ad30e7d",
+      "name": "建宁高峰香溪花谷旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "建宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2fad2f8c376053eb",
+      "name": "尤溪久泰小镇生态景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bd6dd894080cd44f",
+      "name": "尤溪尚农生态旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-89b5219a091aa3be",
+      "name": "尤溪闽湖景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7e790aec018c52e6",
+      "name": "永安马洪中央红军标语博物馆景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c9de04e5d31b3198",
+      "name": "泰宁少年红军文旅小镇景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e19a6e5ede72a552",
+      "name": "永安安砂红色旅游景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0a39b8d96f5129ba",
+      "name": "建宁上坪书香水村景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "建宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-44acae94d7558376",
+      "name": "俞邦·沙县小吃第一村景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "沙县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ae9a65a206bcd301",
+      "name": "泰宁寨下大峡谷景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-36ff4e02de040684",
+      "name": "泰宁红色古傩大源景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-60b354bc70b934a2",
+      "name": "泰宁红军街景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f977e0ea2535a608",
+      "name": "尤溪书京土堡景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "尤溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d23c2345c1ba688c",
+      "name": "大田湖美七星湖景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "大田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9797141e7a1d1c83",
+      "name": "大田张坑古村落旅游景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "大田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8ed02415d41614c0",
+      "name": "建宁枫元休闲赏花旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "建宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a283123bd786a620",
+      "name": "永安市莲花山风景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1be6d84143497dd3",
+      "name": "明溪肖家山古村落景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "明溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7748c10872773d2c",
+      "name": "沙县水美土堡群景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "沙县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b15f5f31aa34f1ea",
+      "name": "沙县罗岩福道景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "沙县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-847ee82413e8df03",
+      "name": "永安五一乡村休闲景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "永安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bb3090aa7291b2a6",
+      "name": "明溪翠竹洋火山口景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "明溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9af348b78b67fd1a",
+      "name": "宁化陈塘红军第四医院旧址群景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "宁化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b5b56c893f7a3f3a",
+      "name": "建宁红色桂阳旅游景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "建宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-70ff1cfeabf112cc",
+      "name": "泰宁红色岭下旅游区",
+      "city": "三明",
+      "province": "福建",
+      "district": "泰宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-db38565a1fbb5a62",
+      "name": "宁化凤凰山中央红军长征出发地景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "宁化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a60b921b1617e5cc",
+      "name": "宁化下曹红色革命旧址群景区",
+      "city": "三明",
+      "province": "福建",
+      "district": "宁化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-dfe2955d1086e13d",
+      "name": "武夷山市玉龙谷景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-44af9d62f10ffd79",
+      "name": "建阳黄坑景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c002ca149ee85bfa",
+      "name": "延平区三千八百坎景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "延平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7465a35a076acb30",
+      "name": "武夷山市齐云峰景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-161b0fabb33da267",
+      "name": "邵武市小隐竹源景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e6d878f3935d9f72",
+      "name": "建瓯市湖头村景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建瓯市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a75e361cc6bfff93",
+      "name": "政和县凤头楠木林景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "政和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-91b94d1562edbdec",
+      "name": "建阳区麻沙楠木林景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e6453220ae8c0bb0",
+      "name": "邵武市卫闽迷宫小镇景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-04a0446381f5e70d",
+      "name": "政和县念山云上梯田景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "政和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9dbf1b3cbf669447",
+      "name": "松溪县塔山·文秀湖健身主题园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "松溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ec63f8cea281a1f5",
+      "name": "光泽县鸿建农庄景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "光泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5db144bf08704446",
+      "name": "顺昌县元坑古镇景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "顺昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-718d793a559a703f",
+      "name": "延平区菖上古堡旅游景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "延平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-64a12ae1eab30757",
+      "name": "武夷山青龙瀑布景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-20731fbaa16dd779",
+      "name": "武夷山遇林庄园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-575b70b51a0972b7",
+      "name": "武夷紫薇自驾车主题乐园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-e2c216f49af0df3f",
+      "name": "建瓯市双龙戏珠观光工厂景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建瓯市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a868ec60de2b7783",
+      "name": "浦城县际岭绿乐园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "浦城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2dcabc1bad32013a",
+      "name": "松溪县招沙甲景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "松溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6a2785f8a17716f5",
+      "name": "政和县天村稠岭景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "政和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-087f34b5822e9c1f",
+      "name": "建阳区生态溪源景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-36fb92953c28f724",
+      "name": "邵武市樱花·虹旅游景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1c90edd80f932e81",
+      "name": "浦城县十里莲塘景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "浦城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-38ecaf2fcf4889b3",
+      "name": "松溪县福当山景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "松溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8e9452e523c4c091",
+      "name": "松溪县龙源绿茶景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "松溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-50ddfee3ea68ba11",
+      "name": "政和县翡翠锦屏景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "政和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d97e0667b59495a8",
+      "name": "光泽县杉关景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "光泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-225ee48df0570220",
+      "name": "光泽县神山景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "光泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-22f44045d09057a2",
+      "name": "建瓯市建州古城景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建瓯市",
+      "adcode": null,
+      "aliases": [
+        "南平市建瓯建州古城景区"
+      ]
+    },
+    {
+      "id": "cn-local-fujian-f5cc05dc554c2eed",
+      "name": "武夷山市五夫古镇景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "武夷山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-dffcfc8cd2d60fbe",
+      "name": "浦城县梦笔文化园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "浦城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b51633435e695ddc",
+      "name": "建阳区三色书坊景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a64c04e211921527",
+      "name": "平潭石牌洋景区",
+      "city": "平潭",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0d086894f7b66e27",
+      "name": "平潭澳前台湾小镇景区",
+      "city": "平潭",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-25dbc2793553ed27",
+      "name": "平潭仙人井景区",
+      "city": "平潭",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f1bbd6271402cf08",
+      "name": "福州市博物馆景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "晋安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-747b7bdb71d4482d",
+      "name": "福建省委旧址纪念馆景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4200989fa2d88643",
+      "name": "商务印书馆福州分馆景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "长乐区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-545f83d515acf51f",
+      "name": "和平街特色历史文化街区",
+      "city": "福州",
+      "province": "福建",
+      "district": "长乐区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-06c1b8a17619e1ba",
+      "name": "龙鼓度假村景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "马尾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2a695aa4a535fdc3",
+      "name": "南阳红色旅游区",
+      "city": "福州",
+      "province": "福建",
+      "district": "长乐区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-3b5bcea181e1644f",
+      "name": "爱荆庄景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "永泰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ef75e97eaa16fd4f",
+      "name": "长乐显应宫景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "长乐区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4e3c8e3c05b56e55",
+      "name": "白眉景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "马尾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d36da648a0db2ddd",
+      "name": "梅花古城景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "长乐区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fe7c06100ada75d1",
+      "name": "大姆山·食菜厝景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a37e613726887d55",
+      "name": "利桥古街景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "福清市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a7f5e2bc1ceac8e9",
+      "name": "塔礁洲景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽侯县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-fae48342053bd737",
+      "name": "雪峰山城罗汉台景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "闽侯县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c66a451c186e6c06",
+      "name": "八井畲族文旅小镇景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "罗源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-151a286b408fcabb",
+      "name": "井水半岛旅游景区",
+      "city": "福州",
+      "province": "福建",
+      "district": "罗源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-07286a27b9b1a0b4",
+      "name": "凌云玉石博物馆景区",
+      "city": "厦门",
+      "province": "福建",
+      "district": "湖里区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-331ce59d30bf82e7",
+      "name": "霞浦县三沙光影栈道景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f66ae034e5708f0f",
+      "name": "霞浦县霞坪荷韵畲村景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8513a98a621c3e8d",
+      "name": "寿宁县垅上茶乡景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "寿宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a9afe12e8c433585",
+      "name": "古田县坂中村库区移民风景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-19bbb4f0d97fc78d",
+      "name": "赤溪镇颐兰公园国学基地景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "蕉城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8f56b99dd5b8a25f",
+      "name": "霞浦县诗意长沙景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-85a93eca3f1692c9",
+      "name": "霞浦县霞辉东壁景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-420f0aac59d3d42f",
+      "name": "霞浦县幻彩花竹景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1d8f12b8c7dfbead",
+      "name": "霞浦县上水特色村寨景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "霞浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-92980d9cda339001",
+      "name": "福鼎市大沁十三坪旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-cad6b39c689ea06f",
+      "name": "周宁县紫云景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "周宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7b7b52d645ba9272",
+      "name": "周宁县常源景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "周宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-16bece50137120ac",
+      "name": "古田县际面桃园风景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b8155efbaef383db",
+      "name": "柘荣县富溪古镇景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c68792fdfaff4fb0",
+      "name": "猴盾畲风茶韵景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "蕉城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2454136dfc644a88",
+      "name": "柘荣县中华游氏文化园旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-65c81bc079064985",
+      "name": "柘荣县半岭茶药康养景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0680cec2d42c239b",
+      "name": "柘荣县烟雨溪口景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c4155b5a961f8d0e",
+      "name": "柘荣县烽火西竹岔景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "柘荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f99cf90b56cf0e1c",
+      "name": "古田县临水福地景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c8d7e09e243994ce",
+      "name": "古田县利洋景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a5ca3c37d07ddfd3",
+      "name": "古田县白岩洞景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-db5a5c7108963649",
+      "name": "福鼎市赤溪文化旅游区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9532214fa16cd256",
+      "name": "福鼎市渔井滨海旅游区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ba6401c1b02097d8",
+      "name": "福鼎市小白鹭海滨度假村景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a5ad91b8027bc4bb",
+      "name": "太姥山镇潋城古堡景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5729a4de90a809c1",
+      "name": "福鼎市照澜景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-64b5be5eb306c048",
+      "name": "福安市穆水桃源景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5bf05e19bab60100",
+      "name": "福安市南岩景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1b6fd4233f4c4e7b",
+      "name": "福安市天池草场景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-04c81a41202e7578",
+      "name": "古田县圆瑛故里景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-465a85446676f747",
+      "name": "古田县罗峰红色文化旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4709d6013a3456d1",
+      "name": "古田县佳垅樱花茶园景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4c158e4c639b3937",
+      "name": "古田县邹洋鸳鸯谷景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7af0194bfbb2b997",
+      "name": "溪岚咸鱼营地景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-54fc863149ea6e45",
+      "name": "福鼎市周山红色景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-71e0825afa3a8308",
+      "name": "福鼎市泰美茶园小镇景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4700efec95dd266d",
+      "name": "福鼎市嵛山月亮湾景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d6d8e548b5165a5d",
+      "name": "太姥山品牌白茶博览园景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福鼎市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6da7aca68bb9bdaf",
+      "name": "古田县中村临水源文化村景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "古田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9ed31b1e99486ff9",
+      "name": "情意坦洋景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-09a15ae411d56a27",
+      "name": "竹州山红色旅游景区",
+      "city": "宁德",
+      "province": "福建",
+      "district": "福安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0c226f501e1afae6",
+      "name": "南普陀山(紫霄洞)景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-a16f6ac19a80b0c0",
+      "name": "妈祖阁景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-37029b172cfb0458",
+      "name": "好柿多庄园景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8449ae297dd73aea",
+      "name": "象峰村西隐亭景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "荔城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5d97efce59b65f49",
+      "name": "涵江区秋水谷景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "涵江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-172b083a33de16f1",
+      "name": "嵩山旅游景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-009939342c6bdf9c",
+      "name": "南少林景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "荔城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-82af7a291b464b29",
+      "name": "上塘珠宝城景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-db0f9778e23cc4e8",
+      "name": "三福红木文体产业园景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c77ad373aff75944",
+      "name": "瑞士文化小镇景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "荔城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-159552948b633009",
+      "name": "济川村风景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d03e238b6c1fecf2",
+      "name": "北高镇五候山景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "荔城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b5e4fe2115e175e8",
+      "name": "坪盘景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "涵江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2a4b3880fc4bece2",
+      "name": "南日镇烈士纪念碑景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0d137c0fe6692729",
+      "name": "南日镇浮叶村景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2576a310d8aa50c3",
+      "name": "南日镇皇帝山景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-43cce8c190670b8f",
+      "name": "大蚶山西洋景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "秀屿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-857385c06bf785b2",
+      "name": "上宫红色旅游景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f3572ebb2e3dcb82",
+      "name": "仙游县天马风景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "仙游县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d65745b46eb1c456",
+      "name": "双福景区",
+      "city": "莆田",
+      "province": "福建",
+      "district": "涵江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-9bd34d7d8b1022e1",
+      "name": "永春老醋文创园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c99cbb835bd45393",
+      "name": "余光中文学馆",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-7bbb9a769cc87ed0",
+      "name": "云河谷景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bd5b1abb6fafe74f",
+      "name": "惠女风情园景区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "惠安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5e8547d79d91d4e0",
+      "name": "中国香都文化旅游区",
+      "city": "泉州",
+      "province": "福建",
+      "district": "永春县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-302a60329709eda4",
+      "name": "罗汉峰檀乡谷景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "龙海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d619cf3cd86edb19",
+      "name": "杨桃岛旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "云霄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-0528fc7e3dd48b2f",
+      "name": "名峰山景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "平和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4fb339dee2c54309",
+      "name": "将军山景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "云霄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-75dc32637103286e",
+      "name": "南湖生态园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "云霄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5e450bddd194621c",
+      "name": "花田美事旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "台商投资区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-695eda6264d1cd5f",
+      "name": "高石景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "华安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-d50acd83a54cb366",
+      "name": "漳州中国女排精神展示馆",
+      "city": "漳州",
+      "province": "福建",
+      "district": "芗城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b817f2579ba98579",
+      "name": "瑶山景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "龙文区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-da8f154de37b93cf",
+      "name": "龙江颂景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "龙海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-39325ffb47b4b8d2",
+      "name": "车本景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "漳浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8b6d88eac512f607",
+      "name": "泰源山庄景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "漳浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ad1dc445e0c0feab",
+      "name": "向东渠红色景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "云霄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8f16f9e703121407",
+      "name": "红色月港景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "诏安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-28c16f104d021198",
+      "name": "苏峰山景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "东山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-31f41fe933628ff6",
+      "name": "印象半径景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "平和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-5f1c2b10996e471e",
+      "name": "仙岭红色旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "南靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-8cfc628b8c7a4c5a",
+      "name": "九龙沙洲旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "台商投资区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-44b28ead7cf9a4d6",
+      "name": "平和林语堂故里文化园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "平和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-87355c63e9713ec5",
+      "name": "石鼓山文化园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "芗城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-c3eae2523b186904",
+      "name": "奇石城景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "华安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6ed3f13e8e24455b",
+      "name": "南坑咖啡庄园旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "南靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-74014c237510de45",
+      "name": "和溪镇坂场红色旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "南靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-71235af1ae51eb01",
+      "name": "韭乡坂里田园景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "长泰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4853cc32ec227428",
+      "name": "司下旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "诏安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f2f8ae6ae2879d28",
+      "name": "镜花缘旅游景区",
+      "city": "漳州",
+      "province": "福建",
+      "district": "云霄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-482829d846f169fd",
+      "name": "上杭古田苏家坡民俗小镇景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "上杭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-1da907a5d97230e0",
+      "name": "武平县中湍畲寨景区",
+      "city": "龙岩",
+      "province": "福建",
+      "district": "武平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-717a218ad4b0e5e7",
+      "name": "邵武市熙春公园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f12bcab44c57c891",
+      "name": "邵武市中央苏区纪念馆景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-77c84133a378aa7e",
+      "name": "建瓯市福矛观光工厂景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "建瓯市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-ee3d4c4a6e59b837",
+      "name": "邵武市晒口高峰旅游景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "邵武市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-78e748f27ceada56",
+      "name": "顺昌县天台山景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "顺昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-f3e7c8fa991efa1f",
+      "name": "顺昌县水美富石景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "顺昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-bb84061826a65055",
+      "name": "顺昌县云上大富景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "顺昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-2bceecb569614195",
+      "name": "延平区绿色金库景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "延平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-53b4860960fd8322",
+      "name": "浦城县仙楼山红色文化森林公园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "浦城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-b713a4da41143bed",
+      "name": "浦城县大水口·无忧花谷景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "浦城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-6d3341e0f8c3a4f3",
+      "name": "浦城县中国灵芝博览园景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "浦城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-60194fdbc6e1455a",
+      "name": "政和县启贤凤林景区",
+      "city": "南平",
+      "province": "福建",
+      "district": "政和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-fujian-4839f932e35f8d13",
+      "name": "福建博物院",
+      "city": "福州",
+      "province": "福建",
+      "district": "鼓楼区",
+      "adcode": null,
+      "aliases": [
+        "福建省博物馆",
+        "福州福建博物院"
+      ]
+    },
+    {
+      "id": "cn-local-fujian-5f6a1ccd3d24ac77",
+      "name": "鼓浪屿故宫文物馆",
+      "city": "厦门",
+      "province": "福建",
+      "district": "思明区",
+      "adcode": null,
+      "aliases": [
+        "故宫鼓浪屿外国文物馆",
+        "鼓浪屿故宫外国文物馆"
+      ]
+    }
+  ]
+}

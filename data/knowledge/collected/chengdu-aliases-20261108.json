@@ -1,0 +1,21 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-proposed-dedfbb83d20b1ade",
+      "name": "成都大熊猫繁育研究基地",
+      "city": "成都",
+      "aliases": [
+        "成都熊猫基地",
+        "成都大熊猫基地"
+      ]
+    },
+    {
+      "id": "cn-sc-chengdu-dujiangyan",
+      "name": "都江堰水利景区",
+      "city": "成都",
+      "aliases": [
+        "都江堰水利风景区"
+      ]
+    }
+  ]
+}

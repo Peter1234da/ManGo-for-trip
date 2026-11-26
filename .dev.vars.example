@@ -1,0 +1,98 @@
+# 复制成 .dev.vars 后填写。.dev.vars 不会进入 git / 部署包。
+# 密钥仅由本机后端读取；内网穿透也使用此处配置。
+# 可选 bailian、deepseek、doubao、openai
+AGENT_PROVIDER=bailian
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-6.1-sol
+OPENAI_REASONING_EFFORT=auto
+
+# AI 海报生图（可选；未填 OPENAI_IMAGE_API_KEY 时回退到 OPENAI_API_KEY）
+OPENAI_IMAGE_API_KEY=
+OPENAI_IMAGE_MODEL=gpt-image-2.6-flare
+
+# 当前默认使用 DeepSeek；OpenAI 配置仅在明确切换后启用。
+DEEPSEEK_API_KEY=sk-你的-deepseek-key
+DEEPSEEK_MODEL=deepseek-flash
+
+# 搜索：bing 免密钥；tavily 需要 key（https://tavily.com）
+SEARCH_PROVIDER=bing
+SEARCH_API_KEY=
+
+# 高德：可选
+AMAP_JS_KEY=
+AMAP_SECURITY_CODE=
+AMAP_SERVICE_KEY=
+
+# 知识库固定使用本地 SQLite / BM25，无需额外检索服务配置。
+
+# Account login. Generate AUTH_SECRET locally; never put a real value in this example.
+AUTH_SECRET=
+# development works only in a Vite dev build on localhost/127.0.0.1.
+# External phone login requires the SMS provider; development identities only work locally.
+AUTH_SMS_MODE=development
+# 已选真实短信方案：填齐 PNVS 配置后，改为 AUTH_SMS_MODE=aliyun-pnvs
+# 复制平台赠送签名与三个对应场景模板，无需企业资质。
+ALIYUN_PNVS_ACCESS_KEY_ID=
+ALIYUN_PNVS_ACCESS_KEY_SECRET=
+ALIYUN_PNVS_SIGN_NAME=
+ALIYUN_PNVS_TEMPLATE_LOGIN=
+ALIYUN_PNVS_TEMPLATE_BIND=
+ALIYUN_PNVS_TEMPLATE_RESET=
+# 下面是可选的普通 SMS 产品配置，与 PNVS 独立。
+ALIYUN_SMS_ACCESS_KEY_ID=
+ALIYUN_SMS_ACCESS_KEY_SECRET=
+ALIYUN_SMS_SIGN_NAME=
+ALIYUN_SMS_TEMPLATE_CODE=
+# Website QR login from WeChat Open Platform, not a public-account/mini-program app id.
+WECHAT_APP_ID=
+WECHAT_APP_SECRET=
+WECHAT_REDIRECT_URI=
+# 历史游客参数仅供兼容；新游客入口已关闭，旧账号需补绑手机。
+AUTH_GUEST_MAX_TURNS=30
+
+# 仅在本机经 cpolar 等内网穿透对外时设置；部署到 Cloudflare 时留空。
+# TRUSTED_PROXY_HEADER=x-forwarded-for
+
+# 历史配置：以下选项不再绕过手机号绑定要求。
+# GUEST_CAN_SAVE=1
+# AUTH_GUEST_SESSION_DAYS=14
+
+# AI usage: accepted tasks count once; reconnecting never consumes another turn.
+AGENT_REQUESTS_PER_MINUTE=5
+AGENT_REQUESTS_PER_DAY=100
+AGENT_GLOBAL_REQUESTS_PER_DAY=1000
+AGENT_TOKENS_PER_DAY=500000
+AGENT_USER_CONCURRENCY=1
+AGENT_GLOBAL_CONCURRENCY=2
+AGENT_QUEUE_LIMIT=24
+# Map/search limits apply to guests and members, including Agent tools.
+MAP_REQUESTS_PER_MINUTE=120
+MAP_REQUESTS_PER_DAY=3000
+MAP_GLOBAL_REQUESTS_PER_MINUTE=300
+SEARCH_REQUESTS_PER_MINUTE=20
+SEARCH_REQUESTS_PER_DAY=200
+SEARCH_GLOBAL_REQUESTS_PER_MINUTE=60
+
+# H5 号码认证：创建方案、配置域名和权限后改为 1。
+AUTH_NUMBER_ENABLED=0
+ALIYUN_NUMBER_SCENE_CODE=
+ALIYUN_NUMBER_ORIGIN=
+
+# 飞猪 flyai
+FLYAI_API_KEY=
+FLYAI_BRIDGE_URL=http://127.0.0.1:8790
+FLYAI_BRIDGE_PORT=8790
+FLYAI_REQUESTS_PER_MINUTE=20
+FLYAI_REQUESTS_PER_DAY=200
+FLYAI_GLOBAL_REQUESTS_PER_MINUTE=60
+
+# 火山引擎 豆包搜索
+WEB_SEARCH_API_KEY=
+
+# 火山方舟 豆包模型
+DOUBAO_API_KEY=
+DOUBAO_MODEL=doubao-seed-2-1-pro-260915
+
+# 阿里云百炼（通义千问）：AGENT_PROVIDER=bailian 时使用
+BAILIAN_API_KEY=
+BAILIAN_MODEL=qwen4-max

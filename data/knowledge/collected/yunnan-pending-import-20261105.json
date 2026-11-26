@@ -1,0 +1,42 @@
+{
+  "run": "2026-11-05-daily",
+  "sources": [
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34374821",
+      "canonicalUrl": "https://www.thepaper.cn/newsDetail_forward_34374821",
+      "title": "周末去看鸥！6000+红嘴鸥抵昆，最全观鸥点位和交通攻略快收藏（海埂大坝段）",
+      "sourceType": "other",
+      "author": null,
+      "publishedAt": "2026-10-31",
+      "collectedAt": "2026-11-05",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "昆明",
+      "placeIds": [
+        "cn-yn-kunming-haigeng-dam"
+      ],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：沿迎海路步行约1.3km到大坝。\n整理摘要（非逐字原文）：澎湃号媒体发布页的海埂大坝段提供地铁迎海路站A口到大坝的步行距离参考，提示骑行前确认还车区域。刊载时称2026—2027观鸥季免费公交将按计划开通，未提供明确开通日，不能据此认定已开通。媒体整理不是运营方公告；原文微信链接本轮无法打开。仅保存已读发布页的海埂大坝线索，其他景点施工信息未借用海埂大坝编号。",
+      "contentFingerprint": "sha256:2bcf8b8d0259dcd9940b2d19457cbb15a26c96d3bbfa263fe74e20b3423a9a62",
+      "acquisition": {
+        "method": "web.run open",
+        "date": "2026-11-05",
+        "scope": "必要摘录与摘要，非全文存档"
+      },
+      "applicability": "无完整有效起止日；采集日不代表当日营业、票价或交通已确认。",
+      "locations": [
+        "昆明市海埂大坝／迎海路步行接近路线"
+      ],
+      "collectionStatus": "pending_import",
+      "catalogMatchBasis": "2026-11-03已核实目录；当前数据库接口不可用，导入前须重核",
+      "topics": [
+        "transport",
+        "walking_burden"
+      ],
+      "upstreamOriginalAccess": "failed_non_retryable"
+    }
+  ],
+  "importStatus": "not_attempted_service_unavailable"
+}

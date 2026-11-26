@@ -1,0 +1,40 @@
+{
+  "places": [
+    {
+      "id": "cn-local-chengdu-2be9f0348d0c1bc1",
+      "name": "成都武侯祠博物馆",
+      "city": "成都",
+      "province": "四川",
+      "district": "武侯区",
+      "adcode": null,
+      "aliases": [
+        "武侯祠博物馆",
+        "武侯祠"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-319f885e0d8d8008",
+      "name": "成都杜甫草堂博物馆",
+      "city": "成都",
+      "province": "四川",
+      "district": "青羊区",
+      "adcode": null,
+      "aliases": [
+        "杜甫草堂博物馆",
+        "杜甫草堂"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-5c6975a001c6819a",
+      "name": "成都金沙遗址博物馆",
+      "city": "成都",
+      "province": "四川",
+      "district": "青羊区",
+      "adcode": null,
+      "aliases": [
+        "金沙遗址博物馆",
+        "金沙遗址"
+      ]
+    }
+  ]
+}

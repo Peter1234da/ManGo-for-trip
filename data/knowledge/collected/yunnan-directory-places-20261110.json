@@ -1,0 +1,6133 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-563",
+      "name": "昆明市石林风景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "云南石林",
+        "昆明石林",
+        "石林风景区",
+        "昆明市石林风景名胜区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-480",
+      "name": "昆明市昆明世博园景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "昆明世博园",
+        "昆明世博园景区",
+        "昆明世博园旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-457",
+      "name": "保山市火山热海旅游区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "火山热海旅游区",
+        "腾冲火山热海旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-451",
+      "name": "文山州普者黑旅游景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "普者黑",
+        "普者黑旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-539",
+      "name": "西双版纳州中科院西双版纳热带植物园",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "中科院西双版纳热带植物园",
+        "版纳植物园",
+        "西双版纳热带植物园",
+        "中国科学院西双版纳热带植物园景区"
+      ]
+    },
+    {
+      "id": "cn-yn-dali-three-pagodas",
+      "name": "崇圣寺三塔文化旅游区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "大理崇圣寺三塔",
+        "大理州崇圣寺三塔文化旅游区",
+        "崇圣寺三塔",
+        "大理崇圣寺三塔文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-552",
+      "name": "丽江市玉龙雪山景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "玉龙雪山",
+        "玉龙雪山景区",
+        "丽江玉龙雪山景区"
+      ]
+    },
+    {
+      "id": "cn-yn-lijiang-oldtown",
+      "name": "丽江古城",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "丽江古城景区",
+        "丽江市丽江古城景区",
+        "大研古城"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-494",
+      "name": "迪庆州普达措国家公园",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "普达措",
+        "普达措国家公园",
+        "迪庆香格里拉普达措景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26445",
+      "name": "腾冲市和顺古镇景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "和顺古镇",
+        "腾冲和顺古镇",
+        "腾冲和顺古镇景区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-de38c308c40df08b",
+      "name": "九乡风景名胜区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-yn-kunming-ethnic-village",
+      "name": "云南民族村",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "民族村",
+        "云南民族村景区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-e04426a9879b1925",
+      "name": "昆明滇池国家级风景名胜区西山景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7116a19486d16b85",
+      "name": "昆明市大观公园景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a7ec4180bc9a1ce3",
+      "name": "昆明市金殿名胜区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f6e64a8792f2ae22",
+      "name": "昆明官渡古镇景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b28e229ce5a9100a",
+      "name": "云南野生动物园景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c2da8094f071062a",
+      "name": "石林杏林大观园景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fb8aadd646cc36b3",
+      "name": "昆明市翠湖·讲武堂景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6531098b457b11d9",
+      "name": "昆明轿子山景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9e7d362fb50187a5",
+      "name": "昆明市石林县乃古石林景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e6d05b6e9a3f6ec0",
+      "name": "昆明青龙峡景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-397fdaf08b535835",
+      "name": "昆明凤龙湾旅游景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6407500ee6cd52a1",
+      "name": "昆明玉龙湾景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8956083075d9ac15",
+      "name": "昆明植物园",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5044c96ae8e8d82b",
+      "name": "昆明融创海世界",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0a9ce9c8ff800f1e",
+      "name": "昆明捞渔河湿地公园",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9f6b4782de771a2b",
+      "name": "昭通水富西部大峡谷景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-92993f19114f9ab5",
+      "name": "昭通市扎西会议纪念地景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-19d32cdd93676fa5",
+      "name": "葡萄井景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7c1ff111b6ba80c7",
+      "name": "绥江金沙水上乐园景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5456dbba273e74af",
+      "name": "水富邵女坪旅游度假区小镇景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6ece14ee033d0b81",
+      "name": "大关黄连河景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-149a597e261e8c54",
+      "name": "彝良小草坝景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1f98dfab8085f7dc",
+      "name": "镇雄大古里欢乐城景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-afc1519182c854ff",
+      "name": "大山包(环线)景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-65155965a9ac1732",
+      "name": "水富铜锣坝景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-47a61c749a4ee8d7",
+      "name": "曲靖麒麟区麒麟水乡景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a48fa4d832d3912a",
+      "name": "曲靖麒麟区克依黑景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-45e8a5e63c72b8c6",
+      "name": "曲靖市师宗凤凰谷生命文化主题公园",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a7eeef3dda3a0b88",
+      "name": "曲靖师宗菌子山景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3f3347893bf80cd7",
+      "name": "曲靖罗平县鲁布革三峡景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0e6809bc8ac75648",
+      "name": "罗平九龙瀑布群风景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b949a610515a494c",
+      "name": "曲靖罗平多依河景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-96fcc7296fca7f91",
+      "name": "曲靖会泽大海草山景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6df837d75731aacb",
+      "name": "陆良彩色沙林景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-08879f5e88c83928",
+      "name": "沾益县珠江源旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-30b3a64df50bfb57",
+      "name": "富源县多乐原景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-61e4f21115917c8c",
+      "name": "罗平县相石阶景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-272a47a6e6a3c4aa",
+      "name": "云南马过河旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c43071e8c5d0a48e",
+      "name": "五龙景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-25b641c26f6e7dc5",
+      "name": "宣威市尼珠河大峡谷生态文化旅游区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-895112dcdf00b7ce",
+      "name": "陆良县滇中健康城文化旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0b1e8a8778746564",
+      "name": "马龙区月望湖旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f09c6eeebf28e060",
+      "name": "会泽县雨碌大地缝景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3219a99c15f247a3",
+      "name": "通海县秀山历史文化公园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3ffa8f9d915212b4",
+      "name": "玉溪映月潭修闲文化中心",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d88831b9030f0f65",
+      "name": "玉溪汇龙生态园",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ed06009bb383eccb",
+      "name": "玉溪新平磨盘山国家森林公园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6ee6315c23d6d570",
+      "name": "易门龙泉公园生态旅游景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e5c594f6c5f308c3",
+      "name": "澄江帽天山寒武纪世界自然遗产旅游区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8def4f3d67acea09",
+      "name": "龙马山景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-75b746fa5460faf6",
+      "name": "施甸善洲林场景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5864d21e20bff617",
+      "name": "腾冲杜鹃王古木文化博览园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-11c55e0008f288b3",
+      "name": "龙陵松山大战遗址纪念园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f9ef9772cd5bce74",
+      "name": "青华海国家湿地公园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c6affbfc54e96462",
+      "name": "昌宁右甸河田园生态旅游区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e48559c1dfe62a36",
+      "name": "腾冲滇西抗战纪念馆(国殇墓园)景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-118b280abc9a54f9",
+      "name": "腾冲北海湿地景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d34d3d2914926647",
+      "name": "腾冲原乡栖花岭景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-455524a677a5df5a",
+      "name": "腾冲高黎贡山茶博园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f1b7ca7490a9725b",
+      "name": "腾冲固东镇江东银杏村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0fe5dd0dbc5b3a08",
+      "name": "腾冲清水中寨司莫拉佤族村",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5e21bcb4404e8da0",
+      "name": "高黎贡国际精品咖啡文化园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c5d6c10e00245369",
+      "name": "黑温泉景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5cc7b8a8918e9a56",
+      "name": "运启黄龙玉博物馆景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e1c7b6db66adb320",
+      "name": "腾冲东山草原景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a688c95bc2003787",
+      "name": "禄丰世界恐龙谷景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5ae465019aed82b1",
+      "name": "楚雄彝人古镇景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ed73a6817fc18954",
+      "name": "元谋土林景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f0143796958da803",
+      "name": "武定县狮子山风景名胜区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-84a60431149ee98e",
+      "name": "楚雄彝族自治州博物馆景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5b6aa98453749735",
+      "name": "楚雄紫溪山景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6867927131b3aa9a",
+      "name": "楚雄姚安县光禄古镇景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3d0cb6c159f1d0a9",
+      "name": "楚雄大姚石羊古镇景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7c1ae39242c38f6d",
+      "name": "楚雄州元谋人世界公园景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e2571d73e36a1864",
+      "name": "楚雄州永仁县方山景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f593891ea2c7619e",
+      "name": "金山古镇旅游区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-26095ed4830f9e4e",
+      "name": "禄丰黑井古镇旅游景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2181ca8fc5104659",
+      "name": "十月太阳历文化园",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f9398c60e03faee5",
+      "name": "双柏县查姆湖旅游景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8c16209102dbd1a2",
+      "name": "泸西阿庐古洞景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-007477b145e1b15e",
+      "name": "建水县燕子洞风景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-28e617c625bdef8c",
+      "name": "建水文庙景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b4ab2dc6b041110c",
+      "name": "红河建水团山古村景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fa6d41d71f176ef1",
+      "name": "红河建水朱家花园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ca14796f7d68257b",
+      "name": "红河元阳哈尼梯田景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e2abaf5bd9308527",
+      "name": "红河弥勒湖泉生态园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1f01de9b41f0f370",
+      "name": "红河弥勒可邑旅游小镇景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-428787809cffa96b",
+      "name": "建水学政考棚景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-565ac52eda382dd9",
+      "name": "开远凤凰生态公园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0fe7cf029587f2aa",
+      "name": "石屏异龙湖湿地公园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-11e5fecd2c7067ee",
+      "name": "弥勒东风韵景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8c1d1e4ea8f3a94c",
+      "name": "弥勒锦屏山景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c74f4ab9d69f8dcb",
+      "name": "弥勒太平湖森林小镇景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-54ac5860daeb294d",
+      "name": "红河撒玛坝万亩梯田景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a54328ebfb8407b2",
+      "name": "蒙自市碧色寨滇越铁路历史文化公园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c7029ecdd60ba95d",
+      "name": "中共云南一大会址查尼皮景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fb8ee3b154f6934d",
+      "name": "开远南洞——凤凰谷旅游区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-651f5577ade09604",
+      "name": "屏边滴水苗城景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f51bb0f22223e15d",
+      "name": "个旧市老阴山景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b3e2b3f1d567243f",
+      "name": "红河马帮古城景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-77cd03459e702696",
+      "name": "国立西南联合大学蒙自分校纪念馆景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e93d223112688fe6",
+      "name": "文山州广南世外桃源坝美景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8242584e6b389bf3",
+      "name": "文山州英雄老山圣地景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-90bbe6f21128f927",
+      "name": "文山州西畴国家石漠公园景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1f1911c1a981a762",
+      "name": "广南县西洋江大峡谷旅游景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6b14868c81a58ec8",
+      "name": "丘北县纳龙湖景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8295e771386880b8",
+      "name": "西畴香坪山景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-781f13856cfc4b08",
+      "name": "马关县雾缦雲山景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2757c04f9949fc2e",
+      "name": "普洱太阳河森林公园景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b2faa4ecdf1be441",
+      "name": "普洱西盟勐梭龙潭景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c3dfcdb103222864",
+      "name": "普洱墨江北回归线标志园景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-36267710799c4898",
+      "name": "普洱茶马古道旅游景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d7f551328c8eeb0d",
+      "name": "普洱市中华普洱茶博览苑景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d33f9f341d9da2d1",
+      "name": "那柯里茶马驿站景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-88597756779f60b4",
+      "name": "景迈山茶林文化景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bf6f9a45e657189d",
+      "name": "澜沧县老达保景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-484e36d3abf2b969",
+      "name": "景东县景东文庙",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cb44c815e9a64714",
+      "name": "磨黑古镇",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-76973370f2c59e29",
+      "name": "江城县勐桑洛小镇",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d41b2e7dcf0eabf3",
+      "name": "墨江文庙景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fb25565c860d6d8f",
+      "name": "西双版纳傣族园景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cbfef8e9aac8dbb0",
+      "name": "西双版纳原始森林公园景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1dc0ce7f8408df9e",
+      "name": "西双版纳热带花卉园景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7041460370ecb8d3",
+      "name": "西双版纳野象谷景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c75e4cc04377d5ca",
+      "name": "景洪曼听公园景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-89395236f81157d0",
+      "name": "西双版纳望天树景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e3891c979e9707ff",
+      "name": "西双版纳勐泐文化旅游区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cd69c616c0520059",
+      "name": "西双版纳大益庄园景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-55ea3c7de8659291",
+      "name": "告庄西双景景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cc63a59b892c2047",
+      "name": "西双版纳勐景来景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-37d5a07f35a6429a",
+      "name": "西双版纳融创乐园景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5d47f5828da888ad",
+      "name": "西双版纳勐远仙境景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-525188948aa204b2",
+      "name": "独树成林景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c9f88daf610e7bab",
+      "name": "勐海勐巴拉旅游景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-92ae44b2fff0a363",
+      "name": "西双版纳南药园景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e4829e1870db7c69",
+      "name": "大理南诏风情岛景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-56fb4d7f13d7559b",
+      "name": "大理宾川鸡足山景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8181dfa34a0811ed",
+      "name": "大理银都水乡新华白族旅游村景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-21de3139968d7f8d",
+      "name": "剑川石宝山·沙溪古镇景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-yn-dali-oldtown",
+      "name": "大理古城",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "大理古城景区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-8c4273c5cf3763c6",
+      "name": "大理祥云水目山文化旅游区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1e8207baa8a4e251",
+      "name": "大理巍山古城—巍宝山旅游区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2acfda3aff355b58",
+      "name": "大理漾濞石门关景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-58415271f60f468f",
+      "name": "大理蝴蝶泉景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7966ecf77336e075",
+      "name": "大理洱源地热国旅游景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-da38cdccaace41db",
+      "name": "大理州博物馆景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c5ae61992524d018",
+      "name": "双廊艺术小镇文化旅游区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4e8c77e0e14ec809",
+      "name": "剑川千狮山(满贤林)景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cd3d344ff6bb2934",
+      "name": "大理海洋世界景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8c32d39601b618e0",
+      "name": "大理天龙八部影视城景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b1af12b89e0f918e",
+      "name": "剑川县木雕艺术小镇景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e372d4414e4e996b",
+      "name": "大理洱源西湖景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8e62db80cd5dc5b8",
+      "name": "弥渡小河淌水天生桥景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a029cbe2461626b8",
+      "name": "大理南涧无量山樱花谷景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e81e0bf545cecbe1",
+      "name": "大理云龙县诺邓景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-571802fe6ec90a25",
+      "name": "永平县曲硐文化旅游区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5d044743eaf14515",
+      "name": "梁河南甸宣抚司署景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cae2762b1b116486",
+      "name": "芒市勐巴娜西珍奇园景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ec991e0429ad50ca",
+      "name": "莫里热带雨林景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5cc7ed3103426c90",
+      "name": "芒市孔雀谷景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9bae0c093f9de3aa",
+      "name": "芒市仙佛洞景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-96a2507fd73f31c7",
+      "name": "瑞丽一寨两国景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-16e6bbb205dafdd2",
+      "name": "芒市傣族古镇",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-df70b780253b7da6",
+      "name": "勐焕银塔景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6ef5e3e4acd9b831",
+      "name": "丽江玉水寨景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-yn-lijiang-shuhe",
+      "name": "束河古镇",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "束河",
+        "丽江束河古镇景区"
+      ]
+    },
+    {
+      "id": "cn-yn-lijiang-heilongtan",
+      "name": "黑龙潭",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "丽江黑龙潭",
+        "黑龙潭公园",
+        "丽江黑龙潭景区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-b39dda89d83b9b36",
+      "name": "丽江泸沽湖摩梭文化旅游区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c21fa3864524c214",
+      "name": "丽江观音峡景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0da65fe4ed3bbdd6",
+      "name": "丽江东巴谷景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fbeccb1f76084165",
+      "name": "丽江老君山国家公园黎明景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-391034672643a31a",
+      "name": "丽江永胜县毛家湾景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8c82c13d74557d19",
+      "name": "丽江拉市海景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-18e66a59a0a8099a",
+      "name": "丽江东巴万神园景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5506dc5fa7f734c1",
+      "name": "贡山独龙江旅游区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2e92b3778ec64794",
+      "name": "小沙坝服务区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-56e12a9ca3ef98ca",
+      "name": "老姆登·知子罗景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1456db8724e3fcdf",
+      "name": "怒江绿色香料产业园",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-59e8aef55db3064a",
+      "name": "贡山雾里怒族原生态聚落",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c2794dcde63765de",
+      "name": "迪庆梅里雪山景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3d5a646fa7ae51bd",
+      "name": "迪庆虎跳峡景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c4001930d44ba639",
+      "name": "迪庆香格里拉松赞林景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7a49b59770e1fdb7",
+      "name": "香格里拉石卡雪山景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-031d007431349b86",
+      "name": "迪庆香格里拉大峡谷·巴拉格宗景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-46cb8681faadeb79",
+      "name": "香格里拉白水台景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-be426aec32d26b75",
+      "name": "香格里拉独克宗古城景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-97973f7da652327e",
+      "name": "临沧沧源葫芦小镇景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f2f69cf128b3484b",
+      "name": "沧源司岗里崖画谷景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9869ddae3d987dbb",
+      "name": "双江荣康达乌龙茶庄园景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-23591bc1340ac503",
+      "name": "博尚碗窑七彩陶瓷文化景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ddf04a3ef4dff559",
+      "name": "凤庆县滇红第一村景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-52cf299202cdeadd",
+      "name": "班洪葫芦王地景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ebe103f76e486a17",
+      "name": "翁丁原始部落文化旅游区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-34043d9d3b63cfdc",
+      "name": "耿马勐相湿地公园景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-eeb97ebcfa7a92a1",
+      "name": "镇康县赐福彝寨景区(曾用名:刺树丫口景区,2023年7月变更名称为:赐福彝寨景区)",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b0102bfac42c9b9c",
+      "name": "昆明寻甸星河温泉旅游小镇景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-899ef25e0002eed4",
+      "name": "昆明宜良岩泉景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-265029d1dfa14127",
+      "name": "石林万家欢蓝莓庄园",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3ac21088f5e9d9f8",
+      "name": "中国兵器房车温泉度假中心",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6819a2a4f047bf43",
+      "name": "昆明市黑龙潭公园",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c5f602ab6c5ee027",
+      "name": "斗南花市景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "呈贡斗南花市景区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-513cdcbc75324ac8",
+      "name": "昆明朵拉萌宠乐园",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e8ada7fba01c0bac",
+      "name": "昆明寻甸柯渡红军长征纪念馆景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "寻甸柯渡红军长征纪念馆景区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-d389bec23c23f848",
+      "name": "寻甸一丘田生态农庄",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8c409786b8621f8f",
+      "name": "石林冰雪海洋世界",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3378e61a476181ef",
+      "name": "云南省昆明市安宁市云南交通运输职业学院",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5c4fbaf2b5b83c05",
+      "name": "嵩明县兰茂纪念馆景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2cd947b5efb64f2c",
+      "name": "富民县天马山景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-44e83e409e61c4ec",
+      "name": "红土地落霞沟景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d5617cd4c76ba29c",
+      "name": "禄劝县平安福景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-07b88df2dc9f891e",
+      "name": "富民县宝石洞景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-807afd5fbfc220a6",
+      "name": "富民县半山耕云景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-af1c2ce12f5147e5",
+      "name": "东川树桔红军渡景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e7de6c1e277ad4a5",
+      "name": "禄劝原始部落野温泉景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3d2ed02298996b58",
+      "name": "晋宁牛恋小渔村景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5e133539c41f2e99",
+      "name": "雄达茶文化城景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fadbbc3d4592af58",
+      "name": "绥江蝴蝶苗寨景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d052e8eeab35224e",
+      "name": "鲁甸龙头山景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bf5cb61c99a60365",
+      "name": "昭通盐津豆沙关景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c6534e70428b2822",
+      "name": "昭通市博物馆景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e86d3d3158b630bc",
+      "name": "昭阳龙氏家祠景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d027a9551813c77b",
+      "name": "花乡酒谷景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-39f6ec6af7ddd42e",
+      "name": "昭通市渔洞名樱庄园景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2090a4bb6c17b90c",
+      "name": "昭璞绿道景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e7f0c2161d8e8903",
+      "name": "大龙洞景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-213cfe6f3e638dda",
+      "name": "永宏水上娱乐城景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ab89f7668ec4fd3e",
+      "name": "大关山海洞景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-52efa4348009441f",
+      "name": "镇雄小山峡景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-959f99ca99ede3d1",
+      "name": "昭通古城景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9dc0230db4b82b4a",
+      "name": "赤水崖景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7e6a6ab3f04f9b43",
+      "name": "环山揽胜景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5f5c7888b7c1ff6c",
+      "name": "庄子上景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fe04db685731e4ad",
+      "name": "大团岩景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f398de3cd80f6c31",
+      "name": "云上马楠景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fdd1c2bd99e62679",
+      "name": "马树湿地景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f09fec1e1e94a062",
+      "name": "朱提山文化旅游景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-dd8d84c51d1786c1",
+      "name": "樱桃小寨景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-50ed9fb39f62cc75",
+      "name": "罗炳辉纪念馆景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8d3409d7ca9d6935",
+      "name": "赤水源森林湖景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6a118d457ffd25a7",
+      "name": "城市田园景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-60465a942db2dfee",
+      "name": "和美万和景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-191f63d76e4177bb",
+      "name": "桃源坝子自然风光景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8bdc3f1648368c01",
+      "name": "滨江生态景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1e9debba6882e3c7",
+      "name": "洒渔外滩景区",
+      "city": "昭通",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0b898645e4ac21ac",
+      "name": "曲靖218欢乐世界",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b339987f9bc6137d",
+      "name": "会泽县古城景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-89f31bff19727ac6",
+      "name": "宣威市东山景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-168a291b0894c1b4",
+      "name": "马龙区沈家山景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7fffa801630095a2",
+      "name": "沾益区车站记忆景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e7d8ea6027eb07f2",
+      "name": "沾益区九龙印象景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d2d35ea8dd0e292c",
+      "name": "师宗县石洞红色文化旅游区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-35ec1acaf64c97de",
+      "name": "会泽县娜姑白雾村旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3659ac8b3d2d3a23",
+      "name": "南中爨城旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a97be080262f1789",
+      "name": "宣威市万松居旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2fb6d499dda2f76d",
+      "name": "宣威市葫芦湾旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1112972481a5e27f",
+      "name": "沾益区德庄庄园旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f2bf17a32fc71477",
+      "name": "麒麟区潦浒古镇旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-84590e083eb5ec76",
+      "name": "麒麟区天马上旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-40c2e648e9494967",
+      "name": "水城扩红文化生态园旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2cf77f9321a35b4a",
+      "name": "会泽县以濯水乡旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-850af995b6d816ea",
+      "name": "罗平县云上花乡旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6b198f05dc093cb4",
+      "name": "罗平县棠梨凹旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d5535b2102aaf2d3",
+      "name": "师宗县“漏卧·古城”旅游景区",
+      "city": "曲靖",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cb150205a7d850a7",
+      "name": "江川古滇国文化园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-44b097d9e93ca98e",
+      "name": "澄江市月亮湾湿地公园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-30d717bb83f03c49",
+      "name": "新平大沐浴花腰傣生态民族文化旅游村景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-09d69b76896018cb",
+      "name": "玉溪明星渔洞景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-523a4cf15aaac59f",
+      "name": "玉溪明星碧云公园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c54f8fb9a0a6f39c",
+      "name": "玉溪仙湖古镇·仙湖湾景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9b857eb9ff1a07de",
+      "name": "玉溪市博物馆",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ed026dd544d396b7",
+      "name": "抚仙湖星空国际度假社区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f089e5d3bee6e9c2",
+      "name": "抚仙湖广龙旅游小镇",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-069ae059e5842ae1",
+      "name": "易门花果山欢乐谷景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ecf9c858bb5bc9a2",
+      "name": "斯贝佳滇式食品艺术生活场景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cc74eb92f59972ea",
+      "name": "新平县哀牢山石门峡景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "新平石门峡景区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-9e80a0a3fea776a6",
+      "name": "元江县红河谷热海景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-27260320c65cc9b9",
+      "name": "华宁碗窑村景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ba868ba97b8c73e9",
+      "name": "玉溪青花街景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ef9df9eda5f21a52",
+      "name": "市规划馆",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-098a492a3cb028fe",
+      "name": "花腰田间民俗文化村",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8465767ea9f16c87",
+      "name": "华宁象鼻温泉度假村景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e5e2332232d23933",
+      "name": "花漫光山景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2a62e50d50a51ed5",
+      "name": "翡翠项链·城市客厅",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-69fffa7ac6d587de",
+      "name": "佳莲湖畔景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4d9af40bbf1f2ac6",
+      "name": "禄充风景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-300f2616e1507e5e",
+      "name": "仙湖绿洲",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0d4e51dbdf1fd4dd",
+      "name": "亚洲花卉科创谷",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3e31444299e1c917",
+      "name": "华宁冲麦村",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-49674e6d633cb689",
+      "name": "易门铜韵绿汁景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f8f2706d14da2c0a",
+      "name": "嶍峨古镇",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0f26e5250eaddd5b",
+      "name": "森泊水乐园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0f2f1bfde91a2bd1",
+      "name": "隆阳区潞江坝服务区景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-94c7ca44e42d3ce2",
+      "name": "腾冲高山乌龙茶景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-99d2c243046c95ec",
+      "name": "腾冲云峰山景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3886e8ccc8852fec",
+      "name": "昌宁鸡飞温泉景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d4c0127535595e5b",
+      "name": "腾冲玛御谷温泉小镇景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7e405a4b9e4a55c0",
+      "name": "龙陵勐糯大寨景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9e782e43419f13dd",
+      "name": "施甸姚关野鸭湖湿地旅游景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0967f126d3bb6042",
+      "name": "施甸兰都石瓢景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-eb1407440746f74c",
+      "name": "龙陵龙江清塘梯田景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c825747bc8b50dac",
+      "name": "龙陵邦腊掌景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-98cb2817d8aed7a6",
+      "name": "龙陵龙山湖景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cf26e9df568e155c",
+      "name": "隆阳新寨万亩咖啡园",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-067c9c5113ef49e6",
+      "name": "施甸怒江大峡谷娲女神泉谷景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8da7b8cbfb780054",
+      "name": "腾冲龙川江漂流景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-154ce64e0fe78a1a",
+      "name": "腾冲清河茶文化研学景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c591340e1a49f209",
+      "name": "腾冲猴桥社区黑泥塘国门新村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cafee9e68979a483",
+      "name": "腾冲马站和睦茶花村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5cd9b0678efc5662",
+      "name": "昌宁漭水黄家寨古茶公园旅游景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f0df809af313c608",
+      "name": "昌宁澜沧江高峡平湖旅游景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c5a7e50b1fdb8540",
+      "name": "马鹿塘景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d6d2ef1c56657f00",
+      "name": "光丽研学旅游景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2c1d54072f7d8a86",
+      "name": "品斛堂森林藏酒景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3aedc05fb948637f",
+      "name": "东坡森林公园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-753d62852d838d90",
+      "name": "昌宁红景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-244b41412b6ffc2b",
+      "name": "三道桥景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-14ee86641810eab1",
+      "name": "卡斯龙潭公园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c6cb31c21b93ae62",
+      "name": "腾冲丰绘鸵鸟苑景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2706b039fcd21d77",
+      "name": "腾冲鑫和园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fc8cf5277a08f333",
+      "name": "腾冲荷花温泉景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4021c2fdd43ca300",
+      "name": "腾冲樱花谷景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c83740309c00ac55",
+      "name": "腾冲新岐古镇景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a88efd15450578d5",
+      "name": "腾冲滇滩棋盘石景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1366c8d37cfca2ad",
+      "name": "龙陵品斛堂石斛科创园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9272fc05e6b8f2af",
+      "name": "隆阳区香柏场国家草原自然公园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b45d567d6eaab3d9",
+      "name": "董官村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b66325d499df8bc7",
+      "name": "花缘里玫瑰主题村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-85721deb435e9e37",
+      "name": "华侨城欢乐新天地景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9b014013e777e5a3",
+      "name": "荷花坝派景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a1c8213ea5db97fb",
+      "name": "滇滩水城景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b9b0f53d2e8adf5d",
+      "name": "归云庄景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ac0c7baaa92abb69",
+      "name": "中和樊家营景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-10598c3d04afd6bc",
+      "name": "中营·梅花村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-343cc5676cc41861",
+      "name": "四角田菌园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7c43f79babb342cf",
+      "name": "勐统贡茶庄园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d4812b74497ebca4",
+      "name": "田园龙潭景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0247e2ee2ea6f365",
+      "name": "世外乡村·高黎贡勐赫小镇景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-46ff9674a8dc1e52",
+      "name": "板桥青龙街景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5ff0e50957586e3c",
+      "name": "春润茶文旅农庄景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9ecc0e629960a456",
+      "name": "绮罗景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e9247789978a33ea",
+      "name": "曲石镇江苴古镇景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-90bfc1020cb451ce",
+      "name": "曲石镇下表院景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d28e966e9e45bd3a",
+      "name": "腾冲胡家湾文化园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c8221467c9cd0837",
+      "name": "新华乡帕提瓦民族村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b2a5b62b7c2e9c3d",
+      "name": "勐腊镇岭岗寨乡村旅游景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-09488f2777f8354c",
+      "name": "昌宁善洲茶园研学基地景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e907c4f5959bb46f",
+      "name": "温泉燕窝山休闲园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b6a6d39fc5dd53c2",
+      "name": "大叶山茶文化庄园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-172125ee0448b41f",
+      "name": "龙新乡雪山景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ec966e0cc21ae816",
+      "name": "勐糯镇“橙心”罕乖乡村旅游景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-67f879a07260a60d",
+      "name": "龙江稻田公园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e8a27d9d51fc8b01",
+      "name": "镇安镇北艺术田园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0c73415ab6333046",
+      "name": "象达镇红色朱家庄景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-91b70d5d9e15d391",
+      "name": "保山市三馆景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2c9efcf7827eb9a4",
+      "name": "山之南景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-213729b42579f19f",
+      "name": "龙江大桥景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-03d18cfe0403cdc4",
+      "name": "固东小甸深闺里景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5f31543cf9710960",
+      "name": "更戛龙潭河公园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c3eaa81b64b2898f",
+      "name": "隆阳区保山小粒咖啡产业园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-15d96def54bb85b5",
+      "name": "昌宁县柯街橄榄河热泉景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ef9e5d22803d5dfd",
+      "name": "龙陵石斛花卉景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6dd4dff46d5dc87a",
+      "name": "龙江万亩茶园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e5eb0b902d9d9ba9",
+      "name": "隆阳金鸡育德景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d3c457d5dbae49f5",
+      "name": "施甸木老元哈寨村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-da2a5a186811bd9c",
+      "name": "南华咪依噜风情谷景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e053be105d364bf1",
+      "name": "楚雄元谋人博物馆景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4f6b7fde9b9f873e",
+      "name": "牟定彝和园景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a76e77162073fbba",
+      "name": "大姚昙华山景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-673399dfc5272188",
+      "name": "楚雄州紫溪彝村景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b359e2db4cd596b6",
+      "name": "楚雄州摩尔梦工厂工业旅游观光园景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-60820ba9e38b666f",
+      "name": "大姚西河印象景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-59a4a80df899e15a",
+      "name": "元谋浪铺土林景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f88f438c9c2f21d8",
+      "name": "元谋凤凰湖公园景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bcb8d5fd0a85b3e7",
+      "name": "楚雄彝海公园",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d0a9d70113bab8bf",
+      "name": "禄丰土官乌龙潭",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-73784ea82aa56398",
+      "name": "永仁外普拉",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a9c5b9a0d8f29b1b",
+      "name": "大姚白塔公园",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-302454eb7daae62c",
+      "name": "元谋县龙街红军横渡金沙江渡口",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e02b2da7090bdc65",
+      "name": "路域生物多样性科普示范园",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1d95b40a4a1ea24d",
+      "name": "牟定茅州古镇",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-feab1bead21577ad",
+      "name": "牟定化佛山景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f1b9c976fa2eb1d5",
+      "name": "武定乌龙河公园",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c349b12998518f2d",
+      "name": "大姚三台核桃森林公园",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1ce3c03bbb87d9ec",
+      "name": "姚安百果园",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-eda6c8298e631314",
+      "name": "大姚仓西红色文化公园",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1af235c6970d3963",
+      "name": "南华德茂庄园景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-50129309def3ea26",
+      "name": "南华风华雨露景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-83016f528d25bfdf",
+      "name": "双柏李方村景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a218d24464cabf4c",
+      "name": "姚安地索红色文化旅游景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-44944ac7c2cbaa7f",
+      "name": "武定万德湖公园景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d5f1a47fd8257889",
+      "name": "大姚三潭瀑布景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2992f8f6a7d5c248",
+      "name": "南华一途鹅·两旗海生态景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8f31c7bf043953e8",
+      "name": "武定己衣大裂谷景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-98dd210d9f797051",
+      "name": "姚安霁月谷景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-963c0ea111ee1806",
+      "name": "红河州博物馆景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-caf00f57528c4049",
+      "name": "开远市知花小镇景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6784e512b9518f2b",
+      "name": "建水县临安府署景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5c758687130c71ff",
+      "name": "建水县贝山陶庄景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8ba44370565bff39",
+      "name": "建水县新房景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a771818d855a4df0",
+      "name": "弥勒市髯翁森林公园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-531cc72fa4defb2a",
+      "name": "弥勒红河水乡景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-91e3e51ffdd82bbb",
+      "name": "建水古城小火车景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d261de8924ac61ba",
+      "name": "建水蚁工坊景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b02f8bc931c07293",
+      "name": "石屏龙韵养生谷景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8d806d4da424ae18",
+      "name": "石屏古城景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7b0aed508d000e0b",
+      "name": "建水紫陶街景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ae6bd7bd4d630c0b",
+      "name": "开远南正街景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bfd6a617d30f2f5e",
+      "name": "河口口岸森林公园",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b0a99d24bda0950b",
+      "name": "红河学院旅游景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3ab06e3c81e697d6",
+      "name": "个旧市丫沙底瀑布温泉景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8430fbc9ec4694ee",
+      "name": "个旧市博物馆",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d40014b7958ae5c4",
+      "name": "绿春县东仰风情园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f06f62c2a5f7aea0",
+      "name": "金平蝴蝶谷——滮水岩景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8c5c4d9419d28631",
+      "name": "个旧市梨源哨冲景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-10c13862e717bc2c",
+      "name": "泸西县城子古村景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-eb50c8297f38940c",
+      "name": "个旧动物园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b4a61917a7125428",
+      "name": "河口县八条半·忆光年景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ffa83978a584b21f",
+      "name": "元阳县那里傣陶民俗村景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6de77bbd41f445b3",
+      "name": "元阳县嘎娘乡纸厂村景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-afc75d261113f553",
+      "name": "丘北县普者黑玫瑰庄园",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3e37d59bd26382a9",
+      "name": "丘北县云上水乡·近水镇",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-68c79ab68f9dbcef",
+      "name": "广南县句町欢乐世界",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4e0fcfdcca4d0598",
+      "name": "广南县玄天幻境",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bc9a214d9afaa265",
+      "name": "广南县西洋双湖旅游区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ccc210cd948b9b8d",
+      "name": "广南县三腊瀑布景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bc4d8d7b49accefd",
+      "name": "富宁县鸟王山茶园风景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d541a6427046e06c",
+      "name": "富宁县驮娘江景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7abc327e2d99d099",
+      "name": "富宁县架街生态旅游区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7cd2b787ac3d05ff",
+      "name": "富宁县那耶梯田生态旅游区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-433a2f7cc26dfdca",
+      "name": "富宁县坡芽歌书文化村",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a36504ac41a0894d",
+      "name": "富宁县黄金谷农业科技生态园",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d6137c3187fe375f",
+      "name": "富宁县云南神火铝工业旅游景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b586b4c01f043ea0",
+      "name": "麻栗坡县清凉洞旅游区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ef5c98cbeca8986b",
+      "name": "麻栗坡县老山作战纪念馆",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2670f45f820e8fbb",
+      "name": "麻栗坡县老山作战支前烈士纪念馆",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-01b2683387e3585d",
+      "name": "砚山县清水湾生态康养旅游区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5d47b264bed3d0c6",
+      "name": "马关县阿峨新寨民族版画旅游村",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-71793af1355764f0",
+      "name": "马关县小马固新寨傣文化旅游村",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b30625d966da1208",
+      "name": "马关县老董寨兜阳文化旅游村",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7aa40ce3d25afaef",
+      "name": "马关县罗家坪红色文化旅游景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6d42cb28c749d522",
+      "name": "文山州博物馆",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fc6962ff2adacf35",
+      "name": "文山市天士力现代中药产业园",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-24108770694d036f",
+      "name": "文山市云南白药数字三七产业园",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-966e841a2b2c94da",
+      "name": "西畴汤谷景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1fddcea2a7ecef77",
+      "name": "西畴县东升公社景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-822b3bd41fe9a31e",
+      "name": "西畴县金钟山景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bbc15f5657ac3a0d",
+      "name": "砚山县龙坝岗生态休闲旅游区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-237cc2d2422860db",
+      "name": "砚山县苗乡三七科技园景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-515b69f9e2cacbad",
+      "name": "马关县鞍码湖七彩音乐风铃景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-adf4a768ed637dde",
+      "name": "丘北县普者黑水陌青田景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-543df88ead9d361b",
+      "name": "丘北县普者黑花仙谷花海景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a454a92aee292d73",
+      "name": "丘北县蚌勒上寨景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-97910a02c21fc967",
+      "name": "广南县六郎城·仙草秘境景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c04a3baa5136dfe7",
+      "name": "广南县中国抹茶农垦庄园景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-474b9e97c8ce5d9b",
+      "name": "广南县八宝龙华秘境生态旅游度假村景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5964ee2a5645081a",
+      "name": "广南古城“句町王城”景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-479f9b3aabb54537",
+      "name": "广南县八宝水乡田园综合体景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ef235371648f984d",
+      "name": "白马景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8dc09fb8e9dddf0e",
+      "name": "普者黑白山么景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-60b5c93f87f53f89",
+      "name": "古韵石别景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-99575fee8b1a511a",
+      "name": "田心民族团结乡村旅游区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-33821dba4b71a119",
+      "name": "王建川事迹陈列馆",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-42fe8ad01e75327c",
+      "name": "大克底森林康养民俗旅游村",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0c5d251842d6ef04",
+      "name": "文山市七都古镇景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d4c0618e0457de30",
+      "name": "文山市红色美丽洒戛竜景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a901c3c86a08a012",
+      "name": "文山市云南七丹三七文化产业园景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2539385ef2b462eb",
+      "name": "麻栗坡县茨竹坝云上部落景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-25e6b534bb615beb",
+      "name": "五福山万花岭文旅融合产业园",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-91bd4f3684d9e0de",
+      "name": "普洱景东杜鹃湖景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-72dea5391b9f8f0a",
+      "name": "普洱孟连宣抚司署景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4375a1e266363ce9",
+      "name": "景谷勐卧双塔景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-42eaaf3b4d21aaf2",
+      "name": "澜沧拉祜风情园景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8fc22fb377a477ab",
+      "name": "西盟木依吉神谷景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-10c85d4e08c12884",
+      "name": "镇沅无量湿地公园",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-275a0012edddb705",
+      "name": "普洱民族团结园",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-34cc1dcbc67040f4",
+      "name": "墨江双胞文化园景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c5a5a6041015633b",
+      "name": "龙竹棚老寨景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-16d59154334981eb",
+      "name": "淞茂滇草六味中医药博览园",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3bfdbca754418e7d",
+      "name": "云南农业大学热带作物学院",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-dac94fcd6b8461de",
+      "name": "爱伲庄园世界咖啡博览园",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-edcc135e5902b64e",
+      "name": "普洱祖祥万亩有机茶庄园",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7b078e728c08e051",
+      "name": "普洱学院",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d01b2aef0c10f9ac",
+      "name": "景东黄草岭生态旅游景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-607caa37227d977f",
+      "name": "大歇场景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-aaa29dc6ee998bc7",
+      "name": "左都古寨景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2aa632babaa50e9f",
+      "name": "伽甸岚景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-47776424d76f5e11",
+      "name": "云缦营倚象山景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": "思茅区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9eebc19b518e947c",
+      "name": "孟弄隔界田旅游景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-38a9eb4923624f05",
+      "name": "景谷白马山旅游景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0839ec28b46c25f2",
+      "name": "普洱佛莲山康养度假景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-560a2dc31d8df659",
+      "name": "联珠曼海旅游景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a93267c8472abc97",
+      "name": "景东亚热带植物园",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ddeb47a25961a7d3",
+      "name": "景谷芒玉峡谷旅游景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-77b9ac5adfb2b787",
+      "name": "西盟里坎瀑布景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5703109c21899f3b",
+      "name": "西双版纳州南腊河康养度假营地景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-af35fa53c2d2ff21",
+      "name": "巅云之岭鳄鱼谷景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-830532bc689e184f",
+      "name": "曼贺纳古纳卡傣族文化园",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-664b9d7e2e917e39",
+      "name": "曼远景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a324d6740196c2e0",
+      "name": "正禾·西双园旅游景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b48ee32f64ad90ba",
+      "name": "大渡岗万亩茶园",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-17a4fb62dd5ffbb3",
+      "name": "勐海雨林古茶坊景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-575d89eec3de3e78",
+      "name": "极边第一村景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b150b852f9aaac5e",
+      "name": "大理张家花园景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1ad3e49d05d44df8",
+      "name": "大理罗荃半岛旅游区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-27f566082b6cbbc2",
+      "name": "大理上关花公园景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9e9e101798c5736d",
+      "name": "巍山县东莲花景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-684c9795e10f5ef3",
+      "name": "永平县宝台山旅游区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0019bbbc26f2685a",
+      "name": "弥渡小河淌水密祉景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e819350f1466ef27",
+      "name": "剑川墨斗山鲁班文化旅游区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cfc3758db65dfc46",
+      "name": "弥渡小河淌水白崖城景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-abc05bdeab817f60",
+      "name": "永平离天空最近的茶园景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-74e11b7eeddbd758",
+      "name": "永平梦里原乡十字口景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-816628e932cd12dc",
+      "name": "大理无量山大景区·藏茶谷景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2b0eccd6b7cd9bc3",
+      "name": "大理祥云·王家庄景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "祥云王家庄红色旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-e46bc8b9b4feff2d",
+      "name": "大理祥云·清华古洞景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7ed47bb362b53324",
+      "name": "盈江县云南盈江湿地公园景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-40bad1e7765a0687",
+      "name": "陇川龙安土砖文化风景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-232edd640fc31339",
+      "name": "陇川森林公园",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2a631da28ee3dd12",
+      "name": "芒市后谷咖啡小镇景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-582f38d16b520651",
+      "name": "勐约泊心湾景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a5cab7c6463d7826",
+      "name": "盈江县允燕山景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8db499634f9be4ba",
+      "name": "盈江龙门古寨景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c42db8962f828961",
+      "name": "盈江凯邦亚湖景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-091f043bf24735d5",
+      "name": "户撒滇缅国际雨林自驾营地",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a1f265bd7854571e",
+      "name": "梁河南甸伴山云隐康养温泉度假村",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "梁河南甸伴山云隐温泉旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-3a813fb792aa3a40",
+      "name": "盈江诗蜜娃底(下勐劈)景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d4ea01250f47d1e6",
+      "name": "姐告景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-cd0aa170a7bc2006",
+      "name": "芒市回贤古寨景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e167f207e3c36470",
+      "name": "瑞丽古城景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-71640c41ded030f0",
+      "name": "出冬瓜村景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e9f222adc45e1a1a",
+      "name": "史迪威码头旅游度假区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f7d926f1fcf69b8b",
+      "name": "青丘迷谷景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-yn-lijiang-baisha-murals-museum",
+      "name": "玉龙县白沙壁画博物馆",
+      "city": "丽江",
+      "province": "云南",
+      "district": "玉龙纳西族自治县",
+      "adcode": null,
+      "aliases": [
+        "白沙壁画博物馆",
+        "白沙壁画",
+        "丽江白沙壁画景区",
+        "玉龙白沙壁画景区"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-c02a2a8e2afcda1c",
+      "name": "丽江市华坪县鲤鱼河景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2eb8afda454e6195",
+      "name": "玉龙县东巴王国景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ff54302c437f7ddb",
+      "name": "丽江四季花开景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-548e6a984121c598",
+      "name": "丽江地中海国际度假区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-12cd6f3dedb19d4e",
+      "name": "玉湖景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-372c1cba77851750",
+      "name": "听花谷景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-09cf2c4e40532755",
+      "name": "永胜三川翠湖",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4f41cdc4d2d1ca60",
+      "name": "泸水百花岭傈僳音乐小镇",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ba5f9309464f5cb3",
+      "name": "泸水片马抗英▪驼峰航线纪念馆",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e31961f9d45a96fd",
+      "name": "兰坪罗古箐景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9e4a2a875bc7488c",
+      "name": "贡山贡当神山景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5ec88568cd7701a1",
+      "name": "百鸟谷景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-348211bdd4df1b77",
+      "name": "石月亮景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7fb3979dbfd3ecc5",
+      "name": "富和山景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5499efc288cb2772",
+      "name": "贡山茶腊景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-912f801318ae76b8",
+      "name": "福贡拉马底星谷景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-119da8434455f99a",
+      "name": "兰坪县现代农业产业园景区",
+      "city": "怒江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0eb5eb35f83d2ae2",
+      "name": "香格里拉松林藏香非遗景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-eb57e4be3631231d",
+      "name": "塔城滇金丝猴国家公园景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-eff6c17d9d1fff7d",
+      "name": "香巴拉时轮坛城文化博览中心景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6a811ca6a40f2a35",
+      "name": "迪庆香格里拉圣域天香牦牛文化传播中心景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c875b3cbec85443c",
+      "name": "香格里拉市鼐思·碧水蓝天景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-25296002f8e6bb13",
+      "name": "耿马孟定芒团景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bffb0b35ec531354",
+      "name": "南美拉祜生态旅游度假区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0ca27d136881d9e4",
+      "name": "玉龙湖旅游景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3ffd10121b28e9c7",
+      "name": "临翔区秘境谷森林小镇景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-2de5d7706003ca20",
+      "name": "凤庆鲁史古镇景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-866f3fe2e7df4e12",
+      "name": "戎氏永德茶文化庄园景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-684be9f9e4813cb6",
+      "name": "双江自治县景亢傣族风情村景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1404ed7779d96beb",
+      "name": "云县头道水酒谷农耕文化园景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-65f365db080780fc",
+      "name": "和成·临沧生态文化创意产业园",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-10b8ab5603cc03a9",
+      "name": "孟定班幸独树成林风景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f18f62684a05a01c",
+      "name": "公弄布朗古茶园景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f4cb3c0d1e8ff2e2",
+      "name": "来冷红景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0bccea117cb84976",
+      "name": "3200红茶文化苑",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-446018b87b4ae17c",
+      "name": "永和国门新村景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-871ee6305ee148c5",
+      "name": "永农秋景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-01c345b1da7eb665",
+      "name": "永德知青文化园",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-52ee6a7c9bfb5a34",
+      "name": "双江自治县城市生态湿地公园",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-1778068c20404a6c",
+      "name": "双江自治县秀美茶园",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-28fa637397faaa27",
+      "name": "镇康县小落水景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-efceefca2a2e01b9",
+      "name": "镇康县南伞河畔公园",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-73c94b0930967f1c",
+      "name": "镇康县茶叶林景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-47796dacf9164c4d",
+      "name": "孟定情人湖景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-16b0cb1e4346b200",
+      "name": "芒见傣族农耕文化体验旅游度假区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fb7e3bb3b263d1dd",
+      "name": "锦秀茶尊景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b0fc8246808a4827",
+      "name": "昔归茶文化景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-38883e35384491a6",
+      "name": "嘎多月亮古寨景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b7b183bc2a851720",
+      "name": "云县村头红谷景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-97cb3148a497a96e",
+      "name": "凤庆石洞寺景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-89a47de4173e590c",
+      "name": "晋宁区郑和公园景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-31cab91ae526cc8b",
+      "name": "昆明市呈贡区洛龙公园景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-db09f8848c16e4e9",
+      "name": "昆明市呈贡区三台山公园景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-7add2622c6ffb89e",
+      "name": "禄劝彝族苗族自治县凤家古镇景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-yn-kunming-haigeng-park",
+      "name": "海埂公园",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "滇池海埂公园",
+        "昆明海埂公园",
+        "云南省昆明市滇池国家旅游度假区海埂公园"
+      ]
+    },
+    {
+      "id": "cn-local-yunnan-2ba586626dba7ac7",
+      "name": "云南省昆明市西山区梦幻联邦乐园景区",
+      "city": "昆明",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f419d033d0bca03b",
+      "name": "新平新化古州野林景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-bed413e6bb2d7ff5",
+      "name": "玉溪九龙池公园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-e58836226b920945",
+      "name": "新平戛洒陇西世族庄园(土司府)景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ac7ebc4793afa71d",
+      "name": "新平龙泉公园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b72117165e1067de",
+      "name": "玉溪澄江西浦公园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ae00943f946d4ac9",
+      "name": "玉溪澄江凤山公园景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-019f1023e90e19bd",
+      "name": "李家山青铜器博物馆",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-157b73edc70a664b",
+      "name": "峨山彝人谷竹海景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-83668716b68f1c89",
+      "name": "打炭傣族特色民族村",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d02fdbf0afb313bd",
+      "name": "李和才故居",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-81aae4ba9dce7f9f",
+      "name": "通红甸太极谷温泉景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-34d93328c4bd98a8",
+      "name": "磨皮民族文化特色村",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-723b7c825cc088b6",
+      "name": "者嘎傣族传统村落",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5824bce365d824da",
+      "name": "菠萝山景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-44d0062a6bb8c716",
+      "name": "易门小街红色生态旅游景区",
+      "city": "玉溪",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-8971998a6beb8e60",
+      "name": "腾冲叠水河景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d1207bffa1159771",
+      "name": "隆阳太保公园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f5aaeb31a8e85da1",
+      "name": "隆阳海棠洼景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-76c605137ebeb328",
+      "name": "隆阳河图大官庙景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-50b3385a3942a7d1",
+      "name": "腾冲团田乡勐福村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0fb2a697aba2cdb8",
+      "name": "腾冲五合帕连艺术村旅游区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b1ddb2618b21dce2",
+      "name": "昌宁翁堵大明湖生态旅游区景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9a539904aaa1140f",
+      "name": "昌宁湾甸帕旭傣族村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-99c2c4cf176f4a0c",
+      "name": "昌宁柯街芒赖景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c3ba9c3d2b492cc7",
+      "name": "腾冲明光云岩溶洞景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0719af162a7e4ed7",
+      "name": "腾冲药王宫景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f85e17a6e816f892",
+      "name": "腾冲腾越玉璧景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-34b32db0522be9f2",
+      "name": "腾冲界头手抄古纸艺术村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-867328f86a4e9d68",
+      "name": "荷花甘蔗寨景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-65245e569941b7a4",
+      "name": "西源盈水景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-59172f79ccbbae58",
+      "name": "芒棒张家村景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a75129a0af047f98",
+      "name": "百花岭景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a042446fbe59dfd2",
+      "name": "丙闷咖啡庄园景区",
+      "city": "保山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-0b37d320ac4d9489",
+      "name": "弥勒白龙洞景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-dae44c3e5e036096",
+      "name": "石屏焕文公园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4333c10709d667a1",
+      "name": "红河蒙自南湖公园景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-492ba5619490cf83",
+      "name": "石屏宝秀郑营古村景区",
+      "city": "红河",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-083872f3a97d3fa5",
+      "name": "普洱江城勐烈湖湿地公园景区",
+      "city": "普洱",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-59180b0a3698f524",
+      "name": "思小热带雨林景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3b60315a2acb7a43",
+      "name": "景洪市澜沧江沿江生态观光带沿江公园景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-88de0724d7b6eeae",
+      "name": "勐海普洱茶工业文化旅游区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-b029320d5e18cb71",
+      "name": "金菩麟茶咖庄园",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4397fc8b2adaea7d",
+      "name": "祥云县云南驿景区",
+      "city": "大理",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5c1d857a5a9369d1",
+      "name": "德宏畹町边关文化园景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-5983ed3308b12e35",
+      "name": "瑞丽独树成林景区",
+      "city": "德宏",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-dff525eb8803549c",
+      "name": "丽江玉柱擎天景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4044afbfd389e5aa",
+      "name": "丽江虎跳峡景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-75df7b451fbfb441",
+      "name": "丽江玉峰寺景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ae24b8553f48456a",
+      "name": "丽江三股水景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-94c7696662056167",
+      "name": "丽江九色玫瑰小镇",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-98eb1329f93c1fac",
+      "name": "丽江红谷坡地艺术区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-63e67d2f33099403",
+      "name": "丽江市古城区普济村景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-24766fd6435f0aed",
+      "name": "迪庆州博物馆景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3db6c26ed35fd9f5",
+      "name": "红军长征博物馆景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6cdfae54bd1a8996",
+      "name": "香格里拉高山植物园景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-75dfb64aa950c52b",
+      "name": "迪庆香格里拉康巴部落(呀啦嗦)民间马术风情园景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-29c8aa21628d2641",
+      "name": "迪庆州和谐塔中塔景区",
+      "city": "迪庆",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-9bbb3e7f834b3c5c",
+      "name": "临沧五老山森林公园景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-206b96c16510aff4",
+      "name": "云县漫湾百里长湖景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6d2ddc5123978cdd",
+      "name": "凤庆古墨旅游景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-ba6c8766cfb0d5d1",
+      "name": "耿马孟定洞景佛寺景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-3f88de35e5c36cc1",
+      "name": "永德县滇缅铁路遗址园景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c42d58010977515c",
+      "name": "萝卜山景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-d0bd23a67634ccdc",
+      "name": "班老“回归之乡”景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-fd787da5dc2f7e35",
+      "name": "永和新村景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-6dd81901563a0416",
+      "name": "忙石寨文化产业园",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-f2f51b3aacc67269",
+      "name": "冰岛景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-120667e1b5755f74",
+      "name": "云县小忙兔景区",
+      "city": "临沧",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-074548a905097b26",
+      "name": "丽江北岳庙景区",
+      "city": "丽江",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-4d7000da1f31b724",
+      "name": "西双版纳雨林谷景区",
+      "city": "西双版纳",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-a48b7e9e99f047d7",
+      "name": "元谋浪巴铺土林景区",
+      "city": "楚雄",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-yunnan-c31151f2928f7e02",
+      "name": "马关马鞍山景区",
+      "city": "文山",
+      "province": "云南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "placeId": "取自 targets-yunnan.json，不得改动",
+  "name": "取自 targets-yunnan.json",
+  "experience": {
+    "altitude": {
+      "value": "一句话：海拔范围与对普通游客的影响。例：主要游览区约3000—4500米，乘索道到冰川公园段高反风险明显",
+      "minMeters": null,
+      "maxMeters": null,
+      "altitudeRisk": "none | low | medium | high | 未知",
+      "classification": "official | editorial | unknown",
+      "sourceUrls": [],
+      "collectedAt": null
+    },
+    "seasonality": {
+      "value": "一句话：什么时候去最好、什么时候避开、为什么",
+      "months": { "1": "peak | shoulder | off | 未知", "2": "", "3": "", "4": "", "5": "", "6": "", "7": "", "8": "", "9": "", "10": "", "11": "", "12": "" },
+      "bestMonths": [],
+      "seasonalNotes": "季节性看点或限制（花期、雨季、结冰、观鸟季等），无则空",
+      "classification": "official | editorial | unknown",
+      "sourceUrls": [],
+      "collectedAt": null
+    },
+    "walkingIntensity": {
+      "value": "一句话：走多少、难在哪、怎么省力",
+      "level": "light | moderate | hard | 未知",
+      "walkKm": null,
+      "stairsOrSlope": "台阶、坡道、栈道、海拔爬升等，无则写无明显",
+      "alternatives": "观光车、索道、电瓶车、轮椅借用等是否存在（不写价格和时刻）",
+      "classification": "official | editorial | unknown",
+      "sourceUrls": [],
+      "collectedAt": null
+    },
+    "food": {
+      "value": "一句话：在里面/附近吃什么、在哪一片吃",
+      "insideOptions": "景区内是否有餐饮、补给点",
+      "nearbyArea": "最近的就餐片区或街区",
+      "localDishes": [],
+      "classification": "official | editorial | unknown",
+      "sourceUrls": [],
+      "collectedAt": null
+    },
+    "onTheGround": {
+      "value": "可选：实地体感、常见坑、人多时段规律。只在≥2个独立来源一致时写",
+      "classification": "ugc | unknown",
+      "sourceUrls": [],
+      "collectedAt": null
+    }
+  },
+  "updatedAt": "真实ISO时间"
+}

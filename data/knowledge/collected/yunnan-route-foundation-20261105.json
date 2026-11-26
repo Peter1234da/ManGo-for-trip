@@ -1,0 +1,258 @@
+{
+  "scope": "昆明—大理—丽江基础补充；已打开原始页面，短引文与摘要分列",
+  "sources": [
+    {
+      "title": "海埂公园分段改造与游览限制（2026年8月公告）",
+      "url": "https://www.kunming.cn/news/c/2026-08-27/14069101.shtml",
+      "sourceType": "other",
+      "author": "昆明日报记者吴劲松",
+      "publishedAt": "2026-08-27",
+      "collectedAt": "2026-11-05",
+      "queriedAt": "2026-11-05",
+      "placeIds": [
+        "cn-yn-kunming-haigeng-park"
+      ],
+      "content": "原文必要摘录：未围挡区域正常开放\n整理摘要（非逐字原文）：昆明海埂公园在2026年8月26日启动改造。报道引述负责人说明采用分段围挡、分批施工，沿线可能有临时交通疏导。未公布竣工或恢复全域游览日期；本资料不能证明11月仍施工或已经完工。规划滇池湖边休闲散步前应核实当日可进入的区域，不能把海埂公园与海埂大坝混为一处。",
+      "contentFetched": true,
+      "provenance": "curated_public_source",
+      "facts": [
+        {
+          "kind": "pitfall",
+          "text": "2026年8月报道记载海埂公园施工期间未围挡区域开放；当前范围待复核。",
+          "quote": "未围挡区域正常开放",
+          "status": "unverified"
+        }
+      ],
+      "verificationQuery": {
+        "query": "海埂公园 改造",
+        "city": "昆明"
+      },
+      "contentFingerprint": "bffbe34bf21802697f322fdae72310db64bcbfb91b51804902b0bd3ace6649a3"
+    },
+    {
+      "title": "昆明文旅主题线路：翠湖漫步与老城街巷（基础选点）",
+      "url": "https://www.kunming.cn/news/c/2026-05-27/14044910.shtml",
+      "sourceType": "other",
+      "author": "昆明日报记者李思凡",
+      "publishedAt": "2026-05-27",
+      "collectedAt": "2026-11-05",
+      "queriedAt": "2026-11-05",
+      "placeIds": [
+        "cn-yn-kunming-cuihu",
+        "cn-yn-kunming-oldstreet"
+      ],
+      "content": "原文必要摘录：翠湖漫步·文艺街巷咖啡慢享线\n整理摘要（非逐字原文）：报道记录昆明市文化和旅游局5月26日发布的主题路线。翠湖路线串联文林街、先生坡、文化巷、翠湖步道和黄公东街；老城路线包括南强街巷、昆明老街和文庙。这些是步行、漫步、慢游选点线索，不是推荐一天走完全线，也不证明当前人少、道路平坦或适合腿脚不便者。未提供各点现行开放与预约规则。",
+      "contentFetched": true,
+      "provenance": "curated_public_source",
+      "facts": [],
+      "verificationQuery": {
+        "query": "散步 漫步",
+        "city": "昆明"
+      },
+      "contentFingerprint": "05c1467c8189b3cb9ad287fdb86d25209877c74d93d4b4330a0ea2ce22feacb4"
+    },
+    {
+      "title": "翠湖城市绿道：老街片区与翠湖片区步行连接",
+      "url": "https://m.kunming.cn/news/c/2025-11-05/13992617.shtml",
+      "sourceType": "other",
+      "author": "云南日报记者龙舟",
+      "publishedAt": "2025-11-05",
+      "collectedAt": "2026-11-05",
+      "queriedAt": "2026-11-05",
+      "placeIds": [
+        "cn-yn-kunming-cuihu",
+        "cn-yn-kunming-oldstreet"
+      ],
+      "content": "原文必要摘录：翠湖城市绿道全长约620米\n整理摘要（非逐字原文）：报道介绍昆明翠湖城市绿道开放，连接五华广场旁人民路过街天桥与黄公东街市政公园，衔接昆明老街、南屏街和翠湖片区。可作老城休闲散步的基础线索。620米仅指这段绿道，不能作为老街到翠湖所有入口的实际步行距离；实时路线、无障碍与临时施工待查。",
+      "contentFetched": true,
+      "provenance": "curated_public_source",
+      "facts": [],
+      "verificationQuery": {
+        "query": "绿道 步行",
+        "city": "昆明"
+      },
+      "contentFingerprint": "3a1f38595f9f43a8cc4681468f77db4709508b28343dce7f82befeb71afe7bca"
+    },
+    {
+      "title": "昆明铁路：云南铁路博物馆恢复开馆及每周规则",
+      "url": "https://m.thepaper.cn/baijiahao_32009732",
+      "sourceType": "operator",
+      "author": "昆明铁路",
+      "publishedAt": "2025-11-20",
+      "collectedAt": "2026-11-05",
+      "queriedAt": "2026-11-05",
+      "placeIds": [
+        "cn-yn-kunming-railway-museum"
+      ],
+      "content": "原文必要摘录：每周三至周日9:00-17:00（16:30停止入馆），周一、周二闭馆。\n整理摘要（非逐字原文）：昆明铁路发布云南铁路博物馆自2025年11月19日恢复开放。馆址为昆明市北京路913号，以云南铁路发展史为主题，设南馆、北馆，可作为室内参观候选。以下每周规则是此次查询见到的公开规则，未见适用终日、预约要求或实时名额；出发前须复核，不能保证当天开放。",
+      "contentFetched": true,
+      "provenance": "curated_public_source",
+      "facts": [
+        {
+          "kind": "opening_hours",
+          "text": "公开规则列周三至周日9:00—17:00开放，16:30停止入馆。",
+          "quote": "每周三至周日9:00-17:00（16:30停止入馆），周一、周二闭馆。",
+          "execution": {
+            "scope": "venue",
+            "weekly": [
+              {
+                "weekdays": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ],
+                "quote": "每周三至周日9:00-17:00（16:30停止入馆）",
+                "openingWindows": [
+                  {
+                    "startMinute": 540,
+                    "endMinute": 1020
+                  }
+                ],
+                "lastEntryMinute": 990
+              }
+            ]
+          }
+        },
+        {
+          "kind": "closure",
+          "text": "公开规则列周一、周二闭馆。",
+          "quote": "每周三至周日9:00-17:00（16:30停止入馆），周一、周二闭馆。",
+          "execution": {
+            "scope": "venue",
+            "weekly": [
+              {
+                "weekdays": [
+                  1,
+                  2
+                ],
+                "quote": "周一、周二闭馆",
+                "closed": true
+              }
+            ]
+          }
+        }
+      ],
+      "verificationQuery": {
+        "query": "铁路 博物馆",
+        "city": "昆明"
+      },
+      "contentFingerprint": "263fc06af60bc59124397e53d97d53412b722748091f3ca6c6e3d6464ff547fb"
+    },
+    {
+      "title": "大理市人民政府：崇圣寺三塔文化景观介绍",
+      "url": "https://www.yndali.gov.cn/dlsrmzf/c106716/pc/content/1983786516944621568/content_1983786516944621568.html",
+      "sourceType": "official",
+      "author": null,
+      "publishedAt": null,
+      "collectedAt": "2026-11-05",
+      "queriedAt": "2026-11-05",
+      "placeIds": [
+        "cn-yn-dali-three-pagodas"
+      ],
+      "content": "原文必要摘录：三塔平面布局主塔居前，两小塔居后，呈鼎足之势。\n整理摘要（非逐字原文）：大理市政府介绍崇圣寺三塔位于大理古城西北侧，以一座主塔、南北两座小塔组成文化景观，是南诏与大理国历史的见证。可作为古建筑、人文参观候选。页面没有可识别的发布日期，也未给当前门票、开放、预约或无障碍设施信息，不能由文中宁静的描写推断当日游客稀少。",
+      "contentFetched": true,
+      "provenance": "curated_public_source",
+      "facts": [
+        {
+          "kind": "features",
+          "text": "崇圣寺三塔由一座前方主塔和后方两座小塔形成鼎足布局。",
+          "quote": "三塔平面布局主塔居前，两小塔居后，呈鼎足之势。"
+        }
+      ],
+      "verificationQuery": {
+        "query": "崇圣寺 三塔",
+        "city": "大理"
+      },
+      "contentFingerprint": "1b3634b48b80748f3458ac22c31f3cc40899d096b63f07e215eb99c0bde697b1"
+    },
+    {
+      "title": "UNESCO：丽江古城、大研、白沙与束河的遗产范围",
+      "url": "https://whc.unesco.org/en/list/811/",
+      "sourceType": "official",
+      "author": "UNESCO World Heritage Centre",
+      "publishedAt": null,
+      "collectedAt": "2026-11-05",
+      "queriedAt": "2026-11-05",
+      "placeIds": [
+        "cn-yn-lijiang-oldtown",
+        "cn-yn-lijiang-shuhe",
+        "cn-yn-lijiang-baisha",
+        "cn-yn-lijiang-heilongtan"
+      ],
+      "content": "原文必要摘录：The Old Town of Lijiang comprises three component parts: Dayan Old Town (including the Black Dragon Pond), Baisha and Shuhe housing clusters.\n整理摘要（非逐字原文）：联合国教科文组织将丽江古城遗产描述为大研古城（含黑龙潭）、白沙及束河民居群三个部分，介绍了多民族建筑、水系与街巷的关系。可作古城漫步和建筑文化选点线索；三个片区不是一个地图点，不能共用坐标。遗产介绍不能证明当前景点开放、门票免费、人少、无障碍或住宿安静。中文摘要由采集者整理，不是英文原文引句。",
+      "contentFetched": true,
+      "provenance": "curated_public_source",
+      "facts": [],
+      "verificationQuery": {
+        "query": "古城 水系",
+        "city": "丽江"
+      },
+      "contentFingerprint": "b46425ed4c67e47b4e09db6a3326d55912ed16aa1edc3fee4ebee6584d35dbbd"
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34374821",
+      "canonicalUrl": "https://www.thepaper.cn/newsDetail_forward_34374821",
+      "title": "周末去看鸥！6000+红嘴鸥抵昆，最全观鸥点位和交通攻略快收藏（海埂大坝段）",
+      "sourceType": "other",
+      "author": null,
+      "publishedAt": "2026-10-31",
+      "collectedAt": "2026-11-05",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "昆明",
+      "placeIds": [
+        "cn-yn-kunming-haigeng-dam"
+      ],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：沿迎海路步行约1.3km到大坝。\n整理摘要（非逐字原文）：澎湃号媒体发布页的海埂大坝段提供地铁迎海路站A口到大坝的步行距离参考，提示骑行前确认还车区域。刊载时称2026—2027观鸥季免费公交将按计划开通，未提供明确开通日，不能据此认定已开通。媒体整理不是运营方公告；原文微信链接本轮无法打开。仅保存已读发布页的海埂大坝线索，其他景点施工信息未借用海埂大坝编号。",
+      "contentFingerprint": "sha256:2bcf8b8d0259dcd9940b2d19457cbb15a26c96d3bbfa263fe74e20b3423a9a62",
+      "acquisition": {
+        "method": "web.run open",
+        "date": "2026-11-05",
+        "scope": "必要摘录与摘要，非全文存档"
+      },
+      "applicability": "无完整有效起止日；采集日不代表当日营业、票价或交通已确认。",
+      "locations": [
+        "昆明市海埂大坝／迎海路步行接近路线"
+      ],
+      "collectionStatus": "pending_import",
+      "catalogMatchBasis": "2026-11-03已核实目录；当前数据库接口不可用，导入前须重核",
+      "topics": [
+        "transport",
+        "walking_burden"
+      ],
+      "upstreamOriginalAccess": "failed_non_retryable",
+      "verificationQuery": {
+        "query": "观鸥 海埂大坝",
+        "city": "昆明"
+      }
+    },
+    {
+      "url": "https://www.ctgii.com/scenic/holiday/967",
+      "title": "中旅国际：大理洱海生态廊道（观光车必要摘录与整理摘要）",
+      "sourceType": "operator",
+      "author": null,
+      "publishedAt": null,
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "content": "原文必要摘录：冬季：8:00--18:30\n整理摘要（非逐字原文）：中旅国际页面列龙龛、才村等沿途节点，并提供观光车区间产品：才村—磻溪、磻溪—喜洲、阳南溪—才村，页面各列往返60元。夏季观光车时段为8:00—19:00，冬季见摘录。页面未提供季节日期分界、班次、当前停靠站及适用有效期，不能据此断言11月当天运营。湖景、村落与苍山景观仍可作基础游览线索；每个码头设施与无障碍条件未确认。",
+      "placeIds": [
+        "cn-yn-dali-caicun",
+        "cn-yn-dali-longkan",
+        "cn-yn-dali-xizhou",
+        "cn-yn-dali-erhai-corridor"
+      ],
+      "contentFetched": true,
+      "facts": [],
+      "verificationQuery": {
+        "query": "洱海 廊道",
+        "city": "大理",
+        "placeId": "cn-yn-dali-erhai-corridor"
+      }
+    }
+  ]
+}

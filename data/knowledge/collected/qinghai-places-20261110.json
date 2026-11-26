@@ -1,0 +1,534 @@
+{
+  "places": [
+    {
+      "id": "cn-local-qinghai-museum",
+      "name": "青海省博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-5eff14aa982467ec",
+      "name": "青海藏医药文化博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-73c096034a052223",
+      "name": "青海柳湾彩陶博物馆",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-edd1e192c83d8e33",
+      "name": "西宁市湟中区博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-a574eb799605c17c",
+      "name": "青海省自然资源博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4923f168a4c153c7",
+      "name": "海南藏族自治州民族博物馆",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-75190f38d76222db",
+      "name": "黄南藏族自治州民族博物馆",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-3ef2bdeb0e5567ee",
+      "name": "互助土族自治县博物馆",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-669a5bf0d8baccc7",
+      "name": "青海省民俗博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-75c20f1ccadd586a",
+      "name": "西宁市博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-845db139dcf8407c",
+      "name": "中国工农红军西路军纪念馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-fb2e5be2ea03185b",
+      "name": "湟源县博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-42e5ea2d674fd5f9",
+      "name": "大通回族土族自治县博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-778482e75c2a5be8",
+      "name": "河湟文化博物馆",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-1c9c57e67fbfed5d",
+      "name": "海东市平安区博物馆",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-cecc26dccaa67d3b",
+      "name": "民和县博物馆",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-a1a0807899522fdd",
+      "name": "喇家遗址博物馆",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-b7acbc50faa4f219",
+      "name": "海东市乐都区博物馆",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-8cabd5db6e95e822",
+      "name": "海北藏族自治州民族博物馆",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-7d8053ba6a9c4265",
+      "name": "青海原子城纪念馆",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-6ad98fab20f43da1",
+      "name": "海晏县西海郡博物馆",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-94458944ee812e08",
+      "name": "海西州民族博物馆",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-f7bb62389f418fbc",
+      "name": "都兰县博物馆",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-99801c72571debd5",
+      "name": "格尔木市历史博物馆",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-3d15a0a0d37ea0bc",
+      "name": "果洛藏族自治州格萨尔博物馆",
+      "city": "果洛",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-79e0c79f226bd2aa",
+      "name": "班玛县红军长征纪念馆",
+      "city": "果洛",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-3833cb1059f845c8",
+      "name": "玉树州博物馆",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-bdd226cc452eb975",
+      "name": "玉树州地震遗址纪念馆",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-c4ba23d377002ed9",
+      "name": "玉树文成公主纪念馆",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-42a72cb8c39fdb7b",
+      "name": "贵德县博物馆",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-d534102a4d3567e5",
+      "name": "河南蒙古族自治县黄河南蒙古历史文化博物馆",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-0ce50c350f2acdbe",
+      "name": "青海监狱历史博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-c707cddba526befc",
+      "name": "青海雪域民俗博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-39567bbb01e1bd64",
+      "name": "青海新丝路丝绸文化博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4d61b95c9101a8f9",
+      "name": "青海省国安艺术博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-f40aba257bba24a5",
+      "name": "青海省马佳肴民族文化博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-02faa8903cffad82",
+      "name": "青海新千国际冬虫夏草文化博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-1d9a3aa26165cf54",
+      "name": "青海藏文化馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-47c8aaca77469f43",
+      "name": "青海省湟源县古道博物馆",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-29914bf704f7942c",
+      "name": "玉树藏文化民俗博物馆",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-61a5a09951a132e3",
+      "name": "囊谦县赞普博物馆",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-4d319ad83e00fd2c",
+      "name": "玉树州黑帐篷游牧文化民间博物馆",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-df235148a4afbe70",
+      "name": "同仁市夏吾角民间热贡艺术博物馆",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-6897a15cb812143d",
+      "name": "慕容古寨景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-05f5a067feca342a",
+      "name": "互助油嘴湾生态文化景区",
+      "city": "海东",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-a28751ceb0419e83",
+      "name": "同德县宗日遗址文化旅游景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-48b286472472640f",
+      "name": "格萨尔狮龙宫殿旅游景区",
+      "city": "果洛",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-b3df8c16ee9d82ab",
+      "name": "泽库县幸福山景区",
+      "city": "黄南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-e255fb95aca1cf0a",
+      "name": "大柴旦红崖火星地貌景观区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-5c0879c0f359da49",
+      "name": "岗什卡景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-b27d1a9512f60585",
+      "name": "天桥山景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-32eec12077bfcc25",
+      "name": "伦布夏果景区",
+      "city": "海北",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-c2c3dd6f8c0f0ef0",
+      "name": "倒淌河景区",
+      "city": "海南",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-d618fab0dc68eb71",
+      "name": "甘德县班玛仁拓国家湿地公园",
+      "city": "果洛",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-qinghai-1bbded09174afc24",
+      "name": "玉树市博物馆小镇景区",
+      "city": "玉树",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-36d88a4e357ca22f",
+      "name": "茶卡盐湖景区",
+      "city": "海西",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "天空之镜茶卡盐湖"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1153",
+      "name": "西宁市塔尔寺景区",
+      "city": "西宁",
+      "province": "青海",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "塔尔寺景区",
+        "塔尔寺"
+      ]
+    },
+    {
+      "id": "cn-local-qinghai-erlangjian",
+      "name": "青海湖二郎剑景区",
+      "city": "海南",
+      "province": "青海",
+      "district": "共和县",
+      "adcode": null,
+      "aliases": [
+        "二郎剑景区",
+        "151景区"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>地点详情与来源</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; background: var(--fill-100); color: var(--ink); font-family: var(--font-sans);">
+  <div class="mg-scrim" data-in=""></div>
+
+  <div class="mg-sheet" data-in="" role="dialog" aria-label="喜洲古镇" style="top: 56px;">
+    <div class="mg-sheet__grabber"></div>
+    <div class="mg-sheet__head" style="justify-content: space-between;">
+      <a href="Canvas.dc.html" class="mg-icon-btn mg-press" aria-label="关闭"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></a>
+      <button class="mg-icon-btn mg-press" type="button" aria-label="更多操作"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="18" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></button>
+    </div>
+    <div class="mg-sheet__body" style="overflow: hidden;">
+      <div style="padding: 4px 4px 16px;">
+        <div style="font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -0.2px;">喜洲古镇</div>
+        <div style="font-size: 13px; line-height: 18px; color: var(--ink-muted); margin-top: 2px;">大理 · 古镇 · 第 2 天第 1 站</div>
+      </div>
+
+      <div class="mg-group">
+        <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">开放时间</span></span><span class="mg-cell__value">全天 · 免费</span></div>
+        <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">建议停留</span></span><span class="mg-cell__value">2.5 小时</span></div>
+        <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">人流</span><span class="mg-cell__sub">上午人少，近中午旅行团陆续到</span></span><span class="mg-cell__value">上午少</span></div>
+      </div>
+
+      <div class="mg-section-label">为什么推荐它</div>
+      <div style="background: var(--surface); border-radius: var(--radius-card); padding: 14px 16px; font-size: 15px; line-height: 22px; display: flex; flex-direction: column; gap: 6px;">
+        <span>白族民居保存完整，比大理古城安静 <sup style="font-size: 10px; color: var(--ink-muted);">1</sup></span>
+        <span>上午先到，能避开午后的旅行团 <sup style="font-size: 10px; color: var(--ink-muted);">2</sup></span>
+        <span>符合你的偏好：人少、能慢慢走 <sup style="font-size: 10px; color: var(--ink-muted);">记忆</sup></span>
+      </div>
+
+      <div class="mg-section-label">来源 · 3</div>
+      <div class="mg-group" style="margin-top: 0;">
+        <a class="mg-cell" href="#"><span class="mg-initial" style="--mg-avatar: 28px; font-size: 12px;">1</span><span class="mg-cell__main"><span class="mg-cell__title">喜洲古镇游览信息</span><span class="mg-cell__sub">[来源网站] · 官方公告</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M8 16L16 8M9.5 8H16v6.5"/></svg></span></a>
+        <a class="mg-cell" href="#"><span class="mg-initial" style="--mg-avatar: 28px; font-size: 12px;">2</span><span class="mg-cell__main"><span class="mg-cell__title">早上九点前的喜洲</span><span class="mg-cell__sub">小红书 · [作者] 游记</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M8 16L16 8M9.5 8H16v6.5"/></svg></span></a>
+        <a class="mg-cell" href="#"><span class="mg-initial" style="--mg-avatar: 28px; font-size: 12px;">3</span><span class="mg-cell__main"><span class="mg-cell__title">实时人流与路况</span><span class="mg-cell__sub">地图服务 · 出发前刷新</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M8 16L16 8M9.5 8H16v6.5"/></svg></span></a>
+      </div>
+    </div>
+    <div style="display: flex; gap: 8px; padding: 12px 16px 24px; background: var(--bg-sheet);">
+      <a href="ChatEdit.dc.html" class="mg-press" style="flex: none; height: 48px; padding: 0 20px; border-radius: 999px; display: grid; place-items: center; background: var(--fill-200); font-size: 16px;">换一个</a>
+      <a href="Today.dc.html" class="mg-press" style="flex: 1; height: 48px; border-radius: 999px; display: grid; place-items: center; background: var(--accent); color: var(--on-accent); font-size: 16px; font-weight: 500;">导航过去</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

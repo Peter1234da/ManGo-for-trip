@@ -1,0 +1,32 @@
+{
+  "places": [
+    {
+      "id": "cn-sh-shanghai-museum-east",
+      "name": "上海博物馆(东馆)",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": [
+        "上海博物馆东馆",
+        "上博东馆"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-3bf4001b72ea321d",
+      "name": "上海辰山植物园",
+      "city": "上海",
+      "aliases": [
+        "辰山植物园"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-71b981892830be50",
+      "name": "上海博物馆(人民广场馆)",
+      "city": "上海",
+      "aliases": [
+        "上海博物馆人民广场馆",
+        "上博人民广场馆"
+      ]
+    }
+  ]
+}

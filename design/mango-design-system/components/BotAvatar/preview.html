@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>BotAvatar</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  body { padding: var(--mg-space-6) var(--mg-space-4); display: flex; align-items: center; justify-content: center; gap: var(--mg-space-8); flex-wrap: wrap; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: var(--mg-space-3); }
+  .cap { font-size: 12px; line-height: 16px; color: var(--mg-ink-muted); }
+</style>
+</head>
+<body class="mg">
+  <div class="col">
+    <button class="mg-bot-card mg-press" type="button">
+      <span class="mg-avatar" style="--mg-avatar: 72px"><mango-bot static></mango-bot><span class="mg-avatar__badge" data-mg-icon="spark"></span></span>
+      <span class="mg-bot-card__name">ManGo</span>
+    </button>
+    <span class="cap">卡片 · 活的</span>
+  </div>
+  <div class="col">
+    <span class="mg-title-pill"><span class="mg-avatar mg-avatar--disc"><img src="../../mascot/avatar/mango-avatar-bg-128.png" alt=""></span>ManGo</span>
+    <span class="cap">标题胶囊 · 静态图</span>
+  </div>
+  <div class="col">
+    <span class="mg-avatar mg-avatar--disc" style="--mg-avatar: 36px"><img src="../../mascot/avatar/mango-avatar-bg-64.png" alt=""></span>
+    <span class="cap">列表 · 静态图</span>
+  </div>
+</body>
+</html>

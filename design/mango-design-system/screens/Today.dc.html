@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>旅途中 · 今天</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-page); color: var(--ink); font-family: var(--font-sans);">
+
+  <div style="display: flex; align-items: center; gap: 8px; padding: 12px 16px 0;">
+    <a href="Main.dc.html" class="mg-icon-btn mg-press" aria-label="返回首页"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <span style="flex: 1;"></span>
+    <a href="Canvas.dc.html" class="mg-press" style="height: 40px; padding: 0 16px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px; background: var(--glass); box-shadow: var(--shadow-float); font-size: 14px; font-weight: 500;"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 18px; height: 18px;"><path d="M9 4.5L3.5 6.5v13L9 17.5l6 2 5.5-2v-13L15 6.5 9 4.5zM9 4.5v13M15 6.5v13"/></svg>全程画布</a>
+  </div>
+
+  <div style="display: flex; align-items: flex-end; gap: 12px; padding: 12px 16px 16px;">
+    <div style="flex: 1;">
+      <div style="font-size: 13px; line-height: 18px; color: var(--ink-muted);">大理 · 第 2 天 · 周日</div>
+      <div style="font-size: 28px; line-height: 34px; font-weight: 600; letter-spacing: -0.4px;">今天</div>
+    </div>
+    <mango-bot static="" state="happy" style="width: 60px; margin-bottom: -6px;"></mango-bot>
+  </div>
+
+  <div style="padding: 0 16px;">
+    <div style="border-radius: 24px; background: var(--emphasis); color: var(--on-emphasis); padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 14px;">
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <span style="font-size: 12px; line-height: 16px; opacity: 0.72;">下一站 · 14:00</span>
+        <span style="font-size: 24px; line-height: 30px; font-weight: 600;">周城扎染坊</span>
+        <span style="font-size: 14px; line-height: 20px; opacity: 0.72;">现在出发刚好 · 打车 12 分钟 · 约 ¥25</span>
+      </div>
+      <div style="display: flex; gap: 8px;">
+        <button class="mg-press" type="button" style="flex: 1; height: 44px; border: 0; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 15px; font-weight: 500;">导航</button>
+        <button class="mg-press" type="button" style="flex: 1; height: 44px; border: 0; border-radius: 999px; color: var(--on-emphasis); font-size: 15px; background: var(--bg-page);">打车</button>
+        <a href="ChatEdit.dc.html" class="mg-press" style="flex: 1; height: 44px; border-radius: 999px; display: grid; place-items: center; color: var(--on-emphasis); font-size: 15px; background: var(--bg-page);">晚点到</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding: 12px 16px 0;">
+    <a href="ChatEdit.dc.html" class="mg-press" style="display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: var(--radius-card); background: var(--fill-100);">
+      <svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17.5h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7 9.5a4 4 0 0 0 0 8z"/><path d="M9 20.5l1-2M13 20.5l1-2"/></svg>
+      <span style="flex: 1; font-size: 14px; line-height: 20px;">15 点后可能有阵雨，蝴蝶泉要不要换到室内？</span>
+      <span style="font-size: 14px; font-weight: 500;">调整</span>
+    </a>
+  </div>
+
+  <div style="padding: 20px 16px 6px; font-size: 12px; line-height: 16px; color: var(--ink-muted);">今天的安排</div>
+  <div style="display: flex; flex-direction: column; padding: 0 16px;">
+    <div style="display: flex; gap: 12px; align-items: center; padding: 10px 0;">
+      <span style="width: 24px; height: 24px; border-radius: 999px; background: var(--fill-100); display: grid; place-items: center; color: var(--ink-muted);"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 14px; height: 14px;"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      <span style="flex: 1; font-size: 16px; line-height: 22px; color: var(--ink-muted); text-decoration: line-through;">喜洲古镇</span>
+      <span style="font-size: 13px; color: var(--ink-muted);">09:30</span>
+    </div>
+    <div style="display: flex; gap: 12px; align-items: center; padding: 10px 0;">
+      <span style="width: 24px; height: 24px; border-radius: 999px; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font-size: 12px; font-weight: 600;">2</span>
+      <span style="flex: 1; font-size: 16px; line-height: 22px; font-weight: 500;">周城扎染坊</span>
+      <span style="font-size: 13px; color: var(--ink);">14:00</span>
+    </div>
+    <div style="display: flex; gap: 12px; align-items: center; padding: 10px 0;">
+      <span style="width: 24px; height: 24px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px var(--ink-muted); display: grid; place-items: center; font-size: 12px; color: var(--ink-muted);">3</span>
+      <span style="flex: 1; font-size: 16px; line-height: 22px;">蝴蝶泉</span>
+      <span style="font-size: 13px; color: var(--ink-muted);">15:45</span>
+    </div>
+    <div style="display: flex; gap: 12px; align-items: center; padding: 10px 0;">
+      <span style="width: 24px; height: 24px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px var(--ink-muted); display: grid; place-items: center; font-size: 12px; color: var(--ink-muted);">4</span>
+      <span style="flex: 1; font-size: 16px; line-height: 22px;">古城晚饭 · 待定</span>
+      <span style="font-size: 13px; color: var(--ink-muted);">18:30</span>
+    </div>
+  </div>
+
+  <div style="flex: 1;"></div>
+
+  <div style="display: flex; gap: 8px; padding: 0 16px 10px;">
+    <button class="mg-chip mg-press" type="button">附近洗手间</button>
+    <button class="mg-chip mg-press" type="button">附近吃的</button>
+    <button class="mg-chip mg-press" type="button">怎么回酒店</button>
+  </div>
+  <div style="padding: 0 16px 24px;">
+    <div class="mg-composer">
+      <button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="更多功能"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      <input class="mg-composer__input" placeholder="路上遇到事，直接问" aria-label="旅途中提问">
+      <button class="mg-icon-btn mg-icon-btn--solid mg-send mg-press" type="button" aria-label="语音对话"><svg class="mg-icon mg-send__voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 10.5v3M8.25 7.5v9M12 4.5v15M15.75 7.5v9M19.5 10.5v3"/></svg><svg class="mg-icon mg-send__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg></button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

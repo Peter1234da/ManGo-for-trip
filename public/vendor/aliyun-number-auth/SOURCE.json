@@ -1,0 +1,17 @@
+{
+  "package": "aliyun_numberauthsdk_web",
+  "version": "2.1.15",
+  "dist": {
+    "shasum": "80f156c4dcc60179e374377061d2755b6afb9978",
+    "tarball": "https://registry.npmjs.org/aliyun_numberauthsdk_web/-/aliyun_numberauthsdk_web-2.1.15.tgz",
+    "fileCount": 6,
+    "integrity": "sha512-R9K0uM12hM7zhw38fCIJApeNf5x693CKZMNTv+461GfEDeDGaw22KA0xrLnOsX3S+l82EXdwZiHBwluSXIGT6w==",
+    "signatures": [
+      {
+        "sig": "MEUCIQC/6glsGBPHYfPJmddO3lzq4nXuAw6X6p0EFOshzp2ZFwIgcd+1bGj6BrXlwtIZeflhcTFLgrwSm5ozb7bS36/3W4A=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "unpackedSize": 507831
+  }
+}

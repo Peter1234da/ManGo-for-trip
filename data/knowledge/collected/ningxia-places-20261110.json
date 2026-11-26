@@ -1,0 +1,1310 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-1433",
+      "name": "银川市宁夏镇北堡西部影视城",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "宁夏镇北堡西部影视城",
+        "镇北堡西部影城"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1435",
+      "name": "银川市水洞沟旅游区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "水洞沟旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-ec1b5eefe7655c0e",
+      "name": "黄沙古渡原生态旅游区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-e60b71272e3f7209",
+      "name": "黄河军事文化博览园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-b94abd4e845b42b8",
+      "name": "黄河横城旅游度假区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-9941cfd7a77f5a4a",
+      "name": "贺兰山国家森林公园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-ee3642d052d84e4b",
+      "name": "贺兰山岩画",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-c733e6fe2ceebe09",
+      "name": "西夏陵景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "西夏陵"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-bd4286d1dc028d6e",
+      "name": "宁夏张裕龙谕酒庄",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-5f7ce7fbc60ac0e8",
+      "name": "银川鸣翠湖国家湿地公园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-3780cb726a6024f1",
+      "name": "西夏风情园旅游景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-9f4eff0a3069880a",
+      "name": "宁夏百瑞源枸杞博物馆",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-005654ff6433da2e",
+      "name": "漫葡看见贺兰沉浸式演艺小镇",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-fcd8970401512641",
+      "name": "志辉源石葡萄酒庄",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-6a54c7daf85e25b9",
+      "name": "天山海世界·黄河明珠文化旅游城",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-e161026421b092b5",
+      "name": "玉泉国际酒庄旅游景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-268f2bcfc259572d",
+      "name": "华夏河图银川艺术小镇景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-3bfc937f9b189d48",
+      "name": "宁夏地质博物馆",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-92f28d7d9417c3f7",
+      "name": "阅海国家湿地公园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-73988127817029a0",
+      "name": "黄河外滩国家湿地公园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-62ce026604d9194d",
+      "name": "森淼生态旅游区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8e3c7e628aff0936",
+      "name": "蒙牛乳业(银川)旅游景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8da324e01d27b756",
+      "name": "银川凤凰花溪谷生态旅游观光园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-7b9227be2810e227",
+      "name": "贺兰山·1958主题创意休闲区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-f1587ef7875f2ef8",
+      "name": "宁夏园艺产业园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "宁夏农旅产业园"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-02df2e358dd57893",
+      "name": "宁夏万杞园枸杞食品文化馆",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-6e4bce599f50f121",
+      "name": "宁夏灵武长流水生态旅游区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-e6192b236e56221c",
+      "name": "中粮长城天赋酒庄景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "中粮长城天赋酒庄"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-0f467965c28236c4",
+      "name": "宁夏灵武恐龙地质公园景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-d673f2f19bb8c322",
+      "name": "宁夏稻渔空间生态观光园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-0ed3f979a1744f5a",
+      "name": "滚钟口风景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-bd8e8d8d22787126",
+      "name": "银川文化艺术博览中心",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-275a4571f10c9b1e",
+      "name": "银川阅海湾中央商务区水上公园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-1603bc9f6ce693fe",
+      "name": "领新耘智·三维空间景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8b2258f45d281af4",
+      "name": "沃尔丰酒庄",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-abc30c965987ad88",
+      "name": "沃福百瑞枸杞博物馆",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "沃福百瑞宁夏枸杞馆"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-43220187a39733db",
+      "name": "伊百盛羊胎素馆",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8a95b43cd55ed9a2",
+      "name": "红玛瑙枸杞观光园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-3f1ae526939225ee",
+      "name": "利思酒庄",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-494cd44809d92ce8",
+      "name": "闽宁新貌展示中心",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-0522be057aee4ace",
+      "name": "宋澄湖旅游景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-ec8586f07f179e6e",
+      "name": "银川文化城凤凰幻城",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-3b4491cd19c7bc9c",
+      "name": "贺兰红酒庄",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-a628c91b624da118",
+      "name": "宁夏薰衣草庄园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-845b321d8d207fe4",
+      "name": "宁夏立兰酒庄",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8c18101a67634523",
+      "name": "塞上江南枸杞文化园",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-3a52a55f7fa728f2",
+      "name": "海宝塔景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-c5b170c8f4406070",
+      "name": "灵武高庙",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-6d0126eeb2258bf6",
+      "name": "贺金樽酒庄",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-722a0900552a2900",
+      "name": "格莉其酒庄",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-792151a9ea839c72",
+      "name": "厚生记观光工厂",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-eb5826a8cfbd3356",
+      "name": "宁夏灵河房车露营基地",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-42083e4da7af791b",
+      "name": "兴唐苑",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-45de03f6cabdd686",
+      "name": "清水营影视城",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-d7e40b818234e9fe",
+      "name": "宁夏稻米博物馆",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-72ea6bcf92922375",
+      "name": "塞上渔乡",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-f1689458c7aae886",
+      "name": "鼎夏老酒坊",
+      "city": "银川",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1437",
+      "name": "石嘴山市沙湖旅游景区",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "沙湖旅游景区",
+        "沙湖旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-395e48da251e10c4",
+      "name": "华夏奇石山文化旅游区",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-239289437a5d6f15",
+      "name": "北武当生态旅游区",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-1165776666dcb84a",
+      "name": "贺东葡萄酒小镇",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-24b5d5ec188d3360",
+      "name": "平罗县庙庙湖生态旅游区",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-5b25dde388f940c5",
+      "name": "平罗县玉皇阁景区",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-cc5063c02e2dcaee",
+      "name": "国务院直属干部学校历史陈列馆",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-bf031a3a6b4a6ae0",
+      "name": "大武口区龙泉村",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-4c95cb3f114860ac",
+      "name": "大武口工业遗址公园",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-05eadf8eabb3e986",
+      "name": "惠农区大地天香旅游景区",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-e5591727736a6364",
+      "name": "平罗县天河湾湿地公园",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-b3799f1b02653860",
+      "name": "星海湖旅游景区",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-ec4c5f2e7495fcc3",
+      "name": "贺翔通航旅游小镇",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-6690c9ee99738949",
+      "name": "大武口区硒有田园",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-45becdfb36884ebb",
+      "name": "银河湾生态休闲旅游度假区",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-3322929425697710",
+      "name": "宁夏煤炭地质博物馆",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-2b48272a0069b264",
+      "name": "平罗县黄渠桥革命传统教育基地",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-ebb328e490c2c093",
+      "name": "黄河古渡坊",
+      "city": "石嘴山",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26447",
+      "name": "吴忠市青铜峡黄河大峡谷旅游区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "青铜峡黄河大峡谷旅游区",
+        "黄河大峡谷旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-7be8dd094a160b58",
+      "name": "盐州古城历史文化旅游区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-bef919cdf7586aac",
+      "name": "哈巴湖生态旅游区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-cc98508f565c08ab",
+      "name": "盐池革命历史纪念园",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-95d27c3d19955c63",
+      "name": "同心红军西征纪念园",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-33eee276e1b00440",
+      "name": "吴忠博物馆",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8c645518d9e12937",
+      "name": "红山河工业旅游观光园",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-21b495d2d034515e",
+      "name": "牛家坊民俗文化旅游区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-aa29dcba32fbd18a",
+      "name": "强家老醋文化养生园",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-66282270135db53e",
+      "name": "宁夏移民博物馆",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-648a552256b65b5f",
+      "name": "黄河坛",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-80433f6378f9b60a",
+      "name": "西鸽酒庄",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-f383bb205ee319c7",
+      "name": "青秀园市民休闲森林公园",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-08ba435817480a04",
+      "name": "董府景区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "吴忠市董府景区"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-98d03c6f9accd2f6",
+      "name": "马长滩欢乐天地旅游区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-3351ad342409ce69",
+      "name": "盐池春雪文化园",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-e2b1f59d54ca103a",
+      "name": "宁夏伊利乳业工业观光园",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-ab0831d0726c684b",
+      "name": "光耀美食街",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-805af7bf53a0c67a",
+      "name": "宁杨辣椒文化工业旅游景区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-82758506d39160cc",
+      "name": "石佛寺旅游区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-42e2d413de2583ee",
+      "name": "青铜峡大坝水利风景区",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-c3947815bb0bb94f",
+      "name": "华昊酒庄",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-44c16bc519f118e2",
+      "name": "宁夏贺兰芳华田园酒庄",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-a4b0be2cfcbe0adb",
+      "name": "皇蔻酒庄",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-aa93873f9e6207fb",
+      "name": "容园美酒庄",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-ed63d3af1d81d1c4",
+      "name": "密登堡酒庄",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-263026a46652de19",
+      "name": "宁夏兴豆缘豆制品有限公司豆腐文化馆",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8cdafecb1e47d508",
+      "name": "盐池滩羊产业融合示范基地",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-f9b9de3a8b45e742",
+      "name": "折腰沟特色旅游村",
+      "city": "吴忠",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-24e63bc21d2c7b58",
+      "name": "六盘山国家森林公园",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26563",
+      "name": "固原市六盘山红军长征旅游区",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "六盘山红军长征旅游区",
+        "六盘山红军长征景区"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-efc02cb4c7043071",
+      "name": "宁夏固原市博物馆",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-eea2cf40763fe26a",
+      "name": "须弥山旅游区",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-cac8b8fe8d1046e5",
+      "name": "火石寨国家地质公园",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-50bf313278ea9fff",
+      "name": "将台堡红军长征会师纪念园",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-6f152d4ca725b3cc",
+      "name": "老龙潭景区",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-d7697115ddde9f8d",
+      "name": "西吉县龙王坝村景区",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-a301805d0caddbca",
+      "name": "隆德县老巷子民俗文化村",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-c609bfb6319f43c9",
+      "name": "彭阳县博物馆",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8737f5aaedcd0d89",
+      "name": "彭阳县金鸡坪梯田公园",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-2e578619001081f5",
+      "name": "彭阳县茹河瀑布景区",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-a091ab3662cdf65b",
+      "name": "原州区刘姥姥农庄",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-9d41509288c05d41",
+      "name": "原州区黄土塬牡丹山庄",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-02c9bd52b9c70e4b",
+      "name": "原州区杨郎古城文化旅游区",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-b0eb7535d042759a",
+      "name": "彭阳县乔家渠红军长征毛泽东宿营地",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-ebc10f25598bfa0d",
+      "name": "隆德博物馆",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-c078db0afb7c7791",
+      "name": "隆德县岳家峡文化生态旅游区",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-db9d35762d85d031",
+      "name": "泾源县百花溪谷风景区",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-6813f003eec4a38d",
+      "name": "泾源县六盘山珍特产馆",
+      "city": "固原",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1442",
+      "name": "中卫市沙坡头旅游景区",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "沙坡头旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-d97a828eeb454fe1",
+      "name": "腾格里沙漠湿地·金沙岛旅游区",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-8821917d0fa69fc4",
+      "name": "寺口子风景旅游区",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-38f0e1cc548b2144",
+      "name": "腾格里金沙海旅游度假区",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-fd076a7c4f7aef6a",
+      "name": "中卫高庙旅游区",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-15c8a9cf442fa8b1",
+      "name": "沙坡头水镇商业文化旅游区",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-0ae6a1cd4239ff59",
+      "name": "香山湖国家湿地公园",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-39cca33ae195a8bc",
+      "name": "中宁枸杞中医康养文化中心",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-57d817bdf29b854e",
+      "name": "中宁县天湖国家湿地公园",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-4e9460e022fe9d20",
+      "name": "中宁县玺赞生态枸杞庄园",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-f2cadaf389555f33",
+      "name": "华宝枸杞健康体验馆",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-84dc224355f36461",
+      "name": "黄羊古落",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-88b7c867b7ebaf12",
+      "name": "海原县天都山景区",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-be0cfca59c5a793d",
+      "name": "贺堡河梨园风情区",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-2dd22068af0a6027",
+      "name": "华润希望小镇",
+      "city": "中卫",
+      "province": "宁夏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-86e89ac79bdaca31",
+      "name": "阅海湾旅游景区",
+      "city": "银川",
+      "province": "宁夏",
+      "district": "金凤区",
+      "adcode": null,
+      "aliases": [
+        "阅海湾旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-ningxia-598c70c3789905ec",
+      "name": "宁夏博物馆",
+      "city": "银川",
+      "province": "宁夏",
+      "district": "金凤区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-ningxia-15bcdf9d70d594a5",
+      "name": "宁夏美术馆",
+      "city": "银川",
+      "province": "宁夏",
+      "district": "金凤区",
+      "adcode": null,
+      "aliases": []
+    }
+  ]
+}

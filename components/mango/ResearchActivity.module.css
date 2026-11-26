@@ -1,0 +1,68 @@
+.research { align-self:flex-start; width:min(100%, 420px); min-width:0; color:var(--mg-ink-muted); font-size:13px; line-height:1.6; }
+/* While 团团 thinks, the bubble sits right above the composer, where 团团 perches on its right edge
+   (.mg-composer-pet: 52px wide, 22px inside a composer that has 16px of dock padding, so his left edge is
+   ~90px from the screen edge; the thread itself has 16px of padding). Leave him that corner so the chevron
+   stays tappable. */
+.research[data-active] { width:min(100% - 84px, 420px); }
+/* A thought bubble: soft surface, round corners, two little circles trailing down toward 团团 on the composer. */
+.bubble { background:var(--mg-surface); border-radius:18px; padding:2px 14px; }
+.research:not([data-active]) .bubble { background:transparent; padding:0 2px; }
+.tail { display:flex; gap:4px; margin:4px 0 0 14px; }
+.tail i { display:block; border-radius:50%; background:var(--mg-surface); }
+.tail i:first-child { width:9px; height:9px; }
+.tail i:last-child { width:5px; height:5px; margin-top:7px; }
+/* One row: the newest line, then the chevron. Never wraps on a phone. */
+.head { display:flex; align-items:center; gap:8px; min-width:0; }
+.toggle { flex:1; min-width:0; display:flex; justify-content:space-between; align-items:center; gap:12px; min-height:40px; padding:8px 0; background:transparent; border:0; color:inherit; text-align:left; font:inherit; cursor:pointer; }
+.research[data-active] .toggle { color:var(--mg-ink); }
+.toggle:focus-visible, .steps:focus-visible { outline:2px solid var(--mg-ink-muted); outline-offset:3px; border-radius:6px; }
+.headline { display:flex; align-items:center; min-width:0; }
+.ticker { display:grid; min-width:0; overflow:hidden; }
+.tickIn, .tickOut { grid-area:1/1; min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.tickIn { animation:research-tick-in var(--mg-dur-base) var(--mg-ease-out) both; }
+.tickOut { animation:research-tick-out var(--mg-dur-base) var(--mg-ease-out) both; pointer-events:none; }
+.chevron { font-size:16px; flex-shrink:0; opacity:.6; transition:transform .2s ease; }
+.chevron[data-open] { transform:rotate(180deg); }
+.trail { flex:none; display:inline-flex; gap:4px; margin-left:6px; vertical-align:middle; }
+.trail i { display:block; width:4px; height:4px; border-radius:50%; background:currentColor; opacity:.3; animation:research-trail 1.2s ease-in-out infinite; }
+.trail i:nth-child(2) { animation-delay:.18s; }
+.trail i:nth-child(3) { animation-delay:.36s; }
+.expand { display:grid; grid-template-rows:0fr; opacity:0; visibility:hidden; transition:grid-template-rows .22s ease, opacity .18s ease, visibility .22s; }
+.expand[data-open] { grid-template-rows:1fr; opacity:1; visibility:visible; }
+.clip { min-height:0; overflow:hidden; }
+.steps { max-height:min(44vh, 360px); overflow-y:auto; overscroll-behavior:contain; list-style:none; margin:0; padding:0 4px 10px 0; scrollbar-width:thin; font-size:12px; }
+.step { padding:3px 0; }
+.line { min-width:0; color:var(--mg-ink-muted); overflow-wrap:anywhere; }
+.step[data-status="running"] .line { color:var(--mg-ink); }
+.empty { margin:0 0 10px; font-size:12px; }
+.trouble { margin:0 0 10px; font-size:12px; color:var(--mg-ink); }
+@keyframes research-tick-in { from { opacity:0; transform:translateY(4px); } to { opacity:1; transform:none; } }
+@keyframes research-tick-out { from { opacity:1; } to { opacity:0; transform:translateY(-4px); } }
+@keyframes research-trail { 0%,100% { opacity:.25; } 50% { opacity:.85; } }
+.research[data-reduced] .expand, .research[data-reduced] .chevron { transition:none; }
+.research[data-reduced] .trail i { animation:none; }
+.research[data-reduced] .tickIn { animation:none; }
+.research[data-reduced] .tickOut { animation:none; opacity:0; }
+@media (prefers-reduced-motion:reduce) { .expand,.chevron { transition:none; } .trail i, .tickIn { animation:none !important; } .tickOut { animation:none !important; opacity:0; } }
+
+/* While he thinks: a small 团团 instead of words, thought bubbles rising to his upper right; a tap opens what he is
+   thinking above him, growing out of the bubbles. */
+.thinking { align-self:flex-start; display:flex; flex-direction:column; align-items:flex-start; gap:6px; width:min(100%, 340px); min-width:0; color:var(--mg-ink-muted); font-size:13px; line-height:1.6; }
+.thinker { display:flex; align-items:flex-end; gap:2px; height:60px; }
+.mini { display:block; width:46px; height:46px; flex:none; }
+.ideas { position:relative; width:46px; height:52px; padding:0; border:0; background:none; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+.ideas i { position:absolute; display:block; border-radius:50%; background:var(--mg-surface); box-shadow:var(--mg-shadow-soft); animation:idea-float 2.4s ease-in-out infinite; }
+.ideas i:nth-child(1) { left:0; bottom:8px; width:7px; height:7px; }
+.ideas i:nth-child(2) { left:9px; bottom:16px; width:11px; height:11px; animation-delay:.3s; }
+.ideas i:nth-child(3) { left:18px; bottom:26px; width:26px; height:22px; border-radius:50% 50% 48% 52%; animation-delay:.6s; }
+.ideas i:nth-child(3)::after { content:"…"; position:absolute; inset:0; display:grid; place-items:center; padding-bottom:7px; font-size:13px; font-style:normal; line-height:1; color:var(--mg-ink-muted); }
+.ideas[data-open] i { animation-play-state:paused; }
+.ideas[data-open] i:nth-child(3) { background:var(--mg-fill-100); }
+.ideas:focus-visible { outline:2px solid var(--mg-ink-muted); outline-offset:2px; border-radius:12px; }
+@keyframes idea-float { 0%, 100% { transform:translateY(0); } 50% { transform:translateY(-3px); } }
+.thoughts { width:calc(100% - 20px); max-height:min(46vh, 340px); display:flex; flex-direction:column; gap:6px; margin-left:20px; padding:12px 14px; border-radius:18px 18px 18px 6px; background:var(--mg-surface); box-shadow:var(--mg-shadow-soft); color:var(--mg-ink); transform-origin:15% 100%; animation:thoughts-open var(--mg-dur-base, .28s) var(--mg-ease-spring, ease-out) both; }
+.thoughtsTitle { font-size:13px; font-weight:600; }
+.thoughtsList { flex:1; min-height:0; overflow-y:auto; margin:0; }
+@keyframes thoughts-open { from { opacity:0; transform:translateY(10px) scale(.6); } }
+.thinking[data-reduced] .ideas i, .thinking[data-reduced] .thoughts { animation:none; }
+@media (prefers-reduced-motion: reduce) { .ideas i, .thoughts { animation:none; } }

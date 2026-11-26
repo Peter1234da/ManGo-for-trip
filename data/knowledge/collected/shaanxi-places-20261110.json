@@ -1,0 +1,5794 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-1108",
+      "name": "西安市秦始皇帝陵博物院景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "临潼区",
+      "adcode": null,
+      "aliases": [
+        "兵马俑",
+        "秦始皇帝陵博物院",
+        "秦始皇帝陵博物院景区",
+        "秦陵博物院"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1091",
+      "name": "西安市华清宫景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "临潼区",
+      "adcode": null,
+      "aliases": [
+        "华清宫",
+        "华清宫景区",
+        "华清池",
+        "陕西华清宫文化旅游景区",
+        "华清宫文化旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1031",
+      "name": "西安市大雁塔-大唐芙蓉园景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "大雁塔-大唐芙蓉园景区",
+        "西安大雁塔·大唐芙蓉园景区",
+        "大雁塔·大唐芙蓉园景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-940",
+      "name": "西安市城墙•碑林历史文化景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "碑林区",
+      "adcode": null,
+      "aliases": [
+        "城墙•碑林历史文化景区",
+        "西安城墙·碑林历史文化景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-914",
+      "name": "西安市大明宫旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "未央区",
+      "adcode": null,
+      "aliases": [
+        "大明宫国家遗址公园",
+        "大明宫旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1016",
+      "name": "宝鸡市法门文化景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "法门文化景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-953",
+      "name": "宝鸡市太白山旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "太白山旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26561",
+      "name": "咸阳市乾陵景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "乾陵景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1067",
+      "name": "渭南市华山风景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "华山风景区",
+        "华山景区",
+        "华山"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1080",
+      "name": "延安市黄帝陵景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "黄帝陵景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-926",
+      "name": "延安市延安革命纪念地景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "延安革命纪念地景区"
+      ]
+    },
+    {
+      "id": "cn-local-shaanxi-f9a7aa1f4492adaf",
+      "name": "宜川县黄河壶口瀑布旅游区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26446",
+      "name": "延安市延川黄河乾坤湾景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "延川黄河乾坤湾景区",
+        "黄河乾坤湾景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-997",
+      "name": "商洛市金丝峡景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "金丝峡景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-5d6eb12885cccb60",
+      "name": "陕西历史博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "雁塔区",
+      "adcode": null,
+      "aliases": [
+        "陕历博",
+        "陕西历史博物馆本馆"
+      ]
+    },
+    {
+      "id": "cn-local-xian-3e3956b139fde7ab",
+      "name": "曲江海洋极地公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-994470e9e789bac6",
+      "name": "陕西自然博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "雁塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-df0910d652a62637",
+      "name": "陕西翠华山国家地质公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "长安区",
+      "adcode": null,
+      "aliases": [
+        "翠华山国家地质公园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-721882e866c1edaf",
+      "name": "西安秦岭野生动物园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "长安区",
+      "adcode": null,
+      "aliases": [
+        "秦岭野生动物园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-f9c3563f05c7b96e",
+      "name": "西安关中民俗艺术博物院",
+      "city": "西安",
+      "province": "陕西",
+      "district": "长安区",
+      "adcode": null,
+      "aliases": [
+        "长安区关中民俗艺术博物院"
+      ]
+    },
+    {
+      "id": "cn-local-xian-c16642143ed12834",
+      "name": "南五台景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "长安区",
+      "adcode": null,
+      "aliases": [
+        "长安区南五台景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-49bbd4aa0002f01b",
+      "name": "陕西太平国家森林公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "鄠邑区",
+      "adcode": null,
+      "aliases": [
+        "鄠邑区太平国家森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-81ba0dfe41491070",
+      "name": "西安金龙峡风景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "鄠邑区",
+      "adcode": null,
+      "aliases": [
+        "鄠邑区金龙峡风景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-4e8ef4414bee55eb",
+      "name": "朱雀国家森林公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "鄠邑区",
+      "adcode": null,
+      "aliases": [
+        "鄠邑区朱雀国家森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-5c736f8f2b223ec4",
+      "name": "西安大唐西市文化景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "莲湖区",
+      "adcode": null,
+      "aliases": [
+        "大唐西市文化景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-141c8d92fbee11a0",
+      "name": "广仁寺文化景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "莲湖区",
+      "adcode": null,
+      "aliases": [
+        "广仁寺"
+      ]
+    },
+    {
+      "id": "cn-local-xian-06e7c596ec3b81c2",
+      "name": "西安半坡博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "灞桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-85a67e4716546d9c",
+      "name": "白鹿原·白鹿仓景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "灞桥区",
+      "adcode": null,
+      "aliases": [
+        "白鹿仓景区",
+        "灞桥区白鹿原·白鹿仓"
+      ]
+    },
+    {
+      "id": "cn-local-xian-07d56123dad4cf62",
+      "name": "西安世博园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-ad8f9fd63128fb89",
+      "name": "西安博物院(小雁塔)",
+      "city": "西安",
+      "province": "陕西",
+      "district": "碑林区",
+      "adcode": null,
+      "aliases": [
+        "西安博物院"
+      ]
+    },
+    {
+      "id": "cn-local-xian-da99d7b0308fdbb6",
+      "name": "曲江楼观生态文化旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "周至县",
+      "adcode": null,
+      "aliases": [
+        "曲江楼观生态文化景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-0315f35c7c611242",
+      "name": "西安市黑河旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "周至县",
+      "adcode": null,
+      "aliases": [
+        "周至黑河旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-08a101decf340a59",
+      "name": "周至水街沙沙河景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "周至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-0acb9689f86e5cda",
+      "name": "秦岭国家植物园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "周至县",
+      "adcode": null,
+      "aliases": [
+        "秦岭国家植物园景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-a1b0ae7f36ddc5ea",
+      "name": "西安汉城湖景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "未央区",
+      "adcode": null,
+      "aliases": [
+        "汉城湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-b26cf0a8f4731c33",
+      "name": "西安浐灞国家湿地公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-5d7c53ef705efa7a",
+      "name": "西安市王顺山景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "蓝田县",
+      "adcode": null,
+      "aliases": [
+        "蓝田县王顺山国家森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-899d57f96f9a77f9",
+      "name": "白鹿原影视城景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "蓝田县",
+      "adcode": null,
+      "aliases": [
+        "蓝田县白鹿原影视城"
+      ]
+    },
+    {
+      "id": "cn-local-xian-cbb14f2240f9e69c",
+      "name": "汉景帝阳陵博物院",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "西安汉景帝阳陵博物院景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-f5355f564527bc1f",
+      "name": "陕西张裕瑞那城堡酒庄",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "秦汉新城",
+      "adcode": null,
+      "aliases": [
+        "西咸新区张裕瑞那城堡酒庄景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-8f8c14d843b227ed",
+      "name": "乐华城乐华恒业欢乐世界景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "泾河新城",
+      "adcode": null,
+      "aliases": [
+        "西咸新区乐华恒业欢乐世界景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-d5deb4801a59aa64",
+      "name": "茯茶镇景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "泾河新城",
+      "adcode": null,
+      "aliases": [
+        "泾河新城茯茶镇"
+      ]
+    },
+    {
+      "id": "cn-local-xian-49a3f83137b17cc5",
+      "name": "诗经里小镇",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "沣东新城",
+      "adcode": null,
+      "aliases": [
+        "西咸新区诗经里小镇景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-e436eeff482a88f8",
+      "name": "昆明池·七夕公园",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "沣东新城",
+      "adcode": null,
+      "aliases": [
+        "沣东新城昆明池·七夕公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-263b659ba7ee3677",
+      "name": "丝路欢乐世界",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "沣西新城",
+      "adcode": null,
+      "aliases": [
+        "西安丝路欢乐世界",
+        "西咸新区丝路欢乐世界"
+      ]
+    },
+    {
+      "id": "cn-local-xian-01435707de40bfbc",
+      "name": "八路军西安办事处纪念馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "新城区",
+      "adcode": null,
+      "aliases": [
+        "八路军西安办事处纪念馆景区",
+        "新城区八路军西安办事处纪念馆"
+      ]
+    },
+    {
+      "id": "cn-local-shaanxi-e94b32541b78a272",
+      "name": "岐山县周文化景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a7a94d17454dc092",
+      "name": "岐山县水城·三国小镇景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-703c6b8ca85cafdc",
+      "name": "凤县凤凰湖景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-40cf39ea6a369a16",
+      "name": "凤县通天河景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a68c2d74d079da96",
+      "name": "凤县消灾寺景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2132e7cd6678a989",
+      "name": "凤县革命纪念馆景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-861bee1993de60b6",
+      "name": "渭滨区中华石鼓园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ba44f7ef9918e8b3",
+      "name": "眉县红河谷景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-464e4529be95900d",
+      "name": "眉县扶眉战役纪念馆景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-384d5ddfa6e97d25",
+      "name": "陇县关山草原景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-91a7b503935f9a3e",
+      "name": "陇县龙门洞景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-87c1f588308a84ab",
+      "name": "太白县青峰峡景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-02e7f94300b987e6",
+      "name": "麟游县九成宫景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-75aae218752f24e6",
+      "name": "陈仓区大水川景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f89231c60c0f51dd",
+      "name": "陈仓区九龙山景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3f2b60ad8ad3b0e0",
+      "name": "金台区金台太极源文化景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c2b2281f57a9d863",
+      "name": "金台区长乐塬抗战工业遗址景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fcf45a941629d2da",
+      "name": "金台区西府老街文化旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0ece7e157c6f4e2e",
+      "name": "扶风县野河山景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a3e7ebf283df2fd1",
+      "name": "凤翔县凤翔东湖景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-301d9fba8f441580",
+      "name": "千阳县千湖生态旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bf1563f11f9fa036",
+      "name": "兴平市茂陵博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-224da4f30f5fa575",
+      "name": "兴平市马嵬驿民俗文化体验园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-075ab9788ea4f0ee",
+      "name": "旬邑县马栏革命旧址",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-daf6693a5f4d5b6c",
+      "name": "礼泉县袁家村关中印象体验地",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-41627fb52a570411",
+      "name": "礼泉县昭陵博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e151495fe0baf237",
+      "name": "泾阳县郑国渠风景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bdee22e7f026e505",
+      "name": "永寿县云集生态园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c756022cd2feeffd",
+      "name": "彬州市侍郎湖景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1c507e0f8b01477c",
+      "name": "彬州市大佛寺石窟博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-42651a785e7780ab",
+      "name": "淳化县咀头休闲体验地",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fe6d3f825deeb267",
+      "name": "咸阳湖景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-267619103d731901",
+      "name": "印台区玉华宫景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d9584acd6427b140",
+      "name": "印台区陈炉古镇景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-40e303d1574bd188",
+      "name": "印台区金锁关石林景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-de136201fba944a0",
+      "name": "耀州区药王山景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-138bff0b78a764fc",
+      "name": "耀州区照金-香山景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8f742cde96dea355",
+      "name": "耀州区溪山胜境景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-746f8cf346ad80b8",
+      "name": "宜君县动漫花溪谷景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-29b5dd99e5353629",
+      "name": "王益区姜女故里·秦人村落景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-92cca1f90969f680",
+      "name": "耀州窑博物馆",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-eedf9a54a393883f",
+      "name": "华州区少华山国家森林公园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e9ab0bb65dba485c",
+      "name": "华州区渭华起义纪念馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cb759446ce0961cb",
+      "name": "富平县陶艺村景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d5b23b355139074c",
+      "name": "富平县富平中华郡",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-02879d457dd8fda2",
+      "name": "合阳县洽川景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9f8e2a7b2642f5c5",
+      "name": "澄城县尧头窑文化旅游生态园区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2cd5877922c436c8",
+      "name": "渭南葡萄产业园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-364520a5604a12db",
+      "name": "渭南桃花源景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-77056a80ef4f51de",
+      "name": "渭南市博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-180af36c76a5e46e",
+      "name": "白水县林皋慢城旅游景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c431d5d06a021957",
+      "name": "白水县仓颉庙景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-815ef50292a76090",
+      "name": "蒲城县蒲城桥陵景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-53d2e0ed8f2094a4",
+      "name": "大荔县丰图义仓",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1ab8c36cbf1c5d17",
+      "name": "潼关县古城景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b0f65cc136f766ed",
+      "name": "韩城市博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1c13a761324700c8",
+      "name": "韩城市司马迁祠景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b8721855c5910b01",
+      "name": "韩城市党家村景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dd6bcda5dc007910",
+      "name": "韩城市梁带村芮国遗址博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d351909678045af0",
+      "name": "韩城市龙门钢铁景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-40335b8025f097cf",
+      "name": "黄陵国家森林公园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0d7188cbedfda025",
+      "name": "黄龙县黄龙山景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b3f2a32483ccde98",
+      "name": "吴起中央红军长征胜利纪念园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-aea2043d26d913b0",
+      "name": "宜川县秋林抗战纪念地景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-43ff01f290ddb7e4",
+      "name": "甘泉县劳山国家森林公园",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bb4c0fe4c8f77e3d",
+      "name": "甘泉大峡谷景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fd056a1dd2ac155a",
+      "name": "宝塔区南泥湾景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-55a493f947ea0e79",
+      "name": "志丹县保安革命旧址景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-52f13622d4e68de3",
+      "name": "子长县钟山石窟景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4fd55aeb3cb25dfe",
+      "name": "榆阳区黑龙潭景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-13b9413e75db5848",
+      "name": "榆阳区圣都乐园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e5dff5d776633783",
+      "name": "榆阳区陕北民歌博物馆",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f39a3ade3c1e822f",
+      "name": "榆阳区麻黄梁黄土地质公园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-59a1208763d23aa2",
+      "name": "榆阳区补浪河女子民兵治沙连景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e31dd4faadaeea1c",
+      "name": "神木市红碱淖旅游景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f5ceb8a5176baf92",
+      "name": "神木市二郎山景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c67021bf975eacf8",
+      "name": "神木市石峁遗址文化旅游区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ab33c7d32bb3dc7c",
+      "name": "神木市碧麟湾景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-083714a00336a5c0",
+      "name": "神木市尔林兔大草原",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cc61d6652a4fa5ac",
+      "name": "靖边县统万城旅游景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ad052ec0a0545b84",
+      "name": "靖边县波浪谷景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3c825e0628294867",
+      "name": "绥德县名州古城景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-18fff7db7e895515",
+      "name": "绥德县郝家桥景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ff79b258865217be",
+      "name": "佳县白云山景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2e8bd629b1af6165",
+      "name": "佳县赤牛坬民俗文化村景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-eecf55e22b5fa930",
+      "name": "吴堡县黄河东渡景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-87007adf8efb7def",
+      "name": "清涧县路遥书苑景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e04bf8de3a4d69cb",
+      "name": "清涧县北国风光景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c116189b886ff0e5",
+      "name": "米脂县杨家沟革命旧址景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d4e4316e96cfd41b",
+      "name": "横山区波罗古堡景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-765b2664b99bf692",
+      "name": "勉县武侯墓博物馆",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-70f11d6205ce00f2",
+      "name": "勉县武侯祠博物馆景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-84771c28c3c18402",
+      "name": "留坝县张良庙-紫柏山旅游景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f3a3b21d1dadb424",
+      "name": "留坝县栈道水世界景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-12c0dec6dd5c638a",
+      "name": "洋县长青华阳景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f230fae37005ea87",
+      "name": "洋县朱鹮梨园景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7d2a76f2a4f3b3b4",
+      "name": "南郑区黎坪景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-893aad670d08005a",
+      "name": "南郑区龙头山景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-84bb3be2668361e6",
+      "name": "宁强县青木川景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2ddf9259c7c5c2c6",
+      "name": "宁强县汉江源景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f11248e7bae415ed",
+      "name": "汉台区石门栈道风景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a282aaa67641252d",
+      "name": "汉台区兴汉胜境景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b1172c421f89834d",
+      "name": "略阳县五龙洞景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dd2c6eb88aa30c43",
+      "name": "佛坪县熊猫谷景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c502db4c0249594f",
+      "name": "西乡县骆家坝景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cb66150d4458f1a6",
+      "name": "西乡县午子山景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-76d2bf4c9ce51205",
+      "name": "城固县张骞纪念馆景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9e6be0e76b25544d",
+      "name": "镇巴县楮溪源景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-93a79cde52ee41d8",
+      "name": "岚皋县南宫山景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-aab3033b3651f493",
+      "name": "岚皋县千层河旅游风景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c7006f157b43424a",
+      "name": "石泉县汉江燕翔洞生态景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-695b700e5abde6b3",
+      "name": "石泉县中坝大峡谷景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0e678e7d63abdf6a",
+      "name": "石泉县汉江石泉古城景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cd995f2134bb3a5c",
+      "name": "石泉县鬼谷岭景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4b5d512bc35f505f",
+      "name": "石泉县雁山瀑布景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9f86ae5a2a3ee8f2",
+      "name": "汉滨区瀛湖旅游景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-195b417759f781db",
+      "name": "汉滨区双龙生态旅游景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-eeb182b12442db7b",
+      "name": "高新区秦巴文化生态旅游区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d3450413a56b3d6d",
+      "name": "宁陕县筒车湾休闲景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6d789ba1ab1abd20",
+      "name": "镇坪县飞渡峡·黄安坝景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-61a6142f239a9552",
+      "name": "平利县天书峡景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1321e52e30f2b7cc",
+      "name": "平利县桃花溪景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2df8d78396e36b6b",
+      "name": "平利县蒋家坪景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7e53a3a3962ff66f",
+      "name": "白河县天宝梯彩农园景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b8c7afe24b136cd1",
+      "name": "汉阴县凤堰古梯田景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-217bbebffa493bd9",
+      "name": "汉阴县双河口古镇景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cdaa2ac4ab17a6ca",
+      "name": "旬阳市蜀河古镇景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f0c77a9872b71bdd",
+      "name": "紫阳县陕甘茶马古道景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ab1738d4891fa97f",
+      "name": "柞水县牛背梁景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-555dc403577875fa",
+      "name": "柞水县溶洞景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-92dd6f2613a1531c",
+      "name": "九天山风景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c6d67fd254e2d358",
+      "name": "山阳县天竺山景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d7172f15a1d1c96c",
+      "name": "山阳县漫川古镇景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-87ff2583be70d3fe",
+      "name": "山阳县天蓬山寨景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-343ec3eb6e55ca53",
+      "name": "山阳县月亮洞景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2811a3167a19346a",
+      "name": "镇安县塔云山景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1adb2d6f7b5bfb1c",
+      "name": "镇安县木王山景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9ab3e971be228fb3",
+      "name": "镇安县金台山文化旅游景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d31631005440f426",
+      "name": "镇安县云盖寺古镇",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0017c5941103ba2f",
+      "name": "丹凤县丹江漂流景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-96292d57fc3ea600",
+      "name": "丹凤县商於古道棣花文化旅游景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-acd1f3827ad5931b",
+      "name": "丹凤县桃花谷景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-35ecd63a6a9b67eb",
+      "name": "商州区江山景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d588406396eb4f60",
+      "name": "商州区蟒岭绿道景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-00c9317107b2d8b6",
+      "name": "商南县阳城驿景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-503a641de6114e48",
+      "name": "洛南县音乐小镇景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d30bdbde6cef2716",
+      "name": "洛南县仓颉小镇景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3de08d9ca3c6c01e",
+      "name": "杨凌西北农林科技大学博览园",
+      "city": "杨凌示范区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4f626411871b9b66",
+      "name": "杨凌现代农业示范园区创新园",
+      "city": "杨凌示范区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0c4a050b74776b2b",
+      "name": "鄠邑区草堂寺",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c7b659c6e0c0801f",
+      "name": "户县重阳宫",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f9ac251a2d4bc8cd",
+      "name": "蓝田县水陆庵景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ce48045e17b84f6a",
+      "name": "蓝田县猿人遗址",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-484884d3deed78ae",
+      "name": "蓝田县辋川溶洞景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f9bee9b11c0de63c",
+      "name": "蓝田县蔡文姬纪念馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c2a9173a8f2f0421",
+      "name": "蓝田县金鼎蓝田玉石艺园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3664fe5e101892b4",
+      "name": "蓝田县丝路慢城玉山景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-99ea70012a8a99cd",
+      "name": "蓝田县红色葛牌景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-03a6724fc7cf8906",
+      "name": "蓝田荞麦岭景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-81b465087ae93ef3",
+      "name": "临潼区博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b19f3d482422952e",
+      "name": "临潼奥特莱斯景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-836b6b7c0ebe20dc",
+      "name": "长安区祥峪森林公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9d3105db3e773081",
+      "name": "长安区常宁宫休闲山庄",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-06b9fc954c215ed2",
+      "name": "长安区广新园民族村",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3531060a05799081",
+      "name": "长安区上王村景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8ff117ebdc7ec472",
+      "name": "阎良区航空科技馆景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-033ce64977f9eca3",
+      "name": "阎良区秦龙乳业旅游园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-04e0d4f5e4c01e6a",
+      "name": "阎良区百跃羊乳文化景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7e32419468d9bf77",
+      "name": "阎良区雏鹰展翅航空文化景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0f5ab414e2cb5744",
+      "name": "阎良区飞翔梦航空体验基地",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bf32dfe1837601b0",
+      "name": "高陵区奇石博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5d79df4e0d76f208",
+      "name": "高陵区场畔农耕文化生态观光产业园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ba312a1a2ae8492f",
+      "name": "高陵区博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-85778f83906b070e",
+      "name": "西安青龙寺遗址景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "雁塔区",
+      "adcode": null,
+      "aliases": [
+        "青龙寺遗址景区",
+        "雁塔区青龙寺遗址"
+      ]
+    },
+    {
+      "id": "cn-local-shaanxi-b3669c7505e87d7f",
+      "name": "曲江秦二世陵遗址公园景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7c57cc35f9791b6c",
+      "name": "雁塔区杜邑遗址公园旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ebbcbe5b59a5fc7b",
+      "name": "曲江新区大汉上林苑(杜陵)生态景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-120a3a01616e9f5f",
+      "name": "曲江新区亮宝楼艺术文化旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-347d0f2f3c2f64dd",
+      "name": "永兴坊景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "新城区",
+      "adcode": null,
+      "aliases": [
+        "永兴坊",
+        "新城区永兴坊景区"
+      ]
+    },
+    {
+      "id": "cn-local-shaanxi-3bd0839eb0715bd2",
+      "name": "新城区幸福林带景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0195d843f553d1f7",
+      "name": "新城区易俗社文化旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a5ad5a5571a3f1f7",
+      "name": "灞桥区鲸鱼沟竹海风景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-7d989c8af2857fff",
+      "name": "西安高家大院",
+      "city": "西安",
+      "province": "陕西",
+      "district": "莲湖区",
+      "adcode": null,
+      "aliases": [
+        "莲湖区高家大院景区"
+      ]
+    },
+    {
+      "id": "cn-local-shaanxi-74beb9b6b7f0e878",
+      "name": "浐灞新区秦汉酒文化园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8a7096f90e2c12d6",
+      "name": "国际港务区爱菊健康文化体验园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-db1500ae35cd9314",
+      "name": "泾河新城乐华城·88°C温泉乐园景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-683ddabb102e129e",
+      "name": "西咸新区泾河新城崇文塔景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3de19697073bfdbf",
+      "name": "空港新城萧何曹参遗址公园景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7f2db40b959bb7d2",
+      "name": "西咸新区沣东·沣河生态景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a8963bccacca605b",
+      "name": "西咸新区王府井赛特奥莱景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-61722c7c285b2e1c",
+      "name": "西咸新区盛洲荷苑景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c23f691ef2e14baf",
+      "name": "西咸新区欢乐谷·玛雅海滩景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-641c3738fed1120c",
+      "name": "吉利汽车西安制造基地旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bdedbf18b727584e",
+      "name": "御品轩幸福烘焙魔法城堡景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f23651e01978960d",
+      "name": "高新区仪祉湖水利旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2eb48156bf40ed58",
+      "name": "西安饭庄·陕菜文化体验博物馆旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-c366136d546c504e",
+      "name": "兴庆宫公园旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "碑林区",
+      "adcode": null,
+      "aliases": [
+        "兴庆宫公园",
+        "碑林区兴庆宫公园旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-935fec67f55f2221",
+      "name": "西安事变纪念馆(张学良将军公馆)景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "碑林区",
+      "adcode": null,
+      "aliases": [
+        "碑林区西安事变纪念馆(张学良将军公馆)"
+      ]
+    },
+    {
+      "id": "cn-local-xian-1d4bf222ea753084",
+      "name": "汉长安城未央宫国家遗址公园景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "未央区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5060b3a5d8d3a6f0",
+      "name": "陈仓区钓鱼台景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5965f4cd2c63ed20",
+      "name": "高新区蒙牛乳业工业旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c914698ee74175b9",
+      "name": "陈仓区灵宝峡景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dd604b9a160189dc",
+      "name": "陈仓区西虢水上乐园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2c226e440e20225d",
+      "name": "陈仓区孙家村乡村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e9a15ab040a7ad12",
+      "name": "陈仓区绿丰源农旅融合示范园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-eef2bf037a5d06f3",
+      "name": "陈仓区西镇吴山景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d97385dfee4536ff",
+      "name": "陈仓区翟家坡乡村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-813cb09aac703126",
+      "name": "凤县嘉陵江源景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-25bd38b91999b12b",
+      "name": "凤县灵官峡景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1c69c4c1f2a27e0a",
+      "name": "凤县紫柏山景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2719898ccb671166",
+      "name": "凤县凤州民俗博览园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5012c2a6ec0307be",
+      "name": "凤县永生村乡村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-649c0cf5ad8b4339",
+      "name": "凤县陈家湾乡村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-40ecd569faf1fa71",
+      "name": "凤翔县秦公一号大墓景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f79c804287564cde",
+      "name": "凤翔县六营村乡村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d5e5d0253ad6ece7",
+      "name": "凤翔县西凤工业旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-81b604efaa76dbd4",
+      "name": "凤翔县禅悦谷文化景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3183624c57acfd9e",
+      "name": "凤翔区紫荆乡村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-81653873b648f7ce",
+      "name": "凤翔区柳林酒生态景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-da2223cd0b7a6789",
+      "name": "凤翔区田家庄镇大塬村文化旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7762fce2d379ede2",
+      "name": "金台区大唐秦王陵景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d22d9be20be9006c",
+      "name": "金台区玉池公社乡村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9e717a42b08946d9",
+      "name": "金台区理想共创文化科技产业园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-52c5df3b05fa83ab",
+      "name": "金台区N维天象科博主题乐园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9691b91e623ab765",
+      "name": "渭滨区鸡峰山景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9b903bfd79b5ec05",
+      "name": "渭滨区古大散关景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c748bc5bd1708a64",
+      "name": "渭滨区宝鸡民俗博物馆",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bd674d81d010b150",
+      "name": "渭滨区炎帝陵景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-01c636cf78d0dd19",
+      "name": "渭滨区炎帝影视基地景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1b026cc22d7f0912",
+      "name": "渭滨区石鼓文化城景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b3f7b7962051a504",
+      "name": "渭滨区晁峪上川旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-41a3fe431002569a",
+      "name": "渭滨区燃灯寺村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-df3bd39b1f0d72e3",
+      "name": "太白县黄柏塬原生态风景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1404d342ca9b9271",
+      "name": "太白县药王谷景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-240c0fab738d99ca",
+      "name": "太白县高山植物园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3bbae5afe12e067c",
+      "name": "太白县高码头村乡村旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f758a1fa87745196",
+      "name": "太白县白云驿旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-084c1471f6cd82ab",
+      "name": "陇县西武当景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-737aeceea6bf0b30",
+      "name": "陇县雷音山景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2e7a8dcafdcd0201",
+      "name": "陇县新集川村龙门驿景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-86df5069fc431580",
+      "name": "陇县固关里生态旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d2e50a0c8eebe108",
+      "name": "陇县和氏生态羊乳产业园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4e744b3c40a01c72",
+      "name": "扶风县关中风情园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2d2f60b832e3bd70",
+      "name": "扶风县七星河生态旅游景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-75ce0c5bf7a7827c",
+      "name": "眉县西部兰花园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ace4ed1acd4470ca",
+      "name": "眉县逸乐生态园景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-de05140f4899119d",
+      "name": "眉县张载祠景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2e1ad4d082743f07",
+      "name": "岐山县五丈原景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-99d67f06de5ea2d7",
+      "name": "岐山县醋文化景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fddc90132559cb51",
+      "name": "千阳县燕伋望鲁台景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a417919297b1fbe0",
+      "name": "千阳县黄里农耕休闲体验基地景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-392c0d608ced31d0",
+      "name": "千阳县邢家塬村黄胄故居景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a84ec49698410e6f",
+      "name": "旬邑县石门山国家森林公园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f40cd6570ee0c598",
+      "name": "旬邑县古豳文化博览园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e73251d4ba0255c5",
+      "name": "旬邑县马家堡关中特委革命旧址",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-68d84d907a522688",
+      "name": "旬邑县唐家大院",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dd78a1b985114bcc",
+      "name": "三原县博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-88b71458f3c87d6c",
+      "name": "三原县金源山庄",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-984f1c7e706feb73",
+      "name": "三原县李靖故居",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3a6e2baa79a1a343",
+      "name": "咸阳博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b131a9175d286b5a",
+      "name": "渭城区咸阳古渡遗址博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5cd943d3291f1203",
+      "name": "渭城区咸阳老街(凤凰台·安国寺)",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e65a9fb0ef54599c",
+      "name": "兴平市唐杨贵妃墓博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7c02ecc47aedc59e",
+      "name": "兴平市宏兴码头生态观光园景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-735b63a0836b4e0c",
+      "name": "淳化县甘泉湖旅游景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0f907f5d02453090",
+      "name": "泾阳县安吴青训班纪念馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-25416c0a6bf7f49f",
+      "name": "泾阳县龙泉公社",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dcc4dca296e7b8ac",
+      "name": "泾阳县雅泰羊奶小镇景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-99b0e385d673c555",
+      "name": "武功县姜嫄水乡景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d36061b8aef4ff6e",
+      "name": "武功县古城景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1026e5f826fc5067",
+      "name": "长武县习仲勋革命活动旧址景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-59e865e72c413251",
+      "name": "长武县青龙山景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e2c2430a08f85ffe",
+      "name": "长武县乞丐酱驴乡村旅游产业园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dc20fec47a80b24d",
+      "name": "秦都区029艺术区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8451107420fdfcb4",
+      "name": "秦都区红星食品文化博览园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9bc22fa4d27b753e",
+      "name": "秦都区泾渭茶博园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4f413af4c4e5fe4a",
+      "name": "乾县中国羊奶城景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c64b630b2ec1d8be",
+      "name": "乾县奉天故城墙遗址公园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bb7569f89e0882c7",
+      "name": "永寿县永平古镇",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e61469d28be502eb",
+      "name": "永寿县寨里村农旅融合园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-89889d139f0cda1b",
+      "name": "礼泉县下里巴人·小山文化园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e9c257bd94338714",
+      "name": "礼泉县欣农兴现代农业产业园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b884e4462b279d43",
+      "name": "礼泉县醴泉湖",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-11eca9c6e91a7ca1",
+      "name": "宜君县福地湖景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-497a1e2ed3020628",
+      "name": "宜君县战国魏长城景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c67cafa81b5226ce",
+      "name": "宜君县旱作梯田景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d35c5f46185dea13",
+      "name": "宜君县龙山公园景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f90152a80834cd13",
+      "name": "宜君县彭祖药谷景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2023d0dc866ff500",
+      "name": "宜君县龟山文化景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0f44c248abe823dd",
+      "name": "耀州区药王故里景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e23ad09611bfbd60",
+      "name": "耀州区马咀欧洲风情小镇景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2919bfa2d7f8716f",
+      "name": "耀州区陈家坡会议旧址景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a9e1e2f0ce08c943",
+      "name": "王益区人民公园景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dce21be2ce0b453a",
+      "name": "王益区耀瓷文创园景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6a99f75ec6f34c18",
+      "name": "新区书画公园",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a249dbc6b8cba077",
+      "name": "新区花月荟景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f176354ff8c27362",
+      "name": "印台区王石凹煤矿工业遗址景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-454325a6f921ffae",
+      "name": "华阴市华山御温泉景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6978385b2e638a50",
+      "name": "华阴市农垦牧春风景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5e4a367988cb526e",
+      "name": "潼关县杨震廉政博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cd4d44bea951557d",
+      "name": "潼关县万盛园酱菜博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ff32f832b9c93967",
+      "name": "潼关县岳渎·牡丹园景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-94468754ba529765",
+      "name": "潼关县黄河古渡口景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-86120f5b8cba3a47",
+      "name": "潼关县秦王寨马刨泉",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-48ede387c47181dc",
+      "name": "合阳县福山景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6d9f2c74c732a019",
+      "name": "合阳县初心公园景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-991cee3804c42c4b",
+      "name": "合阳县黑池秋千谷",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3f24de70f27619a8",
+      "name": "合阳县山水岔峪景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9dbfee9cf84245b8",
+      "name": "合阳县紫缘薰衣草庄园景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-94185d84492c3691",
+      "name": "合阳县万亩牡丹庄园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-eb3c28f0fff032a6",
+      "name": "合阳县黑池镇乡愁峪渠景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5a1e1383f84e334b",
+      "name": "富平县金粟山景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-12e646b21d977768",
+      "name": "富平县温泉河景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e9d89ef5b1602027",
+      "name": "富平县石川河景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1ffc66674e285778",
+      "name": "富平县圣唐乳业工业旅游园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-65311d09d8500c0c",
+      "name": "富平县米家窑地下交通站故址景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f1e235a3fdfcbe06",
+      "name": "富平县唐丰陵文化旅游景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-465b0d7c3317b6d8",
+      "name": "富平县木蘭摇景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-61b50ba588278c2e",
+      "name": "富平县陕西乳都金羊工业旅游园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-329a401fbe43d1aa",
+      "name": "澄城县龙首坝景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fffdf901128aacea",
+      "name": "澄城县城隍庙神楼景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0f25b1a6a765e145",
+      "name": "澄城县良周秦汉宫景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-df20d70bc5c15a76",
+      "name": "澄城县博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3d887223b2d00507",
+      "name": "澄城县印象古徴民俗文化园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-df53d2cf6a7be4ad",
+      "name": "澄城县壶梯山爱国主义教育基地",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f053f276da16416f",
+      "name": "蒲城县杨虎城将军纪念馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-70a2a8b0530b3beb",
+      "name": "蒲城县林则徐纪念馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-91bf469f1c8eb0a7",
+      "name": "蒲城县巴厘岛温泉",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-20b199b8724ff7dc",
+      "name": "蒲城县王鼎纪念馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-03f98c24757d25d8",
+      "name": "蒲城县清代考院",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cba666f54eba7c8a",
+      "name": "蒲城县唐惠陵景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-85923762116b6674",
+      "name": "蒲城县博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bc370214050fbba8",
+      "name": "蒲城县永丰战役纪念馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fd397f1ed2417859",
+      "name": "蒲城县杨虎城将军故居文化景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-96328c9fc62763a2",
+      "name": "蒲城县时间博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-60eba1ba79f0a425",
+      "name": "临渭区渭南老街",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-75420fa3309ef26f",
+      "name": "临渭区渭南航天生态园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-578c5b14755a8d72",
+      "name": "临渭区植物园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a14d4a1704b1b726",
+      "name": "临渭区秦东孚道博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-531c81c753bf8afc",
+      "name": "大荔县八鱼石墓博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-aacde7673b3b3579",
+      "name": "大荔县福佑古寨景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-96b3e2ed771300d1",
+      "name": "大荔县畅家田园综合体景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d5fa68c9df075747",
+      "name": "大荔县新堡月季文化产业园景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c7c47246f3ace5e4",
+      "name": "大荔县冬枣小镇",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0bb39dd9e52913af",
+      "name": "大荔县新茂天地源生态农场",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5202c4b79db3b067",
+      "name": "大荔县英考鸵鸟园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5c3b444e3ab816c1",
+      "name": "白水县杜康酒文化景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5d89b91f9c1341e7",
+      "name": "白水县和园景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7d9369de01f5b10c",
+      "name": "华州区张桥文化园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4280235a74d6c898",
+      "name": "华州区郑桓公陵园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b1bc4af88dc514cc",
+      "name": "华州区产投三峰环保旅游景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-983e2e4501c887cd",
+      "name": "高新区渭南3D打印工业旅游园",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-41d8f74bd975144f",
+      "name": "高新区中垦华山牧乳业工业旅游景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7258c5f2beb2666f",
+      "name": "韩城市大禹庙",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1515eb16e40f89d8",
+      "name": "韩城市普照寺",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-53b93a8843b46035",
+      "name": "韩城市法王庙",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e5679300d2b4a040",
+      "name": "韩城市晋公山风景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dcb3245e11558b01",
+      "name": "韩城市王村景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b8f780c42e5e10cc",
+      "name": "韩城市坤元庙生态风景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3d7fc838883a2c3c",
+      "name": "韩城市王峰景区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-41743979ee9b9f71",
+      "name": "韩城市隍庙古文化街区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f42a4009507b7e60",
+      "name": "韩城市庆善寺",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-46c203383aa5e2cf",
+      "name": "韩城市状元府博物馆",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9e9a3db3e3e42202",
+      "name": "韩城市神农现代农业园区",
+      "city": "渭南",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5bcc556b4537a15c",
+      "name": "宝塔区王家坪革命旧址景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d51ce4ae797c11e0",
+      "name": "宝塔区凤凰山革命旧址景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0093225a90b88599",
+      "name": "宝塔区万花山景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-30cc9b85d46943eb",
+      "name": "宝塔区清凉山景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d6f0fe8fefd6c105",
+      "name": "宝塔区美源山水游乐谷景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fded7194503d7bf8",
+      "name": "延安博物馆景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-792b798421c6d571",
+      "name": "延安新区鲁艺生态文化园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3dd44d7740bfbb60",
+      "name": "宝塔区延安鲁艺景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3b2950096cce50df",
+      "name": "洛川县洛川会议纪念馆景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-78654f7949b8988f",
+      "name": "洛川县黄连河景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0caa9cecb5ec095c",
+      "name": "洛川县中国苹果第一村旅游区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-57322fee6f5ed577",
+      "name": "洛川县苹果博览馆",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-08234ab6c9a14dde",
+      "name": "志丹县九吾山森林公园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-eb0c8eb6bb4d96cd",
+      "name": "志丹县刘志丹烈士陵园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-89559d841f51e154",
+      "name": "志丹县永宁山景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-005cf4505f953447",
+      "name": "志丹县金汤刘志丹故居",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-95f2f2fd6d47407a",
+      "name": "志丹县猫巷峡谷景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-56d221fc5b0324f1",
+      "name": "宜川县蟒头山公园",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-44e85203a23de9be",
+      "name": "宜川县博物馆",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3d483f5f4d322db1",
+      "name": "宜川县牡丹园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-10eecded85ce9651",
+      "name": "黄陵县万安禅院石窟景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-75ec7d534c6c8a44",
+      "name": "黄陵县中华始祖堂景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e1b97017acb11380",
+      "name": "黄陵县索洛湾峡谷寨景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1f1877890763d482",
+      "name": "黄陵县双龙矿山公园",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5ba6424fc7c02212",
+      "name": "子长市龙虎山风景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a932dfc1b0d1f046",
+      "name": "子长市革命烈士纪念馆",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0d20ced77c8e1d2c",
+      "name": "子长市重耳养生谷景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5b1ad9e31cb8b3ef",
+      "name": "子长市高柏山皇帝文化园",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c1bbaaa69bd59455",
+      "name": "富县直罗战役纪念园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7b885e079e13df8a",
+      "name": "富县胡家坡田园综合体景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f45ddbc7c7d302da",
+      "name": "黄龙县偏石旅游度假村景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-597dedd4af4139fd",
+      "name": "黄龙县印象圪崂景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c277b254fd1727c7",
+      "name": "黄龙县瓦子街战役烈士陵园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5a920e66b33fe118",
+      "name": "黄龙县神道岭景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ac1dbf3fb853fb91",
+      "name": "黄龙县黄龙渔业休闲小镇景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9b5510f620abcc6d",
+      "name": "黄龙县树顶漫步景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4e2be4de53132afd",
+      "name": "黄龙县田园苜渠景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a7ab21e797c52bb6",
+      "name": "延川县文安驿古镇",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-683a2497bfee5637",
+      "name": "延川县永坪革命纪念地景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8712572c899ee521",
+      "name": "延川县路遥文化产业园景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-63657cb27b69f167",
+      "name": "延长县翠屏山景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0e1aa8cd48c7b9ee",
+      "name": "吴起县南沟生态度假村",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-723541f8e2f5cb79",
+      "name": "吴起县铁边城景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-96e5ca1634a234d2",
+      "name": "吴起县周湾边塞蓝湖景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4de95028f0c7a3bb",
+      "name": "吴起革命纪念馆景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-45e8e66045ae12e0",
+      "name": "吴起县张湾子毛泽东旧居",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2852836087957404",
+      "name": "安塞县南沟景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4b7c10cc57c03878",
+      "name": "安塞区冯家营千人腰鼓文化村",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1543d6c7517d0790",
+      "name": "安塞区文化艺术馆",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5ff4ecaa68e5ab1d",
+      "name": "甘泉县美水泉景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f345e02fa2e55780",
+      "name": "甘泉县石门豆腐小镇景区",
+      "city": "延安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b23634450cdd1cee",
+      "name": "榆阳区镇北台景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6b794fa36744ce3e",
+      "name": "榆阳区红石峡景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1ad2931e3f1d00bd",
+      "name": "榆阳区陶唐都城景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-045774818c2c46c7",
+      "name": "榆阳区军旅文化园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ca0b646e66a8e5b9",
+      "name": "榆阳区青云山景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a4ff01e97d9e514c",
+      "name": "榆阳区野生动物园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0d753405e09540ba",
+      "name": "榆阳区夫子庙文化旅游步行街",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bf1b4709a9aba445",
+      "name": "榆阳区榆林古城景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-076537bb14baf53e",
+      "name": "榆阳区季鸾公园景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-709f10077e0c978f",
+      "name": "榆阳区府城隍庙景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-744d55df9eab070f",
+      "name": "榆阳区塞北庄园景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9306ebc445854d67",
+      "name": "榆阳区刀兔海子景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-31b66c0744788467",
+      "name": "榆阳区陕煤曹家滩智慧矿山生态旅游景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-905ddc4e3d3a3f7c",
+      "name": "横山区卧龙山景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a449c7a220a3f309",
+      "name": "横山区圁水圣境名园景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e5275a808d3505e6",
+      "name": "神木市陕北民俗文化大观园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8308b938e915b165",
+      "name": "神木市杨业公园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c26896b93371c7b2",
+      "name": "神木市大柳塔煤海塞罕坝生态旅游区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-48de297d7abfaaf5",
+      "name": "神木市菜园沟乡村文化旅游区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-07d54107d112c60a",
+      "name": "神木市曼乔红枣科技园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f34ff404a7a5f228",
+      "name": "神木市现代特色农业示范园区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cf702c8d99178357",
+      "name": "神木市大漠鱼邨旅游度假区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e0a1bbcc155fe1c0",
+      "name": "神木市杨家城景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7514b63b103ca317",
+      "name": "府谷县木瓜园堡景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0fe1e3de433ca10a",
+      "name": "府谷县高寒岭人文森林公园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-449fe951a7ee783f",
+      "name": "府谷县神龙山景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a4127897da48c57b",
+      "name": "府谷县沙梁古镇景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a1c8aef02aa5f604",
+      "name": "定边县塞上森林小镇景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-196259090484071a",
+      "name": "靖边县五台森林公园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-31710bd058a8b12f",
+      "name": "靖边县小河会议旧址景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a989ab029247e931",
+      "name": "靖边县清凉石窟景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-deba1b7662321a8d",
+      "name": "靖边县甘沟民俗文化产业园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a0f8d893bd08bae6",
+      "name": "靖边县镇靖古堡文化旅游区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dd42999088bd745a",
+      "name": "靖边县西涧丹林景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2deaf195cb528f43",
+      "name": "绥德县创新现代农业园区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-afba6425e15d37f9",
+      "name": "绥德县郭家沟影视基地景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-87e28a8e7dc9178b",
+      "name": "绥德县上河源景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f462f014bc7efcbc",
+      "name": "绥德县合龙山景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-78ecc0ad8e577869",
+      "name": "米脂县李自成行宫景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-012e9b459d6f2e7f",
+      "name": "米脂县高西沟景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e4ff697a24c57d96",
+      "name": "佳县神泉堡革命纪念馆",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b0680eae1c34704d",
+      "name": "佳县大美石窑景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-97cacb59cb95b0a7",
+      "name": "佳县峪口艺术小镇景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e3d6603577ab42b1",
+      "name": "佳县木头峪古镇景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-928f91d07b0b41d7",
+      "name": "佳县泥河沟千年枣园景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7588399195a183a7",
+      "name": "佳县东方红文化产业园",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-34d618c0070233d9",
+      "name": "吴堡县吴堡石城景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3cfb06b7709f4578",
+      "name": "吴堡县柳青文化园景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b1e06e27e6e9bc90",
+      "name": "清涧县王宿里民俗文化村",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6119673d68f3d7b3",
+      "name": "清涧县太极圣境景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-801b8dff614da355",
+      "name": "清涧县人生影视城",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-101a5b5ceb2b4865",
+      "name": "子洲县西峰寺景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f6741984ac3a5b4c",
+      "name": "子洲县南丰寨景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c644d40a169081c4",
+      "name": "汉中市博物馆",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3759f815d6fc9be9",
+      "name": "汉台区拜将坛遗址景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-19b7255e23a52dd7",
+      "name": "汉台区天台国家森林公园",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8540a5f89958b318",
+      "name": "南郑区南湖风景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-48cbd18ccb2031fd",
+      "name": "南郑区红寺湖景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-14dce49df7f7cd55",
+      "name": "洋县蔡伦墓祠景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f8aaf62b5a25f602",
+      "name": "城固县桔园景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-62569e10d3db225c",
+      "name": "城固县南沙湖景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fe7a05962a53da64",
+      "name": "城固县上元观古镇景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6ad2a764df053042",
+      "name": "城固县酒文化生态旅游景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-48cb9a826c06646b",
+      "name": "镇巴县草坝景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6a8f24c3844bcf1e",
+      "name": "镇巴县渔渡风景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cc790014ed2d22dd",
+      "name": "勉县陕钢汉钢工业旅游景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e7ead01dd5d95efb",
+      "name": "勉县诸葛街景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-869896eda7243f4d",
+      "name": "勉县元墩龙湾景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0d86c694c73857ab",
+      "name": "西乡县鲤鱼仙山景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-580f98a6670a87fe",
+      "name": "西乡县樱桃沟景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-913a3ddda65b4383",
+      "name": "西乡县罗镇茗园",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-012d89fe5679eb32",
+      "name": "西乡县钟家沟景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7fbe2a77c93342e8",
+      "name": "略阳县灵岩寺景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fde79c47a87a9c31",
+      "name": "略阳县徐家坪景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-85529f587b5d7de8",
+      "name": "佛坪县秦岭人与自然博物馆",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-f1ba7bc079d884a9",
+      "name": "佛坪县金银谷景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cb950fd9e3bb6b61",
+      "name": "宁强县玉皇观茶文化旅游景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-47eb683683f6d63b",
+      "name": "留坝县玉皇庙红色旅游景区",
+      "city": "汉中",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-70cc13e0ca5c4b50",
+      "name": "汉滨区香溪洞风景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ffaf5bc173f0b21f",
+      "name": "安康市博物馆",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9d433b2f944e8b39",
+      "name": "汉滨区安康酒文化旅游景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c798ee28e0217ec6",
+      "name": "汉滨区龙头湾·茶语漫游景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fa652d3add9ad757",
+      "name": "汉滨区牛蹄岭景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8a76207dc8299b3d",
+      "name": "宁陕县秦岭峡谷漂流景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-dbb78340d5a4a2d5",
+      "name": "宁陕县子午梅苑景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1f88f14fefbb8fac",
+      "name": "宁陕县渔湾逸谷景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-564f00920be7addb",
+      "name": "平利县龙头旅游村",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b135b43698451772",
+      "name": "平利县长安女娲茶镇旅游景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fa9a0a529556b632",
+      "name": "平利县马盘山景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cd6eed2996c3c138",
+      "name": "平利县芍药谷景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4b97359827183971",
+      "name": "旬阳市红军纪念馆",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b114e616dfb7287d",
+      "name": "旬阳市水泉坪景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b282a0ab11ffcdd6",
+      "name": "旬阳市李家台景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-2fdbe36e61eb4c5f",
+      "name": "旬阳市太极城宋家岭景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a8c9447b2c0601fb",
+      "name": "紫阳县文笔山景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ae1e0361b9298397",
+      "name": "紫阳县焕古贡茶古镇",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6a1309fb10e739ad",
+      "name": "紫阳县蒿坪千亩茶海景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-58de178fb1304807",
+      "name": "紫阳县擂鼓台景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9e1bc76ed308cc15",
+      "name": "汉阴县龙岗生态旅游区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-27041b161419d9a6",
+      "name": "汉阴县盘龙桃花谷景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8abaf90d39f490d5",
+      "name": "汉阴县双乳千亩荷塘景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0870b357df42f819",
+      "name": "白河县桥儿沟文化旅游街区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9bd97d93e8312ce9",
+      "name": "白河县庙山寨景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-08f2bc1f110d96e0",
+      "name": "白河县水田沟景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-99aaf66f96553806",
+      "name": "白河县歌风春燕景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fa8236b159a5ce1a",
+      "name": "石泉县中坝作坊小镇景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-53e0277c76042a07",
+      "name": "石泉县秦巴风情园景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-cea38d52100c1c86",
+      "name": "石泉县饶峰驿站景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-32a88112c26bf32d",
+      "name": "石泉县醉美桑海景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-385cccf492a468cd",
+      "name": "岚皋县杨家院子景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e3761feda4a999b3",
+      "name": "岚皋县巴山珍稀植物园",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-38817938e1f1f902",
+      "name": "岚皋县巴山大草原景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9bcd6afe38daa465",
+      "name": "镇坪县南江湖景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b231c6f1f4f59c68",
+      "name": "镇坪县牛郎山景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a069dc9fac68222e",
+      "name": "高新区桃花源景区",
+      "city": "安康",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7acaf94d5abf75c2",
+      "name": "商南县金丝峡丹江漂流景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fa63f65ac67219f9",
+      "name": "商南县后湾景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e87716c6ae4d478a",
+      "name": "商南县鹿城公园",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-a4162b4bf56bbfb5",
+      "name": "商南县太子坪景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5d89959648b2785e",
+      "name": "商南县中国北茶小镇景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-39b76835aac5042b",
+      "name": "商南县文碧峰景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-263f4bdf1679e8c1",
+      "name": "商南县西街景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9a87ff2689cd53b1",
+      "name": "丹凤县凤冠山景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-405b67c98c58f62d",
+      "name": "丹凤县金山旅游度假区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-89bab62b6e9ce7a0",
+      "name": "丹凤县万湾乡村旅游景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4901b03dac548fd3",
+      "name": "丹凤县丹凤酒庄景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c1d9d8e0b0c3a2d6",
+      "name": "老君山旅游景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-be69118763f2045b",
+      "name": "洛南县禹平川秦岭原乡旅游景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-da7f4ec01f19bedc",
+      "name": "洛南县玫瑰小镇",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8071af470489919f",
+      "name": "洛南县华阳老街·花溪弄景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7cfdcf2cddc5e037",
+      "name": "洛南县锦绣大地景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-bdc2344b9901a2b2",
+      "name": "柞水县秦楚古道旅游区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0f90223160d55696",
+      "name": "柞水县孝义小镇景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-311d37c52bbc472f",
+      "name": "柞水县木耳小镇景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e9b7847f5cd6ba7f",
+      "name": "柞水县终南山寨景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7e90673e02daa99a",
+      "name": "柞水县凤凰古镇景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-6d28e6de09704f33",
+      "name": "镇安县童话磨石沟旅游度假村",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-b0d08e934031c5e4",
+      "name": "镇安县侏罗纪梦幻世界",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-0cb1735fe8da5263",
+      "name": "镇安县兰花产业园",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5eba6e9f63f0ea1e",
+      "name": "山阳县法官庙秦岭原乡农旅小镇",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e4a17419f6337ca5",
+      "name": "山阳县小河口景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ac49c3bb7d0101e3",
+      "name": "山阳县翠屏山景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-c27ba5b0a838bcc1",
+      "name": "商州区商洛莲湖景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-ba5cf723ae89caf0",
+      "name": "商州区卧虎岭景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-55eb58b7b5ce0a4e",
+      "name": "商州区金凤山景区",
+      "city": "商洛",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3b790bbb2d826883",
+      "name": "杨凌示范区渭河生态公园",
+      "city": "杨凌示范区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8db825133da7300f",
+      "name": "杨凌示范区智慧农业示范园",
+      "city": "杨凌示范区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-116b0ff107516b99",
+      "name": "长安区秦岭九龙潭景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-82ec691dc1602bf8",
+      "name": "长安区连珠潭风景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e5f0ec47b6fac9ba",
+      "name": "长安区杜甫纪念馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7e903db5857b5fed",
+      "name": "蓝田县伊利蓝田乳业园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-73ace35acc3ef562",
+      "name": "蓝田县汪锋故居纪念馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-e700aec670d158e4",
+      "name": "西咸新区顺陵景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d4a61b4e5d1ff2e8",
+      "name": "凤翔区灵山景区",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8cded112648966ae",
+      "name": "三原县于右任书法博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5d214b16b4716d31",
+      "name": "三原县周家大院民俗博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-753ac3f0cba488ed",
+      "name": "彬州市金池革命旧址",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-48b0537ebb5ba7c1",
+      "name": "彬州市龟蛇山自然风景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-3cb317495698a307",
+      "name": "淳化县爷台山战地主题公园",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-5c7f028b66c2bb76",
+      "name": "长武县昭仁寺景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-7d66c405adcdfbcb",
+      "name": "武功县苏武纪念馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-9f9f905a8c448624",
+      "name": "泾阳县郑国渠国家水利风景区",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8c274d16c191b14b",
+      "name": "泾阳县博物馆",
+      "city": "咸阳",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-06a60be6310c9044",
+      "name": "印台区姜女祠景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-d9cb6c5af9d8a1c5",
+      "name": "印台区周陵农业园区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-8a005face7e0ef92",
+      "name": "耀州区耀州文庙景区",
+      "city": "铜川",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-1a4b6ce32c544579",
+      "name": "榆阳区罗兀城景区",
+      "city": "榆林",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-4b1efef93492e3b8",
+      "name": "杨凌示范区王上村",
+      "city": "杨凌示范区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-fc6684300dcd922c",
+      "name": "杨凌示范区田西村",
+      "city": "杨凌示范区",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shaanxi-famen-temple",
+      "name": "法门寺",
+      "city": "宝鸡",
+      "province": "陕西",
+      "district": "扶风县",
+      "adcode": null,
+      "aliases": [
+        "法门寺院"
+      ]
+    }
+  ]
+}

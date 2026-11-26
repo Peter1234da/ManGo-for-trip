@@ -1,0 +1,22 @@
+{
+  "places": [
+    {
+      "id": "cn-local-nanjing-eeef152bebdab64f",
+      "name": "红山森林动物园",
+      "city": "南京",
+      "aliases": [
+        "南京红山森林动物园",
+        "红山动物园"
+      ]
+    },
+    {
+      "id": "cn-local-nanjing-52c944973b0d92cd",
+      "name": "牛首山文化旅游区",
+      "city": "南京",
+      "aliases": [
+        "南京牛首山",
+        "牛首山"
+      ]
+    }
+  ]
+}

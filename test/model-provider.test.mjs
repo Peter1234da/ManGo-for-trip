@@ -1,0 +1,89 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { modelConfigFromEnv, resolveModelConfig, createModelSession } from '../lib/mango/model-provider.mjs';
+
+test('doubao: reads DOUBAO_* settings and resolves to the Ark endpoint', () => {
+  const config = modelConfigFromEnv({ AGENT_PROVIDER: 'doubao', DOUBAO_API_KEY: 'ark-test', DEEPSEEK_API_KEY: 'ds-test' });
+  assert.equal(config.key, 'ark-test');
+  const resolved = resolveModelConfig(config);
+  assert.equal(resolved.providerLabel, '豆包');
+  assert.equal(resolved.baseUrl, 'https://ark.cn-beijing.volces.com/api/v3');
+  assert.equal(resolved.model, 'doubao-seed-2-1-pro-260915');
+  assert.equal(resolveModelConfig(modelConfigFromEnv({ AGENT_PROVIDER: 'doubao', DOUBAO_MODEL: 'doubao-seed-2-1-turbo-260628' })).model, 'doubao-seed-2-1-turbo-260628');
+});
+
+test('deepseek stays the default and unknown providers are rejected', () => {
+  assert.equal(resolveModelConfig(modelConfigFromEnv({})).providerLabel, 'DeepSeek');
+  assert.throws(() => resolveModelConfig({ provider: 'qwen' }), /只支持/);
+});
+
+test('doubao: sends an OpenAI-compatible chat/completions request with tools', async t => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  let seen;
+  globalThis.fetch = async (url, init) => {
+    seen = { url: String(url), init, body: JSON.parse(init.body) };
+    return new Response(JSON.stringify({ id: 'r1', choices: [{ message: { role: 'assistant', content: null, tool_calls: [] }, finish_reason: 'tool_calls' }], usage: { prompt_tokens: 3, completion_tokens: 2 } }), { status: 200 });
+  };
+  const resolved = resolveModelConfig({ provider: 'doubao' });
+  const result = await createModelSession(resolved, 'ark-test').complete([{ role: 'user', content: '你好' }], [{ type: 'function', function: { name: 'reply_to_user', parameters: { type: 'object' } } }]);
+  assert.equal(seen.url, 'https://ark.cn-beijing.volces.com/api/v3/chat/completions');
+  assert.equal(seen.init.headers.Authorization, 'Bearer ark-test');
+  assert.equal(seen.body.model, 'doubao-seed-2-1-pro-260915');
+  assert.equal(seen.body.tools[0].function.name, 'reply_to_user');
+  assert.equal(result.usage.total_tokens, 5);
+});
+
+test('provider errors log only the upstream code, never the upstream message', async t => {
+  const originalFetch = globalThis.fetch, originalError = console.error;
+  const logged = [];
+  t.after(() => { globalThis.fetch = originalFetch; console.error = originalError; });
+  console.error = line => logged.push(String(line));
+  globalThis.fetch = async () => new Response(JSON.stringify({ error: { code: 'ModelNotOpen', message: '用户原话：我想去大理' } }), { status: 404 });
+  const resolved = resolveModelConfig({ provider: 'doubao' });
+  await assert.rejects(createModelSession(resolved, 'ark-test').complete([{ role: 'user', content: '我想去大理' }], []), error => error.code === 'AGENT_PROVIDER_404');
+  assert.equal(logged.length, 1);
+  assert.match(logged[0], /"upstreamCode":"ModelNotOpen"/);
+  assert.ok(!logged[0].includes('大理'));
+});
+
+test('bailian: Qwen on the compatible endpoint, thinking as enable_thinking, forced tool by name', async t => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  const bodies = [];
+  globalThis.fetch = async (url, init) => {
+    bodies.push({ url: String(url), body: JSON.parse(init.body) });
+    return new Response(JSON.stringify({ id: 'r1', choices: [{ message: { role: 'assistant', content: null, tool_calls: [] }, finish_reason: 'tool_calls' }], usage: {} }), { status: 200 });
+  };
+  const config = modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'sk-test' });
+  assert.equal(config.key, 'sk-test');
+  const resolved = resolveModelConfig(config);
+  assert.equal(resolved.providerLabel, '百炼');
+  const tools = [{ type: 'function', function: { name: 'submit_itinerary', parameters: { type: 'object' } } }];
+  await createModelSession(resolved, 'sk-test').complete([{ role: 'user', content: '你好' }], tools, undefined, 'auto', { thinking: true });
+  await createModelSession(resolved, 'sk-test').complete([{ role: 'user', content: '你好' }], tools, undefined, 'auto', { thinking: false, toolName: 'submit_itinerary' });
+  assert.equal(bodies[0].url, 'https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions');
+  assert.equal(bodies[0].body.model, 'qwen4-max');
+  assert.equal(bodies[0].body.enable_thinking, true);
+  assert.equal(bodies[0].body.thinking, undefined);
+  assert.equal(bodies[0].body.tool_choice, 'auto');
+  assert.equal(bodies[1].body.enable_thinking, false);
+  assert.deepEqual(bodies[1].body.tool_choice, { type: 'function', function: { name: 'submit_itinerary' } });
+});
+
+test('bailian: when the free quota runs out, the same call goes to DeepSeek', async t => {
+  const originalFetch = globalThis.fetch, originalError = console.error;
+  t.after(() => { globalThis.fetch = originalFetch; console.error = originalError; });
+  console.error = () => {};
+  const urls = [];
+  globalThis.fetch = async url => {
+    urls.push(String(url));
+    if (String(url).includes('dashscope')) return new Response(JSON.stringify({ error: { code: 'AllocationQuota.FreeTierOnly', message: 'free tier used up' } }), { status: 403 });
+    return new Response(JSON.stringify({ id: 'r2', choices: [{ message: { role: 'assistant', content: 'ok' }, finish_reason: 'stop' }], usage: {} }), { status: 200 });
+  };
+  const resolved = resolveModelConfig(modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'sk-b', DEEPSEEK_API_KEY: 'sk-d' }));
+  const result = await createModelSession(resolved, 'sk-b').complete([{ role: 'user', content: '你好' }], []);
+  assert.equal(result.message.content, 'ok');
+  assert.deepEqual(urls, ['https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions', 'https://api.deepseek.com/chat/completions']);
+  await assert.rejects(createModelSession(resolveModelConfig(modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'sk-b' })), 'sk-b').complete([{ role: 'user', content: '你好' }], []), error => error.code === 'AGENT_PROVIDER_403');
+});

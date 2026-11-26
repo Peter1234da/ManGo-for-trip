@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>MessageBubble</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  body { padding: var(--mg-space-4) 0; max-width: 430px; margin: 0 auto; }
+  .replay { display: flex; justify-content: center; padding-top: var(--mg-space-3); }
+  .replay button { appearance: none; border: 0; height: var(--mg-size-chip); padding: 0 14px; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); font-size: 14px; font-weight: 500; }
+</style>
+</head>
+<body class="mg">
+  <div class="mg-thread" id="t"></div>
+  <div class="replay"><button class="mg-press" type="button" id="again">重放入场</button></div>
+<script>
+  const t = document.getElementById('t');
+  const lines = [
+    ['bot', '好，我帮你盯着下周去大理的机票。'],
+    ['notice', '已创建定时任务“大理机票降价提醒”'],
+    ['user', '只要直飞的'],
+    ['bot', '好，改成只看直飞航班。'],
+    ['time', '昨天 16:55'],
+    ['bot', '直飞价格降到 ¥620 了，比上周低 ¥180。'],
+    ['bot', '要我现在把行程排出来吗？']
+  ];
+  function play() {
+    t.innerHTML = '';
+    lines.forEach(([r, s], i) => setTimeout(() => ManGo.say(t, r, s, { scroll: false }), i * 110));
+  }
+  document.getElementById('again').addEventListener('click', play);
+  play();
+</script>
+</body>
+</html>

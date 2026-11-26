@@ -1,0 +1,588 @@
+{
+ "profiles": [
+  {
+   "placeId": "cn-ah-huangshan-hongcun",
+   "province": "安徽"
+  },
+  {
+   "placeId": "cn-gd-guangzhou-shamian",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-local-anhui-27ab4a98cfff4abe",
+   "province": "安徽"
+  },
+  {
+   "placeId": "cn-local-beijing-0015b832aca23376",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-local-beijing-26d98375af651f9b",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-local-beijing-382236aef9ddbd5b",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-local-beijing-4fd6dc16244454ea",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-local-beijing-c092358f23db9ccf",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-local-chengdu-2be9f0348d0c1bc1",
+   "province": "四川"
+  },
+  {
+   "placeId": "cn-local-chengdu-319f885e0d8d8008",
+   "province": "四川"
+  },
+  {
+   "placeId": "cn-local-chengdu-5c6975a001c6819a",
+   "province": "四川"
+  },
+  {
+   "placeId": "cn-local-chongqing-47e4b6cb56af4177",
+   "province": "重庆"
+  },
+  {
+   "placeId": "cn-local-chongqing-96bf71dc1b35dfe9",
+   "province": "重庆"
+  },
+  {
+   "placeId": "cn-local-chongqing-f2fa0698694f878d",
+   "province": "重庆"
+  },
+  {
+   "placeId": "cn-local-fujian-4839f932e35f8d13",
+   "province": "福建"
+  },
+  {
+   "placeId": "cn-local-fujian-5f6a1ccd3d24ac77",
+   "province": "福建"
+  },
+  {
+   "placeId": "cn-local-gansu-museum",
+   "province": "甘肃"
+  },
+  {
+   "placeId": "cn-local-guangdong-27409036326d3c6f",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-local-guangdong-3c65b443674c5722",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-local-guangdong-752ad4dec07652b9",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-local-guangdong-a10468d36e9f6c41",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-local-guangdong-cdd6b72a077d2ee1",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-local-guangxi-232db3d344bd68fb",
+   "province": "广西"
+  },
+  {
+   "placeId": "cn-local-guangxi-94d0c861326de9b2",
+   "province": "广西"
+  },
+  {
+   "placeId": "cn-local-guangzhou-6d616231b4d3f37e",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-local-guangzhou-e6a185242b7148f2",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-local-hainan-e0fb1b248b620c86",
+   "province": "海南"
+  },
+  {
+   "placeId": "cn-local-hangzhou-5b50d91be1bf4b3b",
+   "province": "浙江"
+  },
+  {
+   "placeId": "cn-local-hangzhou-9fb7fd86acbbffc7",
+   "province": "浙江"
+  },
+  {
+   "placeId": "cn-local-heilongjiang-7538a8d0e6a0ed95",
+   "province": "黑龙江"
+  },
+  {
+   "placeId": "cn-local-henan-0fb66028c7db1bd5",
+   "province": "河南"
+  },
+  {
+   "placeId": "cn-local-henan-dadd58d20eccac2a",
+   "province": "河南"
+  },
+  {
+   "placeId": "cn-local-hubei-dec31a11bae5fdec",
+   "province": "湖北"
+  },
+  {
+   "placeId": "cn-local-hunan-74b66c9a51aea23e",
+   "province": "湖南"
+  },
+  {
+   "placeId": "cn-local-hunan-7d558002314a95e4",
+   "province": "湖南"
+  },
+  {
+   "placeId": "cn-local-hunan-ab95804a64b1a023",
+   "province": "湖南"
+  },
+  {
+   "placeId": "cn-local-hunan-e3188e130c2ecbe4",
+   "province": "湖南"
+  },
+  {
+   "placeId": "cn-local-jiangsu-0bcc8c45039e112a",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-local-jiangsu-1512d4da6235e1d4",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-local-jiangsu-49e9b0d6bb206425",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-local-jiangsu-68a7403a5559ca87",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-local-jiangsu-93180087a7d377f4",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-local-jiangxi-e84c3efaa0e0bf4f",
+   "province": "江西"
+  },
+  {
+   "placeId": "cn-local-jilin-7676f9cf83a916ca",
+   "province": "吉林"
+  },
+  {
+   "placeId": "cn-local-liaoning-fc04268008fdf74d",
+   "province": "辽宁"
+  },
+  {
+   "placeId": "cn-local-liaoning-fe6d42368dd8d874",
+   "province": "辽宁"
+  },
+  {
+   "placeId": "cn-local-nanjing-52c944973b0d92cd",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-local-nanjing-bebc7c3eba0a9d5e",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-local-nanjing-eeef152bebdab64f",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-local-neimenggu-6152b6ea2f1d0396",
+   "province": "内蒙古"
+  },
+  {
+   "placeId": "cn-local-ningxia-598c70c3789905ec",
+   "province": "宁夏"
+  },
+  {
+   "placeId": "cn-local-qinghai-museum",
+   "province": "青海"
+  },
+  {
+   "placeId": "cn-local-shandong-7ca9d3d243b0ea2e",
+   "province": "山东"
+  },
+  {
+   "placeId": "cn-local-shandong-a9ce088911d0540f",
+   "province": "山东"
+  },
+  {
+   "placeId": "cn-local-shandong-d79ea7340de36e1d",
+   "province": "山东"
+  },
+  {
+   "placeId": "cn-local-shandong-e29139841840e3de",
+   "province": "山东"
+  },
+  {
+   "placeId": "cn-local-shanghai-3bf4001b72ea321d",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-local-shanghai-ae87200c777da9b9",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-local-shanghai-cf2e6a508c59b75b",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-local-shanghai-df63a2693fde6e12",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-local-shanghai-e844df819f097a95",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-local-shanghai-f1e0407c33b777a8",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-local-tianjin-15cbcd220a6ba42e",
+   "province": "天津"
+  },
+  {
+   "placeId": "cn-local-tianjin-68d0475178f97f79",
+   "province": "天津"
+  },
+  {
+   "placeId": "cn-local-tianjin-a6140815c0b54469",
+   "province": "天津"
+  },
+  {
+   "placeId": "cn-local-xian-19ca5d3a5d203c28",
+   "province": "陕西"
+  },
+  {
+   "placeId": "cn-local-xian-5d6eb12885cccb60",
+   "province": "陕西"
+  },
+  {
+   "placeId": "cn-local-xian-8c0e4764c7dfdc1b",
+   "province": "陕西"
+  },
+  {
+   "placeId": "cn-local-xinjiang-41609933eee65d9f",
+   "province": "新疆"
+  },
+  {
+   "placeId": "cn-mct-5a-1004",
+   "province": "浙江"
+  },
+  {
+   "placeId": "cn-mct-5a-1031",
+   "province": "陕西"
+  },
+  {
+   "placeId": "cn-mct-5a-1033",
+   "province": "浙江"
+  },
+  {
+   "placeId": "cn-mct-5a-1091",
+   "province": "陕西"
+  },
+  {
+   "placeId": "cn-mct-5a-1108",
+   "province": "陕西"
+  },
+  {
+   "placeId": "cn-mct-5a-1150",
+   "province": "湖南"
+  },
+  {
+   "placeId": "cn-mct-5a-1153",
+   "province": "青海"
+  },
+  {
+   "placeId": "cn-mct-5a-1183",
+   "province": "湖南"
+  },
+  {
+   "placeId": "cn-mct-5a-1208",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-mct-5a-1222",
+   "province": "重庆"
+  },
+  {
+   "placeId": "cn-mct-5a-1225",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-mct-5a-1242",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-mct-5a-1247",
+   "province": "重庆"
+  },
+  {
+   "placeId": "cn-mct-5a-1266",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-mct-5a-1272",
+   "province": "重庆"
+  },
+  {
+   "placeId": "cn-mct-5a-1275",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-mct-5a-1283",
+   "province": "北京"
+  },
+  {
+   "placeId": "cn-mct-5a-1295",
+   "province": "天津"
+  },
+  {
+   "placeId": "cn-mct-5a-1304",
+   "province": "天津"
+  },
+  {
+   "placeId": "cn-mct-5a-1325",
+   "province": "贵州"
+  },
+  {
+   "placeId": "cn-mct-5a-1414",
+   "province": "浙江"
+  },
+  {
+   "placeId": "cn-mct-5a-1423",
+   "province": "山东"
+  },
+  {
+   "placeId": "cn-mct-5a-1433",
+   "province": "宁夏"
+  },
+  {
+   "placeId": "cn-mct-5a-1435",
+   "province": "宁夏"
+  },
+  {
+   "placeId": "cn-mct-5a-1446",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-mct-5a-1453",
+   "province": "江西"
+  },
+  {
+   "placeId": "cn-mct-5a-26324",
+   "province": "重庆"
+  },
+  {
+   "placeId": "cn-mct-5a-26325",
+   "province": "四川"
+  },
+  {
+   "placeId": "cn-mct-5a-26436",
+   "province": "福建"
+  },
+  {
+   "placeId": "cn-mct-5a-26437",
+   "province": "山东"
+  },
+  {
+   "placeId": "cn-mct-5a-26442",
+   "province": "海南"
+  },
+  {
+   "placeId": "cn-mct-5a-26548",
+   "province": "内蒙古"
+  },
+  {
+   "placeId": "cn-mct-5a-286",
+   "province": "广西"
+  },
+  {
+   "placeId": "cn-mct-5a-287",
+   "province": "广西"
+  },
+  {
+   "placeId": "cn-mct-5a-290",
+   "province": "广西"
+  },
+  {
+   "placeId": "cn-mct-5a-301",
+   "province": "湖北"
+  },
+  {
+   "placeId": "cn-mct-5a-313",
+   "province": "四川"
+  },
+  {
+   "placeId": "cn-mct-5a-315",
+   "province": "湖北"
+  },
+  {
+   "placeId": "cn-mct-5a-321",
+   "province": "安徽"
+  },
+  {
+   "placeId": "cn-mct-5a-323",
+   "province": "安徽"
+  },
+  {
+   "placeId": "cn-mct-5a-330",
+   "province": "安徽"
+  },
+  {
+   "placeId": "cn-mct-5a-333",
+   "province": "安徽"
+  },
+  {
+   "placeId": "cn-mct-5a-338",
+   "province": "新疆"
+  },
+  {
+   "placeId": "cn-mct-5a-339",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-mct-5a-344",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-mct-5a-347",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-mct-5a-358",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-mct-5a-366",
+   "province": "吉林"
+  },
+  {
+   "placeId": "cn-mct-5a-369",
+   "province": "吉林"
+  },
+  {
+   "placeId": "cn-mct-5a-378",
+   "province": "黑龙江"
+  },
+  {
+   "placeId": "cn-mct-5a-379",
+   "province": "河南"
+  },
+  {
+   "placeId": "cn-mct-5a-380",
+   "province": "海南"
+  },
+  {
+   "placeId": "cn-mct-5a-385",
+   "province": "海南"
+  },
+  {
+   "placeId": "cn-mct-5a-387",
+   "province": "海南"
+  },
+  {
+   "placeId": "cn-mct-5a-388",
+   "province": "河南"
+  },
+  {
+   "placeId": "cn-mct-5a-435",
+   "province": "河南"
+  },
+  {
+   "placeId": "cn-mct-5a-442",
+   "province": "河南"
+  },
+  {
+   "placeId": "cn-mct-5a-495",
+   "province": "江苏"
+  },
+  {
+   "placeId": "cn-mct-5a-618",
+   "province": "西藏"
+  },
+  {
+   "placeId": "cn-mct-5a-632",
+   "province": "西藏"
+  },
+  {
+   "placeId": "cn-mct-5a-665",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-mct-5a-690",
+   "province": "福建"
+  },
+  {
+   "placeId": "cn-mct-5a-715",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-mct-5a-731",
+   "province": "福建"
+  },
+  {
+   "placeId": "cn-mct-5a-786",
+   "province": "福建"
+  },
+  {
+   "placeId": "cn-mct-5a-914",
+   "province": "陕西"
+  },
+  {
+   "placeId": "cn-mct-5a-924",
+   "province": "辽宁"
+  },
+  {
+   "placeId": "cn-mct-5a-940",
+   "province": "陕西"
+  },
+  {
+   "placeId": "cn-mct-5a-977",
+   "province": "辽宁"
+  },
+  {
+   "placeId": "cn-mct-proposed-40b5feeea423619d",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-mct-proposed-69868cd4abf973b1",
+   "province": "西藏"
+  },
+  {
+   "placeId": "cn-mct-proposed-7c9627f2c14ee106",
+   "province": "广东"
+  },
+  {
+   "placeId": "cn-mct-proposed-c733e6fe2ceebe09",
+   "province": "宁夏"
+  },
+  {
+   "placeId": "cn-mct-proposed-dedfbb83d20b1ade",
+   "province": "四川"
+  },
+  {
+   "placeId": "cn-sc-chengdu-dujiangyan",
+   "province": "四川"
+  },
+  {
+   "placeId": "cn-sh-shanghai-museum-east",
+   "province": "上海"
+  },
+  {
+   "placeId": "cn-xz-lhasa-barkhor",
+   "province": "西藏"
+  }
+ ]
+}

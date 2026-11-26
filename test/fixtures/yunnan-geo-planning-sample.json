@@ -1,0 +1,158 @@
+{
+  "geo": [
+    {
+      "placeId": "cn-mct-5a-552",
+      "name": "丽江市玉龙雪山景区",
+      "city": "丽江",
+      "status": "matched",
+      "method": "fuzzy",
+      "amapPoiId": "B0378008FA",
+      "amapName": "玉龙雪山国家级风景名胜区",
+      "amapType": "风景名胜;风景名胜;国家级景点",
+      "address": "旅游环线",
+      "adcode": "530721",
+      "district": "玉龙纳西族自治县",
+      "lng": 100.258667,
+      "lat": 27.103063,
+      "crs": "GCJ-02",
+      "candidates": [],
+      "queriedAt": "2026-11-17",
+      "note": "核心景区主体POI"
+    },
+    {
+      "placeId": "cn-yn-dulongjiang",
+      "name": "贡山独龙江旅游区",
+      "city": "怒江",
+      "status": "matched",
+      "method": "fuzzy",
+      "amapPoiId": "B0HRD7XB95",
+      "amapName": "独龙江",
+      "amapType": "地名地址信息;自然地名;河流",
+      "address": "贡山独龙族怒族自治县",
+      "adcode": "533324",
+      "district": "贡山独龙族怒族自治县",
+      "lng": 98.338995,
+      "lat": 27.852969,
+      "crs": "GCJ-02",
+      "areaPoi": true,
+      "candidates": [],
+      "queriedAt": "2026-11-17",
+      "note": "河流面状自然地名"
+    },
+    {
+      "placeId": "cn-yn-not-found",
+      "name": "丙闷咖啡庄园景区",
+      "city": "保山",
+      "status": "not_found",
+      "method": null,
+      "amapPoiId": null,
+      "amapName": null,
+      "amapType": null,
+      "address": null,
+      "adcode": null,
+      "district": null,
+      "lng": null,
+      "lat": null,
+      "crs": "GCJ-02",
+      "candidates": [],
+      "queriedAt": "2026-11-17",
+      "note": "未收录主体POI"
+    },
+    {
+      "placeId": "cn-yn-ambiguous",
+      "name": "大理巍山古城—巍宝山旅游区",
+      "city": "大理",
+      "status": "ambiguous",
+      "method": null,
+      "amapPoiId": null,
+      "amapName": null,
+      "amapType": null,
+      "address": null,
+      "adcode": null,
+      "district": null,
+      "lng": null,
+      "lat": null,
+      "crs": "GCJ-02",
+      "candidates": [
+        {
+          "amapPoiId": "B036800DAU",
+          "name": "巍宝山景区",
+          "lng": 100.34568,
+          "lat": 25.174895
+        }
+      ],
+      "queriedAt": "2026-11-17",
+      "note": "多候选不硬选"
+    }
+  ],
+  "planning": [
+    {
+      "placeId": "cn-mct-5a-552",
+      "name": "丽江市玉龙雪山景区",
+      "visit": {
+        "minHours": 4,
+        "typicalHours": 6,
+        "maxHours": 8,
+        "spanDays": 1,
+        "bestTimeOfDay": [
+          "early_morning",
+          "morning"
+        ],
+        "timeOfDayReason": "清晨在甘海子有机会观赏日照金山，上午高海拔区能见度高、风力较小，午后易起云雾且索道与环保车候乘排队明显拉长",
+        "consistentWithExisting": true,
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.lijiang.cn/article/172717.html",
+          "https://www.lijiang.cn/article/127342.html"
+        ],
+        "collectedAt": "2026-11-17"
+      },
+      "entrances": [
+        {
+          "name": "玉龙雪山国家级风景名胜区游客服务中心（甘海子）",
+          "role": "visitor_center",
+          "amapPoiId": "B0KUSZLB3O",
+          "lng": 100.258755,
+          "lat": 27.097522,
+          "note": "核心区游客集散与景区环保大巴换乘总站，由此分乘环保车前往冰川公园索道下站、蓝月谷、云杉坪与牦牛坪；各索道检票闸口分散在内部站点",
+          "classification": "editorial",
+          "sourceUrls": [
+            "https://www.lijiang.cn/article/127342.html",
+            "https://www.lijiang.cn/news/travel/article/133126.html"
+          ],
+          "collectedAt": "2026-11-17"
+        },
+        {
+          "name": "玉龙雪山新游客服务中心（白沙）",
+          "role": "visitor_center",
+          "amapPoiId": "B0LBS5T61F",
+          "lng": 100.233565,
+          "lat": 26.937385,
+          "note": "山下外围综合票务与停车换乘枢纽（束白路1号），设线下售票窗口并可换乘雪山观光火车上行至甘海子游客港",
+          "classification": "official",
+          "sourceUrls": [
+            "https://www.lijiang.cn/article/172717.html"
+          ],
+          "collectedAt": "2026-11-17",
+          "evidenceQuote": "新游客服务中心（白沙）"
+        }
+      ],
+      "access": {
+        "baseName": "丽江古城四方街",
+        "baseAmapPoiId": "B0G3RHAMHA",
+        "driveMinutes": 62,
+        "driveKm": 29.8,
+        "computedBy": "amap_driving",
+        "computedAt": "2026-11-17",
+        "transferRequired": true,
+        "transferNote": "私家车与网约车无法直接驶入冰川公园索道下站、蓝月谷及云杉坪等内部景点；高峰期社会车辆按交管要求停靠山下白沙新游客服务中心换乘观光火车或专线至甘海子，抵达甘海子游客中心后必须换乘景区环保车前往各游览片区",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.lijiang.cn/article/172717.html",
+          "https://www.lijiang.cn/article/127342.html"
+        ],
+        "collectedAt": "2026-11-17"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1247 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-1033",
+      "name": "杭州市杭州西湖风景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": null,
+      "aliases": [
+        "杭州西湖",
+        "杭州西湖风景区",
+        "西湖",
+        "西湖风景名胜区",
+        "杭州西湖景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1414",
+      "name": "杭州市西溪湿地旅游区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "西湖区",
+      "aliases": [
+        "杭州西溪国家湿地公园",
+        "西溪国家湿地公园",
+        "西溪湿地",
+        "西溪湿地旅游区",
+        "西溪湿地公园景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1004",
+      "name": "杭州市千岛湖风景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "淳安县",
+      "aliases": [
+        "千岛湖风景区",
+        "杭州市千岛湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-ebbd79877a4899c3",
+      "name": "千岛湖石林景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "淳安县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-2d8b3aac251fc631",
+      "name": "千岛湖乐水小镇.文渊狮城景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "淳安县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-cae48ff797214a2e",
+      "name": "下姜村景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "淳安县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-b04c2695a992471c",
+      "name": "杭州野生动物世界",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "富阳区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-85d80c891a8c8454",
+      "name": "富春桃源景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "富阳区",
+      "aliases": [
+        "浙江省杭州市富阳区富春桃源景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-b77b9625575508aa",
+      "name": "杭州龙门古镇景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "富阳区",
+      "aliases": [
+        "龙门古镇"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-8ac9fc18c8e542c6",
+      "name": "黄公望隐居地景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "富阳区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-c5955d646e554675",
+      "name": "严州古城景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "建德市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-221fe52220e22797",
+      "name": "灵栖洞景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "建德市",
+      "aliases": [
+        "浙江省杭州市建德市灵栖洞景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-f10484109e9ae277",
+      "name": "大慈岩景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "建德市",
+      "aliases": [
+        "浙江省杭州市建德市大慈岩景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-cf46238534db761f",
+      "name": "建德航空小镇景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "建德市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-951cf79181489f9b",
+      "name": "杭州市临安区青山湖景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "临安区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-78586877c549182d",
+      "name": "浙西大峡谷景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "临安区",
+      "aliases": [
+        "浙江省杭州市临安区浙西大峡谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-ac01075a7c720937",
+      "name": "大明山景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "临安区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-8d3e76997f5864b8",
+      "name": "杭州临安太湖源景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "临安区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-3696a48026d095cd",
+      "name": "天目山景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "临安区",
+      "aliases": [
+        "浙江省杭州市临安区天目山景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-136812d81ed1822b",
+      "name": "运河·塘栖古镇景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "临平区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-55f16b33c7411251",
+      "name": "超山风景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "临平区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-3a1e10d79d89d37a",
+      "name": "玉皇山南基金小镇景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "上城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-8c8dec1280b95d35",
+      "name": "清河坊历史文化街区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "上城区",
+      "aliases": [
+        "清河坊",
+        "浙江省杭州市上城区清河坊历史文化街区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-12979b0f83a722b7",
+      "name": "皋亭山景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "上城区",
+      "aliases": [
+        "浙江省杭州市上城区皋亭山景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-26f664de6f8780ea",
+      "name": "京杭大运河·杭州景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-9fb7fd86acbbffc7",
+      "name": "雷峰塔景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": null,
+      "aliases": [
+        "雷峰塔"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-9f9b8a9f8b991797",
+      "name": "天子地生态风景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "桐庐县",
+      "aliases": [
+        "浙江省杭州市桐庐县天子地生态风景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-347092e779150ffe",
+      "name": "桐庐垂云通天河景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "桐庐县",
+      "aliases": [
+        "垂云通天河",
+        "浙江省杭州市桐庐县桐庐垂云通天河景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-3fc401c88490b342",
+      "name": "江南古村落景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "桐庐县",
+      "aliases": [
+        "浙江省杭州市桐庐县江南古村落景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-a367c14684547c60",
+      "name": "严子陵钓台景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "桐庐县",
+      "aliases": [
+        "浙江省杭州市桐庐县严子陵钓台景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-c22ba3adcad4fbad",
+      "name": "瑶琳仙境景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "桐庐县",
+      "aliases": [
+        "浙江省杭州市桐庐县瑶琳仙境景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-1c759d0a2fcd77a4",
+      "name": "浙江美术馆",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "西湖区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-ab3c5a40b6fb8ddb",
+      "name": "中国丝绸博物馆",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "西湖区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-526a378fa007efe5",
+      "name": "龙坞茶镇景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "西湖区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-e1d8c5b74bf6540f",
+      "name": "杭州宋城景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "西湖区",
+      "aliases": [
+        "杭州宋城"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-c6739367d58b94cb",
+      "name": "浙旅院国际教育旅游体验区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "萧山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-6a8d17127969522c",
+      "name": "杭州长乔极地海洋公园景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "萧山区",
+      "aliases": [
+        "杭州长乔极地海洋公园",
+        "浙江省杭州市萧山区杭州长乔极地海洋公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-6258a138f085a88b",
+      "name": "杭州湘湖跨湖桥景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "萧山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-16bf86efa940ee2d",
+      "name": "杭州东方文化园景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "萧山区",
+      "aliases": [
+        "浙江省杭州市萧山区杭州东方文化园景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-4c3e053a20ac809a",
+      "name": "杭州乐园景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "萧山区",
+      "aliases": [
+        "杭州乐园",
+        "浙江省杭州市萧山区杭州乐园景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-ccddc94b7eb90217",
+      "name": "径山景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "余杭区",
+      "aliases": [
+        "径山",
+        "浙江省杭州市余杭区径山景区"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-5b50d91be1bf4b3b",
+      "name": "良渚博物院",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "余杭区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hangzhou-e296ec54da5945bd",
+      "name": "杭州梦想小镇景区",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "余杭区",
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-313",
+      "name": "成都市青城山-都江堰旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "都江堰市",
+      "aliases": [
+        "青城山-都江堰旅游景区",
+        "青城山--都江堰旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26325",
+      "name": "成都市安仁古镇景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "大邑县",
+      "aliases": [
+        "安仁古镇景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26559",
+      "name": "成都市天台山景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "邛崃市",
+      "aliases": [
+        "天台山景区"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-6e6007d557b96b54",
+      "name": "三圣花乡观光旅游区",
+      "city": "成都",
+      "province": "四川",
+      "district": "锦江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-2be9f0348d0c1bc1",
+      "name": "成都武侯祠博物馆",
+      "city": "成都",
+      "province": "四川",
+      "district": "武侯区",
+      "aliases": [
+        "武侯祠博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-319f885e0d8d8008",
+      "name": "成都杜甫草堂博物馆",
+      "city": "成都",
+      "province": "四川",
+      "district": "青羊区",
+      "aliases": [
+        "杜甫草堂博物馆"
+      ]
+    },
+    {
+      "id": "cn-mct-proposed-dedfbb83d20b1ade",
+      "name": "成都大熊猫繁育研究基地",
+      "city": "成都",
+      "province": "四川",
+      "district": "成华区",
+      "aliases": [
+        "成都大熊猫基地",
+        "成都熊猫基地"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-3d3d07151d1283dd",
+      "name": "洛带古镇",
+      "city": "成都",
+      "province": "四川",
+      "district": "龙泉驿区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-482cc95d3b7c89f5",
+      "name": "成都市宝光桂湖文化旅游区",
+      "city": "成都",
+      "province": "四川",
+      "district": "新都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-112e4a350eae7471",
+      "name": "成都市双流区黄龙溪旅游区",
+      "city": "成都",
+      "province": "四川",
+      "district": "双流区",
+      "aliases": [
+        "黄龙溪旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-2955ab2def015d74",
+      "name": "成都国色天乡乐园",
+      "city": "成都",
+      "province": "四川",
+      "district": "温江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-9b4e2a4ab72f2234",
+      "name": "邛崃市平乐古镇",
+      "city": "成都",
+      "province": "四川",
+      "district": "邛崃市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-5c6975a001c6819a",
+      "name": "成都金沙遗址博物馆",
+      "city": "成都",
+      "province": "四川",
+      "district": "青羊区",
+      "aliases": [
+        "金沙遗址博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-ee69022d57acecdd",
+      "name": "成都欢乐谷",
+      "city": "成都",
+      "province": "四川",
+      "district": "金牛区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-cab922f550c133c6",
+      "name": "成都崇州街子古镇",
+      "city": "成都",
+      "province": "四川",
+      "district": "崇州市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-801372d2c6e5768b",
+      "name": "成都市西岭雪山景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "大邑县",
+      "aliases": [
+        "西岭雪山景区"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-65fe3067d1937536",
+      "name": "成都市花水湾温泉度假旅游区",
+      "city": "成都",
+      "province": "四川",
+      "district": "大邑县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-2443f1a37cc6aaca",
+      "name": "成都市虹口旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "都江堰市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-cac8eaec4df3d2e6",
+      "name": "成都市花舞人间旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "新津区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-697f64f256935965",
+      "name": "成都市海昌极地海洋世界景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "双流区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-e7cc701f30460501",
+      "name": "成都市桃花故里旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "龙泉驿区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-d376ecd4965a283e",
+      "name": "农科村景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "郫都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-9f0ee0d24ff1f8a9",
+      "name": "新场古镇",
+      "city": "成都",
+      "province": "四川",
+      "district": "大邑县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-6a1ff63681272d2d",
+      "name": "国际非物质文化遗产博览园",
+      "city": "成都",
+      "province": "四川",
+      "district": "青羊区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-b412eb55baff7537",
+      "name": "东郊记忆",
+      "city": "成都",
+      "province": "四川",
+      "district": "成华区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-4bef4d4f1e6f9caa",
+      "name": "望丛祠",
+      "city": "成都",
+      "province": "四川",
+      "district": "郫都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-8cd7e1de4178eb71",
+      "name": "西部最美水乡·三道堰旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "郫都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-6cc8327ba26a331b",
+      "name": "五凤溪景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "金堂县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-a3e106e2c37bf6e3",
+      "name": "石象湖景区",
+      "city": "成都",
+      "province": "四川",
+      "district": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-86f71f6a82501583",
+      "name": "白鹿音乐小镇",
+      "city": "成都",
+      "province": "四川",
+      "district": "彭州市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-c67435cf343d960e",
+      "name": "宝山旅游区",
+      "city": "成都",
+      "province": "四川",
+      "district": "彭州市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-cf7d0bd8ee7f5b1c",
+      "name": "成都市崇州元通古镇景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "崇州市",
+      "aliases": [
+        "元通古镇"
+      ]
+    },
+    {
+      "id": "cn-local-chengdu-3456d67938f388b1",
+      "name": "灌县古城",
+      "city": "成都",
+      "province": "四川",
+      "district": "都江堰市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-d52cdd4659c1defd",
+      "name": "成都市锦门景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "新都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-5a748da513f35647",
+      "name": "成都市双流区海滨城景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "双流区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-fc4f3bf61c7b60ef",
+      "name": "中国酒村—邛酒文化风情旅游村落",
+      "city": "成都",
+      "province": "四川",
+      "district": "邛崃市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-82b6a0a4e9af3ff3",
+      "name": "天艺浓园艺术博览园",
+      "city": "成都",
+      "province": "四川",
+      "district": "武侯区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-d2d1dfdae45f652f",
+      "name": "幸福田园",
+      "city": "成都",
+      "province": "四川",
+      "district": "温江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-1f0b975a8319b80d",
+      "name": "成佳茶乡旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "蒲江县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-23dc9630c7d8c10e",
+      "name": "三道堰青杠树景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "郫都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-6c0db1b6391c923b",
+      "name": "斑竹林",
+      "city": "成都",
+      "province": "四川",
+      "district": "新津区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-f39146ef80829896",
+      "name": "成都市彭州丹景山旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "彭州市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-e6c6c483bcf87938",
+      "name": "天府花溪谷",
+      "city": "成都",
+      "province": "四川",
+      "district": "大邑县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-6195e7a29573d4b8",
+      "name": "成都市龙泉驿区蔚然花海景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "龙泉驿区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-0b6023dcb98f43c4",
+      "name": "成都麓湖水城景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "双流区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-a4af37679745422b",
+      "name": "战旗村景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "郫都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-05ccc06f5b22da2c",
+      "name": "成都市崇州市天府国际慢城景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "崇州市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-7519d2362b9249ca",
+      "name": "成都市武侯区天府芙蓉园景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "武侯区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-91c091597edcfc21",
+      "name": "成都市崇州市竹艺村景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "崇州市",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-dd46d7c4ab908a55",
+      "name": "白鹤滩国家湿地公园",
+      "city": "成都",
+      "province": "四川",
+      "district": "新津区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-775af9c58673d8da",
+      "name": "凤凰湖旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "青白江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-ce393d22ef30dfaf",
+      "name": "丹景台旅游景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "东部新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chengdu-106ad0db960d3f21",
+      "name": "宽窄巷子",
+      "city": "成都",
+      "province": "四川",
+      "district": "青羊区",
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1108",
+      "name": "西安市秦始皇帝陵博物院景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "临潼区",
+      "aliases": [
+        "兵马俑",
+        "秦始皇帝陵博物院",
+        "秦始皇帝陵博物院景区",
+        "秦陵博物院"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1091",
+      "name": "西安市华清宫景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "临潼区",
+      "aliases": [
+        "华清宫",
+        "华清宫景区",
+        "华清池",
+        "陕西华清宫文化旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1031",
+      "name": "西安市大雁塔-大唐芙蓉园景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "aliases": [
+        "大雁塔-大唐芙蓉园景区",
+        "西安大雁塔·大唐芙蓉园景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-940",
+      "name": "西安市城墙•碑林历史文化景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "碑林区",
+      "aliases": [
+        "城墙•碑林历史文化景区",
+        "西安城墙·碑林历史文化景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-914",
+      "name": "西安市大明宫旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "未央区",
+      "aliases": [
+        "大明宫旅游景区",
+        "大明宫国家遗址公园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-5d6eb12885cccb60",
+      "name": "陕西历史博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "雁塔区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-df0910d652a62637",
+      "name": "陕西翠华山国家地质公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "长安区",
+      "aliases": [
+        "翠华山国家地质公园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-3e3956b139fde7ab",
+      "name": "曲江海洋极地公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-49bbd4aa0002f01b",
+      "name": "陕西太平国家森林公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "鄠邑区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-721882e866c1edaf",
+      "name": "西安秦岭野生动物园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "长安区",
+      "aliases": [
+        "秦岭野生动物园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-5c736f8f2b223ec4",
+      "name": "西安大唐西市文化景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "莲湖区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-f9c3563f05c7b96e",
+      "name": "西安关中民俗艺术博物院",
+      "city": "西安",
+      "province": "陕西",
+      "district": "长安区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-06e7c596ec3b81c2",
+      "name": "西安半坡博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "灞桥区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-ad8f9fd63128fb89",
+      "name": "西安博物院(小雁塔)",
+      "city": "西安",
+      "province": "陕西",
+      "district": "碑林区",
+      "aliases": [
+        "西安博物院"
+      ]
+    },
+    {
+      "id": "cn-local-xian-07d56123dad4cf62",
+      "name": "西安世博园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-da99d7b0308fdbb6",
+      "name": "曲江楼观生态文化旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "周至县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-a1b0ae7f36ddc5ea",
+      "name": "西安汉城湖景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "未央区",
+      "aliases": [
+        "汉城湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-0315f35c7c611242",
+      "name": "西安市黑河旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "周至县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-b26cf0a8f4731c33",
+      "name": "西安浐灞国家湿地公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-5d7c53ef705efa7a",
+      "name": "西安市王顺山景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "蓝田县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-81ba0dfe41491070",
+      "name": "西安金龙峡风景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "鄠邑区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-4e8ef4414bee55eb",
+      "name": "朱雀国家森林公园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "鄠邑区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-994470e9e789bac6",
+      "name": "陕西自然博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "雁塔区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-08a101decf340a59",
+      "name": "周至水街沙沙河景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "周至县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-899d57f96f9a77f9",
+      "name": "白鹿原影视城景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "蓝田县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-85a67e4716546d9c",
+      "name": "白鹿原·白鹿仓景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "灞桥区",
+      "aliases": [
+        "白鹿仓景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-141c8d92fbee11a0",
+      "name": "广仁寺文化景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "莲湖区",
+      "aliases": [
+        "广仁寺"
+      ]
+    },
+    {
+      "id": "cn-local-xian-cbb14f2240f9e69c",
+      "name": "汉景帝阳陵博物院",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-f5355f564527bc1f",
+      "name": "陕西张裕瑞那城堡酒庄",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "秦汉新城",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-8f8c14d843b227ed",
+      "name": "乐华城乐华恒业欢乐世界景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "泾河新城",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-d5deb4801a59aa64",
+      "name": "茯茶镇景区",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "泾河新城",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-0acb9689f86e5cda",
+      "name": "秦岭国家植物园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "周至县",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-49a3f83137b17cc5",
+      "name": "诗经里小镇",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "沣东新城",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-e436eeff482a88f8",
+      "name": "昆明池·七夕公园",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "沣东新城",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-c16642143ed12834",
+      "name": "南五台景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "长安区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-01435707de40bfbc",
+      "name": "八路军西安办事处纪念馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "新城区",
+      "aliases": [
+        "八路军西安办事处纪念馆景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-85778f83906b070e",
+      "name": "西安青龙寺遗址景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "雁塔区",
+      "aliases": [
+        "青龙寺遗址景区"
+      ]
+    },
+    {
+      "id": "cn-local-xian-347d0f2f3c2f64dd",
+      "name": "永兴坊景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "新城区",
+      "aliases": [
+        "永兴坊"
+      ]
+    },
+    {
+      "id": "cn-local-xian-7d989c8af2857fff",
+      "name": "西安高家大院",
+      "city": "西安",
+      "province": "陕西",
+      "district": "莲湖区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-c366136d546c504e",
+      "name": "兴庆宫公园旅游景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "碑林区",
+      "aliases": [
+        "兴庆宫公园"
+      ]
+    },
+    {
+      "id": "cn-local-xian-935fec67f55f2221",
+      "name": "西安事变纪念馆(张学良将军公馆)景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "碑林区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-1d4bf222ea753084",
+      "name": "汉长安城未央宫国家遗址公园景区",
+      "city": "西安",
+      "province": "陕西",
+      "district": "未央区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-xian-263b659ba7ee3677",
+      "name": "丝路欢乐世界",
+      "city": "西咸新区",
+      "province": "陕西",
+      "district": "沣西新城",
+      "aliases": [
+        "西安丝路欢乐世界"
+      ]
+    },
+    {
+      "id": "cn-local-hangzhou-a80822c08fbf661a",
+      "name": "杭州奥体中心",
+      "city": "杭州",
+      "province": "浙江",
+      "district": "滨江区",
+      "aliases": [
+        "杭州滨江奥体中心"
+      ]
+    }
+  ]
+}

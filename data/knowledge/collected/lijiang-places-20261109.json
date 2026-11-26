@@ -1,0 +1,41 @@
+{
+  "places": [
+    {
+      "id": "cn-yn-lijiang-baisha-murals-museum",
+      "city": "丽江",
+      "name": "玉龙县白沙壁画博物馆",
+      "province": "云南",
+      "district": "玉龙纳西族自治县",
+      "aliases": [
+        "白沙壁画博物馆",
+        "白沙壁画"
+      ]
+    },
+    {
+      "id": "cn-yn-lijiang-city-museum",
+      "city": "丽江",
+      "name": "丽江市博物院",
+      "province": "云南",
+      "district": "古城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-552",
+      "city": "丽江",
+      "name": "丽江市玉龙雪山景区",
+      "aliases": [
+        "玉龙雪山景区",
+        "玉龙雪山"
+      ]
+    },
+    {
+      "id": "cn-yn-lijiang-heilongtan",
+      "city": "丽江",
+      "name": "黑龙潭",
+      "aliases": [
+        "黑龙潭公园",
+        "丽江黑龙潭"
+      ]
+    }
+  ]
+}

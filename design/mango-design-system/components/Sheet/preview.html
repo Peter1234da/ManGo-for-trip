@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Sheet</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  .stage { position: relative; height: 560px; overflow: hidden; max-width: 430px; margin: 0 auto; display: flex; flex-direction: column; padding: var(--mg-space-4); box-sizing: border-box; gap: var(--mg-space-3); }
+  .stop { appearance: none; border: 0; text-align: left; display: flex; gap: var(--mg-space-3); align-items: center; padding: 12px 14px; border-radius: var(--mg-radius-card); background: var(--mg-fill-100); font-size: 16px; }
+  .num { width: 24px; height: 24px; border-radius: var(--mg-radius-pill); background: var(--mg-accent); color: var(--mg-on-accent); display: grid; place-items: center; font-size: 12px; font-weight: 600; }
+  .sub { display: block; font-size: 12px; color: var(--mg-ink-muted); }
+</style>
+</head>
+<body class="mg">
+  <div class="stage" data-mg-stage>
+    <button class="stop mg-press" type="button" data-mg-sheet="place" id="open"><span class="num">1</span><span>喜洲古镇<span class="sub">09:30 – 12:00 · 免费</span></span></button>
+    <button class="stop mg-press" type="button"><span class="num">2</span><span>周城扎染坊<span class="sub">14:00 – 15:30</span></span></button>
+  </div>
+
+  <template id="place">
+    <div style="padding: 4px 4px 16px;">
+      <div style="font-size: 22px; line-height: 28px; font-weight: 600;">喜洲古镇</div>
+      <div style="font-size: 13px; line-height: 18px; color: var(--mg-ink-muted);">大理 · 第 2 天第 1 站</div>
+    </div>
+    <div class="mg-group">
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">开放时间</span></span><span class="mg-cell__value">全天 · 免费</span></div>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">建议停留</span></span><span class="mg-cell__value">2.5 小时</span></div>
+    </div>
+    <div class="mg-section-label">来源</div>
+    <div class="mg-group" style="margin-top: 0">
+      <a class="mg-cell" href="#"><span class="mg-cell__main"><span class="mg-cell__title">喜洲古镇游览信息</span><span class="mg-cell__sub">官方公告</span></span><span class="mg-cell__chev" data-mg-icon="external"></span></a>
+      <a class="mg-cell" href="#"><span class="mg-cell__main"><span class="mg-cell__title">早上九点前的喜洲</span><span class="mg-cell__sub">小红书 · 游记</span></span><span class="mg-cell__chev" data-mg-icon="external"></span></a>
+    </div>
+    <div style="display: flex; gap: 8px; padding-top: 16px;"><button class="mg-btn mg-press" type="button">换一个</button><button class="mg-btn mg-btn--primary mg-press" type="button" style="flex: 1;">导航过去</button></div>
+  </template>
+<script>
+  setTimeout(() => document.getElementById('open').click(), 600);
+</script>
+</body>
+</html>

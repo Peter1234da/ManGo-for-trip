@@ -1,0 +1,86 @@
+{
+  "run": "2026-11-05-daily",
+  "importEligible": false,
+  "sources": [
+    {
+      "url": "https://www.pdcuo.cn/",
+      "canonicalUrl": "https://www.pdcuo.cn/",
+      "title": "普达措国家公园官网首页（基础范围与交通信息待复核）",
+      "sourceType": "operator",
+      "author": "迪庆州旅游集团有限公司普达措旅业分公司",
+      "publishedAt": null,
+      "collectedAt": "2026-11-05",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "香格里拉",
+      "placeIds": [],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：碧塔海（部分区域暂不开放）\n整理摘要（非逐字原文）：运营方官网介绍普达措位于香格里拉周边，展示属都湖与碧塔海，并明确有部分区域暂不开放，但未列明区域边界或恢复日期。首页列客运班车单程15元；同站景区导览页面给出约30元单程及不同发车描述，两页口径不一致，不采纳任一值作为当前交通事实。轮换迪庆基础覆盖，本轮只保存待关联资料。",
+      "contentFingerprint": "sha256:f525d37f9cbab2a7ced085f018779827f18c3a491713d03ddab108fbba29ca10",
+      "acquisition": {
+        "method": "web.run open",
+        "date": "2026-11-05",
+        "scope": "必要摘录与摘要，非全文存档"
+      },
+      "applicability": "无完整有效起止日；采集日不代表当日营业、票价或交通已确认。",
+      "region": "迪庆",
+      "locations": [
+        "云南省迪庆藏族自治州香格里拉市普达措国家公园"
+      ],
+      "collectionStatus": "pending_place_association",
+      "proposedPlaces": [
+        {
+          "city": "香格里拉",
+          "region": "迪庆",
+          "name": "普达措国家公园",
+          "aliases": [
+            "普达措"
+          ],
+          "basis": "运营方网站标题及正文；当前数据库是否已登记无法确认，先待关联，不注册新编号。"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pdcuo.cn/Scenic-Area-Guide.html",
+      "canonicalUrl": "https://www.pdcuo.cn/Scenic-Area-Guide.html",
+      "title": "普达措景区导览（开园、票务与交通参考）",
+      "sourceType": "operator",
+      "author": "迪庆州旅游集团有限公司普达措旅业分公司",
+      "publishedAt": null,
+      "collectedAt": "2026-11-05",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "香格里拉",
+      "placeIds": [],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：70元游览车费，68元门票费\n整理摘要（非逐字原文）：运营方导览页展示合计138元的门票与游览车组合，以及08:00开园、16:30闭园；页面同时要求关注淡旺季及节假日调整，没有明确适用日期，也未明确最晚入园时间。交通段列客运站专线约30元单程，要求提前确认淡旺季发车及返程安排；与首页的班车报价、班次描述存在差异，保留为核查线索，不生成执行事实。",
+      "contentFingerprint": "sha256:21de408b547ae2c14c89ddfe3ab80e3d4327faf1945c8f71f6c312479f27612b",
+      "acquisition": {
+        "method": "web.run open",
+        "date": "2026-11-05",
+        "scope": "必要摘录与摘要，非全文存档"
+      },
+      "applicability": "无完整有效起止日；采集日不代表当日营业、票价或交通已确认。",
+      "region": "迪庆",
+      "locations": [
+        "云南省迪庆藏族自治州香格里拉市普达措国家公园"
+      ],
+      "collectionStatus": "pending_place_association",
+      "proposedPlaces": [
+        {
+          "city": "香格里拉",
+          "region": "迪庆",
+          "name": "普达措国家公园",
+          "aliases": [
+            "普达措"
+          ],
+          "basis": "运营方网站标题及正文；当前数据库是否已登记无法确认，先待关联，不注册新编号。"
+        }
+      ]
+    }
+  ]
+}

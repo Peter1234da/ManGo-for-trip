@@ -1,0 +1,26 @@
+{
+  "places": [
+    {
+      "id": "cn-ah-huangshan-hongcun",
+      "name": "宏村景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "aliases": [
+        "宏村",
+        "黟县宏村"
+      ]
+    },
+    {
+      "id": "cn-sc-chengdu-dujiangyan",
+      "name": "都江堰水利景区",
+      "city": "成都",
+      "province": "四川",
+      "district": "都江堰市",
+      "aliases": [
+        "都江堰景区",
+        "都江堰水利工程"
+      ]
+    }
+  ]
+}

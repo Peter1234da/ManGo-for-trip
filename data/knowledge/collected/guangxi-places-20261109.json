@@ -1,0 +1,7418 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-286",
+      "name": "南宁市青秀山风景名胜旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": [
+        "青秀山风景名胜旅游区",
+        "广西壮族自治区南宁市青秀区南宁青秀山风景旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26441",
+      "name": "柳州市程阳八寨景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": [
+        "程阳八寨景区",
+        "广西壮族自治区柳州市三江侗族自治县程阳八寨景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-290",
+      "name": "桂林市漓江风景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "漓江风景区",
+        "桂林漓江景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-287",
+      "name": "桂林市独秀峰•靖江王城景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "秀峰区",
+      "adcode": null,
+      "aliases": [
+        "独秀峰•靖江王城景区",
+        "广西壮族自治区桂林市秀峰区独秀峰-王城景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-284",
+      "name": "桂林市两江四湖•象山景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "两江四湖•象山景区",
+        "桂林两江四湖·象山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-389",
+      "name": "北海市涠洲岛南湾鳄鱼山景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": [
+        "涠洲岛南湾鳄鱼山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-390",
+      "name": "百色市百色起义纪念园景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "右江区",
+      "adcode": null,
+      "aliases": [
+        "百色起义纪念园景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26323",
+      "name": "贺州市黄姚古镇景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "昭平县",
+      "adcode": null,
+      "aliases": [
+        "黄姚古镇景区",
+        "广西壮族自治区贺州市昭平县黄姚古镇"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-391",
+      "name": "崇左市德天跨国瀑布景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": [
+        "德天跨国瀑布景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26558",
+      "name": "崇左市花山岩画景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "宁明县",
+      "adcode": null,
+      "aliases": [
+        "花山岩画景区",
+        "崇左市宁明县花山岩画景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e678393ee5f186fc",
+      "name": "中华茉莉园景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "横州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-6f55b3b338c4742e",
+      "name": "九龙瀑布群景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "横州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ba86587fcdcc8c50",
+      "name": "南宁市宾阳县古辣稻花香里旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "宾阳县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市宾阳县古辣稻花香里旅游区",
+        "古辣稻花香里旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8e7bb6a862da4373",
+      "name": "南宁市宾阳县名山生态旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "宾阳县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市宾阳县名山生态旅游区",
+        "名山生态旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3705bc18ccb9f3a9",
+      "name": "南宁市上林县大龙湖景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市上林县大龙湖景区",
+        "大龙湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e73afe38a0ec9a1d",
+      "name": "南宁市上林县大庙江生态旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市上林县大庙江生态旅游景区",
+        "大庙江生态旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0bf3104ad6e9ee32",
+      "name": "南宁市上林县鼓鸣寨度假景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市上林县鼓鸣寨度假景区",
+        "鼓鸣寨度假景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-159ded170e89a5f1",
+      "name": "南宁市马山县小都百旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "马山县",
+      "adcode": null,
+      "aliases": [
+        "小都百旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f22a16ed76eb1dfa",
+      "name": "南宁市马山弄拉旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "马山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市马山弄拉旅游景区",
+        "马山弄拉旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e416423940f324d7",
+      "name": "水锦·顺庄",
+      "city": "南宁",
+      "province": "广西",
+      "district": "马山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-153ec366078967b1",
+      "name": "龙虎山旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "隆安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0ce75d66749b4bc6",
+      "name": "广西药用植物园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-6c58fcc0d65d0e5c",
+      "name": "南宁九曲湾温泉景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0d97edd1c98088cc",
+      "name": "南宁香榭里南国温泉谷景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-977096ad364eb815",
+      "name": "南宁市人民公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": [
+        "人民公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c75df192df1d587a",
+      "name": "南宁市兴宁区广西高峰森林公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市兴宁区广西高峰森林公园",
+        "广西高峰森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4a99238ef83a9fa0",
+      "name": "南宁昆仑关旅游风景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3c31ddfbc4a5c2b0",
+      "name": "南宁市首创儿童乐园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": [
+        "首创儿童乐园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ec356bc5e46bf800",
+      "name": "南宁市良凤江森林旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "良凤江森林旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6f495ce42db29169",
+      "name": "南宁市江南公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "江南公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7471a7ff5ad9b540",
+      "name": "南宁市江南区融晟天河海悦城",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市江南区融晟天河海悦城",
+        "融晟天河海悦城"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dee84cb9879471d6",
+      "name": "南宁市江南区广西百益上河城旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市江南区广西百益上河城旅游景区",
+        "广西百益上河城旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9284d5a07c208013",
+      "name": "凤岭儿童公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7dd65ad957591640",
+      "name": "广西民族博物馆",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-af306835fb26a848",
+      "name": "会展·东博文化旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-560621be5b175dcd",
+      "name": "博物馆",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b93d51e357ea67f8",
+      "name": "南宁市青秀区民歌湖景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市青秀区民歌湖景区",
+        "民歌湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-01d9b15adc5af94c",
+      "name": "广西科技馆",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b5977407a378520b",
+      "name": "南宁市青秀区南宁金花茶公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市青秀区南宁金花茶公园",
+        "南宁金花茶公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2f2518fc68552a9a",
+      "name": "龙门水都景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d64616bc5327fa8d",
+      "name": "南宁市动物园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": [
+        "动物园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-887c095b3d0e4e43",
+      "name": "南宁市邕州古城景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": [
+        "邕州古城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-90146168fd097c8b",
+      "name": "南宁市西乡塘区八桂田园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市西乡塘区八桂田园",
+        "八桂田园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-cd74d59fa534a0d1",
+      "name": "秀美邕江·邕州古韵旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-eed24ecc4f0da00f",
+      "name": "南宁园博园景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "邕宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7d24f9df0f24411c",
+      "name": "南宁市邕宁区顶蛳山田园风光区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "邕宁区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市邕宁区顶蛳山田园风光区",
+        "顶蛳山田园风光区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7a93bcfefbf5762f",
+      "name": "万达茂景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "邕宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-89da7077746facd0",
+      "name": "南宁市邕宁区蒲津公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "邕宁区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市邕宁区蒲津公园",
+        "蒲津公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a75392791f35c358",
+      "name": "南宁市文化旅游艺术园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "良庆区",
+      "adcode": null,
+      "aliases": [
+        "文化旅游艺术园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fb4f1a91858dd22f",
+      "name": "南宁市良庆区广西规划馆景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "良庆区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市良庆区广西规划馆景区",
+        "广西规划馆景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fd9db289733edc3b",
+      "name": "五象湖公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "良庆区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-669aca4fb394a934",
+      "name": "南宁大明山风景旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "武鸣区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-cfefd90342a3bb44",
+      "name": "南宁市武鸣区伊岭岩景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "武鸣区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市武鸣区伊岭岩景区",
+        "伊岭岩景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b445b1d8ab59954d",
+      "name": "梦想城旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "武鸣区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d5ebdb172d26c606",
+      "name": "南国乡村(广西南宁)",
+      "city": "南宁",
+      "province": "广西",
+      "district": "武鸣区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-eee2485f68814560",
+      "name": "南宁市武鸣区花花大世界景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "武鸣区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市武鸣区花花大世界景区",
+        "花花大世界景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2e0a1a7bb9314f82",
+      "name": "柳州市柳城县知青城景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳城县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市柳城县知青城景区",
+        "知青城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5859e54778ab7648",
+      "name": "柳州市鹿寨县广西鹿寨香桥岩风景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鹿寨县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市鹿寨县广西鹿寨香桥岩风景区",
+        "广西鹿寨香桥岩风景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bccdad8c2bcbb630",
+      "name": "柳州市鹿寨县中渡古镇",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鹿寨县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市鹿寨县中渡古镇",
+        "中渡古镇"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b57135da5643c5ed",
+      "name": "祥荷乡韵景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鹿寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-343f421c4ba9bf0f",
+      "name": "柳州市融安石门仙湖旅游景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融安县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融安石门仙湖旅游景区",
+        "融安石门仙湖旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-10a3d2e794bff2ac",
+      "name": "仙草堂生态灵芝透明工厂",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0540da8f63722b6b",
+      "name": "柳州市融水苗族自治县风情苗乡景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水苗族自治县风情苗乡景区",
+        "风情苗乡景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3d4b969c4c6bebc0",
+      "name": "柳州市融水苗族自治县融水双龙沟原始森林度假区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水苗族自治县融水双龙沟原始森林度假区",
+        "融水双龙沟原始森林度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-07e252f386d241db",
+      "name": "柳州市融水县老君洞景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水县老君洞景区",
+        "融水县老君洞景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-036bc7d45ab3e075",
+      "name": "柳州市融水·元宝山龙女沟景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "融水·元宝山龙女沟景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-16a5309267ecdb09",
+      "name": "柳州市融水苗族自治县融水梦呜苗寨民俗文化体验园",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水苗族自治县融水梦呜苗寨民俗文化体验园",
+        "融水梦呜苗寨民俗文化体验园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-62cf8af25a562c7a",
+      "name": "柳州市三江县丹洲景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市三江县丹洲景区",
+        "三江县丹洲景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-faaef6ce7646f5dc",
+      "name": "柳州市三江侗族自治县月也侗寨",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市三江侗族自治县月也侗寨",
+        "月也侗寨"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e8c8c874f29b0b57",
+      "name": "柳州市三江侗族自治县侗天宫文化景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市三江侗族自治县侗天宫文化景区",
+        "侗天宫文化景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ae8da1b26cc66eca",
+      "name": "柳州市三江县大侗寨景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": [
+        "三江县大侗寨景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c95e2d9216293325",
+      "name": "柳州市三江侗族自治县三江仙人山景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市三江侗族自治县三江仙人山景区",
+        "三江仙人山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5bc08ebdf24d9482",
+      "name": "三江口生态旅游区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a2ab280176b40b1a",
+      "name": "柳州市柳北区雀儿山公园景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳北区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市柳北区雀儿山公园景区",
+        "雀儿山公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dbbc718b6350208c",
+      "name": "东方梦工场—柳空文创园",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳北区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f7468a43aa84aee3",
+      "name": "广西生态科普苑",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳北区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-82a3375a2f187e6f",
+      "name": "柳州市城中区柳侯公园",
+      "city": "柳州",
+      "province": "广西",
+      "district": "城中区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市城中区柳侯公园",
+        "柳侯公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bc90e3fa06ca6117",
+      "name": "柳州市城中区百里柳江旅游景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "城中区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市城中区百里柳江旅游景区",
+        "百里柳江旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3548d5ee5a75585b",
+      "name": "柳州市城中区柳州博物馆",
+      "city": "柳州",
+      "province": "广西",
+      "district": "城中区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市城中区柳州博物馆",
+        "柳州博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a09af103900ca9a2",
+      "name": "柳州城市规划展览馆",
+      "city": "柳州",
+      "province": "广西",
+      "district": "城中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-05c9ffd2097e0820",
+      "name": "柳州市城中区马鹿山奇石博览园景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "城中区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市城中区马鹿山奇石博览园景区",
+        "马鹿山奇石博览园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7d135b3b090476c0",
+      "name": "柳州文庙景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1daf42ae3ab6add3",
+      "name": "柳州市园博园景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": [
+        "园博园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c3e5fbcd21957cdf",
+      "name": "柳州工业博物馆景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-4efc60ce2c2bfa32",
+      "name": "上汽通用五菱宝骏基地",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-31fa26e36e2d0aaf",
+      "name": "柳州市鱼峰区螺蛳粉产业园旅游景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市鱼峰区螺蛳粉产业园旅游景区",
+        "螺蛳粉产业园旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ea33d3f144a0033a",
+      "name": "柳州市鱼峰区柳州克里湾水乐园",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市鱼峰区柳州克里湾水乐园",
+        "柳州克里湾水乐园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7640795caa28483b",
+      "name": "白莲洞洞穴科学博物馆",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9301c3e67d18f974",
+      "name": "柳州市都乐岩景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": [
+        "都乐岩景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d7ae0b4a28d81999",
+      "name": "立鱼峰风景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-23106a61291c605f",
+      "name": "柳州龙潭景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2aa5a0972d506372",
+      "name": "克里湾欢乐世界旅游景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鱼峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-98933e82d30afb2c",
+      "name": "柳州市柳南区广西柳工机械股份有限公司旅游景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市柳南区广西柳工机械股份有限公司旅游景区",
+        "广西柳工机械股份有限公司旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9511fb4847ed69a7",
+      "name": "柳州市柳江县凤凰河生态旅游度假区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市柳江县凤凰河生态旅游度假区",
+        "柳江县凤凰河生态旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-476f8b484ffc30bd",
+      "name": "柳州市柳南区螺蛳粉小镇",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市柳南区螺蛳粉小镇",
+        "螺蛳粉小镇"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5ee0cb3957795cdd",
+      "name": "柳州市动物园",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市动物园",
+        "动物园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-173a3b4fcd3c75ab",
+      "name": "百朋荷苑景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a89229c4b7fe2c1b",
+      "name": "柳州市柳江区岜公塘公园",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳江区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市柳江区岜公塘公园",
+        "岜公塘公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-647a7c24f8f51cb4",
+      "name": "柳州市柳江区古岭龙景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳江区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市柳江区古岭龙景区",
+        "古岭龙景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fb2ae41614d96eca",
+      "name": "桂林市灵川县古东瀑布景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灵川县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市灵川县古东瀑布景区",
+        "古东瀑布景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-614140b93e17bf80",
+      "name": "桂林市逍遥湖景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灵川县",
+      "adcode": null,
+      "aliases": [
+        "逍遥湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-46b3907a8c360135",
+      "name": "灵川县大圩古镇景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-4a8499da97288f04",
+      "name": "灵川县东漓古村景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ea5e1dfc706c76b3",
+      "name": "桂林市全州县大碧头国际旅游度假区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "全州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市全州县大碧头国际旅游度假区",
+        "大碧头国际旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7cc3233e669a7a86",
+      "name": "红军长征湘江战役纪念园",
+      "city": "桂林",
+      "province": "广西",
+      "district": "全州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3ffa59e4ecd78a79",
+      "name": "广西桂林市兴安县华江乡猫儿山景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "兴安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-c82111902dfe9d59",
+      "name": "桂林市兴安县红军长征突破湘江烈士纪念碑园景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "兴安县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市兴安县红军长征突破湘江烈士纪念碑园景区",
+        "红军长征突破湘江烈士纪念碑园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-99751c8b162b0e88",
+      "name": "桂林乐满地休闲世界",
+      "city": "桂林",
+      "province": "广西",
+      "district": "兴安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7215d76ace1e7a03",
+      "name": "桂林市兴安县灵渠景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "兴安县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市兴安县灵渠景区",
+        "灵渠景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-73b073245d40a331",
+      "name": "老山界龙潭江景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "兴安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-de7185645192d7cb",
+      "name": "桂林市永福县金钟山旅游度假区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "永福县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市永福县金钟山旅游度假区",
+        "金钟山旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bd336c02999b5bf2",
+      "name": "永福状元哪嗬嗨景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "永福县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-adea0e0c8a0af9d1",
+      "name": "阳朔三千漓中国山水人文度假区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "阳朔县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d2c682224e70ac48",
+      "name": "诗画遇龙景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "阳朔县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-4abf6b81bb936ae9",
+      "name": "桂林市阳朔县世外桃源旅游区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "阳朔县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市阳朔县世外桃源旅游区",
+        "世外桃源旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3d521f42651c6ed7",
+      "name": "桂林市阳朔县蝴蝶泉旅游景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "阳朔县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市阳朔县蝴蝶泉旅游景区",
+        "蝴蝶泉旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-435a6ad5ad8c82ee",
+      "name": "桂林市灌阳县千家洞文旅度假区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灌阳县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市灌阳县千家洞文旅度假区",
+        "千家洞文旅度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7eb200a775c73f27",
+      "name": "桂林市灌阳县红军长征湘江战役新圩狙击战纪念园",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灌阳县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市灌阳县红军长征湘江战役新圩狙击战纪念园",
+        "红军长征湘江战役新圩狙击战纪念园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-1eb9ccded26be108",
+      "name": "桂林龙胜龙脊梯田景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "龙胜各族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-423ddec11d1617bf",
+      "name": "桂林八角寨景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "资源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e796bbd22785c0c2",
+      "name": "桂林资江·天门山景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "资源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9bfaa25dbc6a97fc",
+      "name": "桂林市荔浦市荔水青山·荔江国家湿地公园",
+      "city": "桂林",
+      "province": "广西",
+      "district": "荔浦市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市荔浦市荔水青山·荔江国家湿地公园",
+        "荔水青山·荔江国家湿地公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4d9b4ff4fe508f0d",
+      "name": "荔浦荔江湾景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "荔浦市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-bac49d52af0c0262",
+      "name": "桂林市荔浦县丰鱼岩旅游度假区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "荔浦市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市荔浦县丰鱼岩旅游度假区",
+        "荔浦县丰鱼岩旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d5c9386e01afca7a",
+      "name": "桂林市荔浦市银子岩旅游度假区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "荔浦市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市荔浦市银子岩旅游度假区",
+        "银子岩旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-52fd3077389da1c8",
+      "name": "桂林市恭城瑶族自治县红岩村景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "恭城瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市恭城瑶族自治县红岩村景区",
+        "红岩村景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b5f49c783cd96912",
+      "name": "桂林市恭城瑶族自治县三庙两馆景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "恭城瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市恭城瑶族自治县三庙两馆景区",
+        "三庙两馆景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9ff815a021e80c83",
+      "name": "桂林新区环城水系景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a58bcefaab2d72c5",
+      "name": "桂林红溪景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1a8618873a37b942",
+      "name": "南溪山景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "象山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-51feb65cd3b38f81",
+      "name": "桂林经典刘三姐大观园景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "秀峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2f253d83c27b752e",
+      "name": "桂林市芦笛景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "秀峰区",
+      "adcode": null,
+      "aliases": [
+        "芦笛景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f7ac878f4dba8889",
+      "name": "桂林西山景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "秀峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-68a1723ce59e05a8",
+      "name": "桂林桂花公社景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "秀峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7e089b392d390bdf",
+      "name": "桂林市七星区尧山景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "七星区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市七星区尧山景区",
+        "尧山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-927408b67e70cc37",
+      "name": "桂林市七星区七星景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "七星区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市七星区七星景区",
+        "七星景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-574f6e9e961bbb74",
+      "name": "桂海晴岚景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "七星区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e8ce7ebb83bb244b",
+      "name": "桂林市雁山区冠岩景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "雁山区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市雁山区冠岩景区",
+        "冠岩景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9f9b29556e155738",
+      "name": "桂林旅苑景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "雁山区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林旅苑景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5d5491f7dae62241",
+      "name": "桂林愚自乐园艺术园",
+      "city": "桂林",
+      "province": "广西",
+      "district": "雁山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-feb9d4f87ad485ff",
+      "name": "融创后海景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "雁山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-af54fca5cafb4c4e",
+      "name": "梧州市苍梧县六堡茶生态旅游景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "苍梧县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市苍梧县六堡茶生态旅游景区",
+        "六堡茶生态旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5d42ead231a6edc2",
+      "name": "梧州市岑溪市东山文化公园景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "岑溪市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市岑溪市东山文化公园景区",
+        "东山文化公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c93782fe35de4584",
+      "name": "梧州市岑溪市天龙顶山地公园景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "岑溪市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市岑溪市天龙顶山地公园景区",
+        "天龙顶山地公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6fb484db06e9ce67",
+      "name": "梧州市藤县石表山休闲旅游景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "藤县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市藤县石表山休闲旅游景区",
+        "石表山休闲旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e639a5ae0a54e47e",
+      "name": "梧州市蒙山县天书侠谷景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县天书侠谷景区",
+        "天书侠谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dbea2390fe7e449f",
+      "name": "梧州市蒙山县梁羽生公园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县梁羽生公园",
+        "梁羽生公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f780d8be14b5b4b1",
+      "name": "梧州市蒙山县永安王城景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县永安王城景区",
+        "永安王城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-364ae5236bd194fa",
+      "name": "梧州市蒙山县长坪水韵瑶寨景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县长坪水韵瑶寨景区",
+        "长坪水韵瑶寨景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6f115e7ac12d2366",
+      "name": "梧州市骑楼城—龙母庙景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": [
+        "骑楼城—龙母庙景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-de6a8f496587d6ba",
+      "name": "梧州市中山公园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市中山公园",
+        "中山公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4bc8fb5cfcdfaaa3",
+      "name": "梧州市军事体育文化园景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市军事体育文化园景区",
+        "军事体育文化园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-843b0dd40ae1fde8",
+      "name": "白云山景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ee62adc862a2bd5b",
+      "name": "岭南文化园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-841d09e9d083c298",
+      "name": "梧州市玫瑰湖公园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "长洲区",
+      "adcode": null,
+      "aliases": [
+        "玫瑰湖公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f06e44a020354837",
+      "name": "梧州市龙圩区苍海旅游区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市龙圩区苍海旅游区",
+        "苍海旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-cdc1ea8783c1bbf2",
+      "name": "梧州市龙圩区李济深故里文化旅游区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市龙圩区李济深故里文化旅游区",
+        "李济深故里文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-544fed5b26db2608",
+      "name": "海上丝路文化遗址公园",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f30a3148ec520827",
+      "name": "北海汉闾文化园",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3e4e3383f59e1f0a",
+      "name": "北海市合浦县星岛湖景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区北海市合浦县星岛湖景区",
+        "星岛湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-822d20b6021007df",
+      "name": "北海市合浦县海丝首港·合浦始发港景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区北海市合浦县海丝首港·合浦始发港景区",
+        "海丝首港·合浦始发港景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e2cc94d5b0de6ff5",
+      "name": "月饼小镇",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ba7a2a879ddc50fb",
+      "name": "高德古镇",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-6e7a7a066e8b2db2",
+      "name": "北海海底世界",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d1c6e8ff72e086c5",
+      "name": "涠洲岛圣堂景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9a275788dfa6b828",
+      "name": "北海老城景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a21469c8e235aaa9",
+      "name": "《印象·1876》北海历史文化景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-c434ca6743ce0170",
+      "name": "北海银基旅游度假区",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2a811a949bef40e2",
+      "name": "侨港小镇",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b9f9386d89bfd020",
+      "name": "北海海洋之窗",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1d5864f4c9aaa0b8",
+      "name": "北海金海湾红树林生态旅游区",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-92163ef87ce7dd39",
+      "name": "北海园博园",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-6b32ff6082f8fb96",
+      "name": "北海银滩景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-bd32b88bb5281ea4",
+      "name": "防城港市上思县百鸟乐园景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "上思县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区防城港市上思县百鸟乐园景区",
+        "百鸟乐园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2a88f9edd36c830e",
+      "name": "十万大山布透温泉景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "上思县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-10f1000419cde98f",
+      "name": "东兴中越界河风景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "东兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a4399499f7360c95",
+      "name": "东兴市京岛风景名胜区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "东兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-8398dd27950010e9",
+      "name": "东兴国门景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "东兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b5ec70a38e31dacf",
+      "name": "防城港市港口区西湾旅游景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "港口区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区防城港市港口区西湾旅游景区",
+        "西湾旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9808662123504b88",
+      "name": "防城港市江山半岛白浪滩旅游景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "港口区",
+      "adcode": null,
+      "aliases": [
+        "江山半岛白浪滩旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-064815312eadfeb3",
+      "name": "钦州市大芦古村文化生态旅游区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "灵山县",
+      "adcode": null,
+      "aliases": [
+        "大芦古村文化生态旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b141798a5bc06067",
+      "name": "钦州市灵山县六峰山风景名胜区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "灵山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市灵山县六峰山风景名胜区",
+        "六峰山风景名胜区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a7c21c3b7c8f8220",
+      "name": "钦州市浦北县五皇山景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市浦北县五皇山景区",
+        "五皇山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b7409ba1f901a3b4",
+      "name": "神蜉酒庄园",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1150c0ef50c9030e",
+      "name": "钦州市钦南区三娘湾景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦南区三娘湾景区",
+        "三娘湾景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bb0bd1901279110c",
+      "name": "钦州市那雾山森林公园",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "那雾山森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-270593bf43241042",
+      "name": "钦州市刘冯旧居景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "刘冯旧居景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-adff1aa6e7a87ec7",
+      "name": "钦州市钦南区钦州园博园",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦南区钦州园博园",
+        "钦州园博园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-53d0768d6ed35bcb",
+      "name": "钦州市钦南区钦州老街景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦南区钦州老街景区",
+        "钦州老街景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c4d36cbc97794269",
+      "name": "北部湾花卉公园",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3b23909e9bca1cf6",
+      "name": "钦州市林湖森林公园",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦北区",
+      "adcode": null,
+      "aliases": [
+        "林湖森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-db801634e23fbbfb",
+      "name": "钦州市钦北区钦州八寨沟旅游景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦北区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦北区钦州八寨沟旅游景区",
+        "钦州八寨沟旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0d377099c390f4f0",
+      "name": "贵港市桂平市太平天国金田起义地址景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平市太平天国金田起义地址景区",
+        "太平天国金田起义地址景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-070dd0c8c9c5ae71",
+      "name": "贵港市桂平西山风景名胜区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平西山风景名胜区",
+        "桂平西山风景名胜区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-76fe9aeb37c2ce43",
+      "name": "广西龙潭国家森林公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-85b8223c06d243e5",
+      "name": "桂平市西山泉旅游度假景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-80a54391cdce7b7d",
+      "name": "贵港市平南县龚州公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市平南县龚州公园",
+        "龚州公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d71b9031be7beb00",
+      "name": "贵港平南雄森动物大世界景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0217201281091b64",
+      "name": "北帝山旅游区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2ebf09b5e02d7cfb",
+      "name": "佛子岭旅游康养度假区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-fe29619a28e0b1d3",
+      "name": "贵港市平南县垌美生态乐园景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市平南县垌美生态乐园景区",
+        "垌美生态乐园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3578d7cc95739401",
+      "name": "贵港市园博园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港北区",
+      "adcode": null,
+      "aliases": [
+        "园博园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d1bdfbae991975ef",
+      "name": "港南区安澜景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-c58936e593436bd9",
+      "name": "南山风景名胜区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-25c9db6c5576c8b4",
+      "name": "贵港市港南区山边旅游区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市港南区山边旅游区",
+        "山边旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-cece4966fd589089",
+      "name": "贵港市荷美覃塘景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": [
+        "荷美覃塘景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8503bd808ebc1d4a",
+      "name": "广西平天山森林公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1e5e560cf95bf251",
+      "name": "贵港市覃塘区布山古郡景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市覃塘区布山古郡景区",
+        "布山古郡景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-824fbd6ed2233441",
+      "name": "玉林市北流市陶瓷小镇",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市北流市陶瓷小镇",
+        "陶瓷小镇"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dcafbeecb93dd6eb",
+      "name": "玉林市大容山国家森林公园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "大容山国家森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-be4ce1cf37a66fba",
+      "name": "铜石岭国际旅游度假区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-57006ada88482a09",
+      "name": "玉林市北流市勾漏洞景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市北流市勾漏洞景区",
+        "勾漏洞景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7a4cec1530e248a1",
+      "name": "容州古城",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f061a5fafda2fb9f",
+      "name": "玉林市容县都峤山风景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市容县都峤山风景区",
+        "都峤山风景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a4f377abf6afdfa0",
+      "name": "陆川谢鲁温泉休闲景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "陆川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-4fa5b4692d6afef0",
+      "name": "陆川县龟岭谷景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "陆川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-de9e829464e5c4a2",
+      "name": "博白王力·书香景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "博白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-95ef5b7c67066051",
+      "name": "桂东南抗日武装起义景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "兴业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-80cec9063f8533b3",
+      "name": "广西玉林云天民俗文化世界",
+      "city": "玉林",
+      "province": "广西",
+      "district": "玉州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-73c010049858e09c",
+      "name": "克拉湾水上乐园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "玉州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-61c28e76528d5bec",
+      "name": "六万大山森林公园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "福绵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-5e80e521aea4483c",
+      "name": "玉林市市辖区“五彩田园”现代特色农业示范区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "玉东新区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市市辖区“五彩田园”现代特色农业示范区",
+        "市辖区“五彩田园”现代特色农业示范区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-50ba603883036f73",
+      "name": "百色市右江区大王岭景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "右江区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市右江区大王岭景区",
+        "大王岭景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-066d03151cb5a1ef",
+      "name": "百色市右江区百色欢乐小镇景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "右江区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市右江区百色欢乐小镇景区",
+        "百色欢乐小镇景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-12101ddc2baac96a",
+      "name": "田州古城景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "田阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-386590e91f2fe9fa",
+      "name": "敢壮山布洛陀遗址景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "田阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-06ab4c9b80ba8d60",
+      "name": "田东县湿地公园景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "田东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-5520e4b18144aff9",
+      "name": "平果市通天河景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "平果市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区平果市通天河景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fc3f532415750ed5",
+      "name": "百色市德保县红叶森林公园",
+      "city": "百色",
+      "province": "广西",
+      "district": "德保县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市德保县红叶森林公园",
+        "红叶森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4967e2008d68b255",
+      "name": "百色市德保县芳山文化园景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "德保县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市德保县芳山文化园景区",
+        "芳山文化园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a8d99a9ca6fd8917",
+      "name": "百色市德保县德保矮马王国景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "德保县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市德保县德保矮马王国景区",
+        "德保矮马王国景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-43ab400cc0869a12",
+      "name": "吉星岩景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "德保县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-87bb17ca21464323",
+      "name": "靖西通灵大峡谷景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-fcd37a1bc2210e41",
+      "name": "百色市靖西市旧州景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市靖西市旧州景区",
+        "旧州景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-32918eab673cece3",
+      "name": "百色市靖西市鹅泉生态风景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市靖西市鹅泉生态风景区",
+        "鹅泉生态风景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dbbb46c3463646b1",
+      "name": "古龙山大峡谷景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-64f268c1ec83bcc5",
+      "name": "靖西小城故事景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f9286c87ceaf962d",
+      "name": "百色市靖西市锦绣古镇旅游景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市靖西市锦绣古镇旅游景区",
+        "锦绣古镇旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0c6d261d7bd1ba92",
+      "name": "百色市那坡县镇安公园",
+      "city": "百色",
+      "province": "广西",
+      "district": "那坡县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市那坡县镇安公园",
+        "镇安公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-843fd8a381a1c96e",
+      "name": "凌云县环浩坤湖山水生态体验区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9e03f22a812805e4",
+      "name": "百色市乐业县乐业大石围天坑群景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市乐业县乐业大石围天坑群景区",
+        "乐业大石围天坑群景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d03ee4458d72f1f5",
+      "name": "乐业县龙云山故事小镇景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3caec8ed0727a662",
+      "name": "宫保府景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "西林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-025e12db55b4cc11",
+      "name": "贺州市八步区南乡西溪森林温泉度假邨",
+      "city": "贺州",
+      "province": "广西",
+      "district": "八步区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市八步区南乡西溪森林温泉度假邨",
+        "南乡西溪森林温泉度假邨"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ed508fb24210274f",
+      "name": "广西大桂山国家森林",
+      "city": "贺州",
+      "province": "广西",
+      "district": "八步区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-addc220bdaa8189b",
+      "name": "贺州市临贺故城景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "八步区",
+      "adcode": null,
+      "aliases": [
+        "临贺故城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-89ae07a95ac0ae43",
+      "name": "贺州市平桂管理区玉石林景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "平桂区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市平桂管理区玉石林景区",
+        "平桂管理区玉石林景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c4de05a927c7e3e0",
+      "name": "贺州姑婆山旅游区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "平桂区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1dee3448ac1831a9",
+      "name": "贺州市平桂管理区十八水原生态景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "平桂区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市平桂管理区十八水原生态景区",
+        "平桂管理区十八水原生态景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c5295f2b76f2bf66",
+      "name": "广西贺州紫云景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "平桂区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0142a901d67ffd59",
+      "name": "中共广西省工委纪念园景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "钟山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-beaa65a4f2fad9ad",
+      "name": "贺州市昭平县黄姚诗画姚江景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "昭平县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市昭平县黄姚诗画姚江景区",
+        "黄姚诗画姚江景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-35489d8bc9250e43",
+      "name": "南山茶海",
+      "city": "贺州",
+      "province": "广西",
+      "district": "昭平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-5c4c17f1b712588f",
+      "name": "贺州市昭平县桂江生态旅游景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "昭平县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市昭平县桂江生态旅游景区",
+        "桂江生态旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-19f6e8acf590a9fb",
+      "name": "贺州市富川瑶族自治县富川神仙湖景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市富川瑶族自治县富川神仙湖景区",
+        "富川神仙湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ffa24198b8d22673",
+      "name": "贺州市富川瑶族自治县富川生态高值农业科技示范园景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市富川瑶族自治县富川生态高值农业科技示范园景区",
+        "富川生态高值农业科技示范园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-1cf25a2e024f9f75",
+      "name": "贺州市富川瑶族自治县福利镇神剑石林景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市富川瑶族自治县福利镇神剑石林景区",
+        "福利镇神剑石林景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-814abaa18f73f5b5",
+      "name": "贺州市富川瑶族自治县古明城景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市富川瑶族自治县古明城景区",
+        "古明城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b6f1dc9f3793d394",
+      "name": "河池市金城江区珍珠岩风景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "金城江区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市金城江区珍珠岩风景区",
+        "珍珠岩风景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-01947895bf17baf2",
+      "name": "宜州市会仙山景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "宜州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a9e3b9c7032836a1",
+      "name": "河池市宜州刘三姐故里旅游区",
+      "city": "河池",
+      "province": "广西",
+      "district": "宜州区",
+      "adcode": null,
+      "aliases": [
+        "宜州刘三姐故里旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0ec320a1b758f00c",
+      "name": "广西罗城棉花天坑度假区",
+      "city": "河池",
+      "province": "广西",
+      "district": "罗城仫佬族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b774de7333668af0",
+      "name": "罗城成龙湖景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "罗城仫佬族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1fc17fbad13682b4",
+      "name": "罗城仫佬族自治县长生洞景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "罗城仫佬族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-fb910e0ad27b0ddc",
+      "name": "河池市环江毛南族自治县牛角寨瀑布群景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "环江毛南族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市环江毛南族自治县牛角寨瀑布群景区",
+        "牛角寨瀑布群景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-90a2c96217a7ff5c",
+      "name": "河池市环江毛南族自治县木论喀斯特生态旅游景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "环江毛南族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市环江毛南族自治县木论喀斯特生态旅游景区",
+        "木论喀斯特生态旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8ac00aeecf439dcc",
+      "name": "河池市环江毛南族自治县多彩毛南景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "环江毛南族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市环江毛南族自治县多彩毛南景区",
+        "多彩毛南景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-82d0315a2670ea81",
+      "name": "河池市南丹县丹炉山景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市南丹县丹炉山景区",
+        "丹炉山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ca8f2d0013696609",
+      "name": "河池市南丹县巴平湿地森林康养旅游景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市南丹县巴平湿地森林康养旅游景区",
+        "巴平湿地森林康养旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8109b41063539fc2",
+      "name": "南丹县云观天旅游景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-af3e9b6c611229b0",
+      "name": "南丹笼箱盖枫杏生态旅游景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7304c1dbe1b4c9df",
+      "name": "南丹瑶望天下景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7cac3aba2e4e6c17",
+      "name": "广西丹泉洞天酒文化旅游景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e4b49d261f6e4dba",
+      "name": "南丹县歌娅思谷·中国白裤瑶生态民俗风情园景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7be70795c257f011",
+      "name": "南丹矿物温泉生态旅游区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-222539390bafaca6",
+      "name": "河池市东兰县红色旅游区",
+      "city": "河池",
+      "province": "广西",
+      "district": "东兰县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市东兰县红色旅游区",
+        "红色旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-77c0283ad7979a6b",
+      "name": "东兰壮乡将军纪念园",
+      "city": "河池",
+      "province": "广西",
+      "district": "东兰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0416cc2ff6e4925f",
+      "name": "河池市东兰县红水河第一湾景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "东兰县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市东兰县红水河第一湾景区",
+        "红水河第一湾景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-174fc686f2e85dcd",
+      "name": "河池市东兰长乐宫",
+      "city": "河池",
+      "province": "广西",
+      "district": "东兰县",
+      "adcode": null,
+      "aliases": [
+        "东兰长乐宫"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-76e5b7a3f7a8229c",
+      "name": "河池市巴马瑶族自治县盘阳河景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "巴马瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市巴马瑶族自治县盘阳河景区",
+        "盘阳河景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8ca556256fa921ed",
+      "name": "河池市巴马瑶族自治县长寿岛景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "巴马瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市巴马瑶族自治县长寿岛景区",
+        "长寿岛景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6ba91228351d74b7",
+      "name": "河池市巴马瑶族自治县水晶宫景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "巴马瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市巴马瑶族自治县水晶宫景区",
+        "水晶宫景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-54380a194422239b",
+      "name": "凤山鸳鸯洞景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "凤山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-83ae817e2b019f62",
+      "name": "凤山巴腊猴山景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "凤山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e00c810cf974204e",
+      "name": "广西凤山国家地质公园景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "凤山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2966e216ce9f5e24",
+      "name": "广西红水河都安三岛湾国际旅游度假区",
+      "city": "河池",
+      "province": "广西",
+      "district": "都安瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d622236c88f40244",
+      "name": "都安密洛陀文化公园",
+      "city": "河池",
+      "province": "广西",
+      "district": "都安瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d6bcaebf7db6b996",
+      "name": "都安澄江国家湿地公园",
+      "city": "河池",
+      "province": "广西",
+      "district": "都安瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e96a7fed0a408a45",
+      "name": "河池市都安瑶族自治县地下河国家地质公园",
+      "city": "河池",
+      "province": "广西",
+      "district": "都安瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市都安瑶族自治县地下河国家地质公园",
+        "地下河国家地质公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0ab7dcdcf29a08d6",
+      "name": "河池市大化七百弄国家地质公园景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "大化瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市大化七百弄国家地质公园景区",
+        "大化七百弄国家地质公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-47acc49d4d83a5f2",
+      "name": "河池市大化瑶族自治县大化奇美水城景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "大化瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市大化瑶族自治县大化奇美水城景区",
+        "大化奇美水城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-58741d44add4dd5f",
+      "name": "大化红水河百里风情画廊",
+      "city": "河池",
+      "province": "广西",
+      "district": "大化瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-640ba5d6ff79218f",
+      "name": "大化岩滩旅游景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "大化瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0b4c3adf3dd17e4f",
+      "name": "天峨天上河谷景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "天峨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-edb655476dc1aea2",
+      "name": "河池天峨县天龙大峡谷景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "天峨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-5296b1eb28feb2d4",
+      "name": "蓬莱洲时光岛旅游度假区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "兴宾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a42029c37658d8ad",
+      "name": "来宾市武宣县下莲塘景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "武宣县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市武宣县下莲塘景区",
+        "下莲塘景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e29344e7f64a3f69",
+      "name": "来宾市武宣县八仙天池景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "武宣县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市武宣县八仙天池景区",
+        "八仙天池景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0d3adf0871244007",
+      "name": "来宾市武宣县百崖大峡谷景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "武宣县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市武宣县百崖大峡谷景区",
+        "百崖大峡谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ff7d32c913703b22",
+      "name": "来宾市象州县古象旅游区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "象州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市象州县古象旅游区",
+        "古象旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ad8e355803c93e41",
+      "name": "忻城薰衣草庄园景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "忻城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-da14f9c9b2a5522a",
+      "name": "忻城莫土司衙署景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "忻城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-90f193ddc1895070",
+      "name": "来宾市合山国家矿山公园景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "合山市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市合山国家矿山公园景区",
+        "合山国家矿山公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-34e9e4b39217e1b1",
+      "name": "圣堂湖景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-df55f87e63c4cd43",
+      "name": "银杉森林公园景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9dc0737595489f0f",
+      "name": "金秀县圣堂山景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-608326ed986d41e8",
+      "name": "来宾市金秀瑶族自治县山水瑶城景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市金秀瑶族自治县山水瑶城景区",
+        "山水瑶城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fbe9f724e4d71dcd",
+      "name": "古沙沟景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-dfc0e96a40528d99",
+      "name": "金秀圣堂大峡谷景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1c68c0f30f036466",
+      "name": "大瑶山盘王界景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-518fdd0852e3fa4d",
+      "name": "崇左市扶绥县龙谷湾景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "扶绥县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市扶绥县龙谷湾景区",
+        "龙谷湾景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-1d3a7ce937c6c51f",
+      "name": "中国(南宁)乐养城景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "扶绥县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-435d42ebd464ca0a",
+      "name": "崇左市大新县大阳幽谷景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市大新县大阳幽谷景区",
+        "大阳幽谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2b9cd17ea2b976c2",
+      "name": "崇左市大新县明仕景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市大新县明仕景区",
+        "明仕景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4041d0b7526f05fe",
+      "name": "崇左市大新县龙宫仙境景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市大新县龙宫仙境景区",
+        "龙宫仙境景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9a46532ac0e6a121",
+      "name": "崇左市大新县德天·老木棉景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市大新县德天·老木棉景区",
+        "德天·老木棉景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9787cc6d4bb0b11f",
+      "name": "大新县峒那·屿湾景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1c22f7024517a3a2",
+      "name": "天等丽川文化森林公园景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "天等县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-62ec45fce633a857",
+      "name": "天等立屯天梦景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "天等县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-5c533817afdc58a4",
+      "name": "崇左市宁明县派阳山森林公园",
+      "city": "崇左",
+      "province": "广西",
+      "district": "宁明县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市宁明县派阳山森林公园",
+        "派阳山森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d3f460b1d3dcaefa",
+      "name": "龙州县小连城景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "龙州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-545ffa97dd054747",
+      "name": "龙州起义纪念园景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "龙州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0f75222a654c8276",
+      "name": "龙州红军古道景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "龙州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-661e328406525ca3",
+      "name": "崇左市龙州县发现弄岗景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "龙州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市龙州县发现弄岗景区",
+        "发现弄岗景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b4feff64add4733a",
+      "name": "崇左市凭祥市大连城景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市大连城景区",
+        "大连城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2b994d11670cc43d",
+      "name": "崇左市凭祥市友谊关景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市友谊关景区",
+        "友谊关景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4f5c60425051441c",
+      "name": "崇左市凭祥市红木文博城景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市红木文博城景区",
+        "红木文博城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4ed59627fe5bcfae",
+      "name": "崇左市石景林·园博园景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "江州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市石景林·园博园景区",
+        "石景林·园博园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-39e9767de0115d10",
+      "name": "崇左市江州区雨花石景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "江州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市江州区雨花石景区",
+        "雨花石景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-1d47e9163c9864eb",
+      "name": "崇左市江州区太平古城景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "江州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市江州区太平古城景区",
+        "太平古城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5442e01b824b2660",
+      "name": "崇左市白头叶猴生态旅游区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "江州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市白头叶猴生态旅游区",
+        "白头叶猴生态旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-25c53cdcd8b8724c",
+      "name": "崇左市左江斜塔景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "江州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市左江斜塔景区",
+        "左江斜塔景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-663fbf8f6eb34640",
+      "name": "横州市西津国家湿地公园沙埠景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "横州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-22aa4f7970eab045",
+      "name": "南宁市横州市莲塘圣茶谷景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "横州市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市横州市莲塘圣茶谷景区",
+        "莲塘圣茶谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-22e982cb217e7eeb",
+      "name": "广西金花茶业工业旅游园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "横州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0692a116d6457327",
+      "name": "南宁市横州市顺来茉莉花茶展览馆",
+      "city": "南宁",
+      "province": "广西",
+      "district": "横州市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市横州市顺来茉莉花茶展览馆",
+        "顺来茉莉花茶展览馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e533e71420367516",
+      "name": "横州市飞龙老火车主题乐园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "横州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-8e8b45ed93d09d26",
+      "name": "横州市伏波景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "横州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b986906df65e591e",
+      "name": "中国宾阳万兴炮龙文化园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "宾阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-6ebe46586f5eb8a5",
+      "name": "南宁市宾阳县程思远故居",
+      "city": "南宁",
+      "province": "广西",
+      "district": "宾阳县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市宾阳县程思远故居",
+        "程思远故居"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6390bad632955934",
+      "name": "南宁市宾阳县古辣镇大陆村稻田艺术景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "宾阳县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市宾阳县古辣镇大陆村稻田艺术景区",
+        "古辣镇大陆村稻田艺术景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-77c3b33029e2269e",
+      "name": "宾阳县马岭农业文化生态园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "宾阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e1748def0f03641e",
+      "name": "南宁市宾阳县白鹤观旅游度假区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "宾阳县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市宾阳县白鹤观旅游度假区",
+        "白鹤观旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6f83d7405eb5233d",
+      "name": "振林(粤桂)生态产业园—渔火人家庄园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2d052524b0cf19db",
+      "name": "南宁市上林县福人湖生态旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市上林县福人湖生态旅游区",
+        "福人湖生态旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f92d7265fe4e8240",
+      "name": "南宁市上林县霞客桃源壮乡旅游度假区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市上林县霞客桃源壮乡旅游度假区",
+        "霞客桃源壮乡旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3cd6f4b06a425f52",
+      "name": "上林县禾田农耕文化园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-89b87d8c23e1db9c",
+      "name": "上林南陔革命旧址",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b0676572ea865809",
+      "name": "农夫山泉大明山工业旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-c01a42fbd3134b13",
+      "name": "上林县大明山茶园景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "上林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-c2dcdf31f7ff649a",
+      "name": "马山县三甲攀岩小镇",
+      "city": "南宁",
+      "province": "广西",
+      "district": "马山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-21783b8df76c4572",
+      "name": "马山县红糖文化产业示范园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "马山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-01d512b43a74e8c8",
+      "name": "灵阳寺旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "马山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-8f2119c615b8509f",
+      "name": "古朗瑶乡金银花公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "马山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-faee3011830fe931",
+      "name": "南宁马山金伦洞景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "马山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f758679d2618b31f",
+      "name": "布泉龙会景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "隆安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7f92dc4d09570204",
+      "name": "南宁市兴宁区凤凰谷景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市兴宁区凤凰谷景区",
+        "凤凰谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-94765de8ee332ba3",
+      "name": "南宁乡村大世界景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ed7ecd7dfc42997d",
+      "name": "南宁市兴宁区狮山公园景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "兴宁区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市兴宁区狮山公园景区",
+        "狮山公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b347da954d93ee47",
+      "name": "南宁市江南区亭子码头",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市江南区亭子码头",
+        "亭子码头"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d4201ccb3af5377a",
+      "name": "南宁市华南城景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "华南城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-58c37951319e81b7",
+      "name": "江南区老口枢纽景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-72f63380aea0cb83",
+      "name": "两新领域电影党校",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2602a66a2c9ccc81",
+      "name": "南宁市江南区南宁剧场",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市江南区南宁剧场",
+        "南宁剧场"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-706e58c1698e1c73",
+      "name": "南宁市江南区扬美古镇景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市江南区扬美古镇景区",
+        "扬美古镇景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-56f0e298510dc1ee",
+      "name": "南宁市经济技术开发区南宁海王生命与健康科普馆",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市经济技术开发区南宁海王生命与健康科普馆",
+        "经济技术开发区南宁海王生命与健康科普馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-660f6090810b3eff",
+      "name": "广西农垦明阳向阳红现代农业庄园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "江南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e9fd5e9c134ab06e",
+      "name": "南宁市青秀区289上海天地",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市青秀区289上海天地",
+        "289上海天地"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-28a38523502ea40f",
+      "name": "南宁金湖地王云顶观光旅游景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ff51c4956b766d55",
+      "name": "南宁市青秀区南宁孔庙博物馆",
+      "city": "南宁",
+      "province": "广西",
+      "district": "青秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市青秀区南宁孔庙博物馆",
+        "南宁孔庙博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2db35a86232615de",
+      "name": "南宁市西乡塘区南宁市花卉公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市西乡塘区南宁市花卉公园",
+        "花卉公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dfe9ccd97ed8385d",
+      "name": "南宁市西乡塘区美丽南方老木棉·匠园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市西乡塘区美丽南方老木棉·匠园",
+        "美丽南方老木棉·匠园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d804fa13372edc3f",
+      "name": "南宁市新秀公园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": [
+        "新秀公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-82ea96436b886ce7",
+      "name": "西乡塘区芦仙山风景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9477190699a60106",
+      "name": "南宁相思湖民族风情旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "西乡塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e45421e138dcef56",
+      "name": "南宁市邕宁桂合蚕桑丝绸生产体验园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "邕宁区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市邕宁桂合蚕桑丝绸生产体验园",
+        "邕宁桂合蚕桑丝绸生产体验园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6b55d09a9996eb71",
+      "name": "徐汉林红色教育基地示范点",
+      "city": "南宁",
+      "province": "广西",
+      "district": "邕宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-717d560c4916ffe3",
+      "name": "广西香流溪谷农业生态旅游区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "邕宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-8052b88f52e7bd35",
+      "name": "南宁市邕宁区南宁不孤湖景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "邕宁区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市邕宁区南宁不孤湖景区",
+        "南宁不孤湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4257b8b78d22e764",
+      "name": "南宁市良庆区南宁博物馆",
+      "city": "南宁",
+      "province": "广西",
+      "district": "良庆区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市良庆区南宁博物馆",
+        "南宁博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bc84b3e3d72d1624",
+      "name": "广西文化艺术中心",
+      "city": "南宁",
+      "province": "广西",
+      "district": "良庆区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-4971f6835552f5e0",
+      "name": "南宁市良庆区绿地缤纷天地特色街区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "良庆区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市良庆区绿地缤纷天地特色街区",
+        "绿地缤纷天地特色街区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3346163b34c836b0",
+      "name": "南宁市良庆区大王滩风景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "良庆区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市良庆区大王滩风景区",
+        "大王滩风景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-87572db5490cb880",
+      "name": "南宁市武鸣区大明山汉江欢乐谷",
+      "city": "南宁",
+      "province": "广西",
+      "district": "武鸣区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市武鸣区大明山汉江欢乐谷",
+        "大明山汉江欢乐谷"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9aeb4d0954e69fb0",
+      "name": "南宁市武鸣区明秀园",
+      "city": "南宁",
+      "province": "广西",
+      "district": "武鸣区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市武鸣区明秀园",
+        "明秀园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f963c9f87e6c6f7a",
+      "name": "南宁市武鸣区起凤山景区",
+      "city": "南宁",
+      "province": "广西",
+      "district": "武鸣区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区南宁市武鸣区起凤山景区",
+        "起凤山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ccd68bb698a08bca",
+      "name": "柳城县红马山景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b69fa16de38c776c",
+      "name": "柳州柳城古砦仫佬族乡民俗风情旅游区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-c5d4fb954b54d8bf",
+      "name": "柳州市鹿寨县鹿鸣谷景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鹿寨县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市鹿寨县鹿鸣谷景区",
+        "鹿鸣谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-390e2fdb1cf67ea4",
+      "name": "柳州市鹿寨县笑缘景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鹿寨县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市鹿寨县笑缘景区",
+        "笑缘景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4f17777e8de16c50",
+      "name": "柳州市鹿寨县文化艺术中心",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鹿寨县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市鹿寨县文化艺术中心",
+        "文化艺术中心"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-32198839447b82aa",
+      "name": "柳州市鹿寨县导江乡山楂之恋景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鹿寨县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市鹿寨县导江乡山楂之恋景区",
+        "导江乡山楂之恋景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c97eb3f28be1dcc3",
+      "name": "鹿寨拉沟乡五家景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "鹿寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-01c6681f378c48d2",
+      "name": "柳州市融安县沙子石岩生态旅游景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融安县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融安县沙子石岩生态旅游景区",
+        "沙子石岩生态旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dfa15aa88f1b8120",
+      "name": "小村之恋·广西浪溪江百里生态长廊",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9efed38b148b569e",
+      "name": "柳州市融水雨卜苗寨景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水雨卜苗寨景区",
+        "融水雨卜苗寨景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ee6ff242df64e16c",
+      "name": "柳州市融水老子山景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水老子山景区",
+        "融水老子山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2ed740eee5e78059",
+      "name": "柳州市融水县田头苗寨景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水县田头苗寨景区",
+        "融水县田头苗寨景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-296d4014108d6212",
+      "name": "柳州市融水苗族自治县田塘瑶寨景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水苗族自治县田塘瑶寨景区",
+        "田塘瑶寨景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bec43260bf14f97d",
+      "name": "柳州市融水苗族自治县龙宝大峡谷景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "融水苗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市融水苗族自治县龙宝大峡谷景区",
+        "龙宝大峡谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e74f3f7ebed74c74",
+      "name": "三江县冠洞景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-be30a6e8f5906b70",
+      "name": "柳州市三江县侗族博物馆",
+      "city": "柳州",
+      "province": "广西",
+      "district": "三江侗族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市三江县侗族博物馆",
+        "三江县侗族博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3f3a25beefe7998a",
+      "name": "柳州市柳北区沙塘镇君武森林公园景区",
+      "city": "柳州",
+      "province": "广西",
+      "district": "柳北区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区柳州市柳北区沙塘镇君武森林公园景区",
+        "沙塘镇君武森林公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2fc61467dbbc721a",
+      "name": "桂林市灵川龙门瀑布景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灵川县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市灵川龙门瀑布景区",
+        "灵川龙门瀑布景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c686910621e7e383",
+      "name": "桂林市灵川县江头景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灵川县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市灵川县江头景区",
+        "江头景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a5ff7641a03b6094",
+      "name": "八路军桂林办事处灵川县路莫村物资转运站景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-453265c249a94dc4",
+      "name": "桂林市全州县炎井温泉",
+      "city": "桂林",
+      "province": "广西",
+      "district": "全州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市全州县炎井温泉",
+        "炎井温泉"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-1c00345a1349e05e",
+      "name": "桂林市全州县庙头镇兆村桂林国际茶花谷旅游休闲度假区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "全州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市全州县庙头镇兆村桂林国际茶花谷旅游休闲度假区",
+        "庙头镇兆村桂林国际茶花谷旅游休闲度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-83099af2883e9617",
+      "name": "桂林市全州县湘山•湘源历史文化旅游区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "全州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市全州县湘山•湘源历史文化旅游区",
+        "湘山•湘源历史文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-52d3809fb3050cf4",
+      "name": "全州湘山酿酒生态园",
+      "city": "桂林",
+      "province": "广西",
+      "district": "全州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b33b503592b9f64d",
+      "name": "桂林市永福县罗汉果小镇",
+      "city": "桂林",
+      "province": "广西",
+      "district": "永福县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市永福县罗汉果小镇",
+        "罗汉果小镇"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b85289fbabd8ff79",
+      "name": "百寿岩景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "永福县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-bc5032444dc21f39",
+      "name": "桂林市永福县凤山景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "永福县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市永福县凤山景区",
+        "凤山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-64cd62137786e465",
+      "name": "山水遇农园景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "阳朔县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-75d621673822d807",
+      "name": "阳朔文化古迹山水园",
+      "city": "桂林",
+      "province": "广西",
+      "district": "阳朔县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7c587bb263b8913b",
+      "name": "灌阳县文市石林景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灌阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0e1f6db5a57a115f",
+      "name": "灌阳洞井古民居景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灌阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f5afdb7f43ffe581",
+      "name": "灌阳神农稻博园",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灌阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1091fc9eaec75081",
+      "name": "桂林市灌阳县唐景崧故里景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "灌阳县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市灌阳县唐景崧故里景区",
+        "唐景崧故里景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-eabbde282f4c6a50",
+      "name": "龙胜县白面瑶寨景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "龙胜各族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-55138923a115adbe",
+      "name": "桂林市资源县宝鼎景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "资源县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市资源县宝鼎景区",
+        "宝鼎景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-41ac8d465a2fc3f5",
+      "name": "桂林市资源县塘洞景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "资源县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市资源县塘洞景区",
+        "塘洞景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8729462d5553bbd9",
+      "name": "桂林市平乐县仙家温泉景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "平乐县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市平乐县仙家温泉景区",
+        "仙家温泉景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c6455dccbc3a1d9d",
+      "name": "荔浦天河瀑布景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "荔浦市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a2074329c4409d86",
+      "name": "桂林市恭城瑶族自治县龙虎关景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "恭城瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市恭城瑶族自治县龙虎关景区",
+        "龙虎关景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-94ee1a65e71a9eae",
+      "name": "桂林市恭城瑶族自治县杨溪景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "恭城瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市恭城瑶族自治县杨溪景区",
+        "杨溪景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6da15e4b5472abdf",
+      "name": "桂林一院两馆景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-48c9e8e6527bbf2f",
+      "name": "枫和里文化旅游区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ad9dd5bae49e93a9",
+      "name": "桂林市临桂区桂林之花景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市临桂区桂林之花景区",
+        "桂林之花景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-772cd2e679e165b3",
+      "name": "临桂十二滩漂流景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9ea0a839d6094dd2",
+      "name": "桂林市临桂区黄沙秘境大峡谷景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市临桂区黄沙秘境大峡谷景区",
+        "黄沙秘境大峡谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6c69456261199555",
+      "name": "桂林市临桂区美国飞虎队桂林遗址公园",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市临桂区美国飞虎队桂林遗址公园",
+        "美国飞虎队桂林遗址公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5f41c777494ab19d",
+      "name": "桂林市临桂区两江镇浪头村李宗仁故居",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区桂林市临桂区两江镇浪头村李宗仁故居",
+        "两江镇浪头村李宗仁故居"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bc6290cd341db443",
+      "name": "会仙喀斯特国家湿地公园景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "临桂区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9d7c82356bcaada9",
+      "name": "桂林市莲花源生态田园景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "莲花源生态田园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-57ec2becc02086b3",
+      "name": "桂林市神龙水世界景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "雁山区",
+      "adcode": null,
+      "aliases": [
+        "神龙水世界景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-cd46ebe179d09fe3",
+      "name": "梧州六堡茶城旅游区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "苍梧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2674768f8f79f2df",
+      "name": "京南米粉文化博览园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "苍梧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9c83c75d9c111e7f",
+      "name": "五世衍祥长寿公园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "岑溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-fc40fcf15ee6bda0",
+      "name": "乔一通天顶景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "岑溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7153f2c6805b201e",
+      "name": "甘乃光纪念馆",
+      "city": "梧州",
+      "province": "广西",
+      "district": "岑溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e27f69acc3dfb21b",
+      "name": "丁孝子祠",
+      "city": "梧州",
+      "province": "广西",
+      "district": "岑溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f02d78d0634ed925",
+      "name": "袁崇焕故里文化旅游区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "藤县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7e66957d1d10fb7f",
+      "name": "梧州市蒙山县西炮台公园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县西炮台公园",
+        "西炮台公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-86ea74aabb2644fe",
+      "name": "梧州市蒙山县夏宜醉美瑶乡",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县夏宜醉美瑶乡",
+        "夏宜醉美瑶乡"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0ec7737855d82ec3",
+      "name": "梧州市蒙山县古皮橙柿亲情谷",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县古皮橙柿亲情谷",
+        "古皮橙柿亲情谷"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-831ffa93df655248",
+      "name": "梧州市蒙山县陈塘石燕山景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县陈塘石燕山景区",
+        "陈塘石燕山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-25aaa685a58bdf01",
+      "name": "梧州市蒙山县丝绸工业旅游景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "蒙山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市蒙山县丝绸工业旅游景区",
+        "丝绸工业旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fa189e7ae5a864ff",
+      "name": "凤凰村红色旅游景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-445f9ea2cac1832c",
+      "name": "梧州学院博物馆",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ea96740bfb0de201",
+      "name": "梧州市珠山公园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市珠山公园",
+        "珠山公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e94acf3d963186c1",
+      "name": "梧州市万秀区神冠胶原蛋白文化博览中心",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市万秀区神冠胶原蛋白文化博览中心",
+        "神冠胶原蛋白文化博览中心"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a56d6b76352606bd",
+      "name": "梧州市万秀区茂圣六堡茶文化中心",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市万秀区茂圣六堡茶文化中心",
+        "茂圣六堡茶文化中心"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6caf403af0f10a12",
+      "name": "梧州市万秀区梧州市太和公园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市万秀区梧州市太和公园",
+        "太和公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-072bd694643aeff7",
+      "name": "梧州市万秀区甜蜜家生态蜂业园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "万秀区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区梧州市万秀区甜蜜家生态蜂业园",
+        "甜蜜家生态蜂业园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4bae2541e397038a",
+      "name": "红色平浪旅游区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "长洲区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e5d7db6af646c617",
+      "name": "泗洲岛生态旅游区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "长洲区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f0814acba2f590c5",
+      "name": "富万生态旅游区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "长洲区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7aa879c298337191",
+      "name": "苍海湿地景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-acbedd77ca7dd7cc",
+      "name": "二十四节气农耕文化园景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-912ed63a592a62fb",
+      "name": "静脉产业园环保教育基地",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3ef0040edc57845c",
+      "name": "长洲船闸景区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-782154ab67ff6347",
+      "name": "桂茵度假区",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a0a27c398450229a",
+      "name": "天誉六堡茶文化博览园",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0c14588abfa34ebb",
+      "name": "启迪鸿星雪立方冰雪世界",
+      "city": "梧州",
+      "province": "广西",
+      "district": "龙圩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-de07504064dcc0bc",
+      "name": "北海市合浦县曲樟客家土围城",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区北海市合浦县曲樟客家土围城",
+        "曲樟客家土围城"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c526bee24f37c94d",
+      "name": "合浦槐园景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f4cbaa2606d915aa",
+      "name": "北海市合浦县永安大士阁景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区北海市合浦县永安大士阁景区",
+        "永安大士阁景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2a31b5f4505487a3",
+      "name": "北海市合浦县古海角景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区北海市合浦县古海角景区",
+        "古海角景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-088d97a844cd6643",
+      "name": "北海市合浦县东坡亭景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区北海市合浦县东坡亭景区",
+        "东坡亭景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4dc78b61a11fff07",
+      "name": "合浦县观音山生态旅游区",
+      "city": "北海",
+      "province": "广西",
+      "district": "合浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1c13bb84966e0b76",
+      "name": "赤西旅游景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1584e1769429586b",
+      "name": "海丝首港·外沙码头景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-68d97e070fbb7afa",
+      "name": "北海市海城区北海贝雕博物馆",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区北海市海城区北海贝雕博物馆",
+        "北海贝雕博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6d611c5ae0640bf7",
+      "name": "北海南珠博物馆",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-def7759c4766c5bf",
+      "name": "涠洲岛石螺口景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d3e8e4571a78e1f8",
+      "name": "涠洲岛滴水丹屏景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-4810ed773c495be1",
+      "name": "北海军博园",
+      "city": "北海",
+      "province": "广西",
+      "district": "海城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-989ad49d3d86a344",
+      "name": "北海工艺美术博览园",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-86e0c324743cd7dc",
+      "name": "银滩里湿地生态旅游区",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-48226f3036620a09",
+      "name": "北海生巴达科技旅游区",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-423297f07fa26761",
+      "name": "北海疍家小镇",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-19b5336e26a35968",
+      "name": "大江埠民俗风情村",
+      "city": "北海",
+      "province": "广西",
+      "district": "银海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1e5e1733587287c2",
+      "name": "北海市铁山港区白龙珍珠城景区",
+      "city": "北海",
+      "province": "广西",
+      "district": "铁山港区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区北海市铁山港区白龙珍珠城景区",
+        "白龙珍珠城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-1f757e0645da3e8a",
+      "name": "防城港市上思县十万大山国家森林公园景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "上思县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区防城港市上思县十万大山国家森林公园景区",
+        "十万大山国家森林公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b5b96a15c8a3dd98",
+      "name": "东兴市百业东兴·红木社区旅游购物景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "东兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-8eb79d359f5fe40b",
+      "name": "防城港市东兴市陈公馆景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "东兴市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区防城港市东兴市陈公馆景区",
+        "陈公馆景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2007ca802f3cda6f",
+      "name": "东兴市意景园旅游景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "东兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d46da16c7a446dff",
+      "name": "东兴屏峰雨林公园",
+      "city": "防城港",
+      "province": "广西",
+      "district": "东兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0ebac9f541192fbe",
+      "name": "簕山古渔村景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "港口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-226f91cfd9b58eb1",
+      "name": "野人谷景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "防城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-461083623998eeca",
+      "name": "九龙潭景区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "防城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3181cf382395f628",
+      "name": "金沙水旅游度假区",
+      "city": "防城港",
+      "province": "广西",
+      "district": "防城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9b97edb10b2a885d",
+      "name": "钦州市灵山县萍塘古村红色文化旅游区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "灵山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市灵山县萍塘古村红色文化旅游区",
+        "萍塘古村红色文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9b6b6fb317882361",
+      "name": "灵山人遗址公园",
+      "city": "钦州",
+      "province": "广西",
+      "district": "灵山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ab4210a2c00b51f8",
+      "name": "灵山县博物馆",
+      "city": "钦州",
+      "province": "广西",
+      "district": "灵山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-5c8bf4ab1c9ba3b5",
+      "name": "钦州市浦北县越州天湖景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市浦北县越州天湖景区",
+        "越州天湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-4d722e9970db4ddd",
+      "name": "钦州市浦北县公猪脊景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市浦北县公猪脊景区",
+        "公猪脊景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6f3a5d8f84c814ad",
+      "name": "钦州市浦北县文昌景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市浦北县文昌景区",
+        "文昌景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d69d912b9b7a30aa",
+      "name": "钦州市浦北县大朗书院景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市浦北县大朗书院景区",
+        "大朗书院景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8a1eed49f6ee5bf4",
+      "name": "钦州市浦北县柑子根党支部旧址景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市浦北县柑子根党支部旧址景区",
+        "柑子根党支部旧址景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d69bc29afa4fd81f",
+      "name": "钦州市浦北县城东风街29号浦北小江瓷艺术馆",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市浦北县城东风街29号浦北小江瓷艺术馆",
+        "城东风街29号浦北小江瓷艺术馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c06c170394271151",
+      "name": "钦州市浦北县博物馆",
+      "city": "钦州",
+      "province": "广西",
+      "district": "浦北县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市浦北县博物馆",
+        "博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dcaeea2577479323",
+      "name": "钦州龙门群岛海上生态公园",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0b413d225d98072a",
+      "name": "钦州市钦南区中国广西东盟商贸城",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦南区中国广西东盟商贸城",
+        "中国广西东盟商贸城"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-289f00d2c6c38566",
+      "name": "广西钦州保税港区国际商品直销中心旅游景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e20377ec0d87555a",
+      "name": "钦州市坭兴陶艺术馆",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "坭兴陶艺术馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f102e3a86c7b9199",
+      "name": "钦州市钦南区北部湾大学景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦南区北部湾大学景区",
+        "北部湾大学景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-442a3a3c24af6b91",
+      "name": "钦州市钦南区登峰陶艺馆",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦南区登峰陶艺馆",
+        "登峰陶艺馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d89708ea2635058a",
+      "name": "钦州市千年古陶城景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "千年古陶城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-94387b130d366a6f",
+      "name": "钦州湾辣椒槌滨海旅游度假区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-cac36f400ebaff39",
+      "name": "钦州白石湖景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b77d9676ac73a242",
+      "name": "中国(广西)自由贸易试验区钦州港片区孔雀湾旅游景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0c9c61329d3bdb7f",
+      "name": "钦州西服务区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-43c585e7edd28c87",
+      "name": "钦州蓝色海湾景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-56fb15c01f225eb0",
+      "name": "广西钦州北部湾望海岭国际滑翔伞基地",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦北区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f9b3de9d04e47638",
+      "name": "钦州市钦北区板城镇碗窑梨花谷景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦北区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦北区板城镇碗窑梨花谷景区",
+        "板城镇碗窑梨花谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-2a80edca15cf7f36",
+      "name": "广西钦州林湖自治区级森林公园王岗山景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦北区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-30055cb63a08e945",
+      "name": "贵港市桂平市北回归线标志公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平市北回归线标志公园",
+        "北回归线标志公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bed1ca7d9b4382ea",
+      "name": "贵港市桂平市中山公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平市中山公园",
+        "中山公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-09637025c6fdf4b0",
+      "name": "贵港市桂平市大藤峡景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平市大藤峡景区",
+        "大藤峡景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a78c37c10aec0d38",
+      "name": "贵港市桂平市滨江文化公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平市滨江文化公园",
+        "滨江文化公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b0401ff3372c7fd3",
+      "name": "贵港市桂平市罗丛岩景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平市罗丛岩景区",
+        "罗丛岩景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e48d99649552bafe",
+      "name": "贵港市桂平市东塔景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平市东塔景区",
+        "东塔景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7ba67ee6fac48766",
+      "name": "贵港市桂平市革命烈士纪念碑公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "桂平市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市桂平市革命烈士纪念碑公园",
+        "革命烈士纪念碑公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e193ab9c15d97c8a",
+      "name": "平南江北诗词文化公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f7aa8ae98c89435c",
+      "name": "平南安怀石硖龙眼生态旅游景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-16bba8e1830a8b9d",
+      "name": "平南大安古建筑群景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b4addaf6349d47ac",
+      "name": "贵港市平南县梁嵩状元纪念馆景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市平南县梁嵩状元纪念馆景区",
+        "梁嵩状元纪念馆景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3e28ed4feb42e471",
+      "name": "平南都兴屯黄花岗烈士纪念公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e75cede51d06b134",
+      "name": "贵港市平南县大五顶森林养生景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市平南县大五顶森林养生景区",
+        "大五顶森林养生景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0a275efc37342d49",
+      "name": "平南畅岩怀古景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-c7c6dc46fded9b61",
+      "name": "平南大新石硖龙眼母本园景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "平南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-fcdbcd8be91372c1",
+      "name": "贵港市民族文化公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港北区",
+      "adcode": null,
+      "aliases": [
+        "民族文化公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a5846ef5323cde4d",
+      "name": "贵港市马草江生态公园",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港北区",
+      "adcode": null,
+      "aliases": [
+        "马草江生态公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-21883853fa5aed94",
+      "name": "贵港市达开湖景区河净片区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港北区",
+      "adcode": null,
+      "aliases": [
+        "达开湖景区河净片区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-960e8afa4e3a184f",
+      "name": "贵港市博物馆",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港北区",
+      "adcode": null,
+      "aliases": [
+        "博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bd2536755e74e244",
+      "name": "贵港市体育中心",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港北区",
+      "adcode": null,
+      "aliases": [
+        "体育中心"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5af7836ad74db3b9",
+      "name": "贵港市青牛谷景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港北区",
+      "adcode": null,
+      "aliases": [
+        "青牛谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b5867f17a83dd14f",
+      "name": "港南区桂艾健康科技园景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e1924de64424b6ba",
+      "name": "港南区铜鼓湾温泉旅游度假区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-22b275716beaa707",
+      "name": "贵港市港南区谭寿林故居景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市港南区谭寿林故居景区",
+        "谭寿林故居景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e29e0914a6408d77",
+      "name": "贵港市港南区香江竞渡景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市港南区香江竞渡景区",
+        "香江竞渡景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5d0aa2d36ea19abe",
+      "name": "贵港市港南区梦幻冲口景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "港南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市港南区梦幻冲口景区",
+        "梦幻冲口景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f96e8332fad8dd99",
+      "name": "覃塘凤凰山景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-58092f19f7355713",
+      "name": "贵港市覃塘区五指山景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市覃塘区五指山景区",
+        "五指山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-06023172a00aaae0",
+      "name": "三里罗村景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-51dc8a251e2dd145",
+      "name": "贵港市覃塘区花山茶海景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市覃塘区花山茶海景区",
+        "花山茶海景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fe1273d6ace60a95",
+      "name": "贵港市覃塘区樟木镇古风岩景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贵港市覃塘区樟木镇古风岩景区",
+        "樟木镇古风岩景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-cd2d70829b6c367e",
+      "name": "九凌湖旅游风景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-742f2ca6e1bfec1f",
+      "name": "覃塘凌动世外桃源景区",
+      "city": "贵港",
+      "province": "广西",
+      "district": "覃塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-bffe8a35e97a2cf6",
+      "name": "玉林市北流市金斗岭生态旅游度假区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市北流市金斗岭生态旅游度假区",
+        "金斗岭生态旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-448d55b53ca0c50c",
+      "name": "容心谷生态旅游度假区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ea92ac9a93a2dad9",
+      "name": "玉林市北流市陶瓷名城",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市北流市陶瓷名城",
+        "陶瓷名城"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-02016b90a29a1839",
+      "name": "玉林市北流市城西公园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市北流市城西公园",
+        "城西公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b05a5b3ea58b8394",
+      "name": "北流市扶新佰仁生态旅游风景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2a148acf7b297742",
+      "name": "玉林市北流市会仙河公园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市北流市会仙河公园",
+        "会仙河公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7cc0f14c5ff4fce1",
+      "name": "玉林市北流市梧村狮峰生态旅游区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市北流市梧村狮峰生态旅游区",
+        "梧村狮峰生态旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-ed0c257c450584e8",
+      "name": "玉林市北流市九龙湾生态旅游度假区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市北流市九龙湾生态旅游度假区",
+        "九龙湾生态旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fe27d77062fb2185",
+      "name": "玉林市容县抗日烈士纪念馆",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市容县抗日烈士纪念馆",
+        "抗日烈士纪念馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-24a37dd844398431",
+      "name": "玉林市容县绿碧山",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市容县绿碧山",
+        "绿碧山"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5825baf2427c9889",
+      "name": "玉林市容县沙田柚王国",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市容县沙田柚王国",
+        "沙田柚王国"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8a417777ec5bcfb9",
+      "name": "容县兰花生态园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1df2e73188d15323",
+      "name": "广西容县天堂湖温泉度假山庄",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9aecb5681cfb832f",
+      "name": "玉林市容县都峤山森林公园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市容县都峤山森林公园",
+        "都峤山森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0721697f0a011734",
+      "name": "玉林市容县黄绍竑故居",
+      "city": "玉林",
+      "province": "广西",
+      "district": "容县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市容县黄绍竑故居",
+        "黄绍竑故居"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a6afb1574a7fe703",
+      "name": "容县冠堂红色革命教育基地",
+      "city": "玉林",
+      "province": "广西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a889eae666307a48",
+      "name": "玉林市陆川县陆川世客城",
+      "city": "玉林",
+      "province": "广西",
+      "district": "陆川县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市陆川县陆川世客城",
+        "陆川世客城"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7d40a2bbc6708d7e",
+      "name": "玉林市陆川县龙珠湖风景名胜区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "陆川县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市陆川县龙珠湖风景名胜区",
+        "龙珠湖风景名胜区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-41a9816427aded41",
+      "name": "玉林市陆川县龙颈瀑布景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "陆川县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市陆川县龙颈瀑布景区",
+        "龙颈瀑布景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-15231b7f39e94307",
+      "name": "博白县宴石山风景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "博白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f289f61fc6f4906b",
+      "name": "兴业县文体综合馆景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "兴业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-62e52bafc17f9a30",
+      "name": "兴业县燕山风景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "兴业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-bedb72b5c9fac946",
+      "name": "兴业县榜山古村景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "兴业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d766296e8e9ea502",
+      "name": "兴业鹿峰山风景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "兴业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-bd651f924f0163c7",
+      "name": "玉林市博物馆",
+      "city": "玉林",
+      "province": "广西",
+      "district": "玉州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市博物馆",
+        "博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-69d8c456e076aa46",
+      "name": "玉林市玉州区龟山公园景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "玉州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市玉州区龟山公园景区",
+        "龟山公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8d35a9f95e197601",
+      "name": "玉林市市园博园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "玉州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市市园博园",
+        "市园博园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e5c2184a9862d0ff",
+      "name": "玉林市玉州区狮子山公园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "玉州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区玉林市玉州区狮子山公园",
+        "狮子山公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-cc894197ff849eab",
+      "name": "玉林水月岩风景区",
+      "city": "玉林",
+      "province": "广西",
+      "district": "玉州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-0b1234b35433f2f0",
+      "name": "瓦氏夫人文化公园",
+      "city": "百色",
+      "province": "广西",
+      "district": "田阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f5bb62b1a7d73e5d",
+      "name": "田阳区20万亩农林生态休闲旅游区",
+      "city": "百色",
+      "province": "广西",
+      "district": "田阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-930a05e335c9deab",
+      "name": "百色市田东县十里莲塘景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "田东县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市田东县十里莲塘景区",
+        "十里莲塘景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7e4005e50181baca",
+      "name": "百色市田东县右江工农民主政府旧址景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "田东县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市田东县右江工农民主政府旧址景区",
+        "右江工农民主政府旧址景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-43a4515d277f532a",
+      "name": "德保云山独秀峰景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "德保县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-fbfe016ff3fb1aa5",
+      "name": "百色市靖西市渠洋湖景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市靖西市渠洋湖景区",
+        "渠洋湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7a8a5775b6f9e3a4",
+      "name": "靖西市岜蒙福洞山生态旅游景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1e4c5444c4aa0cd9",
+      "name": "百色市靖西市龙潭湿地公园",
+      "city": "百色",
+      "province": "广西",
+      "district": "靖西市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市靖西市龙潭湿地公园",
+        "龙潭湿地公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-92d8fabb76e3ba00",
+      "name": "百色市凌云县博物馆景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市凌云县博物馆景区",
+        "博物馆景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b464662034bb9a24",
+      "name": "凌云县泗水缤纷·桑梓平怀景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2d567f54439f4b2e",
+      "name": "凌云县泗水缤纷·红色彩架景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-98308a1d8f35682b",
+      "name": "百色市凌云县独秀峰景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市凌云县独秀峰景区",
+        "独秀峰景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-12222eaa50a3e49b",
+      "name": "百色市凌云县泗城文庙景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市凌云县泗城文庙景区",
+        "泗城文庙景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-039ed80aa98e5941",
+      "name": "百色市凌云县水源洞景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市凌云县水源洞景区",
+        "水源洞景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f7a1dcdf6e6d17a9",
+      "name": "百色市凌云县泗城州府景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市凌云县泗城州府景区",
+        "泗城州府景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-fc4caa6474691f6e",
+      "name": "凌云县纳灵河谷景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "凌云县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-13de156023d8b3be",
+      "name": "百色市乐业县乐业布柳河仙人桥景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市乐业县乐业布柳河仙人桥景区",
+        "乐业布柳河仙人桥景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8ef4664a21be6f5b",
+      "name": "百色市乐业县穿洞天坑景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市乐业县穿洞天坑景区",
+        "穿洞天坑景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-05a76bd2895d48a6",
+      "name": "百色市乐业县五台山森林公园景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市乐业县五台山森林公园景区",
+        "五台山森林公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d78940178116635c",
+      "name": "乐业县火卖户外探险康养基地",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7f11872a1faa80b6",
+      "name": "乐业县秀美百坭景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-380408cea4411f63",
+      "name": "乐业凤山世界地质公园景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3c359b29d25bd9c2",
+      "name": "乐业县红七红八军纪念馆景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-fe6d6da0d430b7df",
+      "name": "百色市乐业县罗妹莲花洞景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市乐业县罗妹莲花洞景区",
+        "罗妹莲花洞景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-f855d9e39bbbdce0",
+      "name": "乐业县兰花科普园景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "乐业县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3e7a82644a9fab38",
+      "name": "百色市田林县万吉山森林公园景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "田林县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区百色市田林县万吉山森林公园景区",
+        "万吉山森林公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e388ca97f7f0b6bc",
+      "name": "西林教案发生地景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "田林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-421ae34f38a1bc74",
+      "name": "隆林各族自治县腊仁欢乐水乡景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "隆林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-03bee93466c21a8c",
+      "name": "隆林三冲缘高山茶园旅游区",
+      "city": "百色",
+      "province": "广西",
+      "district": "隆林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-6477502e7831534a",
+      "name": "隆林县后龙山森林公园景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "隆林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-2ec914cb5f908739",
+      "name": "隆林县张家寨民俗村景区",
+      "city": "百色",
+      "province": "广西",
+      "district": "隆林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-19c5ea3f373300db",
+      "name": "贺州市客家围屋",
+      "city": "贺州",
+      "province": "广西",
+      "district": "八步区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市客家围屋",
+        "客家围屋"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e0fb364e7d47fec0",
+      "name": "贺州市贺州博学园",
+      "city": "贺州",
+      "province": "广西",
+      "district": "八步区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市贺州博学园",
+        "贺州博学园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-01e4b73b5ed0918f",
+      "name": "八步区里松云瑶谷温泉景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "八步区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-1ecbbab065fb0fb5",
+      "name": "善华人文生态景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "八步区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-4f86adecda18751c",
+      "name": "贺州市钟山县钟山状元峰景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "钟山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市钟山县钟山状元峰景区",
+        "钟山状元峰景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9ada0a27e7c97199",
+      "name": "钟山水墨田园景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "钟山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9f1a9e99acb6c5a4",
+      "name": "钟山大田古村景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "钟山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-d20c3b77d1ce5757",
+      "name": "钟山石龙乡贤文化旅游景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "钟山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-8b8c9c1965853b67",
+      "name": "故乡茶博园",
+      "city": "贺州",
+      "province": "广西",
+      "district": "昭平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-753af779d1c550f0",
+      "name": "贺州市富川瑶族自治县富川瑞光公园景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市富川瑶族自治县富川瑞光公园景区",
+        "富川瑞光公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-d83ae24b9b477cf8",
+      "name": "贺州市富川瑶族自治县富川秀水状元村景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区贺州市富川瑶族自治县富川秀水状元村景区",
+        "富川秀水状元村景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7672c921e81bb038",
+      "name": "贺州市华润循环经济工业旅游区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "华润循环经济工业旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-164d7979ad4dfdd1",
+      "name": "富川瑶族自治县白沙坪江时光记忆景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7656802c9b5de695",
+      "name": "富川瑶族自治县深坡耕读古村景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-a265e617cdfa7758",
+      "name": "富川瑶族自治县福溪古瑶寨景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-74b940b127f9d452",
+      "name": "金城江龙江第一湾姆洛甲女神谷景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "金城江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-47bc9eb4e0edf2c6",
+      "name": "金城江阅兵纪念馆景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "金城江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-8cfd7390b4bafc1a",
+      "name": "金城江小三峡旅游景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "金城江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-22a11569134800e5",
+      "name": "河池市宜州市嘉联丝绸工业园",
+      "city": "河池",
+      "province": "广西",
+      "district": "宜州区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市宜州市嘉联丝绸工业园",
+        "宜州市嘉联丝绸工业园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-38a5a6738e2a3393",
+      "name": "河池宜州拉浪生态休闲区",
+      "city": "河池",
+      "province": "广西",
+      "district": "宜州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b26dd6ef60227ad9",
+      "name": "罗城天河彩虹谷景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "罗城仫佬族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-bebf5481758bbd2f",
+      "name": "罗城天龙泉景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "罗城仫佬族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-3a98fb37868c1827",
+      "name": "罗城天门山景区",
+      "city": "河池",
+      "province": "广西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-fc7cdea7e1fd7bde",
+      "name": "河池市南丹县铜江公园景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市南丹县铜江公园景区",
+        "铜江公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-59622912d2bd211c",
+      "name": "河池市南丹县大厂镇杨州爱国主义教育基地",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市南丹县大厂镇杨州爱国主义教育基地",
+        "大厂镇杨州爱国主义教育基地"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-5c2020667a29f512",
+      "name": "河池市南丹县羊角山公园",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市南丹县羊角山公园",
+        "羊角山公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-3bd2f7da2fdff795",
+      "name": "河池市南丹县蛮降农耕旅游景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市南丹县蛮降农耕旅游景区",
+        "蛮降农耕旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0a8302316225dc2d",
+      "name": "南丹里湖白裤瑶生态博物馆",
+      "city": "河池",
+      "province": "广西",
+      "district": "南丹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-9c3843390f7d9932",
+      "name": "河池市东兰民间铜鼓收藏馆",
+      "city": "河池",
+      "province": "广西",
+      "district": "东兰县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市东兰民间铜鼓收藏馆",
+        "东兰民间铜鼓收藏馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7738a39ec942a906",
+      "name": "河池市东兰县天宝山景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "东兰县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市东兰县天宝山景区",
+        "天宝山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-43d362776d406179",
+      "name": "东兰县武夷侯公园",
+      "city": "河池",
+      "province": "广西",
+      "district": "东兰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-76c13f036fe726f1",
+      "name": "东兰县三弄弄宁瑶族风情村",
+      "city": "河池",
+      "province": "广西",
+      "district": "东兰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-5c61086a179da4b6",
+      "name": "河池市巴马瑶族自治县西山红色旅游区",
+      "city": "河池",
+      "province": "广西",
+      "district": "巴马瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市巴马瑶族自治县西山红色旅游区",
+        "西山红色旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8e9e508ce72255f9",
+      "name": "河池市巴马瑶族自治县活泉水文化景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "巴马瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市巴马瑶族自治县活泉水文化景区",
+        "活泉水文化景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c1bdf68112908468",
+      "name": "凤山万寿谷景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "凤山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-26b2696b6ed39984",
+      "name": "河池市都安瑶族自治县民族博物馆",
+      "city": "河池",
+      "province": "广西",
+      "district": "都安瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市都安瑶族自治县民族博物馆",
+        "民族博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8b36c400e48ac00b",
+      "name": "都安书画纸工业旅游区",
+      "city": "河池",
+      "province": "广西",
+      "district": "都安瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b254ed2ff811c336",
+      "name": "都安密洛陀野生葡萄红酒酿造基地",
+      "city": "河池",
+      "province": "广西",
+      "district": "都安瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-dc08e51283560fb3",
+      "name": "大化县滇桂黔边纵队桂西区指挥部旧址",
+      "city": "河池",
+      "province": "广西",
+      "district": "大化瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-8a446f450ff327e6",
+      "name": "河池市大化瑶族自治县“夜街”景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "大化瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市大化瑶族自治县“夜街”景区",
+        "“夜街”景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c87432e0cd62b7e5",
+      "name": "河池市大化瑶族自治县水岸廊桥景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "大化瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区河池市大化瑶族自治县水岸廊桥景区",
+        "水岸廊桥景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a46f8e802e34ebd6",
+      "name": "天峨天龙湖景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "天峨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-f26649a20334dd9c",
+      "name": "川洞河燕子湖景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "天峨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-de6b215c75b2223f",
+      "name": "天峨云岭梦乡景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "天峨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-72f8060b3cda0787",
+      "name": "天峨东西文学馆景区",
+      "city": "河池",
+      "province": "广西",
+      "district": "天峨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-83333613ba0498ab",
+      "name": "来宾市兴宾区来宾市桂中水城盘古文化公园景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "兴宾区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市兴宾区来宾市桂中水城盘古文化公园景区",
+        "桂中水城盘古文化公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7f16b87845612086",
+      "name": "来宾市武宣县文庙景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "武宣县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市武宣县文庙景区",
+        "文庙景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-6478a285ccedbef2",
+      "name": "来宾市武宣县东乡红色旅游区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "武宣县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市武宣县东乡红色旅游区",
+        "东乡红色旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-04c27ee536f1ab45",
+      "name": "来宾市象州县象郡文化公园",
+      "city": "来宾",
+      "province": "广西",
+      "district": "象州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市象州县象郡文化公园",
+        "象郡文化公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b4d3ed641dc00dc5",
+      "name": "来宾市象州县罗秀镇纳禄景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "象州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市象州县罗秀镇纳禄景区",
+        "罗秀镇纳禄景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-22aa2d4b68412314",
+      "name": "来宾市忻城县盘鹤岭森林公园",
+      "city": "来宾",
+      "province": "广西",
+      "district": "忻城县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市忻城县盘鹤岭森林公园",
+        "盘鹤岭森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dcb491916d9bda55",
+      "name": "来宾市忻城县忻城马泗都宜忻革命根据地景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "忻城县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市忻城县忻城马泗都宜忻革命根据地景区",
+        "忻城马泗都宜忻革命根据地景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-240387f0f08f57de",
+      "name": "来宾市合山市红水河公园景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "忻城县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市合山市红水河公园景区",
+        "合山市红水河公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c8b77a514799336d",
+      "name": "来宾市合山市国家矿山公园景区里兰园区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "合山市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市合山市国家矿山公园景区里兰园区",
+        "国家矿山公园景区里兰园区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-aab84bace7b2621d",
+      "name": "来宾市合山市百年老矿.第一口井历史文化景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "合山市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市合山市百年老矿.第一口井历史文化景区",
+        "百年老矿.第一口井历史文化景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-211e8624c3844b57",
+      "name": "来宾市合山市奇石文化公园景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "合山市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市合山市奇石文化公园景区",
+        "奇石文化公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9dd1453ee18f5531",
+      "name": "来宾市合山市虎鹰工业旅游景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "合山市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市合山市虎鹰工业旅游景区",
+        "虎鹰工业旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-bbba7898c7f4e8b4",
+      "name": "来宾市金秀瑶族自治县六段拉珈景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市金秀瑶族自治县六段拉珈景区",
+        "六段拉珈景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-df041302413443fd",
+      "name": "来宾市金秀瑶族自治县青山瀑布景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "金秀瑶族自治县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区来宾市金秀瑶族自治县青山瀑布景区",
+        "青山瀑布景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-8313c7a410b70c23",
+      "name": "扶绥县炎鑫景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "扶绥县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e73764661fcae9d8",
+      "name": "崇左市扶绥逐羊景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "扶绥县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市扶绥逐羊景区",
+        "扶绥逐羊景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-26f8f0ccaecdbf92",
+      "name": "崇左市大新县小灵珑景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市大新县小灵珑景区",
+        "小灵珑景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-9bb93134ac535f01",
+      "name": "崇左市大新县凤凰岭景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市大新县凤凰岭景区",
+        "凤凰岭景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-c773cea9222bb3ed",
+      "name": "崇左市大新县黑水河景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "大新县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市大新县黑水河景区",
+        "黑水河景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-34185c803c07f4ea",
+      "name": "天等县博物馆",
+      "city": "崇左",
+      "province": "广西",
+      "district": "天等县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-e467e2145f5135d2",
+      "name": "崇左市天等县天椒乐园",
+      "city": "崇左",
+      "province": "广西",
+      "district": "天等县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市天等县天椒乐园",
+        "天椒乐园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-12c16a089d446b52",
+      "name": "崇左市天等县都康田园景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "天等县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市天等县都康田园景区",
+        "都康田园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-eb47ed2ae9ec7f21",
+      "name": "宁明县狮子头森林公园",
+      "city": "崇左",
+      "province": "广西",
+      "district": "宁明县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-23dc94e6571c3aad",
+      "name": "龙州县独山景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "龙州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-dd494778f0b2be0d",
+      "name": "龙州县业秀园景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "龙州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-7ccd459d28a4a17b",
+      "name": "崇左市龙州县跑马洞景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "龙州县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市龙州县跑马洞景区",
+        "跑马洞景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-52d1c1a7f6503eb3",
+      "name": "龙州县胡志明展馆",
+      "city": "崇左",
+      "province": "广西",
+      "district": "龙州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-ab9a8342fce8fc58",
+      "name": "凭祥市华夏龟谷生态旅游度假区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-b7bf24b18f519a56",
+      "name": "崇左市凭祥市兰花谷景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市兰花谷景区",
+        "兰花谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-a56cf5df6614d210",
+      "name": "崇左市凭祥市平岗岭地下长城景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市平岗岭地下长城景区",
+        "平岗岭地下长城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7548a2567c8bcd72",
+      "name": "崇左市凭祥市城市规划馆",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市城市规划馆",
+        "城市规划馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-985b265404696e9b",
+      "name": "崇左市凭祥市世界珍稀林木生态园景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市世界珍稀林木生态园景区",
+        "世界珍稀林木生态园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-b7f51cb15b4595ff",
+      "name": "崇左市凭祥市白云山生态公园",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市白云山生态公园",
+        "白云山生态公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-aa2ad35fee6a2dcf",
+      "name": "崇左市凭祥市浦寨文化旅游不夜城景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "凭祥市",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区崇左市凭祥市浦寨文化旅游不夜城景区",
+        "浦寨文化旅游不夜城景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-aeacd4f8426a3401",
+      "name": "崇左市骆越文化园",
+      "city": "崇左",
+      "province": "广西",
+      "district": "江州区",
+      "adcode": null,
+      "aliases": [
+        "骆越文化园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-49994c97a57f140b",
+      "name": "崇左市壮族博物馆",
+      "city": "崇左",
+      "province": "广西",
+      "district": "江州区",
+      "adcode": null,
+      "aliases": [
+        "壮族博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-e6e081eaa4faa7f2",
+      "name": "龙腾漂流景区",
+      "city": "崇左",
+      "province": "广西",
+      "district": "江州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-6f602fe7cca0c619",
+      "name": "钦州市灵山县锦泉生态旅游度假村",
+      "city": "钦州",
+      "province": "广西",
+      "district": "灵山县",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市灵山县锦泉生态旅游度假村",
+        "锦泉生态旅游度假村"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-0fae71b4c63a19b8",
+      "name": "钦州市钦南区钦州市北部湾坭兴玉陶景区",
+      "city": "钦州",
+      "province": "广西",
+      "district": "钦南区",
+      "adcode": null,
+      "aliases": [
+        "广西壮族自治区钦州市钦南区钦州市北部湾坭兴玉陶景区",
+        "北部湾坭兴玉陶景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-7f2c0b50e18cc677",
+      "name": "玉林市欢天喜地园艺乐园",
+      "city": "玉林",
+      "province": "广西",
+      "district": "北流市",
+      "adcode": null,
+      "aliases": [
+        "欢天喜地园艺乐园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-dbaff8dda52f9d79",
+      "name": "富川瑶族自治县潇贺古道高桥景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-51766ba8bc052d8e",
+      "name": "富川瑶族自治县黄竹生态休闲景区",
+      "city": "贺州",
+      "province": "广西",
+      "district": "富川瑶族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-c2635365817d2091",
+      "name": "金海公园景区",
+      "city": "来宾",
+      "province": "广西",
+      "district": "兴宾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangxi-232db3d344bd68fb",
+      "name": "桂林象山游览区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "象山区",
+      "adcode": null,
+      "aliases": [
+        "桂林象鼻山",
+        "象鼻山游览区",
+        "象山公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-94d0c861326de9b2",
+      "name": "桂林两江四湖游览区",
+      "city": "桂林",
+      "province": "广西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "两江四湖游览区",
+        "两江四湖游船"
+      ]
+    },
+    {
+      "id": "cn-local-guangxi-08e6f026290e5226",
+      "name": "阳朔遇龙河景区",
+      "city": "桂林",
+      "province": "广西",
+      "district": "阳朔县",
+      "adcode": null,
+      "aliases": [
+        "遇龙河",
+        "遇龙河漂流",
+        "遇龙河竹筏"
+      ]
+    }
+  ]
+}

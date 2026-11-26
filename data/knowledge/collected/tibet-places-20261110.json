@@ -1,0 +1,1907 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-632",
+      "name": "拉萨市布达拉宫景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "布达拉宫景区",
+        "布达拉宫"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-618",
+      "name": "拉萨市大昭寺景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "大昭寺景区",
+        "大昭寺"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-597",
+      "name": "日喀则市扎什伦布寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "扎什伦布寺景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-604",
+      "name": "林芝市巴松措景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "巴松措景区",
+        "巴松措风景旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-575",
+      "name": "林芝市雅鲁藏布大峡谷景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "雅鲁藏布大峡谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-tibet-b557aff0f11f2b0a",
+      "name": "罗布林卡",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-69868cd4abf973b1",
+      "name": "西藏博物馆",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5c53506448a71aa9",
+      "name": "哲蚌寺",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-318827e597f0029a",
+      "name": "牦牛博物馆",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1b300b00f2945c5e",
+      "name": "西藏自然科学博物馆",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-fc3c4f16ff856a9d",
+      "name": "文成公主藏文化风情园景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-07cb2edd04c2402d",
+      "name": "象雄美朵景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-26e763c4982e4f6d",
+      "name": "纳木错扎西岛景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-54fea636cb176bb7",
+      "name": "“藏域星球”天文体验馆",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-73440ad28e248bde",
+      "name": "拉萨市秀色才纳景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1db886583a8e424e",
+      "name": "拉萨市曲水西藏野生动物保护园",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-bf547ba2c1532d26",
+      "name": "拉萨市文创园区南山公园",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-0b9ae39da162c2e4",
+      "name": "拉萨市经开区莲花之宝中华藏瓷文化旅游体验园景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-43c53b8e36d64094",
+      "name": "萨迦寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3888487ca2f98aef",
+      "name": "萨迦古城景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2377ffda2fce241b",
+      "name": "珠峰景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-d1d21b25c7e969d1",
+      "name": "亚东县国门巴夏景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-808a816d5f5f9a9a",
+      "name": "江孜英雄古城",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-60b665f82f9e12ac",
+      "name": "康马县朗东片区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-139a4d6bacf1c1c4",
+      "name": "日喀则吉隆县吉隆沟旅游景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-238044acad0170bf",
+      "name": "日喀则康马县崇巴雍错景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1d6990e83cf871d8",
+      "name": "日喀则定结县奇林峡景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-68cd152899560e5a",
+      "name": "冈仁波齐玛旁雍措景区",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-298a194c1edc12b0",
+      "name": "阿里地区日土县班公湖景区",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-7f332a116ee6c916",
+      "name": "阿里地区札达县古格文化遗址公园",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-0b1db7aa5690f19d",
+      "name": "昌珠寺旅游景区",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-f311e70c3821b5a5",
+      "name": "玉麦自然人文景区",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-f86c4fde9810a759",
+      "name": "桑耶寺",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-c3d87e302925a954",
+      "name": "羊卓雍措",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-db4bc5e7e9fc54e8",
+      "name": "山南乃东区雍布拉康景区",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-14e3d8875c2e6501",
+      "name": "尼玛县当惹雍措景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-a29b2ecf53416e63",
+      "name": "比如•唐蕃古道文化旅游景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3e86d88261505047",
+      "name": "那曲市比如县萨普旅游景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-fb7d9228803819c4",
+      "name": "千年古盐田民俗旅游风景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-063f1de7f00c7574",
+      "name": "西藏解放第一村景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-d522418dac33b1db",
+      "name": "类乌齐康巴花都",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-c479f7b5f5a70d93",
+      "name": "三色湖景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-8f3d55df01e63296",
+      "name": "昌都市丁青县天穹孜珠景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-7bd66dff2041a2a7",
+      "name": "卡定沟",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-fcb37745f5362dcc",
+      "name": "世界柏树王园林景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-0ee91d658c93ebf9",
+      "name": "米堆冰川景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-26aa463eddc95208",
+      "name": "波密红楼红色系列景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2760edccc45381a5",
+      "name": "鲁朗景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-54a4e718648cf492",
+      "name": "林则生态文化旅游景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-b92e696faf75126a",
+      "name": "林芝市波密县嘎朗湖景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-068fed9942ecc2d3",
+      "name": "林芝市巴宜区措木及日景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-48742da42f6e3105",
+      "name": "果果塘景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-ab554e0d3a03fdda",
+      "name": "娘热民俗风情园",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-fb6bec1bfcde3b76",
+      "name": "尼木吞巴",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-8a2bbf5181696ab7",
+      "name": "净土智昭产业园区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-168a9d11e695a65f",
+      "name": "藏游坛城景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-90f30e20f70e7d99",
+      "name": "夏扎大院旅游景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-d640308134420043",
+      "name": "达孜工业园区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2cdd5373cdc01b9b",
+      "name": "藏草宜生生物科技(工业)园",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-60263c4bfde23b02",
+      "name": "西藏优敏芭文化产业园旅游景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-7a72fd87c1133274",
+      "name": "西藏毛主席像章博物馆",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-e24a16bb64604872",
+      "name": "林周农场",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5c025738fbff59a5",
+      "name": "林周县热振森林公园景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-b42fdbb6e82199d9",
+      "name": "城关区吉本岗艺术中心景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-123d1ec273c66e82",
+      "name": "堆龙德庆区雄巴拉曲景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3e668b2a4a0a4f04",
+      "name": "林周县神秘树林景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5bbfbc21a675c028",
+      "name": "林周县吉隆营地景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-b6c76a2c89df926f",
+      "name": "高新区达东景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-519d9ed247b8c5e3",
+      "name": "达孜叶巴沟景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-b3696359499636b1",
+      "name": "甲玛景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5cfdb44212af8ae5",
+      "name": "珠峰农业科技博览园",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-697af0840df559de",
+      "name": "日喀则市桑珠孜区青稞博物馆",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-b67611b4a55d848b",
+      "name": "纳唐寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1317d98b79eb0b52",
+      "name": "恩贡寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-b90cbf68c6f4a57b",
+      "name": "俄尔寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-7c3cdbf95eb6fedb",
+      "name": "夏鲁寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3b29344cbc6459ae",
+      "name": "扎西吉培寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-119ae97d67f164f1",
+      "name": "卡嘎温泉旅游小镇",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-9a9308711101d0c1",
+      "name": "甘旦曲果林寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-87f35a72e54fac13",
+      "name": "热拉雍仲林寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1060cf2bd371d43f",
+      "name": "拉孜曲德寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-814e6d67ce1f5daf",
+      "name": "彭措林寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-cb02c9bfe9c393ad",
+      "name": "昂仁曲德寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4130ca2eece2c8fd",
+      "name": "日吾其金塔景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-a92e928f72fdbb09",
+      "name": "帕巴寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-61d1a69cfa01dd82",
+      "name": "吉普峡谷景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5c981949d0860b19",
+      "name": "吉隆县达曼景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-e7878d59b30c270e",
+      "name": "雪山云梦·吉隆热玛景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-dc3d2f252da4258e",
+      "name": "帕拉庄园景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-acf5ffb836f9705b",
+      "name": "嘎布久嘎生态民俗村",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3797e9e53c9b1d66",
+      "name": "强钦寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-8c98ca1623aa16f7",
+      "name": "多情湖景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-695490212cc6157a",
+      "name": "野人谷景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-85242dc394a399d2",
+      "name": "乃堆拉杜鹃花海景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-cb208aac88451b87",
+      "name": "东嘎寺",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5aad07fdc86df8fb",
+      "name": "曲果德庆林寺、贡巴强桑旦曲布寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-ca60d95e23c459e8",
+      "name": "多布扎湖景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4d9cbf69225c7f7b",
+      "name": "阿布入寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-ac57f5789771a327",
+      "name": "羌姆石窟景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-32f133b7f20df483",
+      "name": "美女湖景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3452d6986c48df35",
+      "name": "定结县陈塘沟景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-acea4ef69121b718",
+      "name": "江孜红河谷现代农业科技示范园区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-6ee1e52cd99f5a88",
+      "name": "曲登尼玛",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-7d43d7ad84851bf2",
+      "name": "敏珠林寺",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5118c45982061d36",
+      "name": "拉加里王宫",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2ade15fd800ff34d",
+      "name": "藏王陵",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-a61947beb381a2b9",
+      "name": "普姆雍措",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-ad5c3d2450af947f",
+      "name": "岗布冰川40冰川",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-6ad925bf1e9a52a9",
+      "name": "沃卡温泉",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4590891313e6e32c",
+      "name": "勒布沟",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3b191d9af1092794",
+      "name": "拉姆拉错景区",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4146f29115875cbd",
+      "name": "夜半峰声西藏蜜蜂文化主题生态体验馆",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2d1a9b0e8a3d961d",
+      "name": "洛扎县卡久景区",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-ad192652805d6ae6",
+      "name": "乃东区扎西曲登景区",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-6b4a3c2a78abfe0e",
+      "name": "琼结县强吉西藏青稞酒第一村景区",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-0f0b8c983cec3ea9",
+      "name": "措美县哲古景区",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-6b0d63e3097fad36",
+      "name": "夯措湿地暗夜星空景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-caff16e665510f46",
+      "name": "嘎尔德休闲牧场景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-38cecf2274e4d5fc",
+      "name": "青藏地心谷·门莫溶洞文化旅游景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4a55a56a318dfc88",
+      "name": "玉泽温泉康养景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-f5208718dfa7b213",
+      "name": "纳木错圣象天门景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1f2e2166c0d321fd",
+      "name": "嘉黎县独俊大峡谷景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1b85229dfb2727e5",
+      "name": "安多县唐古拉天下第一道班景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-660bd1bc67accb49",
+      "name": "聂荣县嘎确牧场景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4211603076aefc52",
+      "name": "比如县那曲红色第一村景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2b6ab4234af31ed3",
+      "name": "比如县帕拉民俗文化旅游区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1b05dd50cc98fa41",
+      "name": "索县穹雄沟景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2adb377a7e1193fc",
+      "name": "索县赞丹雪景区",
+      "city": "那曲",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-9cec264c564a1107",
+      "name": "强巴林寺景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3a3c65a83a7a023d",
+      "name": "茶马城旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-bb9708e47a2bf9ff",
+      "name": "嘎玛藏艺谷景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5ede870f565d9ae1",
+      "name": "谷布山旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-ee5fe75c1b0d019e",
+      "name": "布托湖旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-945a07d091f0a4f1",
+      "name": "布迦雪山旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-13014c215f064744",
+      "name": "然乌湖旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-7c70017c5afc828e",
+      "name": "多拉山旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-885e13041f859eb8",
+      "name": "天路72拐旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1592068c1fcec26b",
+      "name": "香堆古镇旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-f03472fa400b8f37",
+      "name": "吉塘温泉小镇旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-75bc3074823bb23d",
+      "name": "夏乌民俗村旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-e909584f1114aa9d",
+      "name": "雪巴沟旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-e7cd649963035cb6",
+      "name": "伊日大峡谷旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5b4b09feecf421ab",
+      "name": "查杰玛大殿景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1fb2e2e7486e20c5",
+      "name": "硕督古镇景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1a570e84c5e66bc7",
+      "name": "卓玛朗错湖",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-e86d83ccd17322ca",
+      "name": "东坝民居景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-404980152c539ccb",
+      "name": "美玉草原景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2e0d2a60f9a9d570",
+      "name": "烔拉措景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3789e4e25cfd6c3e",
+      "name": "卡若区珠古拉山旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-9839c0e1ad185054",
+      "name": "边坝县热玉大峡谷旅游景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-480ea0102657086b",
+      "name": "科迦寺景区",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-06a1352ba039e51f",
+      "name": "托林寺景区",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-eb7becbea113486d",
+      "name": "皮央东嘎洞窟遗址",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-0e20ff1123cd2997",
+      "name": "穹窿银城景区",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-d032a2c25c1771ca",
+      "name": "香孜五彩土林景区",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-25fd02d3aed52864",
+      "name": "扎日南木措景区",
+      "city": "阿里",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-bd0cbaf49a3cdb1d",
+      "name": "尼洋阁景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-b304ebab53bf6461",
+      "name": "秀巴古堡",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-d450a1c13e2c2cd4",
+      "name": "岗云杉林",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-74e3c87ccae071da",
+      "name": "千年核桃王景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-35e80be28cd884fc",
+      "name": "冲康庄园景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-131bdaa6c2fcdac2",
+      "name": "英雄坡",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-fbd33114ff507d72",
+      "name": "察隅县沙琼僜人民俗村",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-d11b1445a4d4a32e",
+      "name": "苯日景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-27c08e9ace8d1768",
+      "name": "墨脱县格林景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4554c9d652a64f47",
+      "name": "墨脱县仁青崩景区",
+      "city": "林芝",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5d3ba6edc635a70c",
+      "name": "德仲温泉",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-431d31a425a50a80",
+      "name": "思金拉措湖",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-9a0fb8ad92d700af",
+      "name": "西藏甘露藏药工业园",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3ec9954885f00596",
+      "name": "擦擦文化展览馆",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2f885c9f446650a6",
+      "name": "西藏娃哈哈食品工业园景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-29edb102571ec9be",
+      "name": "达普天文历算台",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-da5cbc8dad65838e",
+      "name": "静苑农场",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-2f1dc62705407348",
+      "name": "藏毯体验中心",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-ba316d956687df10",
+      "name": "尼木县琼穆岗嘎雪山景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-f604b89813ae5c0f",
+      "name": "尼木县卡如景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-9f8c4bb100070acc",
+      "name": "曲水县碧秀庄园景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4ad1388258f408e2",
+      "name": "城关区嘎卓卓休闲露营基地",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-f4cfbdc97450aead",
+      "name": "拉萨市堆绣唐卡传习基地",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-25f1dad084ed4cd3",
+      "name": "拉萨之眼景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-a6430a7de2006a55",
+      "name": "桑珠曲顶寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-3a6c0136941d83d1",
+      "name": "阿热湿地旅游景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-51722ba21ef9a942",
+      "name": "7100工业旅游景区",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-0181333cd2a19e99",
+      "name": "日嘉寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-8c36e0ab67f767ab",
+      "name": "欧曲山景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-f8628c44360c6a90",
+      "name": "卡若拉冰川景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-efd98ef2471498eb",
+      "name": "色吾沟寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-99114805bd26fca7",
+      "name": "刚钦寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-05f899834abcebef",
+      "name": "扎桑寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-5ab09c1f46ec815a",
+      "name": "色热珠德寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-53ce61398fffa11a",
+      "name": "参卓林寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-062edb817e0d384d",
+      "name": "真桑寺",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-fe48194efed4e29b",
+      "name": "聂拉木县甲谐文化旅游景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-ed40803ab3b9e536",
+      "name": "扎央宗",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-33a28ea4ae0183fd",
+      "name": "宗贡布",
+      "city": "山南",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-de1ebc9e1eb94038",
+      "name": "吉荣峡谷景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1fb07449d571c61d",
+      "name": "莽措湖景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-15d79e3aea161f66",
+      "name": "尼果寺景区",
+      "city": "昌都",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-baa1b51f4a51af89",
+      "name": "帕索寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-9ef57a134c829dd4",
+      "name": "色多坚寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-c055689bb2d55d36",
+      "name": "年木巴钦皓寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-1f0c3d9b7d0d85d2",
+      "name": "达那土登寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-367469d84dc5db8d",
+      "name": "森都寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-853041f979a35d04",
+      "name": "孜东曲德寺松南迦寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-76d47380851f6c39",
+      "name": "雄雄寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-7b1940fee8880d46",
+      "name": "达那寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-0f289ba68957299a",
+      "name": "杂布寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-4f3e2490af6969e4",
+      "name": "热龙寺景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-tibet-97dadb8463451b47",
+      "name": "聂拉木县门布旅游景区",
+      "city": "日喀则",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-xz-lhasa-barkhor",
+      "name": "八廓街",
+      "city": "拉萨",
+      "province": "西藏",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    }
+  ]
+}

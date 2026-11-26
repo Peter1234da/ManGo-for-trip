@@ -1,0 +1,838 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-387",
+      "name": "三亚市南山文化旅游区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "南山文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-385",
+      "name": "三亚市南山大小洞天旅游区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "南山大小洞天旅游区",
+        "大小洞天旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-380",
+      "name": "三亚市蜈支洲岛旅游区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "蜈支洲岛旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26442",
+      "name": "三亚市天涯海角游览区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "天涯海角游览区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-382",
+      "name": "陵水县分界洲岛旅游区",
+      "city": "陵水",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "海南分界洲岛旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-384",
+      "name": "保亭县呀诺达雨林文化旅游区",
+      "city": "保亭",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "海南呀诺达雨林文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-381",
+      "name": "保亭县海南槟榔谷黎苗文化旅游区",
+      "city": "保亭",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "海南槟榔谷黎苗文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-hainan-f35af14d4f7ae10b",
+      "name": "中国雷琼海口火山群世界地质公园",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-7c11f7e20b890cf9",
+      "name": "海南热带野生动植物园",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-06037f13f1692ff0",
+      "name": "假日海滩旅游区",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-40a06d1829cab930",
+      "name": "海口观澜湖旅游度假区",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-e0fb1b248b620c86",
+      "name": "海南省博物馆",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-adbf372a402c24e2",
+      "name": "海南长影奇幻乐园",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-08eb54b2775f6a4a",
+      "name": "海口骑楼建筑历史文化街区",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-c00fdbbeacad3e43",
+      "name": "海瑞文化公园",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-3221cb4b7c3fe68f",
+      "name": "海口东寨港红树林旅游区",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-00ea2dbcd6a8fbed",
+      "name": "亚龙湾热带天堂森林旅游区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-d515b35d504c20c8",
+      "name": "鹿回头风景区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-edddb32a1a35c1b7",
+      "name": "三亚西岛海洋文化旅游区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-555f04dd218b4326",
+      "name": "三亚亚特兰蒂斯景区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-0b372bba96bd6a2b",
+      "name": "三亚红色娘子军演艺公园景区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-e34b4334e9d50cba",
+      "name": "三亚大东海旅游区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-a3874717589f6c69",
+      "name": "三亚国际免税城旅游区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-67d7ed0cf8ebcfdd",
+      "name": "海南儋州石花水洞地质公园",
+      "city": "儋州",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-36363c04a29eea32",
+      "name": "儋州东坡文化旅游区",
+      "city": "儋州",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-1c25a869edf134ef",
+      "name": "五指山红峡谷文化旅游区",
+      "city": "五指山",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-59605fe61f0c6fe1",
+      "name": "五指山革命根据地纪念园景区",
+      "city": "五指山",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-b9ac977f191da146",
+      "name": "海南铜鼓岭景区",
+      "city": "文昌",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-15aea494c78ec578",
+      "name": "宋氏祖居景区",
+      "city": "文昌",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-fba26e90d1b1ec43",
+      "name": "椰子大观园",
+      "city": "文昌",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-b7b92eb2fc8fedf7",
+      "name": "博鳌亚洲论坛永久会址景区",
+      "city": "琼海",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-613c60b58397d469",
+      "name": "中国(海南)南海博物馆",
+      "city": "琼海",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-44302f9c64e26d25",
+      "name": "海南白石岭旅游区",
+      "city": "琼海",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-ef4d2aecfb5ba2e9",
+      "name": "世界热带水果之窗",
+      "city": "琼海",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-accce660a73c3357",
+      "name": "兴隆热带植物园",
+      "city": "万宁",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-148cc8eb25233e55",
+      "name": "海南花梨谷文化旅游区",
+      "city": "东方",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-252cb4451c115b46",
+      "name": "东方娥仙岭生态文化旅游区",
+      "city": "东方",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-92876aa643db51c0",
+      "name": "海南文笔峰盘古文化旅游区",
+      "city": "定安",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-434676d945a08511",
+      "name": "母瑞山红色文化旅游区",
+      "city": "定安",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-7da33b545e4b36c1",
+      "name": "屯昌梦幻香山旅游区",
+      "city": "屯昌",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-d96a7434288cdba5",
+      "name": "福山咖啡文化风情镇旅游区",
+      "city": "澄迈",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-19a44d886f7ac774",
+      "name": "海南解放公园",
+      "city": "临高",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-fea4dd207b360083",
+      "name": "清水湾景区",
+      "city": "陵水",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-1b570c380814fb5c",
+      "name": "南湾猴岛生态旅游区",
+      "city": "陵水",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-9e73f995a38724d0",
+      "name": "海南海洋欢乐世界",
+      "city": "陵水",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-15a3c34e3c87444a",
+      "name": "七仙岭温泉国家森林公园",
+      "city": "保亭",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-77728e586b9953ce",
+      "name": "海南神玉岛文化旅游区",
+      "city": "保亭",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-d17e3b223d6ee646",
+      "name": "海南百花岭热带雨林文化旅游区",
+      "city": "琼中",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-8361d6abea738d7a",
+      "name": "五公祠",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-33b02a73b7b77ec4",
+      "name": "海口市秀英炮台景区",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-386f47d28bd89a93",
+      "name": "海口热带农业科技博览园景区",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-2337aced697604b2",
+      "name": "三亚水稻国家公园",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-9a56d4dfc143cc60",
+      "name": "三亚凤凰岭海誓山盟景区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-8e48e8983590ebb9",
+      "name": "亚龙湾国际玫瑰谷",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-c6d2829e266f714b",
+      "name": "亚龙湾海底世界",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-868618233ff298a1",
+      "name": "三亚天行森林公园景区",
+      "city": "三亚",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-2e9c08d3f14a922a",
+      "name": "海南热带植物园",
+      "city": "儋州",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-1a40eca4acd852e7",
+      "name": "海南火莲花地质景区",
+      "city": "儋州",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-a2d03c83880955d9",
+      "name": "儋州热带农业科技博览园",
+      "city": "儋州",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-c530504f808d0708",
+      "name": "巴厘村景区",
+      "city": "万宁",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-25d46e95c2c680f3",
+      "name": "兴隆南药园",
+      "city": "万宁",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-1b427636e1a2f939",
+      "name": "M1咖啡奇幻工场",
+      "city": "万宁",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-d28cc0d9b6598804",
+      "name": "兴隆咖啡文化园",
+      "city": "万宁",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-ffce9c9e06a4e5dd",
+      "name": "东山岭文化旅游区",
+      "city": "万宁",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-856fc9fe52e3bc4f",
+      "name": "文昌孔庙",
+      "city": "文昌",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-c58f566a56a43a6c",
+      "name": "春光椰子王国",
+      "city": "文昌",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-eccb2ba382d7da22",
+      "name": "石头公园",
+      "city": "文昌",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-1f7e70ef43b8e33b",
+      "name": "海南省民族博物馆",
+      "city": "五指山",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-d0dac561fff09a84",
+      "name": "五指山方诺寨热带雨林风景区",
+      "city": "五指山",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-54356ebc0028a2f6",
+      "name": "海南热带雨林国家公园尖峰岭景区",
+      "city": "乐东",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-8fa0f8b0d8486f81",
+      "name": "海南热带飞禽世界景区",
+      "city": "定安",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-72b9bdff6aad0114",
+      "name": "海南霸王岭国家森林公园景区",
+      "city": "昌江",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-6d2285370fa9470b",
+      "name": "海南茶溪谷旅游区",
+      "city": "保亭",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-5631639ca3587b49",
+      "name": "七仙岭全球热带水果博览中心",
+      "city": "保亭",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-b37445a05f7efb13",
+      "name": "东方自然瑰宝园景区",
+      "city": "东方",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-a0d8b5895d420758",
+      "name": "海南东方鳄珍鳄鱼园",
+      "city": "东方",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-50060ced865ee0d1",
+      "name": "桂林洋国家热带农业公园景区",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-b2e813dd692bf46f",
+      "name": "海口丘浚文化公园景区",
+      "city": "海口",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-a78d1fa863e750fe",
+      "name": "儋阳楼森林公园",
+      "city": "儋州",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-e6eca8026f4ba1b8",
+      "name": "红色娘子军纪念园",
+      "city": "琼海",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-a421c83b8ec60a68",
+      "name": "春晖椰子文化观光园",
+      "city": "琼海",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-005dabd7bb5b18cb",
+      "name": "福丰约亭文化旅游区",
+      "city": "澄迈",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-53de1b48d435c48b",
+      "name": "临高县解放海南岛琼西接应指挥部旧址",
+      "city": "临高",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-14fe30deaee2b83c",
+      "name": "定安县衙博物馆",
+      "city": "定安",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-7adc7955e21f68dd",
+      "name": "毛公山旅游景区",
+      "city": "乐东",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-fc52d0bac7dc0da6",
+      "name": "白沙起义纪念园",
+      "city": "琼中",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-b05273947eba7601",
+      "name": "临高古银瀑布",
+      "city": "临高",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-e753d32e62f4d867",
+      "name": "白沙起义第一枪旧址纪念园旅游景区",
+      "city": "白沙",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-37b382a6576090a3",
+      "name": "白沙陨石坑生态茶园旅游区",
+      "city": "白沙",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-8d66d805986ed8df",
+      "name": "海南六连岭革命纪念地景区",
+      "city": "万宁",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hainan-95e54ce77f4f03f1",
+      "name": "本号大里雨林风情旅游区",
+      "city": "陵水",
+      "province": "海南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    }
+  ]
+}

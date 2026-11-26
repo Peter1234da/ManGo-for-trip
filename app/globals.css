@@ -1,0 +1,24 @@
+@import "tailwindcss";
+/* ManGo! design tokens (--mg-*) and their Tailwind utilities (bg-mg-*, ease-mg-*, …). */
+@import "../design/mango-design-system/tokens/tokens.css";
+@import "../design/mango-design-system/tokens/tailwind-theme.css";
+/* ManGo component styles (the design package's reference CSS) and screen rules. */
+@import "../design/mango-design-system/components/mango-ui.css";
+@import "../components/mango/mango.css";
+
+@theme inline {
+  --font-sans: var(--mg-font-sans);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+body {
+  background: var(--mg-bg-page);
+  color: var(--mg-ink);
+  font-family: var(--mg-font-sans);
+}
+
+/* The mascot's contact shadow needs more weight on dark ground (MangoBot/README.md). */
+.dark, [data-theme="dark"] {
+  --mango-shadow: rgba(0, 0, 0, 0.5);
+}

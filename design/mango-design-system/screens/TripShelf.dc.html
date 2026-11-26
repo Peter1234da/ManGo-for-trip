@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>我的行程 · 唱片架</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+.shelf{position:relative;flex:1;perspective:1000px;perspective-origin:50% 40%;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.slot{position:absolute;left:70px;top:calc(50% - 165px);width:250px;height:250px;transform-style:preserve-3d;transition:transform 560ms cubic-bezier(.34,1.18,.64,1),opacity 300ms ease}
+.disc{position:absolute;left:15px;top:15px;width:220px;height:220px;border-radius:999px;background:var(--fill-200);box-shadow:inset 0 0 0 22px var(--fill-200),inset 0 0 0 23px var(--hairline),inset 0 0 0 50px var(--fill-200),inset 0 0 0 51px var(--hairline),inset 0 0 0 72px var(--fill-200);transition:transform 620ms cubic-bezier(.34,1.3,.64,1) 120ms}
+.disc::after{content:"";position:absolute;left:72px;top:72px;width:76px;height:76px;border-radius:999px;background:var(--mango-cream);box-shadow:inset 0 0 0 34px var(--mango-cream),inset 0 0 0 38px var(--bg-page)}
+.slot.is-center .disc{transform:translateX(92px) rotate(40deg)}
+.cover{position:absolute;inset:0;border-radius:26px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 14px 30px rgba(0,0,0,.12);overflow:hidden}
+.cover{-webkit-box-reflect:below 22px linear-gradient(transparent 62%,rgba(0,0,0,.18))}
+.glow{position:absolute;left:50%;top:calc(50% - 250px);width:380px;height:380px;margin-left:-190px;border-radius:999px;background:var(--emphasis);opacity:.75}
+.perch{position:absolute;left:20px;top:calc(50% + 88px - 62px);width:54px;z-index:35;pointer-events:none}
+.perch mango-bot{display:block;width:54px;--mango-shadow:transparent}
+.cover .desc{font-size:14px;line-height:20px;opacity:.78}
+.cover .ttl{font-size:26px;line-height:32px;font-weight:600;letter-spacing:-.3px}
+.ledge{position:absolute;left:16px;right:16px;top:calc(50% + 88px);height:8px;z-index:30;border-radius:999px;background:var(--fill-200);box-shadow:0 8px 16px rgba(0,0,0,.08)}
+.open{position:absolute;left:70px;top:calc(50% - 165px);width:250px;height:250px;border-radius:26px;z-index:40}
+@media (prefers-reduced-motion:reduce){.slot,.disc{transition-duration:1ms}}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-page); color: var(--ink); font-family: var(--font-sans);">
+
+  <div class="mg-topbar" style="padding-top: 12px;">
+    <div class="mg-topbar__lead"><a href="Profile.dc.html" class="mg-icon-btn mg-press" aria-label="返回个人主页"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></div>
+    <span></span>
+    <span></span>
+  </div>
+  <h1 style="margin: 4px 24px 0; font-size: 30px; line-height: 36px; font-weight: 600; letter-spacing: -0.5px;">我的行程</h1>
+
+  <div class="shelf" onPointerDown="{{down}}" onPointerUp="{{up}}" onPointerCancel="{{up}}" aria-label="我的行程，左右滑动翻看" style="margin-bottom: 56px;">
+    <div class="glow"></div>
+    <div class="ledge"></div>
+    <div class="perch" aria-hidden="true"><mango-bot id="shelfBot"></mango-bot></div>
+    <sc-for list="{{items}}" as="item" hint-placeholder-count="6">
+      <div class="slot {{item.cls}}" style="transform: {{item.tf}}; z-index: {{item.z}}; opacity: {{item.op}};" onClick="{{item.pick}}">
+        <div class="disc"></div>
+        <div class="cover" style="background: {{item.bg}}; color: {{item.fg}};">
+          <div class="ttl">{{item.title}}</div>
+          <div class="desc">{{item.desc}}</div>
+        </div>
+      </div>
+    </sc-for>
+    <a href="Canvas.dc.html" class="open" aria-label="打开「{{cur.title}}」的攻略" onClick="{{guard}}"></a>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { idx: 0 };
+this.x0 = null;
+this.trips = [
+{ title: '大理 · 两人周末', meta: '进行中', desc: '人少慢节奏，洱海边骑车、喜洲吃早饭', bg: 'var(--emphasis)', fg: 'var(--on-emphasis)', live: true },
+{ title: '成都 3 天 · 美食线', meta: '计划中 · 11 月', desc: '三天九家店，从早茶吃到夜宵', bg: 'var(--surface)', fg: 'var(--ink)' },
+{ title: '沙溪古镇', meta: '想去', desc: '茶马古道上的老集市，等一个周末', bg: 'var(--mango-cream)', fg: 'var(--on-emphasis)' },
+{ title: '厦门 · 鼓浪屿', meta: '9 月', desc: '岛上不坐车，三个人走完十二条巷子', bg: 'var(--surface)', fg: 'var(--ink)' },
+{ title: '青岛 · 海边慢走', meta: '8 月', desc: '沿着海岸线慢慢走，傍晚喝啤酒', bg: 'var(--fill-200)', fg: 'var(--ink)' },
+{ title: '婺源 · 看油菜花', meta: '3 月', desc: '赶在花期，避开周末的人潮', bg: 'var(--mango-cream)', fg: 'var(--on-emphasis)' }
+];
+}
+componentDidUpdate(prev, prevState) {
+if (prevState && prevState.idx !== this.state.idx) { const b = document.getElementById('shelfBot'); if (b && b.set) b.set('happy'); }
+}
+go(i) { this.setState({ idx: Math.max(0, Math.min(this.trips.length - 1, i)) }); }
+renderVals() {
+const idx = this.state.idx;
+const items = this.trips.map((t, i) => {
+const d = i - idx, a = Math.abs(d), sgn = d < 0 ? -1 : 1;
+const tf = d === 0 ? 'translateX(0px) translateZ(0px) rotateY(0deg)'
+: `translateX(${sgn * (140 + (a - 1) * 36)}px) translateZ(-150px) rotateY(${-sgn * 62}deg)`;
+return { ...t, tf, z: 20 - a, op: a > 3 ? 0 : 1, cls: d === 0 ? 'is-center' : '', dot: d === 0 ? 'on' : '', pick: () => { if (this.dragged) { this.dragged = false; return; } this.go(i); } };
+});
+const cur = this.trips[idx];
+return {
+theme: this.props.theme ?? 'light',
+items, cur,
+guard: e => { if (this.dragged) e.preventDefault(); },
+down: e => { this.x0 = e.clientX; },
+up: e => { if (this.x0 === null) return; const dx = e.clientX - this.x0; this.x0 = null; if (Math.abs(dx) > 30) { this.dragged = true; setTimeout(() => { this.dragged = false; }, 50); this.go(idx + (dx < 0 ? 1 : -1)); } }
+};
+}
+}
+</script>
+</body>
+</html>

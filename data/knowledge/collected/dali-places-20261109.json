@@ -1,0 +1,22 @@
+{
+  "places": [
+    {
+      "id": "cn-yn-dali-city-museum",
+      "city": "大理",
+      "name": "大理市博物馆",
+      "province": "云南",
+      "district": "大理市",
+      "aliases": []
+    },
+    {
+      "id": "cn-yn-dali-puzhen-tiedye-museum",
+      "city": "大理",
+      "name": "大理市璞真白族扎染博物馆",
+      "province": "云南",
+      "district": "大理市",
+      "aliases": [
+        "璞真白族扎染博物馆"
+      ]
+    }
+  ]
+}

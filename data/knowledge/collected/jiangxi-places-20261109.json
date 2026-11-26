@@ -1,0 +1,5061 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-1453",
+      "name": "南昌市东湖区滕王阁旅游区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "东湖区",
+      "adcode": null,
+      "aliases": [
+        "东湖区滕王阁旅游区",
+        "南昌市滕王阁旅游区",
+        "滕王阁",
+        "南昌滕王阁",
+        "滕王阁旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1444",
+      "name": "九江市庐山市庐山风景名胜区",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": [
+        "庐山市庐山风景名胜区",
+        "九江市庐山风景名胜区",
+        "庐山",
+        "庐山风景区",
+        "庐山核心景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1449",
+      "name": "九江市永修县庐山西海景区",
+      "city": "九江",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "永修县庐山西海景区",
+        "九江市庐山西海景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1457",
+      "name": "景德镇市昌江区古窑民俗博览区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "昌江区",
+      "adcode": null,
+      "aliases": [
+        "昌江区古窑民俗博览区",
+        "景德镇古窑民俗博览区",
+        "古窑民俗博览区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1451",
+      "name": "萍乡市芦溪县萍乡武功山景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "芦溪县萍乡武功山景区",
+        "萍乡市武功山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1452",
+      "name": "鹰潭市贵溪市龙虎山风景名胜区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "贵溪市龙虎山风景名胜区",
+        "鹰潭市龙虎山旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1458",
+      "name": "赣州市瑞金市共和国摇篮景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "瑞金市",
+      "adcode": null,
+      "aliases": [
+        "瑞金市共和国摇篮景区",
+        "瑞金市共和国摇篮旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26319",
+      "name": "赣州市三百山景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "安远县",
+      "adcode": null,
+      "aliases": [
+        "三百山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1459",
+      "name": "宜春市袁州区明月山旅游区",
+      "city": "宜春",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "袁州区明月山旅游区",
+        "宜春市明月山旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1450",
+      "name": "上饶市玉山县三清山风景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "玉山县三清山风景区",
+        "上饶市三清山旅游景区",
+        "三清山",
+        "三清山风景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1455",
+      "name": "上饶市婺源县江湾景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": [
+        "婺源县江湾景区",
+        "上饶市婺源江湾景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1454",
+      "name": "上饶市弋阳县龟峰景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "弋阳县",
+      "adcode": null,
+      "aliases": [
+        "弋阳县龟峰景区",
+        "上饶市龟峰景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26553",
+      "name": "上饶市篁岭景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": [
+        "篁岭景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1448",
+      "name": "吉安市井冈山市井冈山风景旅游区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "井冈山市",
+      "adcode": null,
+      "aliases": [
+        "井冈山市井冈山风景旅游区",
+        "吉安市井冈山风景旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1456",
+      "name": "抚州市资溪县大觉山景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "资溪县",
+      "adcode": null,
+      "aliases": [
+        "资溪县大觉山景区",
+        "抚州市大觉山景区"
+      ]
+    },
+    {
+      "id": "cn-local-jiangxi-0eb80c17f17cb0d9",
+      "name": "南昌市天香园景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "青山湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0833aba0feff5658",
+      "name": "南昌八一起义纪念馆",
+      "city": "南昌",
+      "province": "江西",
+      "district": "西湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-58908969966b6911",
+      "name": "南昌凤凰沟景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "南昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c1662410fbabbc9b",
+      "name": "南昌梅岭狮子峰景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-008393e9829e5952",
+      "name": "南昌新四军军部旧址陈列馆",
+      "city": "南昌",
+      "province": "江西",
+      "district": "西湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3bbfb60d08cabebc",
+      "name": "南昌梅岭竹海明珠景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d4316c43c539aec5",
+      "name": "南昌溪霞怪石岭景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4612fe21c7afb002",
+      "name": "南昌洪崖丹井景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a3eed75d5755d186",
+      "name": "南昌绿地中心303观光厅",
+      "city": "南昌",
+      "province": "江西",
+      "district": "红谷滩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-87b5f34959ae532c",
+      "name": "安义古村群景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "安义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b906cfe040d42c6f",
+      "name": "南昌融创主题乐园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "红谷滩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-34e74d33acaf1f90",
+      "name": "南昌李渡烧酒作坊遗址景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "进贤县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9f0fb1b525439dc3",
+      "name": "南昌八大山人梅湖景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "青云谱区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c728c7025b31f89b",
+      "name": "南昌汉代海昏侯国考古遗址公园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-58436009b934e438",
+      "name": "南昌小平小道陈列馆",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-780abd2eb2fdd9a3",
+      "name": "青山湖区方大特钢工业旅游景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "青山湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-517e6c5bb063c83d",
+      "name": "南昌华侨城欢乐象湖景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "西湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-fc8f9369a1cc810b",
+      "name": "原城纪·南昌城市文化街区景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "南昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3a258a32e49bd91c",
+      "name": "南昌万寿宫历史文化街区景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "西湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-cf1c6cb97e78017f",
+      "name": "绳金塔景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "西湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-cc3c9d9a3fcb9929",
+      "name": "新建区铜源峡景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4197e7876e0dbe03",
+      "name": "进贤县佐家寨生态乐园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "进贤县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-687d59ce9b4f1cd1",
+      "name": "庐山汤太宗温泉度假村",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4278828b8f704d6a",
+      "name": "庐山天沐温泉度假村",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-141f28d4e59204e6",
+      "name": "庐山西海温泉度假村",
+      "city": "九江",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-151116e2d1fa7cff",
+      "name": "湖口县石钟山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "湖口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-574c50a9ae291c4d",
+      "name": "共青城市富华山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "共青城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-caa93e543ca8fa53",
+      "name": "武宁县西海湾景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d7b490e7468989cc",
+      "name": "彭泽县龙宫洞景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "彭泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7e0d0dfb1a5315d0",
+      "name": "中华贤母园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "柴桑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-48e2d993f238a360",
+      "name": "濂溪区南山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "濂溪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4e1efe72d58a329d",
+      "name": "九江八里湖景区",
+      "city": "九江",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-52a2bf5352171dff",
+      "name": "武宁县阳光照耀29度假村",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-79d6113e0b0bc7ed",
+      "name": "湖口县台山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "湖口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-57b772b0ff2749c3",
+      "name": "修水县东浒寨景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4f742d664aa0a69e",
+      "name": "修水县双井黄庭坚故里景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-31f825a76692f9ec",
+      "name": "德安县博阳河景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "德安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0cdbc0c2762f871d",
+      "name": "永修县鄱阳湖吴城候鸟旅游区",
+      "city": "九江",
+      "province": "江西",
+      "district": "永修县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3583d5c37ed5e1d9",
+      "name": "修水县陈门五杰故里景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e315e71a28663582",
+      "name": "武宁县长水景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5f7ce10466c1db71",
+      "name": "庐山市秀峰景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-11347d655c4774bb",
+      "name": "浔阳区浔阳江文化旅游景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "浔阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-adf90d009b9a9ee2",
+      "name": "瑞昌市铜源剪影文化园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "瑞昌市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5225848298161515",
+      "name": "都昌县鄱阳湖南山风景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "都昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-13016154a4d4d97c",
+      "name": "庐山市观音桥景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a7b12c31fdcfc23a",
+      "name": "彭泽县凯瑞景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "彭泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a8d842e68dac75fd",
+      "name": "德安县万家岭大捷纪念园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "德安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ec31f6e48dcad37b",
+      "name": "八里湖新区赛城湖景区",
+      "city": "九江",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-97cf067b0c6ad8d6",
+      "name": "武宁县鲁溪洞景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-90d491cbb38e95bc",
+      "name": "修水县鹿鸣谷景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b505fb32c2429df0",
+      "name": "永修县云居山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "永修县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5f5b2a5e46c3fd93",
+      "name": "共青城市共青垦荒文化体验园",
+      "city": "九江",
+      "province": "江西",
+      "district": "共青城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3d58375a2ca86a69",
+      "name": "彭泽县蔓谷景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "彭泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7f82eba51a13fa25",
+      "name": "永修县龙源峡景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "永修县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ae452600f4fd90a3",
+      "name": "浮梁县高岭·瑶里风景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": [
+        "高岭·瑶里风景区"
+      ]
+    },
+    {
+      "id": "cn-local-jiangxi-830964d5b7e1a5c6",
+      "name": "浮梁古县衙",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-56815c4eb6f47296",
+      "name": "乐平市洪岩仙境风景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "乐平市",
+      "adcode": null,
+      "aliases": [
+        "洪岩仙境风景区"
+      ]
+    },
+    {
+      "id": "cn-local-jiangxi-3918921019d7736b",
+      "name": "乐平市怪石林景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "乐平市",
+      "adcode": null,
+      "aliases": [
+        "江西怪石林景区"
+      ]
+    },
+    {
+      "id": "cn-local-jiangxi-1d0fb3d8837cb1bc",
+      "name": "景德镇皇窑景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": [
+        "皇窑景区"
+      ]
+    },
+    {
+      "id": "cn-mct-proposed-a32667c7acf51d9e",
+      "name": "陶阳里历史文化旅游区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "珠山区",
+      "adcode": null,
+      "aliases": [
+        "景德镇陶阳里历史文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-jiangxi-13fdbdc6fb0c4628",
+      "name": "景德镇直升机科技馆",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "昌江区",
+      "adcode": null,
+      "aliases": [
+        "江西直升机科技馆"
+      ]
+    },
+    {
+      "id": "cn-local-jiangxi-43d4aa1e6cf9147b",
+      "name": "景德镇陶溪川文创街区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "珠山区",
+      "adcode": null,
+      "aliases": [
+        "陶溪川文创街区"
+      ]
+    },
+    {
+      "id": "cn-local-jiangxi-c54229aec85875fc",
+      "name": "昌南新区名坊园景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "景德镇名坊园"
+      ]
+    },
+    {
+      "id": "cn-local-jiangxi-21fcf70d70acb124",
+      "name": "安源路矿工人运动纪念馆",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "安源区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2f0f03ab2ecf05d2",
+      "name": "上栗县杨岐山景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "上栗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0154ae8b5d4c1fd4",
+      "name": "芦溪县仙凤三宝农业休闲观光园",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "芦溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5a9d72373d094654",
+      "name": "麻山幸福村景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "湘东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0a6ee55690c04d9b",
+      "name": "萍乡武功山云顶景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1cb72f3c94a32ef8",
+      "name": "湘东区月上广寒景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "湘东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-454cc5550b1b5cc9",
+      "name": "武功山花涧里景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e9b0a44244ed1c0a",
+      "name": "仙女湖景区",
+      "city": "新余",
+      "province": "江西",
+      "district": "仙女湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9f0d3d73190c5cd9",
+      "name": "新余金石山度假村",
+      "city": "新余",
+      "province": "江西",
+      "district": "仙女湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e7382f41f133b659",
+      "name": "新余中国洞都景区",
+      "city": "新余",
+      "province": "江西",
+      "district": "分宜县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-747d72ed78207bc3",
+      "name": "分宜县双林夏布文化旅游景区",
+      "city": "新余",
+      "province": "江西",
+      "district": "分宜县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d44fcf79b76db013",
+      "name": "分宜县介桥古村景区",
+      "city": "新余",
+      "province": "江西",
+      "district": "分宜县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-fde67e04bcda2c2e",
+      "name": "仙女湖区洪阳洞景区",
+      "city": "新余",
+      "province": "江西",
+      "district": "仙女湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3f7c95c6ad18cdcc",
+      "name": "中国血防红旗博览区景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "余江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c3c1c95f75aa818b",
+      "name": "贵溪市青茅境景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7a12c2a3fad495e6",
+      "name": "贵溪市白鹤湖嘻嘻哩景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a02870a175d637db",
+      "name": "余江区灵溪湖生态旅游区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "余江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e19c0434aecaf25e",
+      "name": "章贡区通天岩风景名胜区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0c3db045c97eb924",
+      "name": "崇义县阳明山国家森林公园",
+      "city": "赣州",
+      "province": "江西",
+      "district": "崇义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-29930079ba610225",
+      "name": "赣县区客家文化城",
+      "city": "赣州",
+      "province": "江西",
+      "district": "赣县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7a491276b26d09d4",
+      "name": "定南县九曲度假村",
+      "city": "赣州",
+      "province": "江西",
+      "district": "定南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2e081b81b5bd98d5",
+      "name": "龙南市关西围屋景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0d64a48f8563b266",
+      "name": "章贡区五龙客家风情园景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4d6710e0da00d589",
+      "name": "会昌县汉仙岩景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "会昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d5cded61f45c519e",
+      "name": "石城县通天寨景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "石城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-10868bc850e60900",
+      "name": "大余县丫山风景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "大余县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-78d284e47e673cfd",
+      "name": "宁都县翠微峰景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "宁都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-db4b97a5a9e94627",
+      "name": "赣州市阳明湖景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "上犹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-045941e335ea39a4",
+      "name": "兴国县苏区干部好作风纪念园",
+      "city": "赣州",
+      "province": "江西",
+      "district": "兴国县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ce3da90a43ba9564",
+      "name": "瑞金市罗汉岩景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "瑞金市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-629929d55e71169b",
+      "name": "宁都县小布镇景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "宁都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c25f8d69cc5bbdee",
+      "name": "龙南市虔心小镇景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-26553cfcbef223ff",
+      "name": "安远县东生围景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "安远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6af1666c49a0ecfc",
+      "name": "龙南市南武当山景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e3df437188abcc9a",
+      "name": "全南县雅溪古村景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "全南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-04531774c89bbc24",
+      "name": "信丰县中国赣南脐橙产业园景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "信丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-cff25cdf1958b7bf",
+      "name": "章贡区江南宋城历史文化旅游区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9429f35a3efffbc3",
+      "name": "南康区家居小镇景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "南康区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-23606adadb76c003",
+      "name": "崇义县上堡梯田景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "崇义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a84087941803bc3b",
+      "name": "全南县天龙山景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "全南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9296933fa195ad41",
+      "name": "寻乌县青龙岩景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "寻乌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ff7d097146260f12",
+      "name": "于都县中央红军长征集结出发地纪念园景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "于都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-879cdcf150b58cf9",
+      "name": "石城县八卦脑景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "石城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1cd9e0ddedb73a2f",
+      "name": "瑞金市浴血瑞京景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "瑞金市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-201a5194aa108abe",
+      "name": "信丰县谷山景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "信丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1658e84fdea44313",
+      "name": "定南县桃源乐境景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "定南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-00321cf9f11996fe",
+      "name": "于都县屏山旅游区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "于都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-834d50e940dc9223",
+      "name": "大余县梅关景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "大余县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e82f532d4441656a",
+      "name": "全南县攀岩小镇景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "全南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8c466427805ff775",
+      "name": "寻乌县寻乌调查体验园",
+      "city": "赣州",
+      "province": "江西",
+      "district": "寻乌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b960dbd9ae6c816e",
+      "name": "龙南市安基山景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d77453b8400b6e15",
+      "name": "兴国县红兴谷景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "兴国县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-69a311b4a360f174",
+      "name": "石城县赣江源景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "石城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ad13c9d9fd78cfda",
+      "name": "龙南市阳明心谷景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-476f6d5f204b2a50",
+      "name": "会昌戏剧镇景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "会昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7f008e32960f77c4",
+      "name": "靖安县三爪仑景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "靖安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8c7205a59278a1f8",
+      "name": "宜春禅都文化博览园",
+      "city": "宜春",
+      "province": "江西",
+      "district": "袁州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1c7d1e0b63e9e628",
+      "name": "樟树阁皂山景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "樟树市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-cceba3a2c6042b75",
+      "name": "铜鼓秋收起义纪念地",
+      "city": "宜春",
+      "province": "江西",
+      "district": "铜鼓县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9ed0f589d31b7504",
+      "name": "万载县恒晖艺术农业景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "万载县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5c130f026d4d92e1",
+      "name": "上高县五谷村丛林酒博园景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "上高县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-48a215097817bbc1",
+      "name": "铜鼓县天柱峰景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "铜鼓县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a965f904165dc568",
+      "name": "万载古城景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "万载县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4395b6c4c101b594",
+      "name": "宜春宋城明月千古情景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0528c6b3b43d853b",
+      "name": "靖安县中华传统文化园",
+      "city": "宜春",
+      "province": "江西",
+      "district": "靖安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6c1c55bdfb9a0d3b",
+      "name": "丰城市爱情花卉小镇",
+      "city": "宜春",
+      "province": "江西",
+      "district": "丰城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-77ea6088258f8787",
+      "name": "高安市百峰岭园艺风景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "高安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-26e9ba6bce31c0db",
+      "name": "宜丰县洞山景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "宜丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9b1028597233de2c",
+      "name": "明月山栖隐谷景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b0fe33a17eed5a57",
+      "name": "铜鼓县七星岭景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "铜鼓县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3236b3305328ecf9",
+      "name": "婺源县大鄣山卧龙谷景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-af345dd00d021f5a",
+      "name": "婺源县灵岩洞景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-105fa9b0e9eaa6ee",
+      "name": "上饶集中营景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "信州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-05aae05a54babadd",
+      "name": "婺源县文公山风景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5f716cfc1038dab5",
+      "name": "婺源县鸳鸯湖景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3a1e8d6d6307b064",
+      "name": "婺源县李坑景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e37881934c621684",
+      "name": "婺源县思溪延村景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8802d6f7ab067521",
+      "name": "鄱阳县鄱阳湖国家湿地公园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "鄱阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b9a9abfab793632a",
+      "name": "婺源县汪口景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5fbbdf6145b43151",
+      "name": "三清山田园牧歌景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ade6e2c67c849047",
+      "name": "婺源县严田风景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-032e102171765bd2",
+      "name": "万年县神农源景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "万年县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ed1d8a704b74f2e5",
+      "name": "德兴市大茅山景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "德兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7e294ca0237f992b",
+      "name": "上饶灵山景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广信区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-641defb2b8f292d7",
+      "name": "婺源县熹园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-424fa45acf7da44b",
+      "name": "广丰区铜钹山景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广丰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c674b327156b4e5f",
+      "name": "广丰红木文化创意产业园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广丰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-58d9c3ca8eaa61e7",
+      "name": "横峰县葛源景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "横峰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-380b41857387770d",
+      "name": "婺源县翼天文化旅游城景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ac8e7ea1371b0b95",
+      "name": "铅山县鹅湖书院景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "铅山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bb702acf1f73342f",
+      "name": "余干县大明花海景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "余干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7ea6615b27263c3f",
+      "name": "玉山县怀玉山景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "玉山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2b3910a1b927f2d7",
+      "name": "铅山县葛仙山景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "铅山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d5c7dc57f94035be",
+      "name": "三清山玉帘瀑布景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e3c865a2b8036bfc",
+      "name": "婺源县源头古村景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b16d487bb66265b7",
+      "name": "玉山县七里街景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "玉山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9bd275791a5144a8",
+      "name": "余干县忠义文化园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "余干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-86e5b2fcc35a6224",
+      "name": "广信区望仙谷景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广信区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-69e33c015c3b4123",
+      "name": "广信区灵山工匠小镇景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广信区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-73462c59ca334fcd",
+      "name": "婺源县水墨上河景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-76485999889da115",
+      "name": "三清山神仙谷景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-43f3c9c7fd030a1d",
+      "name": "广信区云谷田园生态农业小镇景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广信区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6e576723a740634d",
+      "name": "余干县琵琶湖景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "余干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1f76de30406a6506",
+      "name": "弋阳县叠山文化园",
+      "city": "上饶",
+      "province": "江西",
+      "district": "弋阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2155895b071615c4",
+      "name": "德兴市凤凰湖景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "德兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ba49d2f3faa1e3f8",
+      "name": "鄱阳县湖城·饶州古镇旅游区景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "鄱阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-05eb5b9510bed910",
+      "name": "德兴市隐居石头部落景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "德兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-100e874c80feba37",
+      "name": "吉安渼陂古村",
+      "city": "吉安",
+      "province": "江西",
+      "district": "青原区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4bf00e09db49bc12",
+      "name": "吉安庐陵文化生态园景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-10ab91ab252bc7e9",
+      "name": "吉安钓源景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c6a1bd93761af3a3",
+      "name": "吉安青原山景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "青原区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b24d4d859f310a61",
+      "name": "吉安县吉州窑景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a3c830a71e54b95b",
+      "name": "吉安燕坊古村景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-40c595e5c5280a2e",
+      "name": "万安县农民画村景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "万安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-fc78b4fccc6e43b0",
+      "name": "安福县羊狮慕景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "安福县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a7d047741168a0b8",
+      "name": "永新县三湾改编景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-176838e1abc6ca31",
+      "name": "青原区东固景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "青原区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4620f104b3471fc2",
+      "name": "新干县海木源景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "新干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-aa4dabd294bf170d",
+      "name": "吉水县中国进士文化园",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8b6ab0046ec9fa00",
+      "name": "永丰县恩江古城景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-83d84cb1dbdd7137",
+      "name": "泰和县蜀口生态岛景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "泰和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bec672f885b3188f",
+      "name": "遂川县桃源梯田景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "遂川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-754db06a7015a848",
+      "name": "庐陵新区古后河人文谷景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-70f9c9c218a4b1f9",
+      "name": "青原区陂下古村景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "青原区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6b2a23e4df913e0c",
+      "name": "吉水县墨潭桃花岛景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-fc64017b5aea48fd",
+      "name": "泰和县马家洲革命历史纪念园景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "泰和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-59ab06b34ea78b4a",
+      "name": "安福县野牛瀑布大峡谷景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "安福县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a7bc2da8a2c541a4",
+      "name": "遂川县草林红圩小镇景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "遂川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d4fc99d8bd6557c1",
+      "name": "吉安县云天麓谷景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5aff3a95ecaf468b",
+      "name": "永新县院下景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1ad512933f3632f5",
+      "name": "峡江县玉笥养生谷景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "峡江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7ae469339138a574",
+      "name": "吉安县大丰田园景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7b60876d109ce015",
+      "name": "万安县红豆杉养生谷景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "万安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-43c6318e8813385f",
+      "name": "青原区白云湖匠心谷景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "青原区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-debd26417f546e4b",
+      "name": "杨万里故里景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d7c079bcccdd188a",
+      "name": "遂川县白水仙景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "遂川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d4881744679cd993",
+      "name": "峡江县金梅花景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "峡江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0ed2b6ca46cef308",
+      "name": "乐安县流坑景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "乐安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b8582bed278c1027",
+      "name": "金溪县竹桥景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "金溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-72ef73ada2d12340",
+      "name": "宜黄县曹山景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "宜黄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a5e8261e87d28d1f",
+      "name": "南城县麻姑山景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "南城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2a3a6740406212ff",
+      "name": "广昌县中国莲花景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "广昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-99b6fd47355221eb",
+      "name": "黎川县古城景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "黎川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ca0719023784165a",
+      "name": "佛岭国际公园",
+      "city": "抚州",
+      "province": "江西",
+      "district": "东乡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-667d6819d658297c",
+      "name": "抚州市三翁花园景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "临川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-71be36c2f559131b",
+      "name": "乐安县永达养心谷·金竹飞瀑景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "乐安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-843e60266042d374",
+      "name": "抚州灵谷峰景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-dd2b1190d35f0284",
+      "name": "资溪御龙湾国际旅游度假区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "资溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9ccc9c941dd70523",
+      "name": "抚州市文昌里文化旅游景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "临川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-f00872c9b18a54e8",
+      "name": "黎川县同胜九曲东黎景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "黎川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0d3e4098e2d5a351",
+      "name": "乐安县九瀑峡景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "乐安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-69558b7093b4715c",
+      "name": "资溪县真相乡村旅游景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "资溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c9d890f92a6818fe",
+      "name": "临川区仙盖山景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "临川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3c9768ba1991413f",
+      "name": "资溪县大觉溪旅游区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "资溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bb5782c6b7bf5d79",
+      "name": "南丰县曾巩文化园景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "南丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b30b63f6b54faa3e",
+      "name": "资溪县野狼谷景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "资溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-72454637b6843ece",
+      "name": "南丰县洽湾船形古镇景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "南丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6edc300204418a94",
+      "name": "广昌县盱源首镇景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "广昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2e669a7365108d08",
+      "name": "象山森林公园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0a09986e49c0c8f6",
+      "name": "厚田沙漠",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1eaf5f069b55b01c",
+      "name": "汪山土库",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0a5d8e8c7df3c350",
+      "name": "中盛山庄",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bdf2f2c84f9580f9",
+      "name": "699文化创意园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "青山湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1218bcf4ae148399",
+      "name": "国鸿生态园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "南昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b6401a9ee1b93a5c",
+      "name": "江西凤凰山庄",
+      "city": "南昌",
+      "province": "江西",
+      "district": "南昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8e75bc72ce00eb8b",
+      "name": "海洋公园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "青山湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b81fd03e6c7d43a3",
+      "name": "樟树林",
+      "city": "南昌",
+      "province": "江西",
+      "district": "东湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a91220c4f18a5403",
+      "name": "明清风情园",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1ce9b72fe9d76bcd",
+      "name": "南新庄园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "南昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-f7f6d6e2acb51fbc",
+      "name": "德庆农庄",
+      "city": "南昌",
+      "province": "江西",
+      "district": "新建区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5c9d8b82fdc3d758",
+      "name": "中国红壤农业博览园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "进贤县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-786fc135437267df",
+      "name": "碧水庄园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "进贤县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-cc7003f191252c13",
+      "name": "九龙溪田园综合体",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4e6110358e3e4a81",
+      "name": "南昌舰-凤凰园景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "红谷滩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e33237ec46c536d7",
+      "name": "斐然生态园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "安义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5d8e934ea6af1042",
+      "name": "江西旅游商贸职业学院教育旅游体验区",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7a60607fa65681ac",
+      "name": "绿地安南小镇",
+      "city": "南昌",
+      "province": "江西",
+      "district": "安义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c512e2a2dffe1df6",
+      "name": "煌上煌工业旅游基地",
+      "city": "南昌",
+      "province": "江西",
+      "district": "南昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e55059b82c5302c7",
+      "name": "青岚湖湿地景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "进贤县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c0cc8e6bf47ce423",
+      "name": "融创海世界",
+      "city": "南昌",
+      "province": "江西",
+      "district": "红谷滩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6e54f047810a10bb",
+      "name": "南昌工学院工艺美术博览园",
+      "city": "南昌",
+      "province": "江西",
+      "district": "红谷滩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-88f0aca8369a4298",
+      "name": "月亮湾景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-f4f38de8bcb34acb",
+      "name": "南昌市政公用生态农业示范园景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "南昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2b13a1cd1260a1ea",
+      "name": "汉方鹿苑景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "安义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3fce835af2970858",
+      "name": "南昌VR主题园景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "红谷滩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-81e9914a355ea2de",
+      "name": "白鹤小镇•藕遇白鹤生态景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a0963117785b11fc",
+      "name": "白鹤小镇•红井村景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-03b5b9c918626ca5",
+      "name": "金果小镇景区",
+      "city": "南昌",
+      "province": "江西",
+      "district": "安义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b1934d8c73a342a5",
+      "name": "南昌之星摩天轮",
+      "city": "南昌",
+      "province": "江西",
+      "district": "红谷滩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ecdd96e22d5c945d",
+      "name": "宗山米粉小镇",
+      "city": "南昌",
+      "province": "江西",
+      "district": "安义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-66267b0fcd7713f6",
+      "name": "修水县秋收起义修水景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-717d105426bf21ed",
+      "name": "修水县大洋洲湿地公园",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-35b6abbf6b568625",
+      "name": "彭泽县浩山兆吉沟红色景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "彭泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e31145f698f0ae77",
+      "name": "修水县宁红茶文化园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-df505ee27ada06e9",
+      "name": "柴桑区仙客来产业园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "柴桑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e3b14d6ad41bfc65",
+      "name": "庐山市桃花源风景名胜区",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4f5b808c69e298ef",
+      "name": "湖口县鞋山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "湖口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-17f40066b534d893",
+      "name": "彭泽县上十岭景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "彭泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-07c542cafef4d9d2",
+      "name": "瑞昌洪一苏维埃景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "瑞昌市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-713825471c24fe22",
+      "name": "瑞昌市秦山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "瑞昌市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-23a9eb33fa182240",
+      "name": "庐山西海易家河景区",
+      "city": "九江",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8dd9306a0444b4ba",
+      "name": "庐山西海花千谷景区",
+      "city": "九江",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-cee84b45e63039a4",
+      "name": "柴桑区礼涞景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "柴桑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1b911fa1d19d5f01",
+      "name": "彭泽县绿发生态农业观光园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "彭泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-60cf3832f8aa9a75",
+      "name": "湖口县九江钢铁景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "湖口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3c597a98c861bb0b",
+      "name": "武宁县七彩长乐景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6faac1f185b44c93",
+      "name": "武宁县西海水上乐园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3877863fdb086392",
+      "name": "武宁县上汤温泉小镇景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-013ad5eb42d0376c",
+      "name": "修水县仙姑山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9e317b253463475c",
+      "name": "修水县江西神岭生态文化观光园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4a4e4baf6127b133",
+      "name": "庐山醉石温泉景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bd36cc1e8ad24900",
+      "name": "武宁县云水湾景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9f429b710b101b1e",
+      "name": "柴桑区庐山花溪谷景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "柴桑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a63df010ceb02788",
+      "name": "武宁县东山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-94bebd2d8bcf05ad",
+      "name": "九江抗洪展陈馆景区",
+      "city": "九江",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-393a5bf847d8d716",
+      "name": "修水县布甲溶洞景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-12ce779e9df8a050",
+      "name": "柴桑区雨林风景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "柴桑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-78d048169d29e125",
+      "name": "修水县金龙山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e7a5641718296321",
+      "name": "修水县云商小镇景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bf3f5a2e94033a78",
+      "name": "武宁县欢乐湾景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "武宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-aab6a2668106070c",
+      "name": "彭泽县狄公文化园景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "彭泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-86587cb054986a0e",
+      "name": "庐山市庐康中药谷景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d064dd64211998b0",
+      "name": "庐山市庐山茶花谷景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-93f0da08a9e52dcb",
+      "name": "湖口县豆香小镇景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "湖口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5d764a0989c89e56",
+      "name": "德安县义峰山景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "德安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9a81eefd7221ac63",
+      "name": "修水县南崖--马家洲景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "修水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-74d5334d97a132de",
+      "name": "柴桑区户外猩球景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "柴桑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ddf8f693e086b071",
+      "name": "濂溪区芳兰湖景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "濂溪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3066a95d3106839f",
+      "name": "庐山市庐山花语世界景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "庐山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-60c7c563e8152728",
+      "name": "湖口县中国·江豚湾景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "湖口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a69f5e91c15881fd",
+      "name": "德安县隆平故里景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "德安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-437d48ac8819bdbc",
+      "name": "德安县义门陈景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "德安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-257759f2f62ecbf1",
+      "name": "永修县云居之巅景区",
+      "city": "九江",
+      "province": "江西",
+      "district": "永修县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6af8c5bd9c691f28",
+      "name": "双龙湾农业生态园",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-906d4356acf64ad7",
+      "name": "珠山东市",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "珠山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-958e1e2ee55e03d6",
+      "name": "赣鄱古人类遗址游览区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "乐平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d9c471489a50fee7",
+      "name": "浮梁礼芳",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8a95b4b3825b9d82",
+      "name": "天宝龙窑",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-47d94969fcae9132",
+      "name": "富玉玲珑瓷园",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ee003e87fa00b9a2",
+      "name": "丝绸瓷路·景德镇",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-97ecb0b19dcd5a40",
+      "name": "浯溪口坝址公园",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9aaefeb7f1921d2b",
+      "name": "浮梁县童画村景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-cd9ffcc066b2644b",
+      "name": "玉田湖国家湿地公园",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "浮梁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-162743ac339f1a09",
+      "name": "昌南里文化景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": "昌江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-760890da2c0ee21c",
+      "name": "瓷海瓷业科技创新园",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-17cffb45c4c6764b",
+      "name": "景德镇陶博城",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3d9618c30c462586",
+      "name": "秋收起义广场",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "安源区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-eb4b16c798718284",
+      "name": "莲花一枝枪纪念馆",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "莲花县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-fff894a3f6ec7bb9",
+      "name": "莲花县花塘官厅",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "莲花县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-73bcf50623fc894e",
+      "name": "湘东区仙居山庄景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "湘东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-85cef783df3c5f39",
+      "name": "湘东区凯丰故里景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "湘东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-81b82db6d6c144d8",
+      "name": "方大萍安钢铁工业旅游景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": "安源区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a1079abdd2a767dd",
+      "name": "新余欢乐大世界",
+      "city": "新余",
+      "province": "江西",
+      "district": "渝水区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b0d45eec68a99a72",
+      "name": "下保景区",
+      "city": "新余",
+      "province": "江西",
+      "district": "渝水区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2cf4aa7b3a7b79ca",
+      "name": "仙女谷景区",
+      "city": "新余",
+      "province": "江西",
+      "district": "仙女湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-899b3b7af95b667d",
+      "name": "贵溪市樟坪畲族民俗风情园",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-83c76da9cf92fb5e",
+      "name": "余江县雕刻文化示范园",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "余江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-726ed53dd4f28c0a",
+      "name": "白鹤湖塔桥园艺场观光果园",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c461e507875bee89",
+      "name": "贵溪市革命烈士纪念馆",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6ecd5b7ef510565c",
+      "name": "高公寨景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "余江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0b50014f16b6434c",
+      "name": "贵溪市民俗博物馆",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-58b2bccfd4f72817",
+      "name": "天师酒坊",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-87b7adc6dfb0a930",
+      "name": "信江新区周塘烘焙小镇景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e0f0a69a06ac46a3",
+      "name": "贵溪市冷雲仙景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6a738b5ac21cf07c",
+      "name": "贵溪市茨荸弄老街景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-490f75bd46f56636",
+      "name": "圣井山景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-59cfd4aaf4ef9cd4",
+      "name": "仙人城景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-227576c09641b4ce",
+      "name": "龙虎山花语世界景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e393618fc5a0ce3e",
+      "name": "鹤鸣溪谷",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-27b7026c1b2b69d6",
+      "name": "韬奋小镇",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "余江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-13e9d51ff8fab728",
+      "name": "红色城堡",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2f7d435fe41b5e35",
+      "name": "周坊苏区景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4d20a7efc6f4e162",
+      "name": "漕源瀑布",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8110f8202e0bd94b",
+      "name": "象山书院",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "贵溪市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ed2f751b0dd32890",
+      "name": "余江区眼镜园景区",
+      "city": "鹰潭",
+      "province": "江西",
+      "district": "余江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1f4a47b0f21a7b15",
+      "name": "龙南市客家酒堡",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c7f4d502271e369d",
+      "name": "大余县黄龙花木产业旅游示范园",
+      "city": "赣州",
+      "province": "江西",
+      "district": "大余县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-444989bc4ec8140e",
+      "name": "赣州生态文明教育基地景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5d59becf8925167c",
+      "name": "兴国黄隆顺客栈四星望月文化景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "兴国县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-396fe0bb7b9c4b81",
+      "name": "瑞金市中共中央政治局中央军委旧址群景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "瑞金市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-52efa9b908f20274",
+      "name": "章贡区赣坊1969文化创意产业园",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e7a6d36a063d49c6",
+      "name": "瑞金市都市田园旅游区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "瑞金市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1b1e063acbe6d9c0",
+      "name": "章贡区宋城壹号文化创意产业园",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c789e5e52c4bd00b",
+      "name": "定南县客家风情村",
+      "city": "赣州",
+      "province": "江西",
+      "district": "定南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-dca1bd026eafe719",
+      "name": "信丰县坪地山村旅游景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "信丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ce0ecfef9ca789c4",
+      "name": "赣州经开区章贡酒文化园",
+      "city": "赣州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b79a36460de54dba",
+      "name": "龙南悦龙湾景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-295192304a6e9469",
+      "name": "石城阻击战纪念园景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "石城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1d9c9626af2521f0",
+      "name": "章贡区马祖岩景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-18f470868c445023",
+      "name": "赣州极地海洋世界",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d847dec6e47d4b6f",
+      "name": "会昌县紫云山景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "会昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-808c675dd561fe21",
+      "name": "寻乌县花开了景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "寻乌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2fcc5cdbe6120fc5",
+      "name": "赣州世界客家非遗文旅街区",
+      "city": "赣州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5ea724bf09cb7c31",
+      "name": "南康区家具新中心",
+      "city": "赣州",
+      "province": "江西",
+      "district": "南康区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c44638845f867a05",
+      "name": "章贡区七鲤古镇景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-23411c7fc7471ce9",
+      "name": "崇义县阳明寨景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "崇义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2219ce0c4e88d265",
+      "name": "龙南市太平古镇景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-eec4fcc684e61334",
+      "name": "蓉江新区米花谷景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c26c21759159565a",
+      "name": "崇义县米墅拾野山舍温泉度假村景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "崇义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-46dcc2d00f3b5a69",
+      "name": "南康区布谷寨景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "南康区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0856f42d24229898",
+      "name": "崇义县万长山景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "崇义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2464e1f7454b8fc8",
+      "name": "兴国县平固街文化旅游区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "兴国县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-48fbe27661173802",
+      "name": "台湾部落民俗文化村景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e0111d8f965bf0c7",
+      "name": "龙南市黄道生历史文化旅游区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3db220a1f8520459",
+      "name": "瑞金市象湖里文化创意街区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "瑞金市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b4612dbe85139926",
+      "name": "大余县南安历史文化园",
+      "city": "赣州",
+      "province": "江西",
+      "district": "大余县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-93a892a20630e1df",
+      "name": "安远县客且留下景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "安远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-fd0f58b10beac4f6",
+      "name": "兴国县官田兵工景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "兴国县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-268c98230dda4bcf",
+      "name": "南康区美克数创科艺园景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "南康区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-93500d028bb2791c",
+      "name": "安远县紫参小镇景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "安远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b8b83a0cca049d59",
+      "name": "章贡区老浮桥人文艺术村落",
+      "city": "赣州",
+      "province": "江西",
+      "district": "章贡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9205e082d540f0fd",
+      "name": "江西定南(国家)青少年足球训练中心",
+      "city": "赣州",
+      "province": "江西",
+      "district": "定南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-94b192325385d7c7",
+      "name": "定南县客家古城景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "定南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bdaaf592a5884972",
+      "name": "龙南市栗园围景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e2b8f39adca61a02",
+      "name": "上犹县燕子岩大峡谷景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "上犹县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-03611aea13f8732e",
+      "name": "龙南市世客围景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-03b439c988b0a930",
+      "name": "龙南市芷溪谷景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "龙南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-239cd99cca5a26da",
+      "name": "赣县区大湖江旅游景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": "赣县区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6289aea297e10acf",
+      "name": "袁州酌江景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "袁州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5a4f58cfb2e6d8c4",
+      "name": "高安华林寨——上游湖风景名胜区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "高安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d7ff303c4b621b42",
+      "name": "万载竹山洞景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "万载县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-684de3151352af6f",
+      "name": "仙源湘鄂赣红色旅游景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "万载县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0e0738b64452ea90",
+      "name": "万载九龙原始森林景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "万载县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e9d0405d21434ee2",
+      "name": "奉新县萝卜潭景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "奉新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2438855d0a67cadd",
+      "name": "高安元青花博物馆",
+      "city": "宜春",
+      "province": "江西",
+      "district": "高安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-220717d72357ba3a",
+      "name": "上高镜山景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "上高县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2cf8674733b4394d",
+      "name": "万载康乐龙韵景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "万载县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0d85a311a7607207",
+      "name": "铜鼓尖尾峡森林探险漂流景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "铜鼓县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-cccf63150f599e9b",
+      "name": "上高九峰景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "上高县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-25dded755679e379",
+      "name": "中国建筑陶瓷博物馆丰城分馆",
+      "city": "宜春",
+      "province": "江西",
+      "district": "丰城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d5858be2b8d7efee",
+      "name": "高安市贾家古村景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "高安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d00cb095f9134144",
+      "name": "宜丰东方禅文化园",
+      "city": "宜春",
+      "province": "江西",
+      "district": "宜丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-fbce7addb5621e94",
+      "name": "明月山二十四桥明月园",
+      "city": "宜春",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c07bef82a69de9a7",
+      "name": "明月山花海原居景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b66b1f8e5fad9df0",
+      "name": "万载县天子坳风景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "万载县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-88b2617279431afb",
+      "name": "丰城市黄金谷景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "丰城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1e2067a4de0b0b15",
+      "name": "袁州区明月花溪谷",
+      "city": "宜春",
+      "province": "江西",
+      "district": "袁州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c759888fba3862af",
+      "name": "丰城市玉华山景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "丰城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-90ea37291a99c633",
+      "name": "袁州区绿野仙踪景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "袁州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8f08416c53fee0b5",
+      "name": "樟树市爱农湖景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "樟树市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a0d1c7a95b3e3fd0",
+      "name": "奉新县万亩猕猴桃景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "奉新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c3044dd76347efb3",
+      "name": "上高县大观老街景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "上高县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-11d92bf482c4cb01",
+      "name": "丰城市株山风景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "丰城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-03215492da9856e8",
+      "name": "铜鼓县东浒景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "铜鼓县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8e1acddb52a9544c",
+      "name": "高安市巴夫洛景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": "高安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7785668fe1d83c6c",
+      "name": "靖安大鲵文创园",
+      "city": "宜春",
+      "province": "江西",
+      "district": "靖安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-71eb8a6a68ea4d21",
+      "name": "靖安国际滑雪场",
+      "city": "宜春",
+      "province": "江西",
+      "district": "靖安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1bfb1f8275e96f9b",
+      "name": "铜鼓悠然生态农旅园",
+      "city": "宜春",
+      "province": "江西",
+      "district": "铜鼓县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7fc47f8e9c686a57",
+      "name": "奉新耕香艺术村",
+      "city": "宜春",
+      "province": "江西",
+      "district": "奉新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-30a6d8066ed27aa8",
+      "name": "婺源生态与文化旅游区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-618e7e8a3c2eaaf5",
+      "name": "鄱阳县姜夔纪念馆",
+      "city": "上饶",
+      "province": "江西",
+      "district": "鄱阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a812ea7c4e6b7447",
+      "name": "广丰区六石岩景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-49b4fc0696ba323f",
+      "name": "横峰县崇山头景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "横峰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6ba34cc4e2939e37",
+      "name": "广信区三鼎寻根园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广信区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-6ca5bd5ca6f1386a",
+      "name": "横峰县夏阳药植园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "横峰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a357b2c9e974c895",
+      "name": "余干县田园鄱阳湖景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "余干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2d533cd08fbafe80",
+      "name": "广信区时光饶城景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广信区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4cd573b067affb5b",
+      "name": "上饶国际细胞谷旅游景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-28a1e0150e5a3885",
+      "name": "弋阳县漆工镇湖塘村景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "弋阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c8b08a87a3023fd0",
+      "name": "婺源县太白镇曹门景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a7ad7e1ecd98561f",
+      "name": "德兴市青舍里景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "德兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c97c654a60f924b1",
+      "name": "信州区信江生态走廊景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "信州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d62312cb701df977",
+      "name": "广丰区东阳乡龙溪古村景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广丰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ab4b1cb342be6cd1",
+      "name": "广丰区绣爱谷景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广丰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-708956ed78583930",
+      "name": "铅山县陈坊老街景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "铅山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-aa4d2e3682dbaea1",
+      "name": "鄱阳县柚海庄园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "鄱阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-27842de1f624217a",
+      "name": "信州区云碧峰景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "信州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-aba8b3b921fb910c",
+      "name": "信州区沙溪老街景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "信州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-454d98a4bdb71548",
+      "name": "广信区樟涧景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广信区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-aebef3bab48deb75",
+      "name": "弋阳县大园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "弋阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7a7d111e9b516319",
+      "name": "铅山县石塘古镇景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "铅山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bcf222fb4c5e5420",
+      "name": "婺源县洙坑景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9d05447c6ed6fe88",
+      "name": "万年县越溪田园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "万年县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-eb50f199ce1f93ef",
+      "name": "万年县石镇老街景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "万年县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-74977f7628c375ae",
+      "name": "鄱阳县芝山景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "鄱阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7bed8862f366bfa6",
+      "name": "三清山逍遥谷景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7cef0945ba596b5e",
+      "name": "上饶微短剧影视工厂文化旅游区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广丰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9bc0beb828296970",
+      "name": "广丰区西坛果园景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "广丰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-31ee00e872ad2e81",
+      "name": "玉山国际台球文化旅游区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "玉山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-9c2f03e932003480",
+      "name": "铅山县太源畲族乡水美古村景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "铅山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-08ef3dfd7470cc20",
+      "name": "德兴市归云渡景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "德兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-def5f37ea1ae96d2",
+      "name": "德兴市养心谷温泉景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "德兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-106ad0c201771ae7",
+      "name": "婺源县五龙源景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "婺源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1cb2257d9ffe25d1",
+      "name": "余干县白鹤洲景区",
+      "city": "上饶",
+      "province": "江西",
+      "district": "余干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-23d501ad643b275e",
+      "name": "欧阳修纪念馆",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-480a9917dd5fbeef",
+      "name": "遂川汤湖温泉景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "遂川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5933c2e0a562353d",
+      "name": "鄢溪古村",
+      "city": "吉安",
+      "province": "江西",
+      "district": "遂川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ca91059833216b39",
+      "name": "横坑古村",
+      "city": "吉安",
+      "province": "江西",
+      "district": "青原区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c859ca1bf16f7d99",
+      "name": "新干东山欢乐谷",
+      "city": "吉安",
+      "province": "江西",
+      "district": "新干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4cada2bfa91b39b8",
+      "name": "遂川红塔生态骑行园",
+      "city": "吉安",
+      "province": "江西",
+      "district": "遂川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5ddd4855004c35ae",
+      "name": "万安夏木塘景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "万安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-66d4adade21b0976",
+      "name": "遂川县红色街区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "遂川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-531cd4b441cfe156",
+      "name": "桃源度假村旅游景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "泰和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ff17ead90520b00c",
+      "name": "井冈山农业科技园景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "井冈山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-31021b2c394e4513",
+      "name": "新干彩虹谷景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "新干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-dd75126b3f7ef811",
+      "name": "新干县长乐庵景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "新干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-69dbeaa4eae9c456",
+      "name": "万安县高岭宿集",
+      "city": "吉安",
+      "province": "江西",
+      "district": "万安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-42331e2c424e4eca",
+      "name": "永新县南门老街",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-02c39a5f0b042217",
+      "name": "吉州区田侯路历史文化街景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3982ff931e0865ba",
+      "name": "新干县板埠风景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "新干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7226aaa26e818daa",
+      "name": "永丰县丰乐谷景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-74fcd1fbe4aae827",
+      "name": "峡江县石湫礼贤山居景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "峡江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4a0f286f83653b17",
+      "name": "青原区江右酒寨景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "青原区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2fb4815409b5e13c",
+      "name": "吉州区神冈山公园",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1ca7e3108dd11584",
+      "name": "永新县坳南牛田景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-f4dbb36cbcf376a6",
+      "name": "泰和县怡归农景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "泰和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-53283448baa2af09",
+      "name": "新干县云峰岭景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "新干县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-dd6320252c213f4e",
+      "name": "峡江县玉峡湖·蒋沙渔村",
+      "city": "吉安",
+      "province": "江西",
+      "district": "峡江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2e4d48d4704358eb",
+      "name": "万安县百嘉老街",
+      "city": "吉安",
+      "province": "江西",
+      "district": "万安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-46e0717ce0e38427",
+      "name": "安福县箕峰景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "安福县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-1bd8177adae0fb09",
+      "name": "遂川县罗霄山大裂谷景区(原热水洲景区)",
+      "city": "吉安",
+      "province": "江西",
+      "district": "遂川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-0c9c5348cfc8eb66",
+      "name": "永丰县麻洲生态岛",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-105138b28546adcc",
+      "name": "永新县黄竹岭景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "永新县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4c051523c0bda8e5",
+      "name": "吉州区白鹭洲书院",
+      "city": "吉安",
+      "province": "江西",
+      "district": "吉州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-39ed280868df8938",
+      "name": "安福县起凤山生态旅游区",
+      "city": "吉安",
+      "province": "江西",
+      "district": "安福县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-daf40c2093c03737",
+      "name": "黎川东华山水景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "黎川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e5bdb4c1783c7d1c",
+      "name": "黎川湖坊闽赣省旧址景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "黎川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-f1e90f2820ec023e",
+      "name": "乐安大码头景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "乐安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e8adbd50bf65b125",
+      "name": "资溪县泰伯公园景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "资溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2950d181af5ff0b2",
+      "name": "宜黄县卓望山森林公园",
+      "city": "抚州",
+      "province": "江西",
+      "district": "宜黄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-8127a58c2f5575ea",
+      "name": "南丰观必上景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "南丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2cf362232bf053f1",
+      "name": "南丰国安风情园景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "南丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-b263e5ce2486f403",
+      "name": "金溪浒湾古镇景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "金溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3717322cfc46d353",
+      "name": "东乡舒同博物馆",
+      "city": "抚州",
+      "province": "江西",
+      "district": "东乡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2709bf04236e4a42",
+      "name": "东乡王震纪念馆",
+      "city": "抚州",
+      "province": "江西",
+      "district": "东乡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-ecd6cb506a990427",
+      "name": "东乡区邓家乡花果山生态园",
+      "city": "抚州",
+      "province": "江西",
+      "district": "东乡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-3c41776f7c84d38a",
+      "name": "乐安县大华山蝶栖谷景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "乐安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5109def0fee2e8f0",
+      "name": "广昌县荷源景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "广昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-614750bef22be08e",
+      "name": "黎川县油画创意产业园",
+      "city": "抚州",
+      "province": "江西",
+      "district": "黎川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-488f433599694d0b",
+      "name": "汤溪温泉旅游度假区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "崇仁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c03a12bc6eac4722",
+      "name": "金溪县徐坊生态村(秀谷镇)",
+      "city": "抚州",
+      "province": "江西",
+      "district": "金溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7b0be232938948b1",
+      "name": "崇仁山凤景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "崇仁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d65be0792558f202",
+      "name": "南丰康都会议旧址",
+      "city": "抚州",
+      "province": "江西",
+      "district": "南丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a31eef03210626e8",
+      "name": "南丰田东苏维埃政府旧址",
+      "city": "抚州",
+      "province": "江西",
+      "district": "南丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-72d7f4885146d4d0",
+      "name": "金溪红色后龚景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "金溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e920c08404b00979",
+      "name": "黎川张恨水故居",
+      "city": "抚州",
+      "province": "江西",
+      "district": "黎川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-67b79389e38db958",
+      "name": "崇仁县古塘景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "崇仁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-03c4a68a8c8b5faa",
+      "name": "黎川县古床文化博物馆",
+      "city": "抚州",
+      "province": "江西",
+      "district": "黎川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7d349ea24e414af2",
+      "name": "宜黄县黄柏岭红色教育基地",
+      "city": "抚州",
+      "province": "江西",
+      "district": "宜黄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a1a3020b79d0dd0d",
+      "name": "东乡区王桥清湖景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "东乡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2bb84ad11372d702",
+      "name": "金溪县大坊荷兰创意村",
+      "city": "抚州",
+      "province": "江西",
+      "district": "金溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-601fddfabb540337",
+      "name": "金溪县象山故里景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "金溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c75db528bf9d8fe3",
+      "name": "金溪县乔治棕榈山庄",
+      "city": "抚州",
+      "province": "江西",
+      "district": "金溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-added47bf51da3a7",
+      "name": "乐安县大华山景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": "乐安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c6405eda246773d8",
+      "name": "新平千年瓷宫",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e736e0f6a4583287",
+      "name": "伊人如瓷陶瓷文化旅游园",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-7551bb007b3c03d1",
+      "name": "大梦瓷谷非遗基地",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-92b55fbf914aaeb9",
+      "name": "安源国家森林公园",
+      "city": "萍乡",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-f715d0ae0d81e4d6",
+      "name": "良坊赣西民俗陈列馆",
+      "city": "萍乡",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-f03ae30fa713b738",
+      "name": "三湾生态景区",
+      "city": "萍乡",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-d7044ffc5416c643",
+      "name": "横龙休闲山庄",
+      "city": "萍乡",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-597b65bf79521569",
+      "name": "大余县忘忧谷景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-61d4f5e2d1683679",
+      "name": "大余县浮江三月三景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-373e50cb7f9a3f1c",
+      "name": "定南县黄砂口景区",
+      "city": "赣州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bfcda92e96ffad63",
+      "name": "高安八百洞天景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-4c2e6ba4efbb0363",
+      "name": "樟树三皇宫景区",
+      "city": "宜春",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-dd39386c70ea140f",
+      "name": "大仙岩旅游景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a5bbcb553d014798",
+      "name": "遂川县工农兵政府旧址",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-2b25922763d65b51",
+      "name": "安福孔庙",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-f740a76a279a3c4a",
+      "name": "新干莒洲岛景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-be0b90e3e2a632a0",
+      "name": "新干青铜博物馆",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-17f229215ac962cc",
+      "name": "遂川南风面景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-30cc70f31160c2fd",
+      "name": "康克清纪念馆(万安县博物馆)",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-93e9a36a29c672af",
+      "name": "遂川新江石坑景区",
+      "city": "吉安",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-82f0ca0f41d6bd56",
+      "name": "汤显祖纪念馆",
+      "city": "抚州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-c7a96e041ba283c1",
+      "name": "宜黄谭纶公园",
+      "city": "抚州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-5e451a1c1828097d",
+      "name": "宜黄太极岩景区",
+      "city": "抚州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-da511cb5565e60c0",
+      "name": "黎川孔庙文化园",
+      "city": "抚州",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-52710a157912628d",
+      "name": "宁封窑国际陶艺村景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-17ae3388dd7b84d6",
+      "name": "旸府滩景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a2d971b1e71d67c3",
+      "name": "邑山瓷业文化景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-216a27387824fffe",
+      "name": "三闾庙历史文化街区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-48fcbcb9ca9f24b7",
+      "name": "牧心谷百叶村景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-a5f2a87debe1fca1",
+      "name": "玉窑景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-bb5890aff37229ee",
+      "name": "丽景生态园景区",
+      "city": "景德镇",
+      "province": "江西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jiangxi-e84c3efaa0e0bf4f",
+      "name": "江西省博物馆",
+      "city": "南昌",
+      "province": "江西",
+      "district": "红谷滩区",
+      "adcode": null,
+      "aliases": [
+        "江西博物馆",
+        "江西省博物馆红谷滩馆"
+      ]
+    }
+  ]
+}

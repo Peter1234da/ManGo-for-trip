@@ -1,0 +1,120 @@
+{
+  "run": "2026-11-07-daily",
+  "importEligible": false,
+  "sources": [
+    {
+      "url": "https://www.tchsgz.com/details/5ald0SQRV.html",
+      "canonicalUrl": "https://www.tchsgz.com/details/5ald0SQRV.html",
+      "title": "和顺古镇环乡西路单向通行通告",
+      "sourceType": "operator",
+      "author": "腾冲市公安局等（景区官网转载）",
+      "publishedAt": null,
+      "issuedAt": "2026-08-01",
+      "collectedAt": "2026-11-07T11:06:09.846996+08:00",
+      "validFrom": "2026-08-15",
+      "validUntil": null,
+      "city": "腾冲",
+      "region": "保山",
+      "locations": [
+        "云南省保山市腾冲市和顺古镇环乡西路双虹桥头至尹家巷口"
+      ],
+      "placeIds": [],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：双虹桥头至尹家巷口路段实施单向通行\n整理摘要（非逐字原文）：景区官网转载腾冲市公安局等四单位2026-08-01落款通告：核心区环乡西路双虹桥头至尹家巷口自2026-08-15起全天单向，适用于汽车、三轮摩托、拖拉机及非道路车辆；二轮摩托、非机动车和行人可双向。执行任务特种车辆除外；反向车辆按所列道路绕行。是否有后续变更未知。",
+      "contentFingerprint": "sha256:22200d3ac43c2f16ed3ca6f7836d110a0c834ba197d963be8da33bb7fcfa9f8a",
+      "fingerprintScope": "保存的短引文和摘要，不是整页哈希",
+      "collectionStatus": "pending_place_association",
+      "proposedPlaces": [
+        {
+          "city": "腾冲",
+          "region": "保山",
+          "name": "和顺古镇",
+          "basis": "景区官网名称及地址；本轮数据库目录未能核验，待准确关联。"
+        }
+      ],
+      "acquisition": {
+        "method": "web.run open/click",
+        "collectedAt": "2026-11-07T11:06:09.846996+08:00"
+      },
+      "applicability": "部分规则有效期未知，出发前另行复核。"
+    },
+    {
+      "url": "https://www.tchsgz.com/details/w3m-h0yad.html",
+      "canonicalUrl": "https://www.tchsgz.com/details/w3m-h0yad.html",
+      "title": "和顺古镇景区游览须知",
+      "sourceType": "operator",
+      "author": "云南柏联和顺旅游文化发展有限公司",
+      "publishedAt": null,
+      "issuedAt": null,
+      "collectedAt": "2026-11-07T11:06:09.846996+08:00",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "腾冲",
+      "region": "保山",
+      "locations": [
+        "云南省保山市腾冲市和顺古镇景区"
+      ],
+      "placeIds": [],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：景区门票55元/人次\n整理摘要（非逐字原文）：景区官网列游览7:30—22:00，门票55元/人次、七天有效，观光车单程10元/人次，并列实名购票及身份证原件核验。页面没有发布日期及完整适用期，营业、票价需出发前复核，不能视为当日执行。",
+      "contentFingerprint": "sha256:c13f69f07b5c30c2b839e737b196f2d163eb2f237aaad4a564ed1c35f7e78b5b",
+      "fingerprintScope": "保存的短引文和摘要，不是整页哈希",
+      "collectionStatus": "pending_place_association",
+      "proposedPlaces": [
+        {
+          "city": "腾冲",
+          "region": "保山",
+          "name": "和顺古镇",
+          "basis": "景区官网名称及地址；本轮数据库目录未能核验，待准确关联。"
+        }
+      ],
+      "acquisition": {
+        "method": "web.run open/click",
+        "collectedAt": "2026-11-07T11:06:09.846996+08:00"
+      },
+      "applicability": "部分规则有效期未知，出发前另行复核。"
+    },
+    {
+      "url": "https://www.tchsgz.com/details/emSR0meHZ.html",
+      "canonicalUrl": "https://www.tchsgz.com/details/emSR0meHZ.html",
+      "title": "和顺古镇景区购票须知",
+      "sourceType": "operator",
+      "author": "云南柏联和顺旅游文化发展有限公司",
+      "publishedAt": null,
+      "issuedAt": null,
+      "collectedAt": "2026-11-07T11:06:09.846996+08:00",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "腾冲",
+      "region": "保山",
+      "locations": [
+        "云南省保山市腾冲市和顺古镇景区"
+      ],
+      "placeIds": [],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：门票七日有效，仅限本人使用\n整理摘要（非逐字原文）：景区官网列实名制一人一票、七日有效和7:30—22:00游览时间，以及二代居民身份证原件核验；具体退改及优惠条件随产品和实际公告核验。页面未标发布日期和完整适用期限。",
+      "contentFingerprint": "sha256:ab6ea792762b104c65cf621bf8190785fe8693eaad8be74140fec66a6c76296e",
+      "fingerprintScope": "保存的短引文和摘要，不是整页哈希",
+      "collectionStatus": "pending_place_association",
+      "proposedPlaces": [
+        {
+          "city": "腾冲",
+          "region": "保山",
+          "name": "和顺古镇",
+          "basis": "景区官网名称及地址；本轮数据库目录未能核验，待准确关联。"
+        }
+      ],
+      "acquisition": {
+        "method": "web.run open/click",
+        "collectedAt": "2026-11-07T11:06:09.846996+08:00"
+      },
+      "applicability": "部分规则有效期未知，出发前另行复核。"
+    }
+  ]
+}

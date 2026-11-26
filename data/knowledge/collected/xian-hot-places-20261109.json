@@ -1,0 +1,38 @@
+{
+  "places": [
+    {
+      "id": "cn-local-xian-5d6eb12885cccb60",
+      "name": "陕西历史博物馆",
+      "city": "西安",
+      "province": "陕西",
+      "district": "雁塔区",
+      "adcode": null,
+      "aliases": [
+        "陕历博",
+        "陕西历史博物馆本馆"
+      ]
+    },
+    {
+      "id": "cn-local-xian-19ca5d3a5d203c28",
+      "name": "西安城墙",
+      "city": "西安",
+      "province": "陕西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "西安古城墙"
+      ]
+    },
+    {
+      "id": "cn-local-xian-8c0e4764c7dfdc1b",
+      "name": "大唐芙蓉园",
+      "city": "西安",
+      "province": "陕西",
+      "district": "雁塔区",
+      "adcode": null,
+      "aliases": [
+        "西安大唐芙蓉园"
+      ]
+    }
+  ]
+}

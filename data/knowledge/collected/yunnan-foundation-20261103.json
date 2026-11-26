@@ -1,0 +1,299 @@
+{
+  "collectionRun": "2026-11-03-initial",
+  "collectedOn": "2026-11-03",
+  "sources": [
+    {
+      "url": "https://kunming.cn/news/c/2026-10-01/14077542.shtml",
+      "title": "昆明公交翠湖观光环线10月1日开行 试运营当日全程免费乘坐",
+      "sourceType": "other",
+      "author": "周智宇",
+      "publishedAt": "2026-10-01",
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-yn-kunming-cuihu",
+        "cn-yn-kunming-oldstreet"
+      ],
+      "city": "昆明",
+      "locations": [
+        "翠湖公园周边／国歌五华广场",
+        "昆明老街片区"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "报道明确开通日2026-10-01、收费起始日2026-10-02；结束日未知，当前班次与票价待运营方核实。",
+      "topics": [
+        "transport"
+      ],
+      "content": "原文必要摘录：自2026年10月2日起，25元/位，送咖啡一杯。\n整理摘要（非逐字原文）：昆明信息港记者报道：春城号串联翠湖与昆明老街，由国歌五华广场发车。刊载时运营时段11:00—20:00、间隔40—60分钟，节假日可能延长。10月1日免费仅为首日安排；文中分别写约一小时与70—90分钟，耗时表述不一致。本条是媒体原发报道，非公交运营方公告；11月是否维持上述服务未确认。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "eventDates": [
+        "2026-10-01",
+        "2026-10-02"
+      ],
+      "canonicalUrl": "https://kunming.cn/news/c/2026-10-01/14077542.shtml",
+      "contentFingerprint": "sha256:39f377cffd75c01fae300d193715faad1c9e604d86ac770f02ab753f88fa3eb6",
+      "evidenceFingerprint": "sha256:a41bdec967762cbd11682746b1390622013eea7d25a321e7e8e7fde5b7b38a06",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    },
+    {
+      "url": "https://szb.lijiang.cn/pc/concent/202507/15/c88750.html",
+      "title": "雪山轻轨旅游公交环线开通",
+      "sourceType": "other",
+      "author": "张丽瑶",
+      "publishedAt": null,
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-yn-lijiang-shuhe",
+        "cn-yn-lijiang-baisha"
+      ],
+      "city": "丽江",
+      "locations": [
+        "束河古镇南门",
+        "白沙古镇"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "历史开线报道，无明确终止日；2026-11-03运营状态未确认。",
+      "topics": [
+        "transport"
+      ],
+      "content": "原文必要摘录：束河古镇南门—丽江文化旅游学院—雪山观光火车站—白沙古镇—束河古镇南门\n整理摘要（非逐字原文）：丽江日报记者原发报道的公交环线连接束河南门与白沙古镇，刊载时为8:30—17:00、约30分钟一班、10元/人；并介绍可转乘进城线路。报道附随车体验，不能据此保证今天的等候或行车时间。页面未显示完整发布日期，URL含202507/15仅保留为版面日期线索。现行站点、票价和班次须向公交运营方重核。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "publicationDateHint": {
+        "value": "2025-07-15",
+        "basis": "URL path only; not promoted to publishedAt"
+      },
+      "canonicalUrl": "https://szb.lijiang.cn/pc/concent/202507/15/c88750.html",
+      "contentFingerprint": "sha256:1048201b8725443a685da927f516476e90be5810150375ef8abe707d9f90ad51",
+      "evidenceFingerprint": "sha256:98de168defd802df50df2f32be988e2717a265103edfba189d7f109815b57b90",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    },
+    {
+      "url": "https://www.yndali.gov.cn/dlsrmzf/c103383/pc/content/1981555743835394048/content_1981555743835394048.html",
+      "title": "国家级非物质文化遗产之——“大理白族扎染”（传统手工技艺）",
+      "sourceType": "official",
+      "author": null,
+      "publishedAt": null,
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-yn-dali-zhoucheng"
+      ],
+      "city": "大理",
+      "locations": [
+        "大理市喜洲镇周城村"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "无明确适用起止日；仅作文化背景，不证明具体作坊当前经营。",
+      "topics": [
+        "features"
+      ],
+      "content": "原文必要摘录：其中尤以周城白族扎染最为著名\n整理摘要（非逐字原文）：大理市政府页面介绍白族扎染的工艺文化背景，周城是重点介绍的传承地。制作涉及先扎结、再反复染色、拆线显纹等步骤，可作为手工艺主题游览的基础依据。文中行政地名称谓沿用原文，不据此更改地点目录。没有提供可预约作坊、体验课时、价格、营业时间或无障碍条件。",
+      "facts": [
+        {
+          "kind": "features",
+          "text": "大理市政府的白族扎染介绍重点提及周城。",
+          "quote": "其中尤以周城白族扎染最为著名"
+        }
+      ],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "canonicalUrl": "https://www.yndali.gov.cn/dlsrmzf/c103383/pc/content/1981555743835394048/content_1981555743835394048.html",
+      "contentFingerprint": "sha256:7b54e31c43ae89c00cbf6f16e170d4968bd155e0692b0b06179475a35c2091ed",
+      "evidenceFingerprint": "sha256:672416876d7d6de7cc6a75773c642ab7ac568fe5d349d95fdfa684115d8b7fdf",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    },
+    {
+      "url": "https://www.yndali.gov.cn/dlsrmzf/c106683/pc/content/2052201218963464192/content_2052201218963464192.html",
+      "title": "大理古城三月街交通节点改造工程社会稳定风险评估公示",
+      "sourceType": "official",
+      "author": null,
+      "publishedAt": null,
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-yn-dali-oldtown"
+      ],
+      "city": "大理",
+      "locations": [
+        "大理古城苍山门西侧G214国道三月街交通节点"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "规划／风险评估阶段；不能作当前通行或设施可用依据。",
+      "topics": [
+        "transport",
+        "accessibility"
+      ],
+      "content": "原文必要摘录：大理古城苍山门西侧，G214 国道上的三月街附近。\n整理摘要（非逐字原文）：政府发布的项目风险评估公示涉及古城苍山门西侧过街设施，方案包括梯道和电梯。此为拟建项目材料，没有证明已经施工、道路封闭、工程完工或电梯可用。公示称从发布日起10个工作日征求意见，但页面发布日期为空，不能计算公示截止日。保留为古城西侧到达条件的后续核查线索。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "canonicalUrl": "https://www.yndali.gov.cn/dlsrmzf/c106683/pc/content/2052201218963464192/content_2052201218963464192.html",
+      "contentFingerprint": "sha256:6579c090e4367a87168e18e99a99d1a159524dca1a58c9f454ffe88df3350a0e",
+      "evidenceFingerprint": "sha256:7e7d8010a10874bcaaa7cc4c93b73264d4c06ea17f613a8529c37648ea7e536d",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page",
+      "publisher": "大理市人民政府网站（建设单位：大理市交通运输局）"
+    },
+    {
+      "url": "https://travelnews.qunar.com/ugc/kunming-seagull-watching-spot",
+      "title": "昆明海埂大坝观鸥，早上8点去还是下午4点去？",
+      "sourceType": "experience",
+      "author": "炎炎baby呢",
+      "publishedAt": "2026-03-15",
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-yn-kunming-haigeng-dam"
+      ],
+      "city": "昆明",
+      "locations": [
+        "昆明海埂大坝"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "原帖时间2026-03-15；到访日未知，不能外推2026—2027观鸥季。",
+      "topics": [
+        "experience",
+        "crowding",
+        "pitfall"
+      ],
+      "content": "原文必要摘录：周末别自驾！车位巨挤，优先公共交通\n整理摘要（非逐字原文）：去哪儿公开旅行者页面呈现作者对海埂大坝停车拥挤、湖边风和拍摄场景的主观体验。原帖标注2026-03-15，平台整理日为2026-09-05，实际到访日期未给出。仅作为该作者在观鸥语境下的停车负担与防风提示；不概括所有周末，不采用其班次、免费接驳、开放预约、老人步行适宜性为执行事实。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "platformEditedAt": "2026-09-05",
+      "experienceContext": {
+        "visitDate": null,
+        "seasonContext": "观鸥",
+        "distribution": "平台整理的公开作者帖子；未另取得外站原帖"
+      },
+      "canonicalUrl": "https://travelnews.qunar.com/ugc/kunming-seagull-watching-spot",
+      "contentFingerprint": "sha256:9cac67cdcd260901efbc10e9968b69101cacd4f08fd6edd08ddbc3c2cbef746c",
+      "evidenceFingerprint": "sha256:e44a333a77279d1ac98f8a8f48954be281f71030a1edc10bf5809487e56d37a4",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    },
+    {
+      "url": "https://travelnews.qunar.com/ugc/kunming-ethnic-village-worth-visit",
+      "title": "昆明民族村值得去吗？日场80元看25个民族，3小时玩遍（标题含历史体验报价）",
+      "sourceType": "experience",
+      "author": "仕女子张禧嫔",
+      "publishedAt": "2026-02-06",
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-yn-kunming-ethnic-village"
+      ],
+      "city": "昆明",
+      "locations": [
+        "云南民族村"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "原帖时间2026-02-06；到访日未知，仅作路线经验线索。",
+      "topics": [
+        "experience",
+        "features",
+        "walking_burden"
+      ],
+      "content": "原文必要摘录：入口拿份节目单别错过\n整理摘要（非逐字原文）：去哪儿公开旅行者页面给出按村寨选择游览内容、到入口查看演出安排的经验。原帖标注2026-02-06，平台整理日为2026-08-22；其约3小时的游览说法是个人路线估计，没有距离或体能测量。标题和原帖的日夜场报价、优惠与开闭园时间不作为当前执行信息；演出应按到访日现场节目单核实。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "platformEditedAt": "2026-08-22",
+      "experienceContext": {
+        "visitDate": null,
+        "distribution": "平台整理的公开作者帖子；未另取得外站原帖"
+      },
+      "canonicalUrl": "https://travelnews.qunar.com/ugc/kunming-ethnic-village-worth-visit",
+      "contentFingerprint": "sha256:d90b87b5d728057bc760f255f965984cdfcde684511d3c00561ad4c9a7f03bfc",
+      "evidenceFingerprint": "sha256:7e8df7a9b633fc65031efa679cd630524d5c65505ba279669cc4e955eb7dee87",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    },
+    {
+      "url": "https://www.ctgii.com/scenic/holiday/967",
+      "title": "中旅国际：大理洱海生态廊道（观光车必要摘录与整理摘要）",
+      "sourceType": "operator",
+      "author": null,
+      "publishedAt": null,
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-yn-dali-longkan",
+        "cn-yn-dali-caicun",
+        "cn-yn-dali-xizhou"
+      ],
+      "city": "大理",
+      "locations": [
+        "龙龛码头",
+        "才村码头",
+        "喜洲方向观光车区间"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "常设产品页，无发布日期和明确有效期；时段、票价、具体上车点须出发前复核。",
+      "topics": [
+        "transport",
+        "features"
+      ],
+      "content": "原文必要摘录：冬季：8:00--18:30\n整理摘要（非逐字原文）：中旅国际页面列龙龛、才村等沿途节点，并提供观光车区间产品：才村—磻溪、磻溪—喜洲、阳南溪—才村，页面各列往返60元。夏季观光车时段为8:00—19:00，冬季见摘录。页面未提供季节日期分界、班次、当前停靠站及适用有效期，不能据此断言11月当天运营。湖景、村落与苍山景观仍可作基础游览线索；每个码头设施与无障碍条件未确认。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "extraction_enrichment_not_verified_website_change",
+      "supersedesSourceId": "ks-f87a013df61a11b6cea139f832fc9a378b74b180",
+      "canonicalUrl": "https://www.ctgii.com/scenic/holiday/967",
+      "contentFingerprint": "sha256:398c5c449b2ae35964e46f7f1369aeeef900dab03c5027209c57bd7103bcc146",
+      "evidenceFingerprint": "sha256:37a2292ab46f0946ff443d3229bfdfdcd6ffc6150274f9495821589d5a383a2b",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    }
+  ]
+}

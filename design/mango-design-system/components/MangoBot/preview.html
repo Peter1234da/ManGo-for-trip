@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>MangoBot</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  body { padding: var(--mg-space-4) 0 var(--mg-space-5); display: flex; flex-direction: column; align-items: center; gap: var(--mg-space-3); }
+  .stage { width: 100%; display: grid; place-items: center; }
+  mango-bot { width: 190px; }
+  .row { display: flex; gap: var(--mg-space-2); }
+  .sw { width: 28px; height: 28px; border-radius: var(--mg-radius-pill); border: 0; padding: 0; box-shadow: 0 0 0 2px var(--mg-bg-page), 0 0 0 3px var(--mg-hairline); }
+  .sw[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--mg-bg-page), 0 0 0 4px var(--mg-ink); }
+  .sw[data-p="mango"] { background: var(--mg-mango); }
+  .sw[data-p="green"] { background: #8fd14f; }
+  .sw[data-p="sky"] { background: #2f7bff; }
+</style>
+</head>
+<body class="mg">
+  <div class="stage"><mango-bot id="bot" state="idle" palette="mango"></mango-bot></div>
+  <div class="mg-chips" id="states">
+    <button class="mg-chip" data-value="idle" aria-selected="true">待命 idle</button>
+    <button class="mg-chip" data-value="thinking">思考 thinking</button>
+    <button class="mg-chip" data-value="happy">开心 happy</button>
+    <button class="mg-chip" data-value="surprised">惊讶 surprised</button>
+    <button class="mg-chip" data-value="arrived">到达 arrived</button>
+  </div>
+  <div class="row" id="pal">
+    <button class="sw mg-press" data-p="mango" aria-label="芒果黄" aria-pressed="true"></button>
+    <button class="sw mg-press" data-p="green" aria-label="青芒" aria-pressed="false"></button>
+    <button class="sw mg-press" data-p="sky" aria-label="天空蓝" aria-pressed="false"></button>
+  </div>
+<script>
+  const bot = document.getElementById('bot');
+  const states = document.getElementById('states');
+  const chips = ManGo.chips(states);
+  states.addEventListener('mg-change', e => bot.set(e.detail.value));
+  bot.addEventListener('mango-state', e => {
+    const cur = states.querySelector('[aria-selected="true"]');
+    if (!cur || cur.dataset.value !== e.detail.state) chips.select(e.detail.state);
+  });
+  document.getElementById('pal').addEventListener('click', e => {
+    const b = e.target.closest('[data-p]'); if (!b) return;
+    bot.setPalette(b.dataset.p);
+    document.querySelectorAll('[data-p]').forEach(s => s.setAttribute('aria-pressed', String(s === b)));
+  });
+</script>
+</body>
+</html>

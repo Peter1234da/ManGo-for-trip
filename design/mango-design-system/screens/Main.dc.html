@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>ManGo 首页</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+.mf{position:absolute;left:111px;top:180px;width:168px;transform-origin:50% 50%;z-index:2;--tx:-161px;--ty:-135px}
+.mf mango-bot{display:block;width:168px;--mango-shadow:rgba(0,0,0,.08)}
+.mf-fly{animation:mf0 900ms cubic-bezier(.45,0,.2,1) forwards}
+.mf-back{animation:mfback 520ms cubic-bezier(.34,1.4,.64,1) both}
+@keyframes mf0{
+0%{transform:translate(0,0) rotate(0deg) scale(1,1)}
+20%{transform:translate(0,12px) rotate(0deg) scale(1.08,.88)}
+55%{transform:translate(calc(var(--tx)*.55),calc(var(--ty) - 90px)) rotate(-12deg) scale(.42,.48)}
+85%{transform:translate(var(--tx),calc(var(--ty) + 6px)) rotate(0deg) scale(.26,.18)}
+100%{transform:translate(var(--tx),var(--ty)) rotate(0deg) scale(.2143,.2143)}}
+.mth{transform-origin:50% 100%}
+.mth.th-look{animation:thlook 1.5s ease-in-out}
+.mth.th-spin{transform-origin:50% 55%;animation:thspin 1.5s cubic-bezier(.34,1.2,.64,1)}
+.mth.th-hop{animation:thhop 1.5s ease-out}
+.mth.th-flip{transform-origin:50% 55%;animation:thflip 1.5s cubic-bezier(.45,0,.2,1)}
+.mth.th-pace{animation:thpace 1.5s ease-in-out}
+.mth.th-jelly{animation:thjelly 1.5s ease-out}
+.mth.th-nod{animation:thnod 1.5s ease-in-out}
+.mth.th-peek{animation:thpeek 1.5s cubic-bezier(.34,1.3,.64,1)}
+@keyframes thlook{0%,100%{transform:rotate(0)}20%,42%{transform:rotate(-14deg)}62%,84%{transform:rotate(14deg)}}
+@keyframes thspin{0%{transform:rotate(0)}70%{transform:rotate(390deg)}85%{transform:rotate(350deg)}100%{transform:rotate(360deg)}}
+@keyframes thhop{0%,100%{transform:none}15%{transform:scale(1.12,.86)}40%{transform:translateY(-110px) scale(.94,1.08)}62%{transform:translateY(0) scale(1.15,.85)}76%{transform:translateY(-40px) scale(1,1)}90%{transform:translateY(0) scale(1.05,.95)}}
+@keyframes thflip{0%{transform:perspective(600px) translateY(0) rotateX(0)}50%{transform:perspective(600px) translateY(-120px) rotateX(180deg)}100%{transform:perspective(600px) translateY(0) rotateX(360deg)}}
+@keyframes thpace{0%,50%,100%{transform:translateX(0) rotate(0)}25%{transform:translateX(60px) rotate(8deg)}75%{transform:translateX(-60px) rotate(-8deg)}}
+@keyframes thjelly{0%,100%{transform:none}15%{transform:scale(1.2,.8)}30%{transform:scale(.85,1.18)}45%{transform:scale(1.1,.9)}60%{transform:scale(.95,1.05)}75%{transform:scale(1.02,.98)}}
+@keyframes thnod{0%,35%,70%,100%{transform:none}20%,55%{transform:translateY(10px) rotate(10deg)}}
+@keyframes thpeek{0%,100%{transform:none}30%,65%{transform:translate(40px,-20px) rotate(18deg) scale(1.1)}}
+@keyframes mfback{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.mtext{position:absolute;left:24px;right:24px;top:396px;text-align:center;transition:opacity 260ms cubic-bezier(.22,1,.36,1),transform 360ms cubic-bezier(.22,1,.36,1)}
+.mtext.gone{opacity:0;transform:translateY(-16px) scale(.96);pointer-events:none}
+.flow{position:absolute;left:16px;right:16px;top:72px;display:flex;flex-direction:column}
+.flow .slot{height:63px;flex:none}
+@media (prefers-reduced-motion:reduce){.mf-fly{animation-name:mfreduce}.mth{animation:none!important}}
+@keyframes mfreduce{0%{transform:none;opacity:1}49%{transform:none;opacity:0}50%{transform:translate(var(--tx),var(--ty)) scale(.2143);opacity:0}100%{transform:translate(var(--tx),var(--ty)) scale(.2143);opacity:1}}
+</style>
+</helmet>
+<div class="mg" id="mgRoot" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-page); color: var(--ink); font-family: var(--font-sans);">
+
+  <div style="padding: 12px 16px; position: relative; z-index: 3;">
+    <sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
+      <a href="Profile.dc.html" class="mg-press" aria-label="个人主页" style="width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; background: var(--mango-cream); box-shadow: var(--shadow-float); color: var(--on-emphasis); font-size: 15px; font-weight: 600;">S</a>
+    </sc-if>
+    <sc-if value="{{isChat}}" hint-placeholder-val="{{false}}">
+      <button class="mg-icon-btn mg-press" type="button" aria-label="回到首页" onClick="{{reset}}"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    </sc-if>
+  </div>
+
+  <div class="mf {{mangoClass}}" id="heroMango">
+    <div class="mth {{moveClass}}"><mango-bot id="heroBot" state="idle"></mango-bot></div>
+  </div>
+
+  <div class="mtext {{textClass}}">
+    <h1 class="mg-hero__greet">{{name}}，这回想去哪？</h1>
+    <p class="mg-hero__sub">说一个地方、一段假期，或者只是一种心情。</p>
+  </div>
+
+  <sc-if value="{{isChat}}" hint-placeholder-val="{{false}}">
+    <div class="flow" id="flow">
+      <div class="mg-bubble mg-bubble--user mg-enter" id="firstMsg">{{sent}}</div>
+      <div class="slot"></div>
+      <sc-if value="{{isThinking}}" hint-placeholder-val="{{false}}">
+        <div class="mg-bubble mg-bubble--bot mg-enter" aria-label="ManGo 正在思考" style="align-self: flex-start;"><span class="mg-typing"><i></i><i></i><i></i></span></div>
+      </sc-if>
+      <sc-if value="{{isReplied}}" hint-placeholder-val="{{false}}">
+        <div class="mg-bubble mg-bubble--bot mg-enter" style="align-self: flex-start;">收到。我先查查航班、天气，再挑几处人少的地方，马上给你排出来。</div>
+        <a href="Chat.dc.html" class="mg-btn mg-btn--soft mg-press mg-enter-fade" style="align-self: flex-start; margin-top: 10px; height: 36px; font-size: 14px;">看排好的行程</a>
+      </sc-if>
+    </div>
+  </sc-if>
+
+  <div style="flex: 1;"></div>
+
+  <div style="padding: 0 16px 24px; position: relative; z-index: 3;">
+    <div style="display: flex; align-items: center; gap: 4px; height: 52px; padding: 0 6px; border-radius: 999px; background: var(--glass); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); box-shadow: var(--shadow-float);">
+      <a href="MainMenu.dc.html" class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" aria-label="更多功能"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></a>
+      <input value="{{text}}" onChange="{{onText}}" onKeyDown="{{onKey}}" placeholder="想去哪儿，直接说" aria-label="消息" style="flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: transparent; padding: 0 4px; font: inherit; font-size: 16px; color: var(--ink);">
+      <button class="mg-icon-btn mg-icon-btn--solid mg-press" type="button" aria-label="{{sendLabel}}" onClick="{{send}}">
+        <sc-if value="{{hasText}}" hint-placeholder-val="{{true}}">
+          <svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg>
+        </sc-if>
+        <sc-if value="{{noText}}" hint-placeholder-val="{{false}}">
+          <svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 10.5v3M8.25 7.5v9M12 4.5v15M15.75 7.5v9M19.5 10.5v3"/></svg>
+        </sc-if>
+      </button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"name":{"editor":"text","default":"Sanbollz"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { phase: 'home', text: '下周末去大理，两个人', sent: '', move: '', back: false };
+this.timers = [];
+}
+componentWillUnmount() { this.timers.forEach(clearTimeout); }
+bot(s) { const b = document.getElementById('heroBot'); if (b && b.set) b.set(s); }
+later(ms, fn) { this.timers.push(setTimeout(fn, ms)); }
+send() {
+const t = (this.state.text || '').trim();
+if (!t || this.state.phase !== 'home') return;
+this.setState({ phase: 'flying', sent: t, text: '', move: '', back: false }, () => {
+const root = document.getElementById('mgRoot'), flow = document.getElementById('flow'), msg = document.getElementById('firstMsg'), m = document.getElementById('heroMango');
+if (flow && msg && m) {
+const y = flow.offsetTop + msg.offsetTop + msg.offsetHeight + 12;
+m.style.setProperty('--ty', (y - 180 - 79.2).toFixed(1) + 'px');
+}
+});
+this.bot('surprised');
+// thinking: four different little acts, shuffled every time, 1.5s each
+const moves = ['th-look', 'th-spin', 'th-hop', 'th-flip', 'th-pace', 'th-jelly', 'th-nod', 'th-peek'].sort(() => Math.random() - 0.5).slice(0, 4);
+this.later(900, () => { this.setState({ phase: 'thinking', move: moves[0] }); this.bot('thinking'); });
+moves.slice(1).forEach((m, i) => this.later(900 + (i + 1) * 1500, () => this.setState({ move: m })));
+this.later(900 + 4 * 1500, () => { this.setState({ phase: 'replied', move: '' }); this.bot('happy'); });
+}
+reset() {
+this.timers.forEach(clearTimeout); this.timers = [];
+this.setState({ phase: 'home', sent: '', text: '下周末去大理，两个人', move: '', back: true });
+this.bot('idle');
+}
+renderVals() {
+const s = this.state, home = s.phase === 'home';
+return {
+theme: this.props.theme ?? 'light',
+name: this.props.name ?? 'Sanbollz',
+isHome: home, isChat: !home,
+isThinking: s.phase === 'thinking', isReplied: s.phase === 'replied',
+mangoClass: home ? (s.back ? 'mf-back' : '') : 'mf-fly',
+moveClass: s.move,
+textClass: home ? '' : 'gone',
+sent: s.sent, text: s.text,
+hasText: !!(s.text || '').trim(), noText: !(s.text || '').trim(),
+sendLabel: (s.text || '').trim() ? '发送' : '语音对话',
+onText: e => this.setState({ text: e.target.value }),
+onKey: e => { if (e.key === 'Enter' && !e.nativeEvent.isComposing) { e.preventDefault(); this.send(); } },
+send: () => this.send(),
+reset: () => this.reset()
+};
+}
+}
+</script>
+</body>
+</html>

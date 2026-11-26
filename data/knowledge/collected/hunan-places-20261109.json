@@ -1,0 +1,6366 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-1187",
+      "name": "衡阳市衡山旅游区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "衡山旅游区",
+        "南岳衡山旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-5a2007ff9961bd4d",
+      "name": "张家界武陵源—天门山旅游区(武陵源旅游区)",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "武陵源",
+        "张家界武陵源旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-f72ba5b552e7eba5",
+      "name": "张家界武陵源—天门山旅游区(天门山旅游区)",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "天门山",
+        "天门山国家森林公园",
+        "张家界天门山"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1160",
+      "name": "湘潭市韶山旅游区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "韶山旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1177",
+      "name": "岳阳市岳阳楼-君山岛景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "岳阳楼-君山岛景区",
+        "岳阳楼-君山岛旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1154",
+      "name": "长沙市岳麓山-橘子洲旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "岳麓山-橘子洲旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1150",
+      "name": "长沙市花明楼景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "花明楼景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1135",
+      "name": "郴州市东江湖旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "东江湖旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1126",
+      "name": "邵阳市崀山景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "崀山景区",
+        "新宁崀山旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1116",
+      "name": "株洲市炎帝陵景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "炎帝陵景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1110",
+      "name": "常德市桃花源旅游区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "桃花源旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1087",
+      "name": "湘西州吉首市矮寨•十八洞•德夯大峡谷景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "吉首市矮寨•十八洞•德夯大峡谷景区",
+        "湘西州矮寨·十八洞·德夯大峡谷景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26440",
+      "name": "湘西州凤凰古城旅游区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "凤凰古城旅游区",
+        "湘西土家族苗族自治区凤凰古城旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-9cc6084b84dabf00",
+      "name": "长沙世界之窗",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9d9adc87f996f1c8",
+      "name": "黄龙洞旅游区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c83af3af0de33b30",
+      "name": "株洲市炎陵神农谷景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2182c7b2b3f58a24",
+      "name": "长沙海底世界",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e9f7a50adecd1048",
+      "name": "郴州市苏仙岭旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ad229434e9f11bfd",
+      "name": "张家界宝峰湖旅游区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-99b4e1f50a8858a6",
+      "name": "张家界土家风情园",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-39610b2a5437b706",
+      "name": "张家界江垭温泉度假村",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d9c07ff9bcb8e7a9",
+      "name": "长沙天心阁",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e3188e130c2ecbe4",
+      "name": "湖南省博物馆",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "开福区",
+      "adcode": null,
+      "aliases": [
+        "湖南博物院",
+        "湖南省博",
+        "湘博"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-89133b049e704f9c",
+      "name": "长沙市雷锋纪念馆",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b4e05bb71604263b",
+      "name": "岳阳市任弼时纪念馆",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cbae3fc111b0c00c",
+      "name": "益阳奥林匹克公园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ea9f7d4f560a2ff3",
+      "name": "湘潭彭德怀纪念馆",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b0321e9987b05c7a",
+      "name": "郴州市汝城福泉山庄",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-554390afbd86c419",
+      "name": "长沙市大围山国家森林公园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3c91186987af0565",
+      "name": "万福温泉国际旅游度假区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-977552bbdb510986",
+      "name": "郴州市莽山旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f928a6802067a267",
+      "name": "永州市九嶷山舜帝陵景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7d70f33f5feeb039",
+      "name": "张家界市龙王洞旅游区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9bed321d118db49d",
+      "name": "株洲市茶陵云阳山景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b498e40b9999211c",
+      "name": "永州市祁阳浯溪碑林景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-39173007deaa5bd2",
+      "name": "怀化市中国人民抗日战争胜利受降纪念馆",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a6b5c343b5d1bafc",
+      "name": "常德市柳叶湖旅游度假区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-10ee9f3038a4b28a",
+      "name": "郴州市万华岩旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-33288774752276d8",
+      "name": "娄底市梅山龙宫景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b22e61327b7735be",
+      "name": "娄底市双峰曾国藩故居旅游区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8663ef0bb9c194b1",
+      "name": "郴州市王仙岭旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-04c007341f3c72db",
+      "name": "衡阳市罗荣桓故居纪念馆",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ce3d66c4f5afdfae",
+      "name": "长沙市杨开慧纪念馆",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9524716598cc37ba",
+      "name": "益阳山乡巨变第一村旅游区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cae0a0f3a253bd54",
+      "name": "益阳市安化茶马古道风景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b78d03945f90ec43",
+      "name": "长沙市靖港古镇景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f84b90c03a923417",
+      "name": "长沙市浏阳胡耀邦故里旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8579e16dcec18281",
+      "name": "郴州市龙女景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4b0a4fbd9144a4b3",
+      "name": "湘西州吉首市乾州古城景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-40d4fb4097967104",
+      "name": "张家界大峡谷",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1c9b5c9e0565dcf9",
+      "name": "长沙生态动物园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9484db8d6a93de8d",
+      "name": "湖南省森林植物园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-32f3e4d149951f6f",
+      "name": "石燕湖生态旅游景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-300c83546b92240a",
+      "name": "长沙市宁乡紫龙湾旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a2d67eba4164b99d",
+      "name": "湘潭市湘乡东山书院旅游区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3959c64f03acf8c6",
+      "name": "怀化市通道万佛山旅游景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-125b33621c07c80b",
+      "name": "长沙市沩山密印景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-10264782c4cceef6",
+      "name": "岳阳市君山野生荷花世界旅游区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fb317e5c6befd56c",
+      "name": "永州市双牌阳明山旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-eeda442afdd134c1",
+      "name": "湘西州猛洞河漂流景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-90b440a866dc3c4f",
+      "name": "娄底市紫鹊界梯田景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-158f64ecce4467f5",
+      "name": "张家界市贺龙纪念馆",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ad2da66eeb358cc6",
+      "name": "株洲市方特欢乐世界",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0cb7a93ea0892e3d",
+      "name": "株洲市神农城炎帝文化主题公园",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e6d6cf0724783192",
+      "name": "湘西州芙蓉镇景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d8ac4b1d00af9a83",
+      "name": "岳阳市平江纪念馆",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9546d189918d842e",
+      "name": "岳阳市张谷英旅游区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d20e5486164e77a7",
+      "name": "长沙市洋湖湿地景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-31061e427e394f79",
+      "name": "长沙市关山旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fcb669e9339ca090",
+      "name": "郴州市九龙江国家森林公园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ec248564c85adfcf",
+      "name": "湘乡茅浒水乡度假村旅游区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-24ae315bbdb61143",
+      "name": "岳阳市圣安寺景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c98fa9b2c24a8d4e",
+      "name": "岳阳市平江石牛寨景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-702af2c29df14b61",
+      "name": "湘西州红石林景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-093ea40ae2b68bb0",
+      "name": "怀化市黔阳古城",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-475ff67564bfd5a8",
+      "name": "娄底市湄江旅游区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2cd1b40679701bbe",
+      "name": "永州市柳宗元文化旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ff030260f4c427f2",
+      "name": "湘西州凤凰奇梁洞景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-50c57220a6fa6e61",
+      "name": "郴州市宝山工矿旅游景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4758afe8b737e2d1",
+      "name": "常德市夹山景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9895758b3f4599f7",
+      "name": "长沙黑麋峰国家森林公园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-eb25e1b548213f03",
+      "name": "常德市花岩溪景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8b74134f8f37d176",
+      "name": "常德市规划展示馆",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3060d63c3ad53f04",
+      "name": "郴州市飞天山国家地质公园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e5714fa1e1f04a4c",
+      "name": "郴州市安仁稻田公园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d984cb3d4b8d7de0",
+      "name": "衡阳市蔡伦竹海旅游风景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-405004290e954d58",
+      "name": "湘潭市水府旅游区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-63815c8c8757b62e",
+      "name": "湘潭市昭山景区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d70fa8c1c5f3b646",
+      "name": "湘潭市盘龙大观园",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5d0345bdf31e203e",
+      "name": "怀化市洪江古商城",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8af971191ba239f4",
+      "name": "长沙千龙湖生态旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a5d2575423db5f5e",
+      "name": "常德市城头山旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3fc8cdce0061da1b",
+      "name": "郴州市永兴板梁古村旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cb84cb1afa96f44c",
+      "name": "衡阳市石鼓书院",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-54cf44f112e4f139",
+      "name": "怀化市通道皇都侗文化村旅游区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8bd2d20825572b58",
+      "name": "溪布老街非遗文化体验基地",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9e9cb03f7fd29bba",
+      "name": "湘西浦市古镇景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7b110bc72f094f94",
+      "name": "常德市林伯渠故居景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8da227e080fc2294",
+      "name": "常德市彭山景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c3f624f7be0dede8",
+      "name": "永州市东安舜皇山旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-103e9768a406cdfe",
+      "name": "湘西自治州老司城景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-aeb2aa5f42eea60c",
+      "name": "怀化市通道转兵纪念地",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4d90883fcd9774b1",
+      "name": "长沙市浏阳秋收起义纪念园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d0b105b352b192c3",
+      "name": "株洲市红军标语博物馆",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-37057f5c79b03289",
+      "name": "邵阳市湘窖生态文化酿酒城",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a594d19a2aa77a6b",
+      "name": "湘西州里耶古城景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9a42c3810a92da18",
+      "name": "怀化市通道芋头古侗寨景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3aafb01e5d95fbb4",
+      "name": "岳阳市天岳幕阜山景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fa297e7cd31e3488",
+      "name": "株洲市酒仙湖景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cc94be1430034683",
+      "name": "邵阳市黄桑生态旅游区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0606e2a30c18fca3",
+      "name": "岳阳市屈子文化园景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9d13e31ccef9c093",
+      "name": "常德市枫林花海景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-088a6d3ff9a4bb78",
+      "name": "怀化市黄岩生态旅游区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9aa91016f5537d82",
+      "name": "娄底市三联峒景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a7b4af37df8ed80a",
+      "name": "永州市桐子坳景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1c1098f41dd4c533",
+      "name": "永州市江永勾蓝瑶寨景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a2baac4eecc23e8a",
+      "name": "怀化市溆浦穿岩山景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ba6841c616258260",
+      "name": "长沙市新华联铜官窑古镇景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-592f9e58c77d1fe1",
+      "name": "长沙市田汉文化园旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0c342d2bf0d18560",
+      "name": "长沙滨江文化园景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-25ddc79b2e9f7af0",
+      "name": "湘潭市昭山城市海景水上乐园景区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-08b3eb57993893da",
+      "name": "邵阳市武冈云山国家森林公园景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-50a7b26ba00b2cdf",
+      "name": "邵阳市新邵白水洞景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-40efb8283aad86ca",
+      "name": "张家界市桑植九天峰恋景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fd616d1ba8572160",
+      "name": "郴州市西瑶绿谷旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-293cc2b74c5f2233",
+      "name": "郴州市汝城沙洲红色旅游景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1fcec7b0d9271e71",
+      "name": "永州市零陵东山景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-34b2ad09c6202ad2",
+      "name": "湘西民族文化园景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d80361450b6de9ac",
+      "name": "长沙铜官窑国家考古遗址公园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e92a66e37d27cd55",
+      "name": "长沙市望城光明大观园景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e084ff10b7768014",
+      "name": "衡阳市常宁印山文化旅游区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ce1688ae4f8f574c",
+      "name": "衡阳市衡阳县王船山故里生态文化旅游区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-80a1154344af4987",
+      "name": "株洲市芋园文化旅游景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-038f7fc859feafcf",
+      "name": "邵阳市隆回大花瑶虎形山景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d162bf4167b84447",
+      "name": "岳阳市湘阴洋沙湖旅游景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-37ea948a5913df1b",
+      "name": "常德市卡乐星球旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1196019ea27504a6",
+      "name": "永州市蓝山云冰山景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0e07fa3cc749e0ed",
+      "name": "永州市宁远下灌旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-790cfc2a61f0c0e5",
+      "name": "永州市道县濂溪故里景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4bd2ec8d19718c33",
+      "name": "怀化市鹤城区九丰现代农博园景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1293d7633ce4a306",
+      "name": "怀化市靖州飞山景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ccb0d6e00576ba05",
+      "name": "娄底市新化大熊山景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-28085c0d24da3006",
+      "name": "郴州市天堂温泉景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3d06f389e97c0ca9",
+      "name": "益阳安化云台山景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a5ed1b20e1867840",
+      "name": "永州道县陈树湘红色文化园",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-73be949257e578c0",
+      "name": "株洲茶陵工农兵政府旧址景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-90e946a84cfbb9a9",
+      "name": "邵阳蔡锷故里景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-87c05f150b7bb1eb",
+      "name": "衡阳夏明翰故里景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ccfb9e894afc892a",
+      "name": "娄底蔡和森同志纪念馆·故居景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9099f730b66e8a47",
+      "name": "怀化会同粟裕故里景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-502f83f93989a0cf",
+      "name": "长沙县影珠山景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-42db0ea920d432cf",
+      "name": "长沙华谊兄弟(长沙)电影小镇",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2c22b14de22adf83",
+      "name": "衡阳奇石文化博物馆",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c50c4413b1014b36",
+      "name": "株洲茶陵县花湖谷景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-960a7c6024781f4f",
+      "name": "常德石门县龙王洞景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-80a46ceacd77ae5b",
+      "name": "张家界桑植县中国工农红军第二方面军长征出发地景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-40eb1b8b56828c7c",
+      "name": "益阳天意木国景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b691ebd043456d27",
+      "name": "永州祁阳市石洞源景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-724c23cabe3e458a",
+      "name": "永州新田县龙家大院景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4ffbf62adcff03ae",
+      "name": "湘西龙山县太平山景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7c47c461979fe776",
+      "name": "湘西凤凰县中华大熊猫苑",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-255e2d6d86e13d17",
+      "name": "冰雪世界",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9c79ee6dd2a9eee4",
+      "name": "张家界地缝景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9b6f085bef10a643",
+      "name": "长沙县天华山景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-572c1df11baa6d97",
+      "name": "君山江豚湾景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-015ff088b19fe975",
+      "name": "岳阳县大云山旅游景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-98be7fae2934e0cc",
+      "name": "梅山文化园景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1a1067c839612c42",
+      "name": "紫金湾欢乐王国景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-10a25561164b53d0",
+      "name": "茶乡花海生态文化体验园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d6a8287e0737bd9b",
+      "name": "仰天湖大草原景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-32e50c6a6d438094",
+      "name": "瑶山水城景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-93648685a18627f5",
+      "name": "思蒙碧水丹霞景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fedf37739e149200",
+      "name": "边城茶峒景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-99b72af9ca0e3fec",
+      "name": "高椅岭景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7180309b9c529818",
+      "name": "长沙园林生态园景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b66080cb7575bba5",
+      "name": "隆平水稻文化园景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9f1d209dcf73fadd",
+      "name": "浏阳市周洛大峡谷景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8fe4de9403ae552c",
+      "name": "醴陵市渌江书院文化旅游区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a8531bccc0a042ed",
+      "name": "塘田战时讲学院旧址景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a1d79ac31aa349ab",
+      "name": "临湘市五尖山森林生态文化旅游区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a65b71ceb3f8f940",
+      "name": "汉寿县湖南常德野生动物世界景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9bf8555d83c702c7",
+      "name": "西湖牧业景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9054618d13f353ec",
+      "name": "津市灵犀茶油庄园景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f0c8e391957e2d8c",
+      "name": "安化县青云洞·云上九歌溶洞景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d53ad86171624d29",
+      "name": "桃江县桃花江竹海景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ca68a4bf5439a25f",
+      "name": "南县洞庭罗文涂鸦艺术景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-73e7d577c0e9fba0",
+      "name": "江永县千家峒景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-834178deefa3a9cb",
+      "name": "森林植物园景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0d3832c8fc66cf8b",
+      "name": "双牌县花千谷·月湖景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-56a5a654431a992f",
+      "name": "祁阳市唐家山景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0537854f0cbc8716",
+      "name": "零陵区周家大院景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5b5f8cb1caaf1b61",
+      "name": "安江农校杂交水稻纪念园景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7e3ba43d68ec9c22",
+      "name": "芷江县唯楚酒庄观光体验园景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-59243e729da56cb5",
+      "name": "涟源市博盛生态体验园景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a8e7112f057f2ac1",
+      "name": "龙山县乌龙山大峡谷景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8cb619b0b165a042",
+      "name": "花垣县古苗河百瀑大峡谷景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fd8a5836aa532766",
+      "name": "衡阳耒阳市蔡伦纪念园景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "耒阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-48e5fcce705a65f3",
+      "name": "衡阳珠晖区湘南学联纪念馆景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "珠晖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a939d2333036cdb3",
+      "name": "衡阳雁峰区回雁峰旅游区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "雁峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-54cfec228942e73f",
+      "name": "衡阳衡南县岐山旅游区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-05f70c265c43e97a",
+      "name": "长沙县三珍虎园景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "长沙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f992057429b5dbca",
+      "name": "长沙浏阳市西溪磐石大峡谷风景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fd66706cb28bf4d7",
+      "name": "衡阳雁峰区东洲岛景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "雁峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9b82078c6c5841b8",
+      "name": "衡阳雁峰区南湖景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "雁峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2401bd4d801c6f77",
+      "name": "衡阳常宁市水口山工人运动纪念馆景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "常宁市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2490599ac3f700fb",
+      "name": "邵阳洞口县古楼驿生态文化旅游区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "洞口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-50e434eeafdb9e93",
+      "name": "常德津市市绿岛蓝湾景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "津市市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fd7bb02ae791f8d8",
+      "name": "益阳安化县百花寨景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "安化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-be36fd1616f6fbf9",
+      "name": "郴州资兴市回龙山景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "资兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-dafad6c9843ce9ba",
+      "name": "永州金洞三公垒瀑布群景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-19c54492eb4389b2",
+      "name": "怀化新晃县龙溪古镇景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "新晃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-13cd13f4202a2ca3",
+      "name": "怀化沅陵县龙兴讲寺景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "沅陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-aef88407767ea4ee",
+      "name": "怀化麻阳县代远文化旅游景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "麻阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cc06e2c22b93ef57",
+      "name": "长沙宁乡千佛洞",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "宁乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-be248c674cf5e678",
+      "name": "长沙宁乡迴龙山景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "宁乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9e74c5d015c914f5",
+      "name": "长沙沙坪湘绣小镇",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "开福区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2e49b2f682597750",
+      "name": "长沙汉回民俗文化景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "开福区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4235340983fc6060",
+      "name": "长沙宁乡东鹜山景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "宁乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b82800efa030876c",
+      "name": "浏阳河婚庆文化园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "芙蓉区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-38d12ce55277048a",
+      "name": "望城新康戏乡景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "望城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-738e109145faa7d1",
+      "name": "长沙宁乡天紫漂流景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "宁乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1934649fc17302b4",
+      "name": "浏阳石霜景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-58b80136b4664608",
+      "name": "望城区书堂山欧阳询文化园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-88ad632d49637751",
+      "name": "长沙县锦绣江南生态农庄",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "长沙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b55cff45670aa2f7",
+      "name": "浏阳市赤马湖风景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6a25728fa501b855",
+      "name": "长沙县黄兴故居纪念馆",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "长沙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-69c8adb296e7b618",
+      "name": "望城区柏乐园生态旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "望城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3f0cc412273d4ffe",
+      "name": "巴溪洲生态旅游景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-83ae4db969e6e44f",
+      "name": "湘丰茶博园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "长沙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4097e8f64e04ed4b",
+      "name": "中澳蓝鹰国防主题公园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-051dbe00e49d03ff",
+      "name": "湖南省科学技术馆",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "天心区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e889f0c70235c744",
+      "name": "长沙渔人码头旅游景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bb839cc6e18e1b70",
+      "name": "湖南雨花非遗馆",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "雨花区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cd00e1b1f0723746",
+      "name": "长沙县紫竹山旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "长沙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d062dc470f664f4a",
+      "name": "花田厝鲜花艺术小镇景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "长沙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-905fd24bb8e0bd42",
+      "name": "中建梅澜坊景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b5db1e61a662f3d7",
+      "name": "阳光壹佰凤凰部落景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-eaacd6d07efd5c02",
+      "name": "浏阳石牛寨风景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8128334e519d6b06",
+      "name": "皇龙峡生态旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1426d555a72715a0",
+      "name": "花炮文化博览园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c590b22b802cabc5",
+      "name": "白果园历史文化旅游街区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "芙蓉区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fc0059382d4ca125",
+      "name": "晚安家居文化园",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-22a894becd9cffcf",
+      "name": "宁乡市金太阳康养旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "宁乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c3279f1b2c341e58",
+      "name": "湘赣边(浏阳)文化艺术交流中心",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d61be8f4790b2570",
+      "name": "画里小河生态旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c872fe88b37be176",
+      "name": "浏阳遇见童年景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d948723db1e03680",
+      "name": "锦绶堂景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-319f0d50e755689a",
+      "name": "华盛乐园景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2ee2a4e28a3bb916",
+      "name": "田螺庄园景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c2829545ccc5207e",
+      "name": "浏河第一湾生态旅游度假区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8e32651e18a69248",
+      "name": "潮宗街文化旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "开福区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5ae899d635f3eea7",
+      "name": "珠塘湖旅游景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "长沙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1655d7b86b9d32e0",
+      "name": "金井绿茶非遗文化旅游景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "长沙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ae635d6d3d9e07ab",
+      "name": "月亮湾景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3e263ff3dc616b19",
+      "name": "嘉园度假山庄景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c12951376ac41439",
+      "name": "老种子农耕文化园景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2f7303777e9d260c",
+      "name": "长沙资福窑景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "宁乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-92177534564ddc2a",
+      "name": "莲花山景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ce525fdc443de1b5",
+      "name": "大汉国际工匠院",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-678f71ca4e76eded",
+      "name": "茶亭花海",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "望城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-14bc272b3b43d10c",
+      "name": "板溪湖文化旅游区(李白烈士故居)",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fdd47ae25fdc8905",
+      "name": "北盛仓文化旅游区(王震故居)",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-823836679c1ecf45",
+      "name": "梅田湖农耕文化旅游区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "浏阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-55b3bb27ab8cc2a7",
+      "name": "陆家新屋-衡阳保卫战纪念馆",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2eb34488437b1165",
+      "name": "衡阳抗战纪念城",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "雁峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f99a6d9396a0a1ce",
+      "name": "江口鸟洲",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e323db2bbf258380",
+      "name": "岣嵝峰国家森林公园",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡阳县",
+      "adcode": null,
+      "aliases": [
+        "衡阳市衡阳县岣嵝峰景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-b58062c25a1ab69e",
+      "name": "蒸湘区雨母山风景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "蒸湘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2e4b1d6a5c500d39",
+      "name": "宝盖银杏公园",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e654f03fcfaef277",
+      "name": "衡山花果山景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-53e8cc8530301ca9",
+      "name": "珠晖区茶山坳风景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "珠晖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4ad7c9b687047e03",
+      "name": "珠晖区双水湾景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "珠晖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cf6b693dd14a4f30",
+      "name": "祁东县四明山国家森林公园",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "祁东县",
+      "adcode": null,
+      "aliases": [
+        "衡阳市祁东县四明山景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-394cd485a5c033a6",
+      "name": "衡阳县恒生钟表文化博物馆",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-53482e25602e3f68",
+      "name": "衡东县衡东.白莲风景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-53b713893dcebf79",
+      "name": "祁东县御龙湾旅游度假区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "祁东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-db9bc9fccbcc4d3f",
+      "name": "衡阳虎形山国防教育基地",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "石鼓区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0fb669e0da83eadb",
+      "name": "衡山县唐群英故居",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f1f10fb061cf115d",
+      "name": "天堂山景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "常宁市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-70d6dbf149cac8b0",
+      "name": "衡阳县清花湾旅游区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f5c11da5948dc3a9",
+      "name": "衡东.洣江生态观光园",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1f2d0af248d5b25a",
+      "name": "衡南县归园",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4926fa98c3439a51",
+      "name": "衡山双全景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-689b69ab923f2b05",
+      "name": "衡山县岳北农工会红色景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-18046fb2c62f5266",
+      "name": "湖南祁东杳湖湿地公园",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "祁东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4955af5e604ae0cf",
+      "name": "花溪山林旅游休闲度假区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "雁峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b3ef016c85920476",
+      "name": "衡南县洛夫文学艺术馆",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bf671c96953de27c",
+      "name": "清泉农夫田园综合体",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9c10a53b651d6680",
+      "name": "衡阳县梅花乐园景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a2c11abcf36be331",
+      "name": "衡山农民运动红色旅游景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3f1057ea715cfb0c",
+      "name": "耒阳市党史陈列馆",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "耒阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3e51d5cc5533e7df",
+      "name": "耒阳市农耕文化博物馆旅游景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "耒阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cc53901fd6045c4b",
+      "name": "衡阳县金华山生态旅游区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c31a056872c3843b",
+      "name": "王如痴故居",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "祁东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4501d4948b06fb7c",
+      "name": "归阳状元文化旅游区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "祁东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-33c12d9b5037aaa8",
+      "name": "百万樱花园",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "常宁市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8dbcc70a8fb076da",
+      "name": "衡阳1944景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "南岳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f13ca19cd8cf656b",
+      "name": "中国衡州酒文化博览园",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "珠晖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-68656f3616df80a9",
+      "name": "枫仙岭景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-18a03feb42225d58",
+      "name": "花奇里景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "衡东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-26752d996b7ede70",
+      "name": "寨下仙山",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "耒阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ffc9717bb223c1d7",
+      "name": "古汉中药工业旅游景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "雁峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0688c6dab0db9bd6",
+      "name": "衡阳山水莲花景区",
+      "city": "衡阳",
+      "province": "湖南",
+      "district": "石鼓区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b2c76f6eba0c1aa6",
+      "name": "大京风景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "芦淞区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bb6aac61fe997361",
+      "name": "新世纪艺术馆",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-92ab0105a688e1fa",
+      "name": "洣江书院",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "茶陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e90dc73bcbab12a0",
+      "name": "白龙洞景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "攸县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-01eade08adc4f1d7",
+      "name": "悠移生态景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "天元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1fa2d67b7488cec5",
+      "name": "杨得志故居",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "渌口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e775e75e6e8e86ca",
+      "name": "云龙水上乐园",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "石峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a8f0c2aada9c7432",
+      "name": "卧龙山庄景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "茶陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3ac826a95d594a48",
+      "name": "醴陵瓷谷",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5726dc9c24602e66",
+      "name": "云上大院景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "炎陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ec036663c9aa3a08",
+      "name": "清水湾畔景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e622b9ab6bfc7c0f",
+      "name": "株洲石三门现代农业公园响水园",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "天元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bd031d9421e6849a",
+      "name": "醴陵窑",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c491c49d60895487",
+      "name": "新市徐公店",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "攸县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-915c26d9153d5219",
+      "name": "金湖湾景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b823f2c9dbe75c99",
+      "name": "九郎山森林公园",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "石峰区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4c041f184e0836d0",
+      "name": "华亿庄园",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "芦淞区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-13e6c237c9dff33a",
+      "name": "湾里红湘赣革命根据地红色文化园",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "茶陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-847e58e5acd7c82e",
+      "name": "小周庄.湘建宁水乡文化景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "天元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-93a1ed4f1b2e1e34",
+      "name": "天元区株洲国际赛车场",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "天元区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c712db5eee362dc8",
+      "name": "渌口区朱亭百果园景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "渌口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2ddbdae2f3c2af33",
+      "name": "醴陵市会真山景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-eb409272ba0db795",
+      "name": "醴陵市东富景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e8a1d5d3bd5b7aa3",
+      "name": "醴陵市元二公祠景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4b3d78f47b20193f",
+      "name": "攸县红军洞旅游休闲景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "攸县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-423e93d3490e665a",
+      "name": "炎陵县梨树洲景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "炎陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-632f5f29fe88553f",
+      "name": "炎陵县青石岗景区",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "炎陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-06a10c97bcfef794",
+      "name": "曾国藩生平研究馆",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a2cf9c078ab48920",
+      "name": "陈赓故居",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5c3028e02dc23478",
+      "name": "五龙山大杰寺",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘潭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0da0f1a29d542d37",
+      "name": "周小舟故居",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘潭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c0bd6b1d2a4cdd35",
+      "name": "韶山红色记忆城",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "韶山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-463ddc90a68f424b",
+      "name": "李卓然故居",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-abff7c92e39074bf",
+      "name": "齐白石文化旅游区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘潭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9072c7f862d05d0e",
+      "name": "梅林桥农业公园",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘潭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-eb39b90648849ae3",
+      "name": "齐白石纪念馆",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "雨湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ed02fd7dbf4aa73e",
+      "name": "九华湖·德文化园",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "雨湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-78d0d4db580d001c",
+      "name": "万楼景区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "雨湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9eb7bfc710fc300f",
+      "name": "湘潭市博物馆",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "岳塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2b26fdbbb8fcbdd7",
+      "name": "窑湾旅游景区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "雨湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fb80b2fa919e04b5",
+      "name": "湘乡市东台山国家森林公园",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c511277d27559144",
+      "name": "湘钢文化园",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "岳塘区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-25a58236ce0244a0",
+      "name": "银田银河景区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "韶山市",
+      "adcode": null,
+      "aliases": [
+        "湘潭市韶山银田银河景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-d2d64181594779ab",
+      "name": "湘乡千年云门景区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘乡市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8ae913c9f860c69d",
+      "name": "湘潭县海昌海洋馆",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "湘潭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-73b86833b0412e6c",
+      "name": "雨湖区华银旅游度假区",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "雨湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fc42b4b932320de1",
+      "name": "韶山军博园",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "韶山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0e1979fa9b401661",
+      "name": "韶山烈士陵园",
+      "city": "湘潭",
+      "province": "湖南",
+      "district": "韶山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-916936f330db14df",
+      "name": "南山牧场景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "城步县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-478fb3edfe4f6b45",
+      "name": "玉女岩景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5a17fcd6199d772c",
+      "name": "魏源温泉旅游区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "隆回县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a1a5c9a0edd2b01f",
+      "name": "罗溪森林公园",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "洞口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0b55e04250c12a80",
+      "name": "高沙孝文化博物馆",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "洞口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-eb7208e1228e3494",
+      "name": "魏源故居景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "隆回县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f1942022955b41c2",
+      "name": "湘窖洞藏酒庄景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "隆回县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f8723e2ab8d6f57e",
+      "name": "满师傅食品工业园",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0be5cb984ff55003",
+      "name": "白云洞景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "城步县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-eb3a6a1657f85128",
+      "name": "金江湖景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "邵阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e939ba49fe72f909",
+      "name": "凤凰谷景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新邵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-aee73713dda30c64",
+      "name": "蔡锷故里古镇山门",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "洞口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7f844bec8ec31d9c",
+      "name": "绥宁县巫水画廊景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "绥宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4dcc5f20cc149422",
+      "name": "绥宁县花园阁景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "绥宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ec4892645eeb8669",
+      "name": "自驾友云山露营公园",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "武冈市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-282ad8fc99c945f0",
+      "name": "宛旦平烈士故居红色旅游景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-96ac7278dcfd9827",
+      "name": "刘氏宗祠景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8a6c04c86de42d10",
+      "name": "风神洞—天坑景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-37e9692cb17d9712",
+      "name": "长寿清水旅游景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新邵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cbc793eb5c6a19a2",
+      "name": "青龙首峡谷景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新邵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fcbd0f9f45bd22fb",
+      "name": "宝瑶古瑶寨景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "洞口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-049b70dd386c6d18",
+      "name": "龙瑶幽谷景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "隆回县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-02dbb901364090a2",
+      "name": "同保楼景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "武冈市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7c5e52953c51a35c",
+      "name": "翰林景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "邵东市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-79397457ee9565fc",
+      "name": "济公岩溶洞景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "邵阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-abed1b14755f81b6",
+      "name": "白云岩景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新邵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a6015f55c65640ba",
+      "name": "岳坪峰景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新邵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f4b5799d29ab9746",
+      "name": "向家村景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "隆回县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cb9107d417a7e710",
+      "name": "茶马古道-邹毕兆故里景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新邵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f4e8dd84b353d72b",
+      "name": "813军旅小镇景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "邵阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a40be6d1c98bd466",
+      "name": "古楼岩井谷生态旅游度假景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "洞口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a13281effdb19223",
+      "name": "洞口县茶铺桔院景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "洞口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ea68e739a66a59ac",
+      "name": "龙坪山森林康养基地",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "洞口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-749e8d7dd91dbbcc",
+      "name": "法相岩景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "武冈市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fcbc928d0202c34c",
+      "name": "6501景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ed61e60d33f619d3",
+      "name": "十三村“食”文化产业园",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bfdb2c5c0c977df5",
+      "name": "浮标特色小镇",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2b61aa65e5db1487",
+      "name": "相思山景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e48730aff63f483e",
+      "name": "刘备洞峡谷景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-66519f38a1c6cb1a",
+      "name": "黄秀农耕文化园",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6c26a713e0b60978",
+      "name": "普德文化园",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-025b1540e10b4046",
+      "name": "西长景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-41fce680a8550e3f",
+      "name": "长乐古镇景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-653792620e87b2fe",
+      "name": "左宗棠文化园",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-84fa420cf0784d62",
+      "name": "华容县博物馆",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-47668542ecf13d2d",
+      "name": "平江连云山景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c8952e4a4d4fe464",
+      "name": "沱龙峡生态旅游景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bca1304146377b03",
+      "name": "纯溪小镇生态旅游风景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-94dca763eb331d32",
+      "name": "仙姑岩•红军营",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-485acb2b24ee9d7f",
+      "name": "岳阳平江福寿山景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-23e9df439583c588",
+      "name": "湘鄂赣革命纪念馆",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6596c3d97d9d1536",
+      "name": "亚马逊水上乐园",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-77894abbc55978a9",
+      "name": "长寿秘境旅游区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-339f9363f7a375ab",
+      "name": "花语世界",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4bd81896b336b42d",
+      "name": "健康体验园",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d004d92aff1fce64",
+      "name": "北罗霄景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-663b4185097b9eb3",
+      "name": "神鼎山景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-57b786233ae1bb85",
+      "name": "麋鹿苑景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2fc935f1c6a02315",
+      "name": "樱花园景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-57c32b2a6758f1bf",
+      "name": "岳阳市文庙景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fa4c5c14b8266cc2",
+      "name": "洞庭湖小镇景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5c9df0591855710c",
+      "name": "芦头境谷景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2054f2fa2a620aa5",
+      "name": "红花山旅游景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2aee847ffb792d68",
+      "name": "猎玩体育小镇景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-29318329bf95ccef",
+      "name": "禹山旅游景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a05f62546063e9ea",
+      "name": "红莲兵寨文化景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-437f2e3d727866f0",
+      "name": "梦幻谷景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3497aca767b4d664",
+      "name": "寿星园景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-13bfba4bc2b2122a",
+      "name": "龙窖山老龙潭景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-636195a870dd4a44",
+      "name": "屈原酒生态酿酒园景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1c6bf05f623d92ee",
+      "name": "八景洞景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-395f6e431861a7ae",
+      "name": "金鹗山景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b8b88181403bc5d1",
+      "name": "天井山旅游景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6fbd4d260cc0c28a",
+      "name": "河泊潭文化旅游区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e86ba11225f0a013",
+      "name": "壁山旅游景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-89a9597d0bdc09f4",
+      "name": "新市古镇景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-67f9ae7fbfde74ba",
+      "name": "青山岛景区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-275ce5c32b52897a",
+      "name": "云溪双清生态旅游区",
+      "city": "岳阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f08b8c12efa2fd86",
+      "name": "常德市澧县澧州古城旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "澧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4bb77fa8ba4e9cb0",
+      "name": "常德市武陵区常德诗墙旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "武陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-80d59897854b652c",
+      "name": "常德市鼎城区十美堂鸟儿洲旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "鼎城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cf303aa2253704b5",
+      "name": "常德市石门县石门文庙旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "石门县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-90ab34a2f4b4ace2",
+      "name": "常德市桃源县乌云界花源里旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "桃源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4e62fdbd42ded266",
+      "name": "常德市桃源县夷望溪旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "桃源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fbf431e37e402dc8",
+      "name": "常德市津市市毛里湖旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "津市市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-df28c325d33480ff",
+      "name": "常德市鼎城区红烨旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "鼎城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5b441c8332246e51",
+      "name": "常德市鼎城区云峰竹海旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "鼎城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-890c31ddb0599ccf",
+      "name": "常德市石门县壶瓶山大峡谷旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "石门县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-91b83ad56edf95ec",
+      "name": "常德市临澧县福船旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "临澧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3c0cce0ac344b1d3",
+      "name": "常德市津市市药山旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "津市市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8f95b0f39f812e95",
+      "name": "常德市安乡县仙桃旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "安乡县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-336addb8ebbe0da7",
+      "name": "常德市临澧县太浮山旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "临澧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b77dd6ddd777f6c5",
+      "name": "常德市澧县黄家套旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "澧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f5a257897b18974b",
+      "name": "常德市津市市大关山旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "津市市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c2a4ba472ee5fd8d",
+      "name": "常德市安乡县玖源旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "安乡县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-69400c0eec39de87",
+      "name": "常德市临澧县丁玲故居旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "临澧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b78a4254d479d8f8",
+      "name": "常德市桃源县老祖岩旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "桃源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-40e0d1a86103dc0e",
+      "name": "常德市鼎城区湘联非遗文化旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "鼎城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-98acdb7809004518",
+      "name": "常德市武陵区丁玲纪念馆旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "武陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1875186fc4ee6532",
+      "name": "常德市临澧县开泰山旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "临澧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3dfa124a093a30d0",
+      "name": "常德市津市市神九堰旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "津市市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-96be20a59688b688",
+      "name": "常德市鼎城区德云旅游景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": "鼎城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e5f00d0d54677fa7",
+      "name": "常德市鼎城区中国常德画墙",
+      "city": "常德",
+      "province": "湖南",
+      "district": "鼎城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-541fc188d6bf5acb",
+      "name": "常德市汉寿县帅孟奇故居",
+      "city": "常德",
+      "province": "湖南",
+      "district": "汉寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-70486206302998ca",
+      "name": "常德市西洞庭管理区沙河景区",
+      "city": "常德",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-69c99d5f365e1b5d",
+      "name": "茅岩河景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9676217129736b1a",
+      "name": "军声画院景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-65a881476b70e8f5",
+      "name": "老院子景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1235c1169fc97435",
+      "name": "中国大鲵生物科技馆",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-47584c550400e3e8",
+      "name": "五雷山景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4cc232af6069f7e9",
+      "name": "魅力湘西景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-69b941da74cb83f4",
+      "name": "张家界市博物馆",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-318716d9d6d41b1d",
+      "name": "石堰坪景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d5a720359ec25a0e",
+      "name": "马儿山景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d82fc8d413aff613",
+      "name": "琵琶生态园景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8e2a59c356c6dc3b",
+      "name": "远方的家景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3ba9cea6648c370d",
+      "name": "马头溪景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-40c459be38bb31b5",
+      "name": "张家界七十二奇楼小镇景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7d5b007a3ea184a2",
+      "name": "罗峰山景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b052bce6416d9b80",
+      "name": "牧笛溪景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ff25a3804ee9495b",
+      "name": "张家界市桑植红军体验园景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a75c21d6eebc0359",
+      "name": "玉皇洞石窟景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-951faf8277d95eea",
+      "name": "天门休闲山庄景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f4c30141ae68ba23",
+      "name": "熊风文化艺术产业园",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-217a97d7299abe45",
+      "name": "张家界樟树营景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4f92573eaa911f49",
+      "name": "张家界九歌山鬼夜游景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3bfc900d175f789e",
+      "name": "张家界文化旅游创意产业园",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cbb259d5e4901d3b",
+      "name": "张家界红岩岭旅游景区",
+      "city": "张家界",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-685cd3570016c587",
+      "name": "白鹿寺",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8e83d4064626d28b",
+      "name": "花乡农家乐景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f268a6285ffe5169",
+      "name": "益阳现代农业示范园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a33c5a08742027c0",
+      "name": "一碑五馆景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-80565a3bc613c738",
+      "name": "兰溪河生态旅游风景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-76aa0a31864926c6",
+      "name": "云梦方舟生态旅游度假区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "资阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c7d39e76a7241814",
+      "name": "黄家湖生态旅游度假区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "资阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-89b5b20e632a899c",
+      "name": "白沙溪黑茶文化产业园景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "安化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6f93f222254504a2",
+      "name": "黄沙坪黑茶小镇景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "安化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7ec2a123d002be7a",
+      "name": "中茶安化第一茶厂景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "安化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-12145b8b4e021ce8",
+      "name": "万福山景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "安化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3a2b893d8d4bc609",
+      "name": "壹方山水生态旅游度假区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "桃江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e982fb4bb9e44fd4",
+      "name": "五湖生态水城景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "沅江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8ddb484bac46dcda",
+      "name": "厂窖惨案遇难同胞纪念馆",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d479cbbcfedef662",
+      "name": "德昌公园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-acdc01a02e9a348e",
+      "name": "稻喜田园旅游景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-48c7e25cd98591ff",
+      "name": "锦大渔村生态风景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-62cce04b93061dcc",
+      "name": "大通湖生态旅游区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7c46bb9aae268fa8",
+      "name": "益阳市博物馆",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-05bfae1a6319e834",
+      "name": "益阳梓山湖文化园景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-265c8434268260ba",
+      "name": "洋泉湾生态旅游区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "桃江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fa891227c9d0ecf2",
+      "name": "浮邱山景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "桃江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-28ef9883cb6861f6",
+      "name": "莲花坪生态农业观光旅游区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "桃江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-40179ee357b32025",
+      "name": "箴言书院景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": [
+        "益阳市箴言书院景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-3137d9659ebaa074",
+      "name": "益阳新征程越野露营乐园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6e214d44fc406832",
+      "name": "碧云峰景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e527e6868e04fe21",
+      "name": "安化梅山赛车旅游区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "安化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ec07e18b73bef638",
+      "name": "安化黑茶文化艺术馆",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "安化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-94745c1773e9c61d",
+      "name": "罗溪瀑布生态旅游景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "桃江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-962faa884b9a3306",
+      "name": "羞女湖修山生态文化景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "桃江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-61d2e4937f9054f9",
+      "name": "浩江湖彩虹岛旅游区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "沅江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7f6a0385272c38a4",
+      "name": "小河咀渔家文化园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "沅江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-deb2200d2dd1cecc",
+      "name": "天星洲生态旅游景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6f86ad778336afd6",
+      "name": "广利源旅游景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9d9b6d06180fe8bc",
+      "name": "北湖公园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "北湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-80cbc475a167b82f",
+      "name": "邓华故居景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "北湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2fc7a4ca87a3cc57",
+      "name": "四清湖景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "北湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e9ca99009a5e74b1",
+      "name": "仙岭湖体育休闲公园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "北湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-24aa37be26b730ee",
+      "name": "小埠南岭生态城旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "北湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4bb07255d3296e70",
+      "name": "裕后街旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "苏仙区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-29020a3a3095abe3",
+      "name": "爱莲湖濂溪书院",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "苏仙区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-87020118c48b2400",
+      "name": "五盖山国际狩猎场",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "苏仙区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fdee3d995a9b4801",
+      "name": "青啤文化体验中心",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "资兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-10f5632a772659dd",
+      "name": "雄鹰户外营地",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "资兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-384fc8a287f40364",
+      "name": "凤凰岛景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "资兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b657050739849cd0",
+      "name": "流华湾景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "资兴市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-75cd64504326035c",
+      "name": "夜宿梨山景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-177c85bcf5b58a54",
+      "name": "欧阳海故居景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2a951c424db99ff5",
+      "name": "桂阳文化园景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e8a589ea07c4d2b4",
+      "name": "阳山古村景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3fa9dc5ba844fa50",
+      "name": "邓中夏故居景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "宜章县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4f59b44229af8483",
+      "name": "石虎山旅游景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "宜章县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9bcc425ae1e7fb9d",
+      "name": "湘南起义红色旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "宜章县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7c05cd6b45f6e9cc",
+      "name": "腊元古村",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "宜章县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-367e12aa1fb1f380",
+      "name": "中国白银文化坊",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "永兴县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7504830e4d659e5e",
+      "name": "黄克诚故居",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "永兴县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0117590b320d6160",
+      "name": "嘉禾国家森林公园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "嘉禾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-af21d2d3d3c3b606",
+      "name": "玉中温泉景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "嘉禾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f6ef5576de4997f8",
+      "name": "萧克故居景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "嘉禾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3518518f05a5008b",
+      "name": "九老峰景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "嘉禾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3722ef332b54ae90",
+      "name": "滴水源景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "临武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5a5b4f30b6e32284",
+      "name": "东林胜境旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "临武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9a76675b5456e394",
+      "name": "暖水温泉景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "汝城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-dd696b61edc2bf31",
+      "name": "红军长征突破第二道封锁线主战场(汝城)景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "汝城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3fd928715fbc7982",
+      "name": "理学古镇",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "汝城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-307191d14db941ff",
+      "name": "德寿山旅游景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "汝城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6d45d6e5efa396a3",
+      "name": "金山古村景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "汝城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-025d589a795ec8ac",
+      "name": "飞水寨南国天山生态旅游景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "汝城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-77e01d915d4d7dda",
+      "name": "濂溪书院",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "汝城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3980206d49259d03",
+      "name": "万洋山景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂东县",
+      "adcode": null,
+      "aliases": [
+        "郴州市桂东县万洋山景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-cf37125ea2146509",
+      "name": "“三大纪律•六项注意”颁布地景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-21916851f77e1cd8",
+      "name": "三台山公园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-82037b25f10b21aa",
+      "name": "桂东植物园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8dd607d642dfb556",
+      "name": "知青小寨旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9fa45df50dbf84cf",
+      "name": "青竹旅游区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "桂东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1c6d97b82913d92f",
+      "name": "渡口丹霞景区",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "安仁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8d8420e06c7580ed",
+      "name": "熊峰山国家森林公园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "安仁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a30fb6fe85f87604",
+      "name": "神乐生态庄园",
+      "city": "郴州",
+      "province": "湖南",
+      "district": "安仁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-46a04b8b97d7dc84",
+      "name": "永州宁远文庙旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "宁远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-35d11cb5382bc792",
+      "name": "永州江华秦岩旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江华县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b86c9c91866ce5f8",
+      "name": "永州江华瑶族文化园",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江华县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-465f75137fc4682f",
+      "name": "永州江永女书生态博物馆",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江永县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e922564d6e7164c1",
+      "name": "永州江永上甘棠景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江永县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-917ea629b81027da",
+      "name": "永州宁远舜帝庙考古遗址公园",
+      "city": "永州",
+      "province": "湖南",
+      "district": "宁远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-21320ea52a136802",
+      "name": "永州零陵萍洲书院",
+      "city": "永州",
+      "province": "湖南",
+      "district": "零陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d592f26b6923e383",
+      "name": "永州宁远九嶷山三分石景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "宁远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e8248bc7a24dc956",
+      "name": "永州江华香草源景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江华县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c6a1d398c7ec5e5a",
+      "name": "永州祁阳八尺景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "祁阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-24b615695e5c010f",
+      "name": "永州东安树德景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "东安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-60aefa8624885e2f",
+      "name": "永州江华宝镜古民居景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江华县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-aac7cd828b0a2e0a",
+      "name": "永州零陵永州之野-异蛇世界",
+      "city": "永州",
+      "province": "湖南",
+      "district": "零陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-879ec90dedb22ba4",
+      "name": "永州东安聚德生态文化园",
+      "city": "永州",
+      "province": "湖南",
+      "district": "东安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cd96b383e8bcb897",
+      "name": "永州江华桐冲口千年瑶寨景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江华县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cace4d8a52a56b0a",
+      "name": "永州蓝山百叠岭景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "蓝山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7f1d86d096b49f17",
+      "name": "永州金洞楠木主题公园",
+      "city": "永州",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7944663c71248c4a",
+      "name": "永州东安溪水以南.花境花海景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "东安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a496ae4e6f76b321",
+      "name": "永州新田谈文溪景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "新田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-af1aa7503e0d21df",
+      "name": "永州蓝山大洞悠乐园景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "蓝山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a95832744bbc8b24",
+      "name": "永州祁阳德辉景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "祁阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-426eec4006c81196",
+      "name": "冷水滩区湖美田园景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "冷水滩区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0b7ea89e96208629",
+      "name": "祁阳县黄龙景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "祁阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f8459e0023c371d6",
+      "name": "江永县源口生态文化旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江永县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4245cd2560406d3d",
+      "name": "宁远县九嶷河旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "宁远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7c05e09ed5948470",
+      "name": "蓝山县毛俊民俗文化景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "蓝山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6bc65c0f00e1a42e",
+      "name": "永州双牌县云台山景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "双牌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2977bea1bed907cc",
+      "name": "永州零陵区画眉山红色文化园",
+      "city": "永州",
+      "province": "湖南",
+      "district": "零陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-38cf527e1805e342",
+      "name": "永州道县葫芦岩红色文化旅游区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "道县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8b60efb9c0a1ad62",
+      "name": "永州蓝山县蓝山谷景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "蓝山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9e26f2ae75d8292b",
+      "name": "永州新田县小源会议旧址景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "新田县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-386e5bf2e1dc5cb4",
+      "name": "永州双牌县青龙洞景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "双牌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-738925d2d7c80a1a",
+      "name": "永州蓝山湘江源景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "蓝山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2b97b23366ac3f90",
+      "name": "永州江永旭日升农业休闲园景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "江永县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9d55ce59324bf559",
+      "name": "怀化沅陵凤凰山森林公园",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "沅陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f1d91d3fa81c8ba8",
+      "name": "怀化沅陵二酉山景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "沅陵县",
+      "adcode": null,
+      "aliases": [
+        "怀化沅陵县二酉山景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-f668bdc42040644c",
+      "name": "怀化沅陵借母溪景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "沅陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-af10476eb23a693a",
+      "name": "怀化沅陵白河谷风景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "沅陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3a70981b2320d30b",
+      "name": "怀化沅陵辰龙关旅游度假区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "沅陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-365d09bc70f79bc0",
+      "name": "怀化沅陵胡家溪土家族民俗文化风情古寨景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "沅陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5ae97ba4820f2c38",
+      "name": "怀化沅陵五强溪大别溪景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "沅陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-55bbfac1e1346e8d",
+      "name": "怀化辰溪县酉庄·大酉书院景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "辰溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9d32ad0de96699db",
+      "name": "怀化市辰溪县笔架山景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "辰溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5cf38d01f55f7216",
+      "name": "怀化溆浦向警予同志纪念馆",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "溆浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0d937a5c1d4c9c23",
+      "name": "怀化溆浦县阳雀坡古村落景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "溆浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e1b21f3e6c85b24d",
+      "name": "怀化溆浦县山背花瑶梯田景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "溆浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d47cb63c41ceb31e",
+      "name": "怀化溆浦县雄狮山飞水洞景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "溆浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6be843bee4f10e02",
+      "name": "怀化溆浦县潇湘罗子山景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "溆浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ecad3d8937e866ea",
+      "name": "怀化麻阳霞飞云果园",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "麻阳苗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-49ca5edca9c8e063",
+      "name": "怀化市佳麓山庄农业生态旅游度假区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "鹤城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6a54d480bd136941",
+      "name": "怀化中方荆坪古村",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "中方县",
+      "adcode": null,
+      "aliases": [
+        "怀化中方县荆坪古村景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-00fed93ad4118edb",
+      "name": "怀化中方县华汉茶叶庄园",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "中方县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d2d81d58ce871207",
+      "name": "怀化野生动植物园景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "中方县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6bc6c7ba85b1a027",
+      "name": "怀化中方南方葡萄沟",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "中方县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0b63e6fc93893b8e",
+      "name": "怀化芷江三道坑原始生态旅游区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "芷江侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3ad44735edd12bd0",
+      "name": "怀化芷江冠乐贝欢乐谷景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "芷江侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-deb803a4ec11cba5",
+      "name": "怀化雪峰山森林公园",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "洪江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3c95ba691ad6a6f8",
+      "name": "怀化洪江市清江湖景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "洪江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c93598638b3f3384",
+      "name": "怀化洪江区嵩云山景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "洪江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f46fd686ce421d4e",
+      "name": "怀化洪江区茅头园村星空庄园",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "洪江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-85238af43155eb13",
+      "name": "怀化会同高椅古村",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "会同县",
+      "adcode": null,
+      "aliases": [
+        "怀化会同县高椅古村景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-7215dba89ead1184",
+      "name": "怀化靖州文峰塔景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "靖州苗族侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-882060f29788f6f2",
+      "name": "怀化靖州地笋苗寨",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "靖州苗族侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0a7fb397c9f23c95",
+      "name": "靖州排牙山景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "靖州苗族侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-19f68c9c860d6837",
+      "name": "靖州岩脚侗寨景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "靖州苗族侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-1e3365fadd6ec513",
+      "name": "怀化通道龙底生态漂流景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "通道侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2ef66a596bde417b",
+      "name": "怀化市通道县神仙洞",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "通道侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c1d67297e367001c",
+      "name": "怀化市通道横岭古侗寨景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "通道侗族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-27ea0ef726849984",
+      "name": "洪江市沅神湾景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "洪江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d90e804031bb2e10",
+      "name": "通道木脚景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "通道县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e9e6e9ca099d5443",
+      "name": "麻阳云端丛林景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "麻阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-23e798f79c45fbff",
+      "name": "溆浦满天星景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "溆浦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-dbb54b05ce548b43",
+      "name": "辰溪湘西剿匪胜利纪念园景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "辰溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c1170ab4d08413e4",
+      "name": "水源山·花海",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "洪江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-436a879c29d97193",
+      "name": "罗子山瑶乡生态旅游区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "辰溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6b2923fe9000200e",
+      "name": "罗裙山森林康养旅游景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "麻阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-369e0a54cf003ac9",
+      "name": "夜郎大峡谷景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "新晃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-b70a31d333e94231",
+      "name": "连山炎帝故里景区",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "会同县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d16ccd854f527e55",
+      "name": "洪家山森林公园",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "娄星区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-133ff12ca1e2dfea",
+      "name": "渠江源景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "新化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9e5d5162488fc2c0",
+      "name": "雅天门景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "新化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fb89f0f8618c0726",
+      "name": "油溪河景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "新化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-22f586c01249020d",
+      "name": "油溪桥村旅游区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "新化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-a67dbf43e33d9b06",
+      "name": "楚怡高级工业学校新化旧址景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "新化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8dc751de6c006e69",
+      "name": "归古国际乡村旅游度假区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "双峰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-364c9e37d7a9e4d8",
+      "name": "水府庙生态旅游度假村",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "双峰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-5568d3b47af5ec7d",
+      "name": "锁石花之缘景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "双峰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e88acf45efe35344",
+      "name": "锦绣九峰景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "双峰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-8abb08a20eb9b4ff",
+      "name": "龙山景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "涟源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-29d78f397e8404dd",
+      "name": "南芙山庄",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "涟源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-98ac8694d5437e70",
+      "name": "飞水涯景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "涟源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7589a9e7849ea24b",
+      "name": "龙山药王谷",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "涟源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2d829da91ce411f7",
+      "name": "波月洞风景区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "冷水江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d3c996c5c31cb22c",
+      "name": "资江旅游区",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "冷水江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d2678c510038b24f",
+      "name": "响莲宇航文化园",
+      "city": "娄底",
+      "province": "湖南",
+      "district": "冷水江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-aa0990b7ba69db8e",
+      "name": "中阳白鹭山庄",
+      "city": "娄底",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bb34c5961b1402d9",
+      "name": "湘西州凤凰县南方长城景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-59b7f6385b264003",
+      "name": "湘西州保靖县吕洞山景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "保靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2b54b568a83630c4",
+      "name": "湘西州泸溪县沅水画壁景区(原白沙景区)",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "泸溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-63f16c82f8275d52",
+      "name": "湘西州凤凰县凤凰之窗景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fb786d67a8326bb3",
+      "name": "湘西州古丈县坐龙峡景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "古丈县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-46fd00f3390d2968",
+      "name": "湘西州龙山县惹巴拉景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "龙山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0edd882548a42bf6",
+      "name": "湘西州凤凰县老家寨-苗人谷景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4e2aac4703cad301",
+      "name": "湘西州泸溪县天桥山景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "泸溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3b3e12fbe290012a",
+      "name": "湘西州凤凰县老洞景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9d1f0aae8e2e158f",
+      "name": "湘西州古丈县墨戎苗寨景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "古丈县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4b4ddeb51ef1bb61",
+      "name": "湘西州永顺县小溪景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "永顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cf65934a6a0dae12",
+      "name": "湘西州泸溪县马王溪景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "泸溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c5c584e4e0bea2f5",
+      "name": "湘西州凤凰县飞水谷景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f42d686d5b3c6f18",
+      "name": "湘西州永顺县不二门景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "永顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-6f5ea94d067d99d3",
+      "name": "湘西州泸溪县岩门古堡寨景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "泸溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d397c557ea20fbbc",
+      "name": "湘西州保靖县陇木峒景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "保靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-af74b4ade4856a2c",
+      "name": "湘西州泸溪县新寨坪景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "泸溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-cfb93619765da473",
+      "name": "湘西州龙山县茨岩塘景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "龙山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-e9b83fc58feee96c",
+      "name": "湘西州永顺县塔卧景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "永顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-ef76b94e26666a10",
+      "name": "湘西州凤凰县竹山景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-98eb443511a0e332",
+      "name": "湘西州龙山县八面山景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "龙山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-fd12b6df444ee88c",
+      "name": "湘西州古丈县鬼溪中寨秘境景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "古丈县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d7cd80ce930a856f",
+      "name": "湘西州吉首市隘口苗疆茶谷景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "吉首市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f4266f6861c995ab",
+      "name": "湘西州凤凰县凤凰磁浮文化旅游区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-4437e699c86dc438",
+      "name": "湘西州保靖县捧车河景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "保靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d11e15604b566c2a",
+      "name": "凤凰县凤凰样子文化村旅游景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-3bf073659820ab57",
+      "name": "凤凰县拉毫古城堡景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "凤凰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-08e7bff2be87520a",
+      "name": "花垣县双坪旅游景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "花垣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-f1289e28366d29f4",
+      "name": "保靖县文运酉水景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "保靖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-9ce0764aa2764180",
+      "name": "永顺县双凤土家探源景区",
+      "city": "湘西",
+      "province": "湖南",
+      "district": "永顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-2113981e70c0caac",
+      "name": "醴陵先农坛纪念馆",
+      "city": "株洲",
+      "province": "湖南",
+      "district": "醴陵市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-904876fae75f300a",
+      "name": "寨市古镇",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "绥宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-c4c992de83872678",
+      "name": "鲤溪漂流旅游区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d5fcb8a859add1ad",
+      "name": "夫夷侯国古都旅游区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "新宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0ae485c9ad24f050",
+      "name": "常德博物馆",
+      "city": "常德",
+      "province": "湖南",
+      "district": "武陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-0af4f8d8b7a16dfe",
+      "name": "常德市临澧县博物馆",
+      "city": "常德",
+      "province": "湖南",
+      "district": "临澧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bd295907cda94ecb",
+      "name": "汉森健康产业园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-d0b941af2ab592fc",
+      "name": "德群庄园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "沅江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-78820766bdfb6b5f",
+      "name": "胭脂湖景区",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "沅江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-196bf4122bb645d8",
+      "name": "北峰山森林公园",
+      "city": "益阳",
+      "province": "湖南",
+      "district": "赫山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7367f057be110a17",
+      "name": "独岩民俗风情园",
+      "city": "怀化",
+      "province": "湖南",
+      "district": "通道县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-7f8cb13f1b7fedee",
+      "name": "永州双牌县青龙岩景区",
+      "city": "永州",
+      "province": "湖南",
+      "district": "双牌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-bfb012b95742e9e9",
+      "name": "长沙市清水塘景区",
+      "city": "长沙",
+      "province": "湖南",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-14c287684c074d54",
+      "name": "邵阳市城步县玉龙景区",
+      "city": "邵阳",
+      "province": "湖南",
+      "district": "城步县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-hunan-74b66c9a51aea23e",
+      "name": "岳麓山",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "岳麓区",
+      "adcode": null,
+      "aliases": [
+        "岳麓山景区",
+        "麓山景区"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-ab95804a64b1a023",
+      "name": "橘子洲",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "岳麓区",
+      "adcode": null,
+      "aliases": [
+        "橘子洲景区",
+        "橘子洲头"
+      ]
+    },
+    {
+      "id": "cn-local-hunan-7d558002314a95e4",
+      "name": "岳麓书院",
+      "city": "长沙",
+      "province": "湖南",
+      "district": "岳麓区",
+      "adcode": null,
+      "aliases": [
+        "湖南大学岳麓书院"
+      ]
+    }
+  ]
+}

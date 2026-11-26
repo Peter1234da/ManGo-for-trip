@@ -1,0 +1,46 @@
+{
+  "collectionRun": "2026-11-03-initial",
+  "importEligible": false,
+  "sources": [
+    {
+      "url": "https://travelnews.qunar.com/qa_strategy/lijiang-ancient-town-accommodation-guide-4",
+      "title": "丽江住哪里比较好？古城住宿怎么选？",
+      "sourceType": "other",
+      "author": null,
+      "publishedAt": "2026-10-12",
+      "collectedAt": "2026-11-03",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [],
+      "city": "丽江",
+      "locations": [
+        "丽江古城周边住宿片区"
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "applicability": "2026-10-12平台发布日期；体验时段未知。",
+      "topics": [
+        "accommodation_area",
+        "walking_burden"
+      ],
+      "content": "原文必要摘录：需要走上坡路，带大件行李不便\n整理摘要（非逐字原文）：平台整理攻略包含古城片区住宿比较与行李搬运提示，但没有可识别原帖作者、实测路线和到访日期。页面引用小红书图片，不代表已取得小红书原帖。暂不导入，不将其片区安静程度、家庭适宜性、价格排序或交通接驳断言升级为事实。",
+      "facts": [],
+      "acquisition": {
+        "method": "web.run open",
+        "openedOn": "2026-11-03",
+        "extent": "necessary_excerpt_and_labelled_summary",
+        "fullTextArchived": false
+      },
+      "changeReason": "new_source",
+      "collectionStatus": "held_quality_review",
+      "suggestedPlaceIds": [
+        "cn-yn-lijiang-oldtown"
+      ],
+      "holdReason": "未识别原始体验作者及原帖；仅保存线索，等待更可靠住宿区域来源。",
+      "canonicalUrl": "https://travelnews.qunar.com/qa_strategy/lijiang-ancient-town-accommodation-guide-4",
+      "contentFingerprint": "sha256:79d85f9b94d0051d14477fa40826fe28f0c952646c0189821a1c210c51937f0b",
+      "evidenceFingerprint": "sha256:ad7b1c5a17a28d6f88dbf226592b1a79b38352590f5850a7a13220fc7ed7bad4",
+      "fingerprintScope": "curated necessary excerpt and labelled summary, not complete remote page"
+    }
+  ]
+}

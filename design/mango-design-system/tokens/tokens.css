@@ -1,0 +1,97 @@
+/* ManGo! design tokens — generated from tokens.json. Every variable is prefixed --mg- so it never collides with shadcn/Tailwind. 2026-11-10: warm mango-cream neutrals and warm-tinted shadows replace the cold greys; softer radii (item 12, card/bubble 20, sheet 28). */
+:root, [data-theme="light"] {
+  --mg-bg-page: #fffdf9;
+  --mg-bg-sheet: #faf6ee;
+  --mg-surface: #ffffff;
+  --mg-fill-100: #f6f1e7;
+  --mg-fill-200: #ece5d7;
+  --mg-hairline: #f0e9db;
+  --mg-ink: #241c12;
+  --mg-ink-muted: #6e6558;
+  --mg-ink-subtle: #9b9183;
+  --mg-emphasis: #ffefd2;
+  --mg-on-emphasis: #4a3210;
+  --mg-accent: #ffc95e;
+  --mg-on-accent: #2b1a00;
+  --mg-knob: #ffffff;
+  --mg-glass: rgba(255, 253, 249, 0.8);
+  --mg-scrim: rgba(58, 35, 6, 0.2);
+  --mg-mango: #ffb21f;
+  --mg-mango-deep: #ff7a2b;
+  --mg-mango-cream: #fff3d6;
+  --mg-leaf: #22b573;
+  --mg-danger: #d92d20;
+  --mg-shadow-float: 0 1px 2px rgba(74, 50, 16, 0.05), 0 8px 24px rgba(74, 50, 16, 0.08);
+  --mg-shadow-popover: 0 2px 6px rgba(74, 50, 16, 0.06), 0 18px 48px rgba(74, 50, 16, 0.16);
+  --mg-shadow-knob: 0 2px 6px rgba(0, 0, 0, 0.18), 0 0 1px rgba(0, 0, 0, 0.12);
+  --mg-shadow-soft: 0 1px 2px rgba(74, 50, 16, 0.04), 0 4px 12px rgba(74, 50, 16, 0.05);
+  --mg-shadow-toggle: 0 4px 10px rgba(0, 0, 0, 0.12);
+  --mg-folder: var(--mg-mango);
+}
+[data-theme="dark"], .dark {
+  --mg-bg-page: #14110d;
+  --mg-bg-sheet: #1a1611;
+  --mg-surface: #231e17;
+  --mg-fill-100: #2a241c;
+  --mg-fill-200: #383026;
+  --mg-hairline: #30291f;
+  --mg-ink: #f7f1e6;
+  --mg-ink-muted: #a89e8f;
+  --mg-ink-subtle: #7b7264;
+  --mg-emphasis: #3b301f;
+  --mg-on-emphasis: #ffe3b3;
+  --mg-accent: #ffc95e;
+  --mg-on-accent: #2b1a00;
+  --mg-knob: #f7f1e6;
+  --mg-glass: rgba(42, 36, 28, 0.74);
+  --mg-scrim: rgba(0, 0, 0, 0.56);
+  --mg-mango: #ffb21f;
+  --mg-mango-deep: #ff7a2b;
+  --mg-mango-cream: #fff3d6;
+  --mg-leaf: #22b573;
+  --mg-danger: #ff6b61;
+  --mg-shadow-float: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 18px rgba(0, 0, 0, 0.35);
+  --mg-shadow-popover: 0 2px 6px rgba(0, 0, 0, 0.5), 0 18px 48px rgba(0, 0, 0, 0.6);
+  --mg-shadow-knob: 0 2px 6px rgba(0, 0, 0, 0.18), 0 0 1px rgba(0, 0, 0, 0.12);
+  --mg-shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.35), 0 3px 10px rgba(0, 0, 0, 0.3);
+  --mg-shadow-toggle: 0 4px 10px rgba(0, 0, 0, 0.45);
+}
+:root {
+  --mg-space-1: 4px;
+  --mg-space-2: 8px;
+  --mg-space-3: 12px;
+  --mg-space-4: 16px;
+  --mg-space-5: 20px;
+  --mg-space-6: 24px;
+  --mg-space-8: 32px;
+  --mg-radius: 18px;
+  --mg-radius-item: 12px;
+  --mg-radius-card: 20px;
+  --mg-radius-bubble: 20px;
+  --mg-radius-popover: 18px;
+  --mg-radius-sheet: 28px;
+  --mg-radius-pill: 999px;
+  --mg-dur-press: 90ms;
+  --mg-dur-release: 420ms;
+  --mg-dur-fast: 180ms;
+  --mg-dur-base: 300ms;
+  --mg-dur-morph: 380ms;
+  --mg-dur-morph-out: 240ms;
+  --mg-dur-sheet: 480ms;
+  --mg-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --mg-ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --mg-ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --mg-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --mg-size-control: 40px;
+  --mg-size-bar: 52px;
+  --mg-size-row: 52px;
+  --mg-size-menu-item: 46px;
+  --mg-size-chip: 32px;
+  --mg-font-sans: "PingFang SC", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+}
+.mg-type-title { font-family: var(--mg-font-sans); font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -0.2px; }
+.mg-type-nav-title { font-family: var(--mg-font-sans); font-size: 16px; line-height: 20px; font-weight: 600; }
+.mg-type-body { font-family: var(--mg-font-sans); font-size: 16px; line-height: 22px; font-weight: 400; }
+.mg-type-label { font-family: var(--mg-font-sans); font-size: 14px; line-height: 18px; font-weight: 500; }
+.mg-type-secondary { font-family: var(--mg-font-sans); font-size: 15px; line-height: 20px; font-weight: 400; }
+.mg-type-caption { font-family: var(--mg-font-sans); font-size: 12px; line-height: 16px; font-weight: 400; }

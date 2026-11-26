@@ -1,0 +1,14 @@
+{
+  "name": "@mango/travel-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Framework-independent travel card library, assets and itinerary editing",
+  "exports": {
+    ".": { "types": "./src/index.d.mts", "import": "./src/index.mjs" },
+    "./assets/*": "./assets/*",
+    "./node": { "types": "./src/repository.d.mts", "import": "./src/repository.mjs" }
+  },
+  "files": ["src", "assets", "README.md", "ASSETS.md"],
+  "engines": { "node": ">=22.13.0" }
+}

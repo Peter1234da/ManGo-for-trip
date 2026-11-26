@@ -1,0 +1,90 @@
+{
+  "run": "2026-11-06-social-comments",
+  "importEligible": false,
+  "sources": [
+    {
+      "url": "https://www.xiaohongshu.com/explore/6aed81af0000000022038b91",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6aed81af0000000022038b91",
+      "title": "11.6洱海日出实况（无滤镜）",
+      "publishedAt": "2026-11-06T15:28:47+08:00",
+      "collectedAt": "2026-11-06T17:21:06.026045+08:00",
+      "visitDateEvidence": "标题写11.6，结合发布时间对应2026-11-06；属于作者自述，未独立核实。",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "大理",
+      "locations": [
+        "云南省大理市龙龛码头"
+      ],
+      "proposedPlace": "龙龛码头",
+      "placeIds": [],
+      "sourceType": "experience",
+      "quote": "大理龙龛码头，六点就起床了",
+      "summary": "作者称11月6日清晨在龙龛码头等候日出；时间仅为该次个人记录，照片未读取，不可外推成固定日出时间。",
+      "acquisition": {
+        "method": "MediaCrawler帖子详情接口",
+        "sourcePageOpened": false,
+        "mediaInspected": false
+      },
+      "contentFingerprint": "sha256:f8ecc3ba90f1de4ae6893ca56ca1556b0404f723b7aa337d8f77938f5978199c",
+      "fingerprintScope": "接口返回正文desc，不是网页或图片全文",
+      "importEligible": false,
+      "collectionStatus": "held_original_page_unverified"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/explore/6aed40f9000000000901d696",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6aed40f9000000000901d696",
+      "title": "今早洱海边的绝美日出",
+      "publishedAt": "2026-11-06T10:52:41+08:00",
+      "collectedAt": "2026-11-06T17:21:18.012319+08:00",
+      "visitDateEvidence": "正文说今早，结合2026-11-06发表可推断同日；未独立核实。",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "大理",
+      "locations": [
+        "云南省大理市龙龛码头"
+      ],
+      "proposedPlace": "龙龛码头",
+      "placeIds": [],
+      "sourceType": "experience",
+      "quote": "早上六点多就到龙龛码头了",
+      "summary": "作者自述清晨抵达龙龛码头观日出，感到冷并称穿了羽绒服；个人体感和穿着不代表全年条件。",
+      "acquisition": {
+        "method": "MediaCrawler帖子详情接口",
+        "sourcePageOpened": false,
+        "mediaInspected": false
+      },
+      "contentFingerprint": "sha256:d590119c142aeecb9c091647725955fefc811b62b2bf9296b37110a085374af4",
+      "fingerprintScope": "接口返回正文desc，不是网页或图片全文",
+      "importEligible": false,
+      "collectionStatus": "held_original_page_unverified"
+    },
+    {
+      "url": "https://www.xiaohongshu.com/explore/6ae9adb10000000018038af3",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ae9adb10000000018038af3",
+      "title": "西双版纳植物园｜西区漫步观鸟",
+      "publishedAt": "2026-11-03T17:47:29+08:00",
+      "collectedAt": "2026-11-06T17:22:35.904182+08:00",
+      "visitDateEvidence": "具体到访日期未知，不能用发布时间代替；图片未读。",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "勐腊",
+      "locations": [
+        "云南省西双版纳傣族自治州勐腊县勐仑镇中国科学院西双版纳热带植物园西区"
+      ],
+      "proposedPlace": "中国科学院西双版纳热带植物园",
+      "placeIds": [],
+      "sourceType": "experience",
+      "quote": "中途还下了一阵小雨",
+      "summary": "作者自述利用会议间隙在植物园西区观鸟，遇到短时小雨，并提出从百花园至棕榈园、水生植物园的步行建议；鸟类名录、路线位置、入园时段和天气均未独立核实。",
+      "acquisition": {
+        "method": "MediaCrawler帖子详情接口",
+        "sourcePageOpened": false,
+        "mediaInspected": false
+      },
+      "contentFingerprint": "sha256:7904db7aac32f001bf8359522e404fadb2e2ebc54dc92d4de0487960effeed37",
+      "fingerprintScope": "接口返回正文desc，不是网页或图片全文",
+      "importEligible": false,
+      "collectionStatus": "held_original_page_unverified"
+    }
+  ]
+}

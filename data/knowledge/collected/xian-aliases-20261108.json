@@ -1,0 +1,29 @@
+{
+  "reason": "实际日期查询使用常用景点名返回empty，目录仅有带景区后缀的别名；按两景区官网名称补充，保留ID、规范名、城市及原别名。",
+  "sources": [
+    "https://bmy.com.cn/jingtai/bmyweb/ticketing.html",
+    "https://www.bmy.com.cn/news/news/3373.html",
+    "https://www.hqc.cn/about/"
+  ],
+  "places": [
+    {
+      "id": "cn-mct-5a-1108",
+      "city": "西安",
+      "name": "西安市秦始皇帝陵博物院景区",
+      "aliases": [
+        "秦始皇帝陵博物院",
+        "秦陵博物院",
+        "兵马俑"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1091",
+      "city": "西安",
+      "name": "西安市华清宫景区",
+      "aliases": [
+        "华清宫",
+        "华清池"
+      ]
+    }
+  ]
+}

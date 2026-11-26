@@ -1,0 +1,2911 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-369",
+      "name": "长春市伪满皇宫博物馆",
+      "city": "长春",
+      "province": "吉林",
+      "district": "宽城区",
+      "adcode": null,
+      "aliases": [
+        "伪满皇宫博物馆",
+        "伪满皇宫",
+        "长春伪皇宫",
+        "伪满皇宫博物院"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-366",
+      "name": "长春市净月潭景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "净月潭景区",
+        "净月潭"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-365",
+      "name": "长春市长影世纪城景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "长影世纪城景区",
+        "长影世纪城",
+        "长影世纪城旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-361",
+      "name": "长春市世界雕塑公园景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "南关区",
+      "adcode": null,
+      "aliases": [
+        "世界雕塑公园景区",
+        "长春世界雕塑公园",
+        "长春世界雕塑园"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-60c4f33278cfd959",
+      "name": "孔子文化园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "南关区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3c852f88ce68f431",
+      "name": "吉林省酒文化博物馆",
+      "city": "长春",
+      "province": "吉林",
+      "district": "南关区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-418f2b4dfdf76913",
+      "name": "动植物公园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "南关区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8c5c248ca58c9557",
+      "name": "关东文化园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "绿园区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-831537d07edade30",
+      "name": "农业博览园",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ca37b3099dad6b15",
+      "name": "天怡温泉度假山庄",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5fcc45ee4881e727",
+      "name": "凯撒森林温泉旅游度假区",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ee63fd2870881c3b",
+      "name": "吉林省自然博物馆",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-97c600fdf639b7e1",
+      "name": "北湖国家湿地公园",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3796dd4ea3fa3bb9",
+      "name": "清泉湖文化与旅游度假区",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c753e7cb848044f0",
+      "name": "长影旧址博物馆",
+      "city": "长春",
+      "province": "吉林",
+      "district": "朝阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-49f0dc82c6d635cf",
+      "name": "莲花岛影视城",
+      "city": "长春",
+      "province": "吉林",
+      "district": "朝阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d3c0724d6ea023fd",
+      "name": "天定山旅游度假小镇景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1b6760fa697b5552",
+      "name": "莲花山冰雪旅游度假小镇景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2e4da434a05ad9aa",
+      "name": "御龙温泉度假村",
+      "city": "长春",
+      "province": "吉林",
+      "district": "双阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-735ef1088d520efb",
+      "name": "长春国信南山温泉旅游景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "双阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a99e845aa73b74a5",
+      "name": "神鹿峰旅游度假区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "双阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-6832f2afe0b1d598",
+      "name": "庙香山休闲旅游度假区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "九台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-4451038fe6b9e0dd",
+      "name": "辽金时代文化园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "农安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a47b8816bd99d4a2",
+      "name": "榆树钱酒文化庄园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "榆树市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5f69869e883746af",
+      "name": "长春消防科普教育基地",
+      "city": "长春",
+      "province": "吉林",
+      "district": "朝阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-bc8e36da03c08ab8",
+      "name": "北京大街西历史文化街区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "宽城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-449888647d2cc616",
+      "name": "吉林省民间工艺美术馆",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e733850f77806433",
+      "name": "常安驿站度假山庄",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-6de07c445baa5b0c",
+      "name": "青怡坊云琅",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c419bd2dd9874d6f",
+      "name": "吉林省科技文化中心",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-435e139c8518c1b5",
+      "name": "林田国际创意港",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-7f26a0f3cf665c4b",
+      "name": "佐丹力159健康食品工业旅游景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-36a408491fa3490f",
+      "name": "长春哈王国游乐园",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-f16e97be585b32a1",
+      "name": "长拖1958文创园景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "二道区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-22b50dca6b07f49d",
+      "name": "雪驰山生态景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "二道区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0ff8eba969e39b07",
+      "name": "长春国际陶瓷艺术馆",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-fed9274ec420a949",
+      "name": "八台岭古驿村落景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "九台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-83c86043499e649f",
+      "name": "金穗山庄",
+      "city": "长春",
+      "province": "吉林",
+      "district": "九台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-290f98c93690d349",
+      "name": "氿遇欢乐谷旅游度假区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "九台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-4cf853a27f5fb5d3",
+      "name": "碧水庄园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "九台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-496d35405023fd3f",
+      "name": "缘山湖生态园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "双阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-cf3b25672b69f3ac",
+      "name": "辽塔游园景区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "农安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d57ad21b45122e1e",
+      "name": "剑鹏马城",
+      "city": "长春",
+      "province": "吉林",
+      "district": "农安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-7d7a75d8cd446c38",
+      "name": "新海之恋梦幻乐园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "农安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b1219d7171acd22b",
+      "name": "太平池旅游度假区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "农安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9744b3bb8b2ff984",
+      "name": "德惠市博物馆",
+      "city": "长春",
+      "province": "吉林",
+      "district": "德惠市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1570f9d5fb88640d",
+      "name": "大龙山文化园",
+      "city": "长春",
+      "province": "吉林",
+      "district": "公主岭市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-fef763f41f2b13b3",
+      "name": "二十家子旅游度假区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "公主岭市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ff76b1640812f5f9",
+      "name": "小乡旅游区",
+      "city": "长春",
+      "province": "吉林",
+      "district": "榆树市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1b8fd292c8e02163",
+      "name": "延和乡民俗馆",
+      "city": "长春",
+      "province": "吉林",
+      "district": "榆树市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a744e66a3d18769e",
+      "name": "明月山庄",
+      "city": "长春",
+      "province": "吉林",
+      "district": "榆树市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d90cf4fce734210f",
+      "name": "龙福缘田园观光旅游度假村",
+      "city": "长春",
+      "province": "吉林",
+      "district": "九台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-4b1f21076f71d208",
+      "name": "松花湖风景名胜区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "丰满区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-90aeb3bd2410d817",
+      "name": "圣鑫葡萄酒庄园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "丰满区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0aa679e3d4d7a1cf",
+      "name": "吉林市博物馆",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "丰满区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-13749fac22aa6f88",
+      "name": "中旅松花湖度假区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "丰满区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ff865d290aa4b20b",
+      "name": "朱雀山国家森林公园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "丰满区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-612d2d280c6ce147",
+      "name": "北山风景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "船营区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-6580a55b2c6135e3",
+      "name": "圣德泉亲水度假花园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "船营区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5f200f328dec391a",
+      "name": "神农庄园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "昌邑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b8ea14aa595d62e9",
+      "name": "北大湖滑雪场度假区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "永吉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-68db6e918ab62a48",
+      "name": "卓远温泉休闲旅游度假区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "永吉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e9f35fc1a10239e6",
+      "name": "拉法山国家森林公园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "蛟河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-89960461ecacf7a7",
+      "name": "红石国家森林公园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "桦甸市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2a2a1df79158fe9b",
+      "name": "森林慢谷康养度假区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "桦甸市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e389270c1d235b1c",
+      "name": "鸣山绿洲四季旅游度假村",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "龙潭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-33b64ac836bb9bb2",
+      "name": "韩屯雾凇岛",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "龙潭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-79fb254874cfec07",
+      "name": "水师营博物馆",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "船营区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0b6642c7cb530b57",
+      "name": "玄天岭景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "船营区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-debb89b643ea2c5b",
+      "name": "吉海铁路遗址公园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "船营区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d4076bac08b74297",
+      "name": "文庙博物馆",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "昌邑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-98b5e7e8a4786f9e",
+      "name": "纳美山谷度假区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "丰满区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-537a8f2bd2935a5d",
+      "name": "南楼山景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "桦甸市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a75e2e9954ce78ab",
+      "name": "枫雪部落景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "桦甸市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-fc768e7dd37d6cf9",
+      "name": "星星哨风景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "永吉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-6cf1ac0b7a399f33",
+      "name": "莲花山官马溶洞景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "磐石市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-48fbd78baf7cf7a5",
+      "name": "红石砬子景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "磐石市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2ea22d5ca20af6f5",
+      "name": "幽芳谷风景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "蛟河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-071ca79a321b879e",
+      "name": "白石山国家森林公园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "蛟河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-39cfc808576b9568",
+      "name": "龙潭山公园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "龙潭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-03ff4a9cfd548eb5",
+      "name": "南沙湖风景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "龙潭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3f4b082734c92b30",
+      "name": "康熙东巡码头景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "船营区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e3cc4215444a4792",
+      "name": "药王谷景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "丰满区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-47e1ea6a575719e2",
+      "name": "森林公园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "舒兰市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e5a14e94f5606b17",
+      "name": "凤凰山旅游景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "舒兰市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-34cc9ebf1c3dfd50",
+      "name": "二合旅游风景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "舒兰市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-4c4defcd0411846e",
+      "name": "北大湖镇林果小镇景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "永吉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-f886d19322c7df1c",
+      "name": "万昌国家农村产业融合发展示范园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "永吉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3030e1d836a9daa6",
+      "name": "水木年华亲子营地景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "永吉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-37336c9b6259dbd9",
+      "name": "磐石市博物馆(抗日斗争纪念馆)",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "磐石市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-54aa324f2aff848b",
+      "name": "漫红岭景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "磐石市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e846c95383316597",
+      "name": "仙人湖森林公园景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "磐石市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e79227ee0e61ad26",
+      "name": "红叶岭国家森林公园",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "蛟河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d5cca7b53cd671ff",
+      "name": "北国之村景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "蛟河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-cc4304afd2cf3748",
+      "name": "天石山景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "丰满区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-15d9ed9e2e1892ad",
+      "name": "苏密枫雪谷景区",
+      "city": "吉林",
+      "province": "吉林",
+      "district": "桦甸市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-f7f4c5d0a24c8dc0",
+      "name": "叶赫那拉城",
+      "city": "四平",
+      "province": "吉林",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-dc71c66a00e774d7",
+      "name": "四平战役纪念馆",
+      "city": "四平",
+      "province": "吉林",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-33d86f924ea88f72",
+      "name": "伊通满族博物馆",
+      "city": "四平",
+      "province": "吉林",
+      "district": "伊通县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ce2ec0b982306ada",
+      "name": "一马树森林公园",
+      "city": "四平",
+      "province": "吉林",
+      "district": "双辽市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-884bf1985ef5d544",
+      "name": "叶赫馨苑文化城",
+      "city": "四平",
+      "province": "吉林",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-dbe999bb845d30ad",
+      "name": "四平烈士陵园景区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-df7ea40fc5ad81fc",
+      "name": "天宝乐园景区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c106b6799fbacb91",
+      "name": "西湖湿地公园",
+      "city": "四平",
+      "province": "吉林",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9fa537dc2d059202",
+      "name": "颐乐谷旅游风景区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "伊通县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-732f924ab863edee",
+      "name": "世外桃源旅游风景区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "伊通县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-4287ec6b8106da19",
+      "name": "梨树县博物馆",
+      "city": "四平",
+      "province": "吉林",
+      "district": "梨树县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e1494de3dfc29afc",
+      "name": "南河公园景区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "梨树县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-81ff8b86b8b55be2",
+      "name": "九龙潭乡村振兴生态园景区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "梨树县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5365a588483ba3e9",
+      "name": "樱桃谷旅游风景区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "伊通县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-67acfbdf4e8c1b58",
+      "name": "悦如山水运动公园",
+      "city": "四平",
+      "province": "吉林",
+      "district": "伊通县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-f39d2b1146a7d72a",
+      "name": "云翠谷温泉旅游休闲度假区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-af546f0c75537dba",
+      "name": "保南旅游风景区",
+      "city": "四平",
+      "province": "吉林",
+      "district": "伊通县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-4b0df0818b60886b",
+      "name": "关东农耕博物馆",
+      "city": "四平",
+      "province": "吉林",
+      "district": "梨树县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5b25a21834a9785a",
+      "name": "东北沦陷时期辽源矿工墓陈列馆",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "西安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2472269bc68b78dc",
+      "name": "悦动辽源欢乐荟景区",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "西安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-76257320bafa8cf5",
+      "name": "田雨旅游度假区",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东辽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-fc0e1d68e209b6d4",
+      "name": "龙首山(魁星楼)",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "龙山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e2444aad7f8f0e26",
+      "name": "龙泉湖山庄",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "龙山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-dc4872cfd34879ce",
+      "name": "全民消防科普教育馆",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "龙山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-875f45bc883183b4",
+      "name": "顾大山庄",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "龙山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-112863ad54126f26",
+      "name": "硅泉谷山庄",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "龙山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-dbb39b5966625c18",
+      "name": "康源谷景区",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "龙山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3161450db37d51fb",
+      "name": "二战盟军高级战俘营旧址展览馆",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "西安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ddd8f0c3263f843a",
+      "name": "乐兔乐园景区",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "西安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-f712b97972ca93fb",
+      "name": "扎兰芬围民俗文化园",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-437131f24647c5bf",
+      "name": "东丰农民画馆",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e07ea1a9e861c481",
+      "name": "江城森林植物园",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9a08c7e605db4002",
+      "name": "南照山鹿乡文化产业园",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c29f26af98afbae4",
+      "name": "吉林鑫达钢铁文化园",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-49575d147d086dcc",
+      "name": "皇家鹿苑博物馆",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b60fda69d67bba5a",
+      "name": "民俗博物馆",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东辽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8c8e69cbe6ce2bb4",
+      "name": "朝阳休闲旅游度假区",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东辽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-fd4b33810da9fed8",
+      "name": "东辽河源头生态旅游区",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "东辽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3008a519ffd682a2",
+      "name": "宏江家庭农场景区",
+      "city": "辽源",
+      "province": "吉林",
+      "district": "龙山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-360",
+      "name": "通化市高句丽文物古迹旅游景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": [
+        "高句丽文物古迹旅游景区",
+        "高句丽文物古迹"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-56112795d2f26c9b",
+      "name": "杨靖宇烈士陵园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-86eb8531da12447e",
+      "name": "白鸡峰森林康养旅游度假区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-97cc41dc5cc66c47",
+      "name": "永欣欢乐谷",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-799663f3bba101ab",
+      "name": "佟佳江旅游度假区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a40f2b6c336e387a",
+      "name": "吉林龙湾景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "辉南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2057ab7941698ed1",
+      "name": "五女峰森林旅游区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-99eefc29142c74c3",
+      "name": "鸭绿江国门景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a9d5777bf0da4838",
+      "name": "振国壹号庄园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-890e42fbd8d9ba02",
+      "name": "中国山葡萄酒博物馆",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-04f6ad8263d8be1d",
+      "name": "大泉源酒业历史文化景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-59f3643c81b5b7c0",
+      "name": "罗通山风景旅游区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "柳河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2b35cb263d031a9a",
+      "name": "金江花海观光区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-946a0c68d99d4162",
+      "name": "千叶湖景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9ae0d6bfffa71285",
+      "name": "玉皇山公园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-6f10b1652dd323ea",
+      "name": "通葡股份地下酒窖",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-655b586585d7a845",
+      "name": "上龙头雪村",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-bbe195e6c317a862",
+      "name": "和合园景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e2a1db5648eb6ab3",
+      "name": "万发拔子遗址民俗公园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-df4a74f9d09318ac",
+      "name": "金航酒庄旅游景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "二道江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b308078143f151e8",
+      "name": "通化溶洞景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "二道江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-cbb35866a01352db",
+      "name": "自安山城考古遗址公园",
+      "city": "通化",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8139e4d8c7b9bf19",
+      "name": "东方红健康科技园",
+      "city": "通化",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-88958ba2f6816311",
+      "name": "云峰湖旅游景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d326d2c659ebbd45",
+      "name": "鸭绿江羊鱼石第一漂流景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1c0cad82e8cb72d4",
+      "name": "热闹河漂流景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d63f9f504b88af9c",
+      "name": "国东大穴旅游景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-442e3c58f2a7a722",
+      "name": "鸭江谷酒庄",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8110c7f14a75381c",
+      "name": "鸭绿江河谷葡萄酒文化展示中心",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d8b2b398c39c2085",
+      "name": "仙参谷旅游景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5155388f303474b5",
+      "name": "老鳖炕湿地景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5f4c29ef3f5f7544",
+      "name": "清河澳洋野山参文化展示中心",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-49b5ca767afbb625",
+      "name": "东北抗联老岭根据地",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8a808f03b270737a",
+      "name": "吉林麦吉翁酒庄",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-49eec1a3618d950e",
+      "name": "豆谷离宫边境旅游景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b45c1614c1215bc6",
+      "name": "五七干校景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "柳河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e23d5026fc91a374",
+      "name": "云岭野山参风景旅游区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "柳河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d77bfa20e73ed5c6",
+      "name": "三仙夹国家森林公园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "柳河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a14811b6e11f72ba",
+      "name": "北山公园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "辉南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b3bf0eee15a1f1d1",
+      "name": "梦里水乡•贡米小镇景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8482ad9fb5dee224",
+      "name": "康养谷旅游度假区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-346e69b714e0f011",
+      "name": "曲柳川生态园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ba2e3e02fba56d94",
+      "name": "罗圈河谷科博园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9d476d5f7b10cada",
+      "name": "抗美援朝烈士陵园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "东昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e29fc1e80c36cbed",
+      "name": "兵工旧址旅游区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "辉南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b78e4810616b0a29",
+      "name": "石道河抗联纪念馆",
+      "city": "通化",
+      "province": "吉林",
+      "district": "辉南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e23a764a55335bd7",
+      "name": "集安益盛汉参产业园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "集安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-fe437324ca105547",
+      "name": "本原生态园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-4aac1e20ed88c30a",
+      "name": "蚂蚁部落景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-726f1e037034cb4d",
+      "name": "茂山公园",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-dcadbd84c31a52cc",
+      "name": "四棚万亩红松母树林景区",
+      "city": "通化",
+      "province": "吉林",
+      "district": "通化县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-33c7a4ddb04708b7",
+      "name": "露水河国家森林公园",
+      "city": "白山",
+      "province": "吉林",
+      "district": "抚松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-adac477a5f707bcd",
+      "name": "长白山华美胜地旅游度假区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "抚松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-975e06f5efb24126",
+      "name": "望天鹅风景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "长白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1a248c1e4351bba7",
+      "name": "千年崖城风景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "长白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-88126f43f771dc36",
+      "name": "四保临江纪念馆",
+      "city": "白山",
+      "province": "吉林",
+      "district": "临江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-813f1be29f8a7b14",
+      "name": "松花江生态旅游风景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "靖宇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1f80432bb998589b",
+      "name": "干饭盆景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "江源区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9e2b01a28a858ef8",
+      "name": "奇石文化城",
+      "city": "白山",
+      "province": "吉林",
+      "district": "江源区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c2e847fbe7912c61",
+      "name": "龙山湖景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "浑江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8dccb4bcc0138b9d",
+      "name": "长白山迷宫",
+      "city": "白山",
+      "province": "吉林",
+      "district": "浑江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-73948a6cdf1d6589",
+      "name": "四方山风景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "浑江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-97da3229406d573f",
+      "name": "长白朝鲜族民俗村",
+      "city": "白山",
+      "province": "吉林",
+      "district": "长白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d4a112ff3a2762a9",
+      "name": "灵光塔风景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "长白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-28727a7031aef117",
+      "name": "长白口岸景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "长白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1a283c95c545aa7b",
+      "name": "鸭绿江景观带风景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "长白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8c3094129c8654a4",
+      "name": "长白泥粒河国家湿地公园",
+      "city": "白山",
+      "province": "吉林",
+      "district": "长白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2d5d82702aae783b",
+      "name": "四海为家溪境雪庐露营景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "长白县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-f6c44cf99625779d",
+      "name": "杨靖宇将军殉国地",
+      "city": "白山",
+      "province": "吉林",
+      "district": "靖宇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9c543bb86daa1493",
+      "name": "金银峡风景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "临江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-99303535d2c9a398",
+      "name": "溪谷风景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "临江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e06b0e4a743a1022",
+      "name": "人参博物馆",
+      "city": "白山",
+      "province": "吉林",
+      "district": "抚松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0f4a7ac399e948d6",
+      "name": "北山生态森林植物园",
+      "city": "白山",
+      "province": "吉林",
+      "district": "抚松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3a2e933a8354bb4b",
+      "name": "农夫山泉抚松工业旅游景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "抚松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-830608e5216d2c49",
+      "name": "青山湖省级风景名胜区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "浑江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5ded03d88c92a397",
+      "name": "长白山温泉景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "抚松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-87122882feef0ab0",
+      "name": "泉阳泉森林公园景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "抚松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0f9ecc42e46a152c",
+      "name": "龙头山景区",
+      "city": "白山",
+      "province": "吉林",
+      "district": "临江市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26431",
+      "name": "松原市前郭查干湖景区",
+      "city": "松原",
+      "province": "吉林",
+      "district": "前郭县",
+      "adcode": null,
+      "aliases": [
+        "前郭查干湖景区",
+        "查干湖",
+        "查干湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-05d5868293bd12ae",
+      "name": "松原市规划展览馆",
+      "city": "松原",
+      "province": "吉林",
+      "district": "宁江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-f70a29be269cb006",
+      "name": "龙华景区",
+      "city": "松原",
+      "province": "吉林",
+      "district": "宁江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e730bb6dfd7006f0",
+      "name": "孝庄祖陵旅游区",
+      "city": "松原",
+      "province": "吉林",
+      "district": "前郭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8d7294a2edf2e9ae",
+      "name": "赛罕塔拉蒙古部落",
+      "city": "松原",
+      "province": "吉林",
+      "district": "前郭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ff04708b8236a461",
+      "name": "哈达山生态旅游度假区",
+      "city": "松原",
+      "province": "吉林",
+      "district": "前郭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5da53e7413d9a826",
+      "name": "前郭县博物馆",
+      "city": "松原",
+      "province": "吉林",
+      "district": "前郭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3f0cfd37dace1c61",
+      "name": "龙凤山旅游风景区",
+      "city": "松原",
+      "province": "吉林",
+      "district": "长岭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-583813e2a779bfb2",
+      "name": "长岭县博物馆",
+      "city": "松原",
+      "province": "吉林",
+      "district": "长岭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ee883bf28469988f",
+      "name": "乾安泥林国家地质公园",
+      "city": "松原",
+      "province": "吉林",
+      "district": "乾安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0f4bd2383cc6ce68",
+      "name": "乾安县博物馆",
+      "city": "松原",
+      "province": "吉林",
+      "district": "乾安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5efebd55e91cca03",
+      "name": "大金碑湿地旅游区",
+      "city": "松原",
+      "province": "吉林",
+      "district": "扶余市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-fc5fbfdfa42f219f",
+      "name": "松花江度假村",
+      "city": "松原",
+      "province": "吉林",
+      "district": "扶余市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-489f4f46d74d66d6",
+      "name": "扶余市博物馆",
+      "city": "松原",
+      "province": "吉林",
+      "district": "扶余市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-6ebfecb5d10020cd",
+      "name": "松原农业科技示范园",
+      "city": "松原",
+      "province": "吉林",
+      "district": "扶余市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-29ba7e0b776447ac",
+      "name": "王爷府生态旅游景区",
+      "city": "松原",
+      "province": "吉林",
+      "district": "前郭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26549",
+      "name": "白城市大安嫩江湾旅游区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "大安市",
+      "adcode": null,
+      "aliases": [
+        "大安嫩江湾旅游区",
+        "嫩江湾",
+        "嫩江湾旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-b9bf9dd05c8cb065",
+      "name": "查干浩特旅游度假区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "洮北区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-7e6e3e906b4efa21",
+      "name": "莫莫格景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "镇赉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c1e2166e0b69b361",
+      "name": "向海景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "通榆县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d5950d53452ecf2d",
+      "name": "月亮湖水利风景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "大安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-cfc4092ba4ffb2fd",
+      "name": "牛心套保国家湿地公园",
+      "city": "白城",
+      "province": "吉林",
+      "district": "大安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a5d2af6a140e67b0",
+      "name": "五间房水岛乐园",
+      "city": "白城",
+      "province": "吉林",
+      "district": "大安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a8bee768878e38c9",
+      "name": "大安机车博览园",
+      "city": "白城",
+      "province": "吉林",
+      "district": "大安市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-62beddce90ec60df",
+      "name": "墨宝园景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "通榆县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1915365e370a4b0c",
+      "name": "瞻榆神榆公园景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "通榆县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1eb412c1e0d63276",
+      "name": "南湖国家湿地公园",
+      "city": "白城",
+      "province": "吉林",
+      "district": "镇赉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1193daaed8a2ce93",
+      "name": "兴隆山黄榆景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "通榆县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b471e426cf2fb766",
+      "name": "包拉温都杏树林景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "通榆县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e5043d37dd736180",
+      "name": "万宝山国家草原自然公园",
+      "city": "白城",
+      "province": "吉林",
+      "district": "镇赉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e5713c52efa810c8",
+      "name": "杏花岛景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "镇赉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3d971da682f5f95a",
+      "name": "德喜神榆",
+      "city": "白城",
+      "province": "吉林",
+      "district": "通榆县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-62f362a5f609c0d1",
+      "name": "佟心乐园",
+      "city": "白城",
+      "province": "吉林",
+      "district": "通榆县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a23f9f2fc1011f0a",
+      "name": "天恩地局景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "洮南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-132d2a6e39e03ded",
+      "name": "吴俊升帅府景区",
+      "city": "白城",
+      "province": "吉林",
+      "district": "洮南市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-363",
+      "name": "延边州六鼎山文化旅游区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "敦化市",
+      "adcode": null,
+      "aliases": [
+        "六鼎山文化旅游区",
+        "六鼎山"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-02da3ab2afb7a2e0",
+      "name": "长白山峡谷浮石林景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-b2f17d6921209700",
+      "name": "龙顺雪山飞湖景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-51561c76c481ec4c",
+      "name": "大关东文化园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0d39a28999143e5a",
+      "name": "魔界风景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ad2f2e8d7ab31187",
+      "name": "长白山历史文化园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-7e6a1934285420ba",
+      "name": "大戏台河景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0694a01d9f42c06f",
+      "name": "红石峰景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9c13389caafbe5ed",
+      "name": "长白山百花谷朝鲜族古村落景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-251db34e3108b523",
+      "name": "防川景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "珲春市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-949449aa39458700",
+      "name": "延边博物馆",
+      "city": "延边",
+      "province": "吉林",
+      "district": "延吉市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-bda3176005f4ce4c",
+      "name": "梦都美民俗旅游度假村",
+      "city": "延边",
+      "province": "吉林",
+      "district": "延吉市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3a2b8546274e9b61",
+      "name": "延吉帽儿山(恐龙)文化旅游区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "延吉市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-8ef0db9daf9c4058",
+      "name": "琵岩山文化旅游风景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-86573c0591ce3621",
+      "name": "良田百世运动假日景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-68fe511ef0e2f7d0",
+      "name": "琵岩山温泉古村落景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-cc79f578b4455ab1",
+      "name": "老白山原始生态风景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "敦化市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-d34ec1098bbc27b1",
+      "name": "大石头亚光湖国家湿地公园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "敦化市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0088c52b9b64c684",
+      "name": "寒葱岭枫叶红色旅游观光休闲区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "敦化市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-6d374ed9f469b75a",
+      "name": "青龙渔业景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "和龙市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a2a2bebb6383a7c9",
+      "name": "好记文化旅游度假区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "汪清县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-7f90aaf6619a6483",
+      "name": "长白山火山遗址风景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c267c95494475acc",
+      "name": "红旗朝鲜族民俗村",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-da7a619ffcd60618",
+      "name": "长白山宝石小镇旅游度假区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-86154a7666ed3fcc",
+      "name": "民俗风情园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a9f4f0f7b5acd04a",
+      "name": "朝贡府景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-47e4546e0be4fe48",
+      "name": "满天星景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "汪清县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-a35ec4d054ce9e93",
+      "name": "兰家大峡谷国家森林公园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "汪清县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-cc9e6d1a6a204e36",
+      "name": "屏风山公园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "汪清县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9f4478fc4f82c051",
+      "name": "仙景台风景名胜区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "和龙市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2ba5f5b44ef5a390",
+      "name": "金达莱朝鲜族民俗村",
+      "city": "延边",
+      "province": "吉林",
+      "district": "和龙市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ca022fca4546be90",
+      "name": "仙峰国家森林公园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "和龙市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-1a1027cf23e4a8ea",
+      "name": "军舰山景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "和龙市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-43e5df04448b607b",
+      "name": "图们口岸景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "图们市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c1041c1a8f95151c",
+      "name": "日光山森林公园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "图们市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-aaebecb5f3a3221b",
+      "name": "明东尹东柱故居",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-47f75caea84c975f",
+      "name": "马蹄山旅游度假区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-86a7d0511a7752a8",
+      "name": "裕龙湾旅游风景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-5291e947ab202e39",
+      "name": "雁鸣湖丹江湿地公园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "敦化市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ee359d93712e1c4b",
+      "name": "月牙湾度假山庄",
+      "city": "延边",
+      "province": "吉林",
+      "district": "敦化市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-2295873be7cd4bcb",
+      "name": "东北亚国际文化产业园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "珲春市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-ef248064d6f113db",
+      "name": "森林康养基地-珲春大荒沟生态景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "珲春市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-c455557e7bb1db73",
+      "name": "哇斯托克欢乐岛",
+      "city": "延边",
+      "province": "吉林",
+      "district": "珲春市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-16280429d97da440",
+      "name": "东北虎豹自然科普馆",
+      "city": "延边",
+      "province": "吉林",
+      "district": "珲春市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-9f250b9189703547",
+      "name": "三合旅游风景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-bc43857607302030",
+      "name": "地名起源之井泉",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0c849cbcb2cf7bc3",
+      "name": "间岛日本总领事馆展示馆",
+      "city": "延边",
+      "province": "吉林",
+      "district": "龙井市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-010f22212998af04",
+      "name": "松花村景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-80c0e9abcf60abf8",
+      "name": "长白山第一村风景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-dd635eee0ca07f16",
+      "name": "大砬子村红色旅游景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-dace578b5629fdf7",
+      "name": "龙博花溪谷景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": "安图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-767d14f37f4fd9cf",
+      "name": "陈翰章烈士陵园",
+      "city": "延边",
+      "province": "吉林",
+      "district": "敦化市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-367",
+      "name": "延边朝鲜族自治州长白山景区",
+      "city": "延边",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "长白山景区",
+        "长白山"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-eb58d59f7230c435",
+      "name": "讷殷古城景区",
+      "city": "长白山",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-af663f3fbacada09",
+      "name": "二道白河名镇景区",
+      "city": "长白山",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-3c3e587a8401c0aa",
+      "name": "老黑河遗址景区",
+      "city": "长白山",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-bbfca96ba73b7e37",
+      "name": "黄泥河湿地公园",
+      "city": "长白山",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-6f92e4be9a79ccd7",
+      "name": "小黄泥河公园",
+      "city": "长白山",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-4c29a0729337e54a",
+      "name": "鸡冠山风景区",
+      "city": "梅河口",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-cb519afc495db1d5",
+      "name": "海龙湖景区",
+      "city": "梅河口",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-437fde29e3804d12",
+      "name": "城市客厅旅游景区",
+      "city": "梅河口",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-df470302c6a1e685",
+      "name": "知北村艺术田园生活度假区",
+      "city": "梅河口",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-e694bc62de32db51",
+      "name": "诺亚水世界景区",
+      "city": "梅河口",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-fff383f9130fe28a",
+      "name": "世基·啤酒生态城景区",
+      "city": "梅河口",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-64fbaa5f8c262cfc",
+      "name": "天宝中医药康养文化园景区",
+      "city": "梅河口",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-0db5c667265913d4",
+      "name": "五奎山旅游度假区",
+      "city": "梅河口",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-jilin-7676f9cf83a916ca",
+      "name": "吉林省博物院",
+      "city": "长春",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "吉林省博物馆",
+        "吉博"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-790be737e6cdb5b6",
+      "name": "长白山北景区",
+      "city": "长白山",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "长白山北坡",
+        "长白山北坡景区"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-8876f97cd2aeeb1f",
+      "name": "长白山西景区",
+      "city": "长白山",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "长白山西坡",
+        "长白山西坡景区"
+      ]
+    },
+    {
+      "id": "cn-local-jilin-7c3f0f4b9183f2fb",
+      "name": "长白山南景区",
+      "city": "长白山",
+      "province": "吉林",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "长白山南坡",
+        "长白山南坡景区"
+      ]
+    }
+  ]
+}

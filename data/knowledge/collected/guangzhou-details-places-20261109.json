@@ -1,0 +1,23 @@
+{
+  "places": [
+    {
+      "id": "cn-gd-guangzhou-shamian",
+      "name": "沙面岛",
+      "city": "广州",
+      "province": "广东",
+      "district": "荔湾区",
+      "aliases": [
+        "沙面"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-e6a185242b7148f2",
+      "name": "陈家祠",
+      "city": "广州",
+      "aliases": [
+        "广东民间工艺博物馆",
+        "陈氏书院"
+      ]
+    }
+  ]
+}
