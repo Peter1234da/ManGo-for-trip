@@ -1,0 +1,2935 @@
+[
+  {
+    "placeId": "cn-yn-lijiang-oldtown",
+    "name": "丽江古城",
+    "experience": {
+      "altitude": {
+        "value": "核心大研古城海拔约2400–2416米，属低中高原盆地；多数健康游客通常无严重高反，有严重心脑血管疾病或未控制高血压的老人抵埠首日应少活动、住低楼层，适应后再出行。",
+        "minMeters": 2400,
+        "maxMeters": 2416,
+        "altitudeRisk": "low",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.neac.gov.cn/seac/c103627/202310/1168374.shtml",
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E",
+          "https://www.sina.cn/gc/article/nixthpq9235455.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "四季可游、3–5月及9–10月气候最舒适，7–8月及长假易拥挤且雨季需带雨具，12–2月夜晚偏寒但白昼日照好。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "seasonalNotes": "5–10月为雨季（降雨占全年八成以上），7–8月暑期与10月国庆、2月春节游人密集；11月至次年4月为旱季晴天多，昼夜温差大，1月均温约6.0℃、6月约18.4℃。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E5%B8%82",
+          "https://www.weather.com.cn/cityintro/101291401.shtml",
+          "https://www.sina.cn/gc/article/nixpexm8277071.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "古城范围约5.39平方公里，全程为凹凸五花石板路与354座小桥且无机动车通行，需全程步行且拖行大件行李较吃力。",
+        "level": "moderate",
+        "walkKm": null,
+        "stairsOrSlope": "多为凹凸五花石板坡路与石拱小桥台阶",
+        "alternatives": "内部无观光车与汽车，大件行李建议提前联络客栈接站搬运",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.neac.gov.cn/seac/c103627/202310/1168374.shtml",
+          "https://to-go.com.tw/archives/8254",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide",
+          "https://www.sina.cn/gc/article/nixthpq9235455.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "主街四方街、五一街及邻近忠义/象山市场饮食选择密集，主吃腊排骨、牦牛肉火锅、鸡豆凉粉及鲜花饼等；核心商圈餐馆溢价普遍高于外围市场老店，店铺可能变动。",
+        "insideOptions": "主街及巷弄餐馆茶吧众多",
+        "nearbyArea": "四方街、五一街及周边忠义市场、象山市场",
+        "localDishes": [
+          "腊排骨火锅",
+          "牦牛肉火锅",
+          "鸡豆凉粉",
+          "现烤鲜花饼",
+          "米灌肠"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide",
+          "https://to-go.com.tw/archives/8254",
+          "https://www.gatzs.com.cn/zhms/place.action?pid=1235331989"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份游记与避坑指南提醒：酒吧街附近夜间噪音大且古城客栈隔音普遍弱，浅眠或携老人宜选古城边缘或忠义市场旁；凹凸石板路拉杆箱难行；街头递红绳/东巴文祈福或低价拼车拉客易强制消费，主街雪花银及礼盒鲜花饼溢价明显。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide",
+          "https://to-go.com.tw/archives/8254",
+          "https://www.sina.cn/gc/article/nixthpq9235455.html"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-lijiang-zhongyi-market",
+    "name": "丽江古城-古城忠义市场",
+    "experience": {
+      "altitude": {
+        "value": "紧邻丽江古城南门外缘，海拔约2416米；一般游客不易有明显高反，清晨早市体感微凉注意披衣。",
+        "minMeters": 2400,
+        "maxMeters": 2416,
+        "altitudeRisk": "low",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.neac.gov.cn/seac/c103627/202310/1168374.shtml",
+          "https://www.sina.cn/gc/article/nitstui1358878.html",
+          "https://www.sina.cn/gc/article/nixthpq9235455.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "四季常开皆宜逛吃，旱季白天逛早市清爽不湿滑，假日晚上人潮集中。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "seasonalNotes": "每日早市农贸、傍晚起转夜市美食街；7–8月雨季午后阵雨易致石板湿滑需带伞，暑期及假日夜间食摊拥挤。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.lijiang.cn/article/145146.html",
+          "https://www.sina.cn/gc/article/nitstui1358878.html",
+          "https://www.weather.com.cn/cityintro/101291401.shtml"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "平地农贸市场及夜市排档街区，地面平坦但早市与晚市高峰人流密集，可平步穿过北口衔接古城南门与木府。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "平地市集石板路面，雨后微滑，无明显爬坡",
+        "alternatives": "无，全程紧邻古城边缘可平缓步入，打车/公交可直达南门市场口",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.sina.cn/gc/article/nitstui1358878.html",
+          "https://www.lijiang.cn/article/145146.html",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-three-day-travel-zhongyi-night-market"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "汇集烤饵块、玫瑰烤乳扇、鸡豆凉粉、小锅米线、牛肝菌盖饭（菌类需彻底煮熟）及生鲜水果等平价市井小吃，价格相对古城内部更亲民，店铺可能变动。",
+        "insideOptions": "市场内部即设众多熟食小吃摊及夜宵大排档",
+        "nearbyArea": "忠义市场早市摊区、夜市入口食摊及周边街坊老店",
+        "localDishes": [
+          "烤饵块",
+          "烤乳扇",
+          "鸡豆凉粉",
+          "小锅米线",
+          "牛肝菌盖饭"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.sina.cn/gc/article/nitstui1358878.html",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-three-day-travel-zhongyi-night-market",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-zhongyi-night-market-must-eat-food",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多篇攻略均提示：上午早市买生鲜水果与吃本地早餐氛围最浓，傍晚摇身一变夜市排档；建议选排队多、明码标价的老摊并防范雨季路面湿滑，选购鲜果山货注意核称议价。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://www.sina.cn/gc/article/nitstui1358878.html",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-three-day-travel-zhongyi-night-market",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-zhongyi-night-market-must-eat-food"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-lijiang-city-museum",
+    "name": "丽江市博物院",
+    "experience": {
+      "altitude": {
+        "value": "坐落于黑龙潭公园北端，海拔约2419米；室内平缓展馆参观通常不诱发高反，只需留意刚抵丽江长者慢行。",
+        "minMeters": 2419,
+        "maxMeters": 2419,
+        "altitudeRisk": "low",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%99%A2",
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "全年不受阴雨大风天气限制的室内文化景点，冬日午后及雨天尤适合作为调剂行程。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "seasonalNotes": "室内地志与东巴文化博物馆，受降雨、暴晒或严寒制约较小，客流主要随丽江寒暑假及节假日变动，出行前注意核实例行闭馆日及预约要求。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E5%B8%82",
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%99%A2",
+          "https://www.lijiang.cn/article/182087.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "总建筑面积约4964平方米、展厅约2467平方米，依托“三坊一照壁”传统庭院串联展室，展线紧凑平缓，约1–1.5小时即可游完。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "庭院石阶很少，室内展厅全平缓步行",
+        "alternatives": "无特殊代步要求，行动缓慢者可随时借助庭院廊亭歇脚",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%99%A2",
+          "https://www.lijiang.cn/article/182087.html",
+          "https://www.iwenbo.fun/museum/4582.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "未知",
+        "insideOptions": "未查见馆内设正规餐饮服务",
+        "nearbyArea": "可出馆步行前往黑龙潭外围或大研古城北门大水车一带",
+        "localDishes": [],
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      },
+      "onTheGround": {
+        "value": "未知",
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-mct-5a-552",
+    "name": "丽江市玉龙雪山景区",
+    "experience": {
+      "altitude": {
+        "value": "海拔跨度大：甘海子与蓝月谷约2900米（多数人高反轻），云杉坪约3240–3300米，牦牛坪约3700米，冰川公园大索道上站4506米、最高栈道4680米（主峰5596米不对游客开放）。高反风险高，景区规定心脏病、高血压及孕妇等不适宜人群不得乘冰川公园大索道，建议老人先适应古城海拔后再选蓝月谷或较低海拔片区并备氧气与防寒服。",
+        "minMeters": 2900,
+        "maxMeters": 5596,
+        "altitudeRisk": "high",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1",
+          "https://www.sina.cn/news/detail/5236783672722128.html",
+          "https://www.lijiang.cn/article/127342.html",
+          "https://travelnews.qunar.com/ugc/yulong-yunshanping-altitude"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "10月至次年4月看雪较稳，6–8月云雾多不建议专程冲冰川大索道，假期大索道候乘排队久且需提前官方预约。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "off",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "peak",
+          "12": "peak"
+        },
+        "bestMonths": [
+          1,
+          2,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "10月至次年5月旱季晴天与积雪较丰富，见到日照金山的概率较高；6–8月雨季山顶常无积雪且云雾遮挡多，冬春遇降雪或大风时冰川公园可能临时除雪停运或封闭高海拔栈道。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.weather.com.cn/cityintro/101291401.shtml",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-yulongxueshan-zero-altitude-sickness-travel-guide",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html",
+          "https://www.sina.cn/news/detail/5236783672722128.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "景区面积广须乘观光大巴或小火车衔接；蓝月谷木栈道全程约4公里、平缓约走2–3小时（老少友好），云杉坪及牦牛坪森林草甸相对平缓；冰川公园抵4506米后须在寒冷缺氧条件下攀阶至4680米，对心肺体力要求高。",
+        "level": "hard",
+        "walkKm": 4.0,
+        "stairsOrSlope": "蓝月谷多平坦木栈道；冰川公园上站以上为较陡峭的高寒户外木台阶攀升（4506至4680米）",
+        "alternatives": "景区内部配观光大巴、小火车以及冰川公园/云杉坪/牦牛坪三条索道与蓝月谷电瓶车，可替代长途爬山",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-yulongxueshan-zero-altitude-sickness-travel-guide",
+          "https://travelnews.qunar.com/ugc/yulong-yunshanping-altitude",
+          "https://www.sohu.com/a/407625747_384664",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html",
+          "https://www.lijiang.cn/article/127342.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "山上“雪厨”一带设团餐自助与简餐点但整体选项少且价格偏高，多建议自备温水、巧克力、牛肉干等高热量食物上山，正餐返回丽江城区解决，店铺可能变动。",
+        "insideOptions": "景区游客中心（如雪厨区域）有自助及热饮简餐补给",
+        "nearbyArea": "丽江古城周边或忠义市场餐饮区",
+        "localDishes": [
+          "高原牦牛肉干",
+          "热饮/姜茶",
+          "腊排骨火锅"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.lijiang.cn/news/travel/article/133126.html",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-yulongxueshan-zero-altitude-sickness-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份实测均提示：带老人与敏感人群切忌落地丽江次日便冲4506米冰川公园大索道，先适应1–2天或改选云杉坪与蓝月谷更稳；氧气瓶与防寒衣在市区购置远较山脚划算，勿信门口黄牛代买包票；去蓝月谷乘大巴至水月阁核心站下车后直接沿着平缓湖岸步行即可，不必中途早下换乘额外付费电瓶车。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-yulongxueshan-zero-altitude-sickness-travel-guide",
+          "https://www.sina.cn/gc/article/nixthpq9235455.html",
+          "https://www.sina.cn/news/detail/5236783672722128.html"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-lijiang-shuhe",
+    "name": "束河古镇",
+    "experience": {
+      "altitude": {
+        "value": "地处丽江盆地西北侧，海拔约2400–2440米；低中高原舒适带，正常慢逛少见高反，入夜较凉需备外套。",
+        "minMeters": 2400,
+        "maxMeters": 2440,
+        "altitudeRisk": "low",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87",
+          "https://www.sina.cn/gc/article/nixthpq9235455.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "气候同丽江古城，平季与工作日客流明显少于大研古城，晴天清晨可在九鼎龙潭拍到雪山倒影。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "seasonalNotes": "5–10月为雨季（降雨占全年八成以上），7–8月暑期与10月国庆、2月春节游人密集；11月至次年4月为旱季晴天多，昼夜温差大，1月均温约6.0℃、6月约18.4℃。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E5%B8%82",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "核心格局由四方街、青龙桥、九鼎龙潭及水乡巷弄组成，地势平坦开阔且人流密度低于大研，悠闲步行约2–3小时即可游览。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "整体地势平坦、石板路面相对规整，少长陡坡",
+        "alternatives": "镇外周边公交及打车接驳便捷，内部适于步行",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://yunnanvip-3.m.icoc.me/lijiang/shuhe.html",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "聚集庭院纳西菜馆、过桥米线、腊排骨与临水咖啡茶社，相比大研古城核心主街物价整体更平和，店铺可能变动。",
+        "insideOptions": "四方街及飞花触水沿河分布餐馆、小吃与咖啡馆",
+        "nearbyArea": "束河古镇内部街区与周边村口餐饮点",
+        "localDishes": [
+          "纳西腊排骨",
+          "过桥米线",
+          "烤饵块",
+          "黑山羊/牦牛肉火锅"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://yunnanvip-3.m.icoc.me/lijiang/shuhe.html",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多位旅行者对比反映：束河比大研清静得多、适合闲逛晒太阳，九鼎龙潭泉水清澈，但夜晚灯光偏暗且距离主城有一定车程，晚间往返宜提前规划公共交通或网约车。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-lijiang-baisha-murals-museum",
+    "name": "玉龙县白沙壁画博物馆",
+    "experience": {
+      "altitude": {
+        "value": "坐落于白沙古镇内，海拔约2400米；传统木构殿宇小院平地参访，少有高原反应。",
+        "minMeters": 2400,
+        "maxMeters": 2400,
+        "altitudeRisk": "low",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.iwenbo.fun/museum/4583.html",
+          "https://www.sina.cn/news/detail/5188605324560168.html",
+          "https://www.sina.cn/gc/article/nixthpq9235455.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "全年皆可参观，随丽江旅游淡旺季有所拥挤变化。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "seasonalNotes": "文物古建筑院落展陈，受气象波动影响较小（旱季上午自然光照下院落更为明朗，雨天注意防滑防潮）。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://app.xinhuanet.com/news/article.html?articleId=794f29add638332160a69956d9b4eee2",
+          "https://www.weather.com.cn/cityintro/101291401.shtml"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "由大宝积宫、琉璃殿、大定阁与金刚殿等明清小院构成，院落间全为平缓青石地面，细赏现存45铺壁画约需30–60分钟，较为省力。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "多为平地院落，仅有少数传统殿宇低矮门槛与台阶",
+        "alternatives": "无需代步工具，老人可慢步参观",
+        "classification": "official",
+        "sourceUrls": [
+          "https://app.xinhuanet.com/news/article.html?articleId=794f29add638332160a69956d9b4eee2",
+          "https://www.iwenbo.fun/museum/4583.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "未知",
+        "insideOptions": "文物保护单位院内不设餐饮商铺",
+        "nearbyArea": "出门即白沙古镇主街餐饮与茶咖街区",
+        "localDishes": [],
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      },
+      "onTheGround": {
+        "value": "未知",
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-lijiang-baisha",
+    "name": "白沙古镇",
+    "experience": {
+      "altitude": {
+        "value": "紧邻玉龙雪山南麓的丽江北部古村镇，海拔约2400米；平常行走少见高反，因靠近雪山风冷且紫外线较强，需注意防风防晒。",
+        "minMeters": 2400,
+        "maxMeters": 2400,
+        "altitudeRisk": "low",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.sina.cn/news/detail/5188605324560168.html",
+          "https://www.sina.cn/gc/article/nixthpq9235455.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "旱季晴天较易看到街口雪山画面，避开假日下午主街人流高峰体验更好。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "seasonalNotes": "10月至次年4月旱季能见度高，抬头可见玉龙雪山；7–8月雨季多云雾遮山，假日下午巷道人车较多。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-baisha-ancient-town-travel-guide-2",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html",
+          "https://www.weather.com.cn/cityintro/101291401.shtml"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "主街紧凑平直，游览路线集中于青石板巷与手工作坊之间，无登山台阶，约1.5–2.5小时即可从容逛完。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "南北主街平地石板路，几乎无坡度爬升",
+        "alternatives": "小镇体量小、适于步游，古城/束河前往可搭旅游专线公交、公交6路或租车直达镇口",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-baisha-ancient-town-travel-guide-2",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "街旁分布咖啡馆、屋顶观景茶饮店、扎染工坊甜点及纳西小吃摊，可尝鸡豆凉粉、纳西粑粑、烤饵块与手冲咖啡等，店铺可能变动。",
+        "insideOptions": "主街沿线咖啡馆、手工酸奶店与本地小吃较多",
+        "nearbyArea": "白沙古镇四方街与主要巷道",
+        "localDishes": [
+          "鸡豆凉粉",
+          "手工酸奶",
+          "烤饵块",
+          "纳西火塘火锅"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-baisha-ancient-town-travel-guide-2",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份攻略与体验反映：白沙在丽江三大古镇中相对原始安静且直面雪山；需注意部分楼顶拍雪山景机位有消费门槛，另外周末及假期下午狭窄主街观光人群与电瓶车混行容易拥堵，建议上午前往。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-baisha-ancient-town-travel-guide-2"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-lijiang-heilongtan",
+    "name": "黑龙潭",
+    "experience": {
+      "altitude": {
+        "value": "坐落于丽江古城北侧象山脚下，潭区海拔约2419米；全园平坦水域周边少见高反，清晨气温较低注意增添衣物。",
+        "minMeters": 2419,
+        "maxMeters": 2419,
+        "altitudeRisk": "low",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "旱季（10月至次年4月）清晨晴朗无风时景致较好，阴天大风天不建议专程蹲守倒影。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "shoulder",
+          "8": "shoulder",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "peak",
+          "12": "peak"
+        },
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "每年10月至次年4月旱季晴天清晨无风时较利于观赏和拍摄玉龙雪山水中倒影，春可赏樱花玉兰、秋观红枫银杏，夏秋阴雨起风较难拍出倒影。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://visit-yunnan.com/zh/blog/black-dragon-pool-lijiang",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html",
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "从大研古城大水车沿玉河廊道平步北走约10–20分钟即到南门；园内绕龙潭、经五孔桥、得月楼与五凤楼全程平路（约1–2小时），若不攀登背靠的象山半坡则老幼皆可轻松游览。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "环湖景区全程平缓步道，仅后侧象山登山道有明显台阶坡度（可选）",
+        "alternatives": "园内路面平缓适于漫步，古城前往打车与公交也很近便",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://visit-yunnan.com/zh/blog/black-dragon-pool-lijiang",
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "市政文化公园内基本无正餐馆，通常游览后沿河步回古城北门或大水车吃早点、纳西菜或米线，店铺可能变动。",
+        "insideOptions": "园内饮食补给较少，仅零星饮品售卖",
+        "nearbyArea": "大研古城大水车北门片区与象山市场一带",
+        "localDishes": [
+          "过桥米线",
+          "纳西粑粑",
+          "腊排骨火锅"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://visit-yunnan.com/zh/blog/black-dragon-pool-lijiang",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "实测体验一致认为：黑龙潭能否拍到五孔桥与雪山倒影高度依赖天气（无云且水面无风的清晨较稳，阴天或下午起风往往扑空）；另需留意古城维护费核验或清晨入园规则变化，并谢绝沿路兜售骑马拼车的人员。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://www.sina.cn/news/article/comos_nittzpz7961647.html",
+          "https://travelnews.qunar.com/qa_strategy/lijiang-travel-pitfall-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-mct-5a-457",
+    "name": "保山市火山热海旅游区",
+    "experience": {
+      "altitude": {
+        "value": "整合热海地热区（约1520米）与火山地质公园（1957–2050米）两大地貌片区；整体属中低海拔一般不会高反，攀爬陡直火山台阶较耗气力且室外日照较强需防晒补水。",
+        "minMeters": 1520,
+        "maxMeters": 2050,
+        "altitudeRisk": "low",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.baoshan.gov.cn/info/7792/2345334.htm",
+          "https://www.yunnan-travel.com/cn/attractions/tengchong-tropical-volcano-geological-park",
+          "https://m.yunnan.cn/system/2024/03/26/032988409.shtml",
+          "https://cj.sina.com.cn/articles/view/7879996871/1d5af35c7068018y8q"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "旱季（11月至次年4月）天晴气流稳、泡温泉体验较好，假期热海汤池需早去错峰。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "off",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "peak",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "属高原型亚热带季风气候（1月均温约7.8℃，8月约19.8℃），分5–10月雨季与11–4月旱季；11月中旬至12月中旬叠加银杏季，旱季适合泡汤与观景，雨季山路湿滑且大风/起雾天多。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E8%85%BE%E5%86%B2%E5%B8%82",
+          "https://www.weather.com.cn/cityintro/101290501.shtml",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "热海与火山两片区相距约30多公里须乘车衔接：火山大空山需登598级石阶、小空山步行约15分钟可达；热海为约5公里山地热泉环线，含多处坡梯且地热雾气偏闷，共需半天以上。",
+        "level": "moderate",
+        "walkKm": 5.0,
+        "stairsOrSlope": "热海5公里山区多级台阶湿地段；大空山约598级陡梯，小空山缓步约15分钟登顶",
+        "alternatives": "两园区之间需包车、自驾或公交接驳；热海园内配有单程付费电瓶车代步",
+        "classification": "official",
+        "sourceUrls": [
+          "https://m.yunnan.cn/system/2024/03/26/032988409.shtml",
+          "https://www.yunnan-travel.com/cn/attractions/tengchong-tropical-volcano-geological-park",
+          "https://www.baoshan.gov.cn/info/7792/2345334.htm",
+          "https://www.sina.cn/gc/article/niuumqv1987759.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "在热海大滚锅可尝现蒸草编温泉蛋及花生芋头等地热风味，正餐建议回和顺古镇或腾冲市区吃腾冲土锅子、大救驾、稀豆粉等，店铺可能变动。",
+        "insideOptions": "热海大滚锅周边有地热蒸蛋、蒸点与小吃摊点",
+        "nearbyArea": "腾冲市区、叠水河周边及和顺古镇早市食街",
+        "localDishes": [
+          "腾冲土锅子",
+          "温泉蛋",
+          "大救驾",
+          "稀豆粉"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.xinhuanet.com/20250429/70d0fc35704a4b12923e17fff4ce1ca1/c.html",
+          "https://cj.sina.com.cn/articles/view/7879996871/1d5af35c7068018y8q",
+          "https://www.sina.cn/gc/article/niuumqv1987759.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份提示指出：两景点并非毗邻，尽量早上赴火山赶早场（11点前后常起风令热气球停飞），徒步登小空山短且缓无须骑马；热海景区地面湿滑且设有“水热爆炸区域”警示，勿跨栏触碰高温泉水并穿防滑鞋，旺季大滚锅浴谷泡汤排队较久。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide",
+          "https://www.sina.cn/gc/article/niuumqv1987759.html"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-mct-5a-26445",
+    "name": "腾冲市和顺古镇景区",
+    "experience": {
+      "altitude": {
+        "value": "景区生态及周边山体规划高程跨越1490–2091米，古镇核心民居聚落约1600米，氧气充足、温度适宜，通常不会产生高原反应。",
+        "minMeters": 1490,
+        "maxMeters": 2091,
+        "altitudeRisk": "low",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.tengchong.gov.cn/info/17461/5424613.htm",
+          "https://www.tchsgz.com/details/iv9bZ7rAV.html",
+          "https://cj.sina.com.cn/articles/view/7879996871/1d5af35c7068018y8q"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "四季适合慢游居留，3–5月春季田野绿意盎然、11–12月叠加腾冲银杏与和煦阳光景色较好，银杏季与假期需提前预订住宿。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "off",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "peak",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "属高原型亚热带季风气候（1月均温约7.8℃，8月约19.8℃），分5–10月雨季与11–4月旱季；11月中旬至12月中旬叠加银杏季，旱季适合泡汤与观景，雨季山路湿滑且大风/起雾天多。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E8%85%BE%E5%86%B2%E5%B8%82",
+          "https://www.weather.com.cn/cityintro/101290501.shtml",
+          "https://cj.sina.com.cn/articles/view/7879996871/1d5af35c7068018y8q"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "依托火山石板铺就的古镇巷道、陷河湿地木栈道、宗祠牌坊与图书馆组成，全靠步行逛览，部分老街有起伏青石台阶，一般安排半天至两天慢游较合适。",
+        "level": "moderate",
+        "walkKm": null,
+        "stairsOrSlope": "较多古镇火山石板路面与微坡台阶，雨天部分石面偏滑",
+        "alternatives": "古镇核心巷道较窄社会车辆不宜驶入，外围公交接驳便捷，内部多步行游览",
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.xinhuanet.com/20250429/70d0fc35704a4b12923e17fff4ce1ca1/c.html",
+          "https://www.tchsgz.com/details/iv9bZ7rAV.html",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "镇中早市及巷弄林立老字号与餐馆，常见当地菜包括腾冲土锅子、大救驾、和顺稀豆粉配烤饵块、头脑、松花糕、铜瓢牛肉及本地小粒咖啡，店铺可能变动。",
+        "insideOptions": "古镇内部菜场早市、传统小吃摊与餐厅较多",
+        "nearbyArea": "和顺早市、和顺小巷及双虹桥沿线",
+        "localDishes": [
+          "腾冲土锅子",
+          "大救驾",
+          "稀豆粉",
+          "松花糕",
+          "头脑",
+          "铜瓢牛肉"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.xinhuanet.com/20250429/70d0fc35704a4b12923e17fff4ce1ca1/c.html",
+          "https://cj.sina.com.cn/articles/view/7879996871/1d5af35c7068018y8q",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份攻略提醒：入镇实行多次有效购票制，即使入住镇内客栈亦须凭票入镇；古巷狭小自驾不易进出或掉头，行李宜约客栈协助；镇内翡翠玉器与银饰店众多，选购宜仔细辨别价格与品质。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide",
+          "https://cj.sina.com.cn/articles/view/7879996871/1d5af35c7068018y8q"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-tengchong-volcano-park",
+    "name": "腾冲火山公园",
+    "experience": {
+      "altitude": {
+        "value": "游览区含小空山（1957米）与大空山（2050米）两座休眠火山锥，刚抵低高原门槛，一般无高反不适，陡梯登顶阶段会稍有气喘，晴日风大注意防晒。",
+        "minMeters": 1957,
+        "maxMeters": 2050,
+        "altitudeRisk": "low",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.yunnan-travel.com/cn/attractions/tengchong-tropical-volcano-geological-park",
+          "https://m.yunnan.cn/system/2024/03/26/032988409.shtml"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "旱季上午天晴风小适合前往，雨季热气球停飞概率高。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "off",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "peak",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "11–4月旱季天空通透且早间风速平稳，利于拍摄火山口与搭乘热气球；5–10月雨季多云湿滑、上午起风后常取消飞行。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E8%85%BE%E5%86%B2%E5%B8%82",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "大空山须徒步攀行约598级较陡石阶抵达火山口外沿，体能消耗较多；小空山步程短且平缓，约15分钟即可登顶，适合长辈与儿童；另有柱状节理与神柱谷一带山步石阶可组合游览。",
+        "level": "moderate",
+        "walkKm": null,
+        "stairsOrSlope": "大空山约598级陡直登山石阶；小空山较缓短约15分钟步行即顶",
+        "alternatives": "园区内登小空山无需骑马即可完成，往返城区可用专车、自驾或火山专线公交",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.yunnan-travel.com/cn/attractions/tengchong-tropical-volcano-geological-park",
+          "https://www.baoshan.gov.cn/info/7792/2345334.htm",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "园内仅设基础烤货、矿泉水与零食摊点，正餐选择少，通常游毕驱车返回和顺古镇或马站乡周边农家菜及市区就餐，店铺可能变动。",
+        "insideOptions": "出入口及山麓仅零星小食饮料",
+        "nearbyArea": "和顺古镇、腾冲城区及马站沿线农家菜",
+        "localDishes": [
+          "腾冲土锅子",
+          "稀豆粉",
+          "大救驾"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://cj.sina.com.cn/articles/view/7879996871/1d5af35c7068018y8q",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "攻略共通提醒：热气球依赖早间静风天气（接近中午起风即常停飞），计划搭乘宜赶早场；景区门外常有人推销骑马登顶服务，实际上小空山步程仅约一刻钟且平缓好走，无需高价骑马。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide",
+          "https://cj.sina.com.cn/articles/view/7879996871/1d5af35c7068018y8q"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-tengchong-rehai",
+    "name": "腾冲热海景区",
+    "experience": {
+      "altitude": {
+        "value": "海拔约1520米，低于高反阈值，各年龄层一般无高反顾虑；不过山谷聚集多处90℃以上温泉气眼且蒸气湿度高，步行时体感偏闷热，需及时补水。",
+        "minMeters": 1520,
+        "maxMeters": 1520,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.baoshan.gov.cn/info/7792/2345334.htm",
+          "https://www.sina.cn/gc/article/niuumqv1987759.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "冬春季体感更舒适、适合泡天然温泉，暑期及假日浴谷温泉常遇较长排队。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "off",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "peak",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "全年可参观大滚锅，秋冬微凉时滚锅白雾明显、泡汤体验更佳，夏季山谷略湿闷。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E8%85%BE%E5%86%B2%E5%B8%82",
+          "https://www.sina.cn/gc/article/niuumqv1987759.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "依托山谷建有约5公里环形观景步道，涵盖蛤蟆嘴、珍珠泉、怀胎井与大滚锅等泉眼，途中上下山地台阶较多，步行单程多需1.5–2小时，可按体力选搭单程电瓶车。",
+        "level": "moderate",
+        "walkKm": 5.0,
+        "stairsOrSlope": "山谷步道约5公里且含多处上下山阶、受蒸汽冷凝易湿滑",
+        "alternatives": "园内提供付费单程观光电瓶车代步上/下山段",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.baoshan.gov.cn/info/7792/2345334.htm",
+          "https://www.sina.cn/gc/article/niuumqv1987759.html",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "常见体验为大滚锅地热蒸熟的草编温泉蛋以及蒸花生、玉米与芋头等，园内餐饮多为简餐，正餐宜出景区往腾冲市区享用，店铺可能变动。",
+        "insideOptions": "大滚锅旁设地热蒸蛋、蒸点与煲汤简餐区",
+        "nearbyArea": "清水镇景区外及腾冲叠水河/城区",
+        "localDishes": [
+          "温泉蛋",
+          "地热蒸芋头花生",
+          "土锅子",
+          "大救驾"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.sina.cn/gc/article/niuumqv1987759.html",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "攻略与体验提示：热海主步道水热喷涌多且路面被水汽浸湿偏滑，需穿防滑鞋并严格遵守“水热爆炸区域”护栏警示，切勿伸手试探高温泉水；景区内买生蛋溢价较高，追求安静泡汤也可转去周边专业温泉酒店。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://www.sina.cn/gc/article/niuumqv1987759.html",
+          "https://travelnews.qunar.com/qa_strategy/tengchong-travel-avoid-scam-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-dali-zhoucheng",
+    "name": "周城",
+    "experience": {
+      "altitude": {
+        "value": "西倚苍山云弄峰麓、东濒洱海桃源码头（湖面约1972米，大理坝区均约2000–2100米）。不会造成明显高原反应，户外行进备防晒帽。",
+        "minMeters": 1972,
+        "maxMeters": 2100,
+        "altitudeRisk": "low",
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.daliwenlv.com/p/3777.html",
+          "https://www.52hrtt.com/gb/n/w/info/F1783663779151",
+          "https://www.tibetcn.com/wenda/261.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "春秋两季（3–5月、9–11月）体感与景色俱佳，暑期和长假人流集中需提前订宿与关注部分点位预约。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "seasonalNotes": "3–5月花卉与三月街盛会集中且温度宜人；6–8月入雨季日照仍强；9–11月秋高气爽适合环海；12月至次年2月晴朗少雨但早晚海风偏凉。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968886945315655680/content_1968886945315655680.html",
+          "https://www.slitours.com/zh-hant/erhai-lake-dali-china/"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "全村作为白族传统村落，古巷石板路平坦顺畅、基本无登山坡道，围绕传统染坊与白族院落慢步观光、体验扎染约需2–3小时，节奏轻松。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "村内全平地青石小巷与庭院，极少台阶",
+        "alternatives": "全村规模紧凑平坦，步行体验扎染贴合氛围，公交旅游车可达村口/蝴蝶泉沿线",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.52hrtt.com/gb/n/w/info/F1783663779151",
+          "http://www.daliwenlv.com/p/7483.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "当地可品尝白族传统待客风味：白族土八碗、炸乳扇、凉拌或蘸水生皮（注意生食餐饮店卫生并结合肠胃酌情）、酸辣鱼及金粑粑等，店铺可能变动。",
+        "insideOptions": "村内白族农家院、小吃摊与扎染坊零星茶点供应",
+        "nearbyArea": "周城村巷及北侧蝴蝶泉、南侧喜洲片区",
+        "localDishes": [
+          "白族土八碗",
+          "酸辣鱼",
+          "炸乳扇",
+          "金粑粑",
+          "生皮"
+        ],
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.daliwenlv.com/p/3777.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "未知",
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-dali-xizhou",
+    "name": "喜洲古镇",
+    "experience": {
+      "altitude": {
+        "value": "紧靠洱海西岸北端（喜洲镇约1900米，比邻洱海1972米）。无高反压力，但周边开阔农田与广场少有遮阴，正午紫外线强注意防晒防中暑。",
+        "minMeters": 1900,
+        "maxMeters": 1972,
+        "altitudeRisk": "none",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.tibetcn.com/wenda/261.html",
+          "https://zh.wikipedia.org/zh-cn/%E5%96%9C%E6%B4%B2%E9%95%87"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "春夏秋均有农田季相景观（以秋收前稻田与春末麦田较明显），节假日早晚错峰更佳。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "seasonalNotes": "4–5月可看绿意麦田、8–10月金秋稻田风光出片率高（春节、暑期、国庆游客较为集中）；毗邻海舌公园近年分季严格限制入园名额，未预约不建议直接前往。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968886945315655680/content_1968886945315655680.html",
+          "http://www.daliwenlv.com/p/5253.html",
+          "https://www.gochinatravel.org/zh/dali/erhai-lake"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "镇区街道平缓整齐，围绕四方街、严家大院与外围田园漫游步行约1.5–3小时已较充分；前往邻近海舌公园与廊桥常配合自行车或电瓶代步车。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "平缓石板镇巷及平坦乡间田埂道",
+        "alternatives": "镇内支持古镇观光游览车代步，并衔接洱海西岸骑行网络",
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.daliwenlv.com/p/5253.html",
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "地方标志小吃为现烤喜洲粑粑（咸味葱油肉末与甜味玫瑰红糖双选），并可品尝大理酸辣鱼、白族土八碗、烤乳扇及老冰棍饮品，店铺可能变动。",
+        "insideOptions": "四方街及转角楼附近遍布喜洲粑粑摊位、白族餐馆与田园咖啡店",
+        "nearbyArea": "喜洲古镇四方街、染衣巷及麦田外沿",
+        "localDishes": [
+          "喜洲粑粑",
+          "烤乳扇",
+          "大理酸辣鱼",
+          "白族土八碗"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.slitours.com/zh-hant/erhai-lake-dali-china/",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free",
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "两篇实测游记均着重提示：网红稻田旁“转角楼”一带极容易人群拥堵排队；同时许多人骑行或打车前往紧邻喜洲的“海舌生态公园”时未提前预约而在门口被限额规则劝返，一定要确认官方小程序已有约名额再前往。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-dali-oldtown",
+    "name": "大理古城",
+    "experience": {
+      "altitude": {
+        "value": "位于苍山麓洱海平坝之间，海拔约2000米（大理盆地周边约2100米）。一般少见高反，早晚山风偏凉需添薄外套、白昼防晒。",
+        "minMeters": 2000,
+        "maxMeters": 2000,
+        "altitudeRisk": "low",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.tibetcn.com/wenda/261.html",
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968887474976559104/content_1968887474976559104.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "春秋两季（3–5月、9–11月）体感与景色俱佳，暑期和长假人流集中需提前订宿与关注部分点位预约。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "seasonalNotes": "3–5月花卉与三月街盛会集中且温度宜人；6–8月入雨季日照仍强；9–11月秋高气爽适合环海；12月至次年2月晴朗少雨但早晚海风偏凉。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968887474976559104/content_1968887474976559104.html",
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968886945315655680/content_1968886945315655680.html",
+          "https://www.slitours.com/zh-hant/erhai-lake-dali-china/"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "全城呈规整棋盘网格布局，纵贯南北的复兴路与东西向人民路、洋人街、玉洱路均宽敞平坦、铺装石板好走，日常步行2–4小时游览无压力，还可利用城内两线官方电瓶车代步。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "棋盘式宽阔平坦石板街区（仅登五华楼/南城墙含城楼石阶）",
+        "alternatives": "古城内配有两条路线固定环游电瓶车以及预约接送车辆，照顾年长者与推车亲子家庭出行",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968887474976559104/content_1968887474976559104.html",
+          "https://www.dali.gov.cn/dlzrmzf/c101686/pc/content/1968886646807040000/content_1968886646807040000.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "复兴路、人民路、洋人街与龙泉巷餐饮高度聚集，汇集诺邓火腿、过桥米线、云南野生菌主题馆（务必煮透防中毒）、烤乳扇、烤饵块及白族炒菜与精酿小酒馆，店铺可能变动。",
+        "insideOptions": "满城美食巷与小吃摊点全覆盖",
+        "nearbyArea": "复兴路主街、人民路小吃街、红龙井及龙泉巷",
+        "localDishes": [
+          "烤乳扇",
+          "烤饵块",
+          "过桥米线",
+          "野生菌火锅",
+          "诺邓火腿",
+          "酸辣鱼"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968887474976559104/content_1968887474976559104.html",
+          "https://www.dali.gov.cn/dlzrmzf/c101686/pc/content/1968886646807040000/content_1968886646807040000.html",
+          "https://www.slitours.com/zh-hant/erhai-lake-dali-china/"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "攻略共通反馈：人民路酒吧区与主街夜生活噪音较高且旺季房价上浮，喜静或携老人宜避开主吵巷选古城边安静巷院住宿；另记住在大理古城外面租赁的电动车严禁驶进洱海生态廊道内段，务必分清两地交通规则。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-dali-city-museum",
+    "name": "大理市博物馆",
+    "experience": {
+      "altitude": {
+        "value": "位于大理古城复兴路111号，同古城海拔约2000米；全庭院展厅慢逛无高原反应压力。",
+        "minMeters": 2000,
+        "maxMeters": 2000,
+        "altitudeRisk": "low",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E7%90%86%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86",
+          "https://www.tibetcn.com/wenda/261.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "全年不受阴晴气候制约，可配合大理古城一并顺游。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "seasonalNotes": "室内及历史官署建筑庭院展陈，受气象变化制约较小，可作为避暑避雨与文化深度补充站（出发前请核对常规闭馆日安排）。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968887474976559104/content_1968887474976559104.html",
+          "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E7%90%86%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "在昔日清代提督衙门与杜文秀帅府“四合五天井”传统建筑上改建而成，含历史文物陈列区及碑林庭院，游览尺度小、全平地少阶梯，约45–90分钟即可逛完。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "平缓古城大院及展室通道",
+        "alternatives": "位置坐落古城正中心复兴路上，出馆即衔接古城公交、电瓶游览车与餐馆",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968887474976559104/content_1968887474976559104.html",
+          "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E7%90%86%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86",
+          "http://www.daliwenlv.com/p/5451.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "馆区内专注文物陈列不含正式餐厅，步出大门即在繁华的复兴路美食街区，可便捷觅食米线、饵块及各类白族家常菜，店铺可能变动。",
+        "insideOptions": "馆内未设正餐服务",
+        "nearbyArea": "出门紧接大理古城复兴路与洋人街核心餐饮区",
+        "localDishes": [
+          "过桥米线",
+          "烤饵块",
+          "白族风味菜"
+        ],
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968887474976559104/content_1968887474976559104.html",
+          "https://www.dali.gov.cn/dlzrmzf/c101686/pc/content/1968886646807040000/content_1968886646807040000.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "未知",
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-dali-three-pagodas",
+    "name": "崇圣寺三塔文化旅游区",
+    "experience": {
+      "altitude": {
+        "value": "依苍山应乐峰麓而建、距离大理古城西北约1.5公里，核心海拔约2000–2100米。正常步行少见高反，园区纵深空旷、晴日正午直晒较明显。",
+        "minMeters": 2000,
+        "maxMeters": 2100,
+        "altitudeRisk": "low",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.tibetcn.com/wenda/261.html",
+          "https://www.dalisanta.com/",
+          "https://zh.wikipedia.org/zh-cn/%E5%B4%87%E5%9C%A3%E5%AF%BA%E4%B8%89%E5%A1%94"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "早晚凉爽且光线柔和，春秋季体感舒适，夏季午后晒度强易疲倦。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "seasonalNotes": "全年开放宜游，建议晴好早晨或黄昏前往避开正午阳光直射与团队高峰，于聚影池方向取景三塔倒影较清晰。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.dalitravel.cn/content/read/770.html",
+          "https://www.slitours.com/zh-hant/erhai-lake-dali-china/"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "寺院沿中轴线依山脚逐级递进抬升、纵深跨度大，纯步行往返大雄宝殿、高僧殿等全区台阶较多且烈日下耗时2小时以上；大理旅游攻略多建议租园区电瓶车代步省力。",
+        "level": "moderate",
+        "walkKm": null,
+        "stairsOrSlope": "中轴线为长纵深缓坡搭配多次攀登石阶上行进入高层大殿",
+        "alternatives": "景区内提供有偿观光电瓶车代步服务，推荐年长及携幼家庭搭乘上行",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.dalitravel.cn/content/read/770.html",
+          "https://www.dalisanta.com/"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "核心礼佛游览区内部少见大型餐饮店，游毕普遍搭车或步行约十余分钟回旁边大理古城中心就餐（白族菜、米线、鲜花饼等），店铺可能变动。",
+        "insideOptions": "园区以内主要为零星茶饮文创及简单小食点",
+        "nearbyArea": "紧邻景区仅约1.5公里的大理古城南门与苍山门一带",
+        "localDishes": [
+          "喜洲粑粑",
+          "酸辣鱼",
+          "过桥米线"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.tibetcn.com/wenda/261.html",
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968887474976559104/content_1968887474976559104.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "官方注意事项与多条游记均指出：寺院大殿内禁止拍照且参观需保持安静守礼；园区后段仰坡拾阶距离很长、晒热时较耗脚力，不建议老人硬走全线，可搭乘观光电瓶车上行再慢步下山。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://www.dalitravel.cn/content/read/770.html",
+          "https://www.slitours.com/zh-hant/erhai-lake-dali-china/"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-dali-caicun",
+    "name": "才村码头",
+    "experience": {
+      "altitude": {
+        "value": "位于洱海西岸湖滨、距大理古城约5公里，同湖面海拔约1972米。不引发高反，水畔空旷少遮挡、日照与风沙略大。",
+        "minMeters": 1972,
+        "maxMeters": 1972,
+        "altitudeRisk": "none",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.tibetcn.com/wenda/261.html",
+          "https://www.slitours.com/zh-hant/erhai-lake-dali-china/"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "春秋及晴好冬日清晨、黄昏观海景与骑行最为舒爽。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "seasonalNotes": "春夏观芦苇湿地产绿野质感，秋冬（11月至次年3月）候鸟翔集、天空澄清适合晨游或骑行起终点集散。",
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.daliwenlv.com/p/5813.html",
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968886945315655680/content_1968886945315655680.html",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "全段处于洱海西岸湖畔平坦区域，紧连生态廊道湿地木栈道，完全无登山起伏，是生态廊道热门的租单车/电动车取车和步行休息门户节点。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "全平地环湖湿地及硬质自行车道、慢行步栈道",
+        "alternatives": "对接廊道官方观光车站点、共享单车、家庭多座自行车及内部助力车租赁区，另有专线旅游巴士接驳古城",
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.daliwenlv.com/p/5813.html",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free",
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "才村村口与滨海区域分布多家咖啡馆、云南米线和小吃店，可买乳扇、烤饵块或补充饮品，然而继续沿乡间廊道往北进入村庄外侧空白路段后沿途补给便较稀缺，店铺可能变动。",
+        "insideOptions": "村内主街及近海段咖啡厅、茶铺与本地食摊密集",
+        "nearbyArea": "才村码头村口商业聚落及相邻古生、磻溪站点",
+        "localDishes": [
+          "烤饵块",
+          "乳扇沙琪玛",
+          "砂锅米线",
+          "手工咖啡"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "未知",
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-dali-erhai-corridor",
+    "name": "洱海生态廊道",
+    "experience": {
+      "altitude": {
+        "value": "绕洱海湖滨岸线打造，湖面基准海拔约1972米；全无高反困扰，惟全日暴晒加海风大，务必配备高倍防晒、遮阳帽与防风薄外衣。",
+        "minMeters": 1972,
+        "maxMeters": 1972,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.tibetcn.com/wenda/261.html",
+          "https://www.dali.gov.cn/dlzrmzf/c101533/pc/content/2001909677783355392/content_2001909677783355392.html",
+          "http://www.daliwenlv.com/p/5813.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "春秋早晚（上午及傍晚落日前后）避开正午直晒较为舒适；旺季出游需留意廊道与沿线个别湿地公园分时预约动态。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "seasonalNotes": "3–5月春季风暖花繁、9–11月秋色清朗为最佳；11月以后至冬季早晚风冷可赏水杉与海鸥；7月中至10月初旅游旺季会按官方通知启用免费分时段实名预约准入制。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101724/pc/content/1968886945315655680/content_1968886945315655680.html",
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "全湖生态廊道长约129公里，主要成熟运营的海西封闭段（阳南溪至桃源）全长约46–48公里，建有4米宽双向自行车道与2.5米宽慢行步道；常见精华骑行线（如龙龛–才村–磻溪S湾–古生村–廊桥约12–15公里）平缓好骑约耗4–5小时，无坡坎阻力，亦可直接搭乘招手即停观光车分三段游览。",
+        "level": "light",
+        "walkKm": 12.0,
+        "stairsOrSlope": "全程临湖平直宽敞柏油绿道及临海木栈道，零坡道攀爬压力",
+        "alternatives": "全面禁止外来机动车与外部租来的电动自行车进入，内部配有官方单人/家庭遮阳棚自行车、内部合规共享助力电动车及三大段观光车",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.dali.gov.cn/dlzrmzf/c101533/pc/content/2001909677783355392/content_2001909677783355392.html",
+          "http://www.daliwenlv.com/p/5813.html",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free",
+          "https://www.gochinatravel.org/zh/dali/erhai-lake"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "沿着才村、马久邑、磻溪S湾、古生村至终段喜洲可补给咖啡茶饮、烤乳扇、乳扇沙琪玛、烤饵块与喜洲粑粑等，但自然农田及村间路段商业较疏，建议车篮提前备水，店铺可能变动。",
+        "insideOptions": "沿着沿湖白族村落入口分布茶咖店、甜品站与本地小食摊",
+        "nearbyArea": "才村、磻溪村口、古生村与终段喜洲镇区",
+        "localDishes": [
+          "乳扇沙琪玛",
+          "烤饵块",
+          "喜洲粑粑",
+          "玫瑰烤乳扇"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free",
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多位游记与攻略集中提醒常见误区：1）古城周边租来的“小电驴”会在廊道卡口被保安拦停禁止驶入，但进入廊道之后扫码使用官方投放的合规共享助力车是允许的；2）廊道内置小观光车与社会“环洱海观光大巴”系两套系统不能混用一票；3）磻溪S湾人气高、上午九十点后较拥挤，拍照注意身后自行车通行安全，且局部公厕需小额消费方可使用；4）海舌公园近年执行预约限额须先约再往；5）洱海东岸无封闭生态廊道，观日落常以自驾或包车前往挖色或双廊。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free",
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-dali-longkan",
+    "name": "龙龛码头",
+    "experience": {
+      "altitude": {
+        "value": "地处洱海西岸靠近古城东侧，湖岸海拔约1972米；没有高反风险，清晨日出蹲守时段水边寒气与阵风较明显，需要防风防寒外衣。",
+        "minMeters": 1972,
+        "maxMeters": 1972,
+        "altitudeRisk": "none",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.tibetcn.com/wenda/261.html",
+          "https://www.gochinatravel.org/zh/dali/erhai-lake"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "秋冬观水杉海鸥加全年晴日早晨赏日出较有特色，需比常规时段更早到岸占位。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "seasonalNotes": "以清晨日出与每年11月前后至冬季的红杉林配红嘴鸥景观较有代表性，晴朗早晨效果较好；旅游旺季清晨人车容易在天亮前塞满。",
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.daliwenlv.com/p/5813.html",
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-12km-cycling-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "从大理古城打车约10–15分钟到达古渡路口停车点，下车即踏上平缓生态廊道滨海步道，围绕红杉平台与古渡照壁闲逛只需数十米到数百米步程，也适合作海西骑行首站。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "临湖平缓滨水步游道及石板村口小路，无台阶爬升",
+        "alternatives": "门口对接廊道共享自行车、助力车与观光车站，并有景区中巴/公交衔接古城",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "码头与村巷早间聚集豆浆早点、白族小吃、热茶咖啡小亭，往往清晨观日出后沿廊道北行至才村、磻溪或喜洲享用正餐，店铺可能变动。",
+        "insideOptions": "龙龛古渡村巷口设有多家早餐点、小吃摊及海景咖啡厅",
+        "nearbyArea": "龙龛村口与毗邻才村路段",
+        "localDishes": [
+          "烤饵块",
+          "米线",
+          "手冲咖啡"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.gochinatravel.org/zh/dali/erhai-lake",
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "实测体验共同提示：看日出需在太阳未出海面山脊前赶到水杉林前排机位；假期早间村外停车场容易满停拥堵，若非自驾仅靠打车前来，凌晨散场时可能难即时叫到网约车；码头带花篮装饰的租用自行车通常要求骑回原地归还，计划长距离单向北上宜选用共享单车或助力车。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/dali-erhai-cycling-sunrise-sleep",
+          "https://www.gochinatravel.org/zh/dali/erhai-lake"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-mct-5a-451",
+    "name": "文山州普者黑旅游景区",
+    "experience": {
+      "altitude": {
+        "value": "喀斯特湖区盆地海拔约1450米（摆龙湖1494米、最高视野峰青龙山主峰海拔1556米），全程无高反压力，夏秋高温日照下紫外线较强需注意防晒。",
+        "minMeters": 1448,
+        "maxMeters": 1556,
+        "altitudeRisk": "none",
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.china-npa.org/info/1519.jspx",
+          "https://liyujulian.pixnet.net/blog/posts/8149315256"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "6–8月赏荷旺季人气高，秋冬季晴天登青龙山看晨雾与喀斯特峰丛也较清幽。",
+        "months": {
+          "1": "shoulder",
+          "2": "shoulder",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "peak",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "seasonalNotes": "夏秋6–9月（尤其7–8月万亩荷花竞放加暑假乘船游湖）为主要旺季，国庆游人较集中；冬季虽无荷叶但气候温润晴朗、云海与湿地越冬候鸟适合静谧旅居。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.china-npa.org/info/1519.jspx",
+          "http://www.yn.news.cn/20241225/fc18c5ee0fae4004bd906e3bd245e9b5/c.html",
+          "https://travelnews.qunar.com/qa_strategy/puzhehei-qinglongshan-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "景域广达数百平方公里，主要利用多条村际观光接驳专线车与柳叶小舟/电动船穿行溶洞湿地省力；登青龙山鸟瞰群峰涉及较集中爬坡，走陡峭直上石阶线单程约25分钟、缓坡线约40–45分钟，观全景含日落约1–1.5小时。",
+        "level": "moderate",
+        "walkKm": null,
+        "stairsOrSlope": "青龙山含陡峭石台阶登山路段，仙人洞与火把洞等溶洞内部地面偏湿滑",
+        "alternatives": "景区配有涵盖五大村落/景区的官方观光接驳车、电动画坊船以及传统柳叶小舟",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.qbpzh.net/tourism.html",
+          "https://travelnews.qunar.com/qa_strategy/puzhehei-qinglongshan-travel-guide",
+          "https://liyujulian.pixnet.net/blog/posts/8149315256"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "普者黑村与仙人洞村聚集大批彝族撒尼风味农家菜馆，常见荷叶饭、荷花宴、小鱼小虾、醉虾、农家土鸡及野菜时蔬，店铺可能变动。",
+        "insideOptions": "景区内湖畔客栈与普者黑村、仙人洞村均可正餐补给",
+        "nearbyArea": "普者黑村与仙人洞生态村农家餐饮群",
+        "localDishes": [
+          "荷叶饭",
+          "荷花宴",
+          "烤小鱼虾",
+          "彝家风味菜"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.china-npa.org/info/1519.jspx",
+          "http://www.yn.news.cn/20241225/fc18c5ee0fae4004bd906e3bd245e9b5/c.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份攻略提示三项注意事项：1）青龙山清晨看日出或傍晚看日落上下山路径缺少路灯，天黑后必须提前携带手电或保持手机电量并穿防滑运动鞋防石阶踩滑；2）湿地植物繁茂夏季蚊虫较多，需配备驱蚊液；3）夏季乘柳叶小舟常遇他船“打水仗”，手机相机与换洗衣物须提前防水打包。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/puzhehei-qinglongshan-travel-guide",
+          "https://liyujulian.pixnet.net/blog/posts/8149315256"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-kunming-ethnic-village",
+    "name": "云南民族村",
+    "experience": {
+      "altitude": {
+        "value": "紧邻滇池水畔（湖海拔约1886米，昆明城区平均海拔1891米），平原体验不触发高反；全露天景区夏季暴晒与昼夜温差明显，需带防晒遮阳帽。",
+        "minMeters": 1886,
+        "maxMeters": 1891,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E6%BB%87%E6%B1%A0",
+          "https://www.ynrd.gov.cn/html/2023/daibiaofengcai_0614/22799.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "四季皆宜，泼水节、火把节及国庆假期民族气氛浓厚，寒暑假家庭亲子游客多。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "5–10月为雨季（降雨占全年约85%），7–8月夏无酷暑适合避暑；11月至次年4月为干季，11–3月大批越冬红嘴鸥聚集滇池与翠湖，3–5月赏樱花与蓝花楹。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.weather.com.cn/cityintro/101290101.shtml",
+          "https://travelnews.qunar.com/ugc/kunming-yunnan-minzu-village-child-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "占地1270余亩，汇集25个世居民族村寨建筑集群，地势平缓好走；由于园区面积较大、全部徒步串联需4–6小时以上，入口导览与景区攻略多建议参考演出表分段选看或搭乘电瓶车。",
+        "level": "moderate",
+        "walkKm": null,
+        "stairsOrSlope": "全程平地村落广场及湖畔石板路径，几乎无陡坡障碍",
+        "alternatives": "支持租赁或选购园区观光电瓶车代步，并紧邻地铁及城市多路公交线",
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.kmxishan.com/info/341",
+          "https://travelnews.qunar.com/ugc/kunming-ethnic-village-4-hour",
+          "https://travelnews.qunar.com/ugc/kunming-minzu-village-day-trip",
+          "https://travelnews.qunar.com/ugc/kunming-yunnan-minzu-village-child-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "园区内设有民族风味美食街及各族村寨摊档，集合傣味手抓饭、傣味舂鸡脚、景颇绿叶宴、建水烧豆腐、烤乳扇及过桥米线（大门口旁即有老字号建新园、桥香园等），店铺可能变动。",
+        "insideOptions": "内部美食街与各风情寨摊位选择丰富",
+        "nearbyArea": "景区内民族美食街与正门外滇池路老字号餐厅区",
+        "localDishes": [
+          "傣味手抓饭",
+          "傣味舂鸡脚",
+          "景颇绿叶宴",
+          "建水烧豆腐",
+          "过桥米线"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-ethnic-village-4-hour",
+          "https://travelnews.qunar.com/ugc/kunming-minzu-village-day-trip",
+          "https://travelnews.qunar.com/ugc/kunming-yunnan-minzu-village-child-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "实测攻略汇总：切勿进门盲目乱转以防绕远累趴，建议从北门起步先逛傣寨并按当日百场民俗表演时刻表顺时针串联；谨防在入口摊贩冲动购入所谓“纯手工银饰”；配戴繁复头饰租拍易在走动间滑落；另买套票时需看清日/夜场场次与大型歌舞专场是否另含在内。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-minzu-village-day-trip",
+          "https://travelnews.qunar.com/ugc/kunming-yunnan-minzu-village-child-free",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-kunming-yunnan-museum",
+    "name": "云南省博物馆",
+    "experience": {
+      "altitude": {
+        "value": "位于昆明市官渡区广福路，昆明城区平均海拔约1891米（坝区约1890–1900米）；全空调恒温室内文博场馆无高反风险。",
+        "minMeters": 1891,
+        "maxMeters": 1900,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%BA%91%E5%8D%97%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86",
+          "https://www.ynrd.gov.cn/html/2023/daibiaofengcai_0614/22799.html",
+          "https://zh.wikipedia.org/zh-cn/%E6%98%86%E6%98%8E%E5%B8%82"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "四季晴雨兼宜的室内文化场馆，避开周一例休并需尽早官方预约。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "室内国家一级馆不受高原强晒或雨季淋雨影响，寒暑假及长假客流较大；常规周一闭馆且热门档期线上预约名额紧俏。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-provincial-museum-free",
+          "https://zh.wikipedia.org/zh-cn/%E4%BA%91%E5%8D%97%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "主楼共3层，重点常设展厅主要集中在2楼和3楼，涵盖古滇国青铜文化（牛虎铜案等）及南诏大理精品，室内电梯与缓梯配置齐全，完整仔细参观约需2–3小时，对老人儿童轻松舒适。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "展厅地面平顺光滑，配无障碍直梯",
+        "alternatives": "上下楼层支持电梯、直梯代步，大件随身行囊可于入口寄存",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%BA%91%E5%8D%97%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86",
+          "https://travelnews.qunar.com/ugc/kunming-provincial-museum-free"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "馆内一楼设茶咖文创区域提供云南小粒咖啡及馆藏造型的“牛虎铜案”文创雪糕，但缺少大餐桌位，游记一致建议逛完顺步前往紧邻的官渡古镇吃官渡粑粑、小锅米线、凉米线或野生菌火锅，店铺可能变动。",
+        "insideOptions": "一楼文创咖啡轻食与主题雪糕",
+        "nearbyArea": "紧邻仅步行距离之遥的官渡古镇商圈",
+        "localDishes": [
+          "官渡粑粑",
+          "小锅米线",
+          "凉米线",
+          "野生菌火锅",
+          "云南小粒咖啡"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-provincial-museum-free",
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "两份实测共同叮嘱：必须留意常规周一例行闭馆避免跑空，并严格提前通过官微实名预约（尤其节假日）；严禁携带打火机与三脚架进厅、全面禁止开启闪光灯拍文物；可算好免费定时讲解时间（每日上、下午固定时段）跟听以深入了解古滇文物背后故事。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-provincial-museum-free",
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-kunming-railway-museum",
+    "name": "云南铁路博物馆",
+    "experience": {
+      "altitude": {
+        "value": "位于昆明市盘龙区昆明北站内，昆明城区平均海拔约1891米（坝区约1890–1900米），属室内外连廊展陈馆区，无高反。",
+        "minMeters": 1891,
+        "maxMeters": 1900,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E4%BA%91%E5%8D%97%E9%93%81%E8%B7%AF%E5%8D%9A%E7%89%A9%E9%A6%86",
+          "https://www.ynrd.gov.cn/html/2023/daibiaofengcai_0614/22799.html",
+          "https://zh.wikipedia.org/zh-cn/%E6%98%86%E6%98%8E%E5%B8%82"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "适合全年周三至周日白天参观，避开周一及周二闭馆日与临近闭馆时段。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "shoulder"
+        },
+        "bestMonths": [
+          1,
+          2,
+          7,
+          8,
+          10
+        ],
+        "seasonalNotes": "行业历史博物馆常年可观，需要重点核实周一、周二连续两日例行闭馆规则（节假日另有公告提示）；研学及亲子家庭在暑期、春节及周末较集中。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.iwenbo.fun/index.php/index/museum/4529.html",
+          "https://art.icity.ly/museums/ad2uyc3",
+          "https://www.news.cn/politics/20250517/0593d1796d31435c91546637d406c931/c.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "由跨越真实运营米轨铁路股道的钢架空中连廊连通法式“云南府车站”风格南馆与现代高铁北馆，总建筑面积逾8000平方米、布展约5155平方米，全程平地舒展、步行温和轻松，细赏百年“米其林”内燃动车与寸轨机车约需1.5–2小时，地铁2/4号线直抵门侧。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "南/北两馆及空中天桥连接全段平稳，无崎岖山阶",
+        "alternatives": "地铁直达馆外车站口，展区内部路径简明，适合带儿童及老人在周中出行",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://www.news.cn/politics/20250517/0593d1796d31435c91546637d406c931/c.html",
+          "http://m.cyol.com/gb/articles/2022-07/28/content_mzMRZuVL5.html",
+          "https://www.iwenbo.fun/index.php/index/museum/4529.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "未知",
+        "insideOptions": "本次已核验公开博物馆资料与新华社报道未记录馆内配套正式餐厅",
+        "nearbyArea": "属昆明北站主城区商圈外围周边餐饮自便",
+        "localDishes": [],
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      },
+      "onTheGround": {
+        "value": "未知",
+        "classification": "unknown",
+        "sourceUrls": [],
+        "collectedAt": null
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-mct-5a-480",
+    "name": "昆明市昆明世博园景区",
+    "experience": {
+      "altitude": {
+        "value": "依傍昆明东北金殿低缓山坡建园（昆明城区平均海拔1891米，园内高差延续至约1950米），一般无高反；夏季日照与室外大温室湿热温差均需注意。",
+        "minMeters": 1891,
+        "maxMeters": 1950,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E6%98%86%E6%98%8E%E4%B8%96%E7%95%8C%E5%9B%AD%E8%89%BA%E5%8D%9A%E8%A7%88%E5%9B%AD",
+          "https://www.ynrd.gov.cn/html/2023/daibiaofengcai_0614/22799.html",
+          "https://zh.wikipedia.org/zh-cn/%E6%98%86%E6%98%8E%E5%B8%82"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "春季（3–5月）花期景观丰富，其他月份作城市户外园林休闲游亦可。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "植被覆盖约80%，全年可入但以3–5月春季百花齐放时景观较为丰富，7–8月可借雨林与林荫纳凉，雨季带轻雨具。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E6%98%86%E6%98%8E%E4%B8%96%E7%95%8C%E5%9B%AD%E8%89%BA%E5%8D%9A%E8%A7%88%E5%9B%AD",
+          "https://travelnews.qunar.com/ugc/kunming-expo-spring-plants"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "原A1级世博会会址占地约218–220公顷、包含约120公顷灌木丛缓坡及多个国内外馆区，整体跨度较大且上下缓坡贯穿；全程步行日均步数常破两万步，较消耗体力，建议穿运动鞋并使用电子导览聚焦中国馆、国际馆与大温室等重点片区，地铁5号线世博园站直抵外围。",
+        "level": "hard",
+        "walkKm": null,
+        "stairsOrSlope": "园区面积较大且内含120公顷缓坡与上坡步径",
+        "alternatives": "公共交通有地铁5号线直达站口；园内建议下载电子实时地图并优先挑重点馆舍游玩减少折返",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E6%98%86%E6%98%8E%E4%B8%96%E7%95%8C%E5%9B%AD%E8%89%BA%E5%8D%9A%E8%A7%88%E5%9B%AD",
+          "https://travelnews.qunar.com/ugc/kunming-expo-garden-architecture",
+          "https://travelnews.qunar.com/ugc/kunming-expo-spring-plants"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "内部设个别傣味菠萝饭餐厅与甜品饮品站，大面积园内餐食选择不多且口碑普通，游记多建议自行携水与简食入园，结束后乘地铁回市区商业区吃火锅米线，店铺可能变动。",
+        "insideOptions": "园内中国馆西侧及个别节点设简餐饮品",
+        "nearbyArea": "园区周边米线馆或乘地铁回中心商业区",
+        "localDishes": [
+          "菠萝饭",
+          "骨汤米线",
+          "植物主题雪糕"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-expo-garden-architecture",
+          "https://travelnews.qunar.com/ugc/kunming-expo-spring-plants"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "两篇实地经验共同叮嘱：地铁口或大门口若有黑车司机招徕声称“抄近路”，建议拒绝、认准地铁步行主口；植物温室内与外界空气温差较大且较潮闷，背包可加件薄外套；体力一般时不宜硬走尽所有户外小展园，避免过度疲劳。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-expo-garden-architecture",
+          "https://travelnews.qunar.com/ugc/kunming-expo-spring-plants"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-mct-5a-563",
+    "name": "昆明市石林风景区",
+    "experience": {
+      "altitude": {
+        "value": "石林世界地质公园海拔跨度1600–2203米（游览主石林片区落在低高原平稳带上）。多数人少见高反，全石阵地区日光直射与岩石反射较强、易晒黑晒伤。",
+        "minMeters": 1600,
+        "maxMeters": 2203,
+        "altitudeRisk": "low",
+        "classification": "official",
+        "sourceUrls": [
+          "http://park.shilin.com.cn/public/park/zh-CHS/detail-420-17636.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "春秋季天清气温适中便于穿梭石阵，暑期与国庆请早入园避峰并做好防雨防滑或防晒。",
+        "months": {
+          "1": "shoulder",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "shoulder",
+          "5": "peak",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "seasonalNotes": "四季如春、全年适合地貌观光（5月及10月假期游客较为集中，6–8月暑期含火把节但多阵雨须防石面湿滑，秋季乃古石林有伴生花海）。",
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.shilin.com.cn/public/protal/zh-CHS/list-164-1.html",
+          "https://www.weather.com.cn/cityintro/101290101.shtml",
+          "https://global.hk01.com/%E6%97%85%E6%B8%B8/60341230/%E6%98%86%E6%98%8E%E6%97%85%E6%B8%B8%E6%94%BB%E7%95%A5-%E6%99%AF%E7%82%B9%E7%BE%8E%E9%A3%9F12%E6%8E%A8%E4%BB%8B-%E7%9F%B3%E6%9E%97-%E6%BB%87%E6%B1%A0-%E9%87%8E%E8%8F%8C%E7%81%AB%E9%94%85-%E9%AB%98%E5%8E%9F%E9%9B%AA%E8%8A%B1%E7%89%9B"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "景区入口外移后，检票口至老景区大门相距约1.5–3公里平坦无景公路（纯步行至少耗半小时），景区观光车环线总长约6.7公里（细分约4.5公里A线串联迎宾广场、李子园箐、步哨山及莲花池，约2.2公里B线负责返程）；进入大石林与小石林核心游览区需徒步穿行狭窄石缝（一线天）、盘旋石梯（望峰亭等），标准大小石林精华路线全程约7000步（约4–6公里）、耗1.5–3小时，若加走外围片区步行量显著增加。",
+        "level": "moderate",
+        "walkKm": 5.0,
+        "stairsOrSlope": "石林夹缝内部含较多陡峭天然石阶与高低错落岩穴通道，雨后较湿滑",
+        "alternatives": "核心入园门外平路与外围大环线提供全长约6.7公里观光车接驳（分A/B线及内外环），建议乘接驳车保存体力",
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.chinastoneforest.com/public/protal/zh-CHS/detail-78-33996.html",
+          "http://www.chinastoneforest.com/public/protal/zh-CHT/detail-124-33659.html",
+          "https://travelnews.qunar.com/qa_strategy/kunming-shilin-scenic-area-parking-and-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "景区大石林内部餐饮零星简陋，官方旅游指南与攻略多推荐出景区往相邻1公里的“彝族第一村”五棵树村或前往石林县城品尝彝族风味炒菜、乳饼、骨头参、彝家牛羊肉、蒸蒸糕与卤肉米线，店铺可能变动。",
+        "insideOptions": "主核心景域内餐馆有限，老入口及周边商业区设简要快餐与饮水",
+        "nearbyArea": "距景区约1公里外五棵树村商业食街及石林县城",
+        "localDishes": [
+          "石林乳饼",
+          "骨头参",
+          "彝家风味牛羊肉",
+          "卤肉米线",
+          "蒸蒸糕",
+          "板桥凉卷粉"
+        ],
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.chinastoneforest.com/public/protal/zh-CHT/detail-124-33659.html",
+          "http://natural.shilin.com.cn/public/natural/zh-CHS/detail-392-31916.html",
+          "https://travelnews.qunar.com/qa_strategy/kunming-shilin-scenic-area-parking-and-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份攻略及新闻联合提示：1）大小石林岩壁交错如天然石阵，初次自游不看清路标容易迷路，建议拼组专业官方讲解既免走错又能听地质与阿诗玛典故；2）昆明乘大巴发往石林注意核对终点站名是直达“石林风景区停车场”还是距离景区仍有9公里的“石林县城”；3）不宜穿高跟鞋与拖鞋攀登望峰亭与一线天，且尽量避免同一天内串联滇池与石林导致老人过度疲惫。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/kunming-shilin-scenic-area-parking-and-travel-guide",
+          "http://www.chinastoneforest.com/public/protal/zh-CHT/detail-124-33659.html",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-kunming-oldstreet",
+    "name": "昆明老街",
+    "experience": {
+      "altitude": {
+        "value": "位处昆明城中心五华区正义路核心，昆明城区平均海拔约1891米（市中心约1890–1900米）。无高反影响。",
+        "minMeters": 1891,
+        "maxMeters": 1900,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "http://www.wenlvnews.com/p/740363.html",
+          "https://www.ynrd.gov.cn/html/2023/daibiaofengcai_0614/22799.html",
+          "https://zh.wikipedia.org/zh-cn/%E6%98%86%E6%98%8E%E5%B8%82"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "老城区历史商业街全年四时全天开放宜步游，傍晚街灯亮起夜景和夜市更有老昆明市井味，周末节日较拥挤。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "5–10月为雨季（降雨占全年约85%），7–8月夏无酷暑适合避暑；11月至次年4月为干季，11–3月大批越冬红嘴鸥聚集滇池与翠湖，3–5月赏樱花与蓝花楹。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://www.weather.com.cn/cityintro/101290101.shtml",
+          "http://www.yn.xinhuanet.com/20261004/600927c31b534afc873820c288760d98/c.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "由光华街、钱王街、文明街及甬道街连缀的九百年城厢旧里，全段为平整城市青石板商业街区，邻接地铁3号线与5号线，慢慢穿街拍照觅食约1–3小时较为舒适。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "全部城市级宽平青石板大街，少有坡坎",
+        "alternatives": "地铁站（如五一路、三市街或东风广场）步行即到且可顺带平步接轨翠湖公园",
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.wenlvnews.com/p/740363.html",
+          "https://global.hk01.com/%E6%97%85%E6%B8%B8/60341230/%E6%98%86%E6%98%8E%E6%97%85%E6%B8%B8%E6%94%BB%E7%95%A5-%E6%99%AF%E7%82%B9%E7%BE%8E%E9%A3%9F12%E6%8E%A8%E4%BB%8B-%E7%9F%B3%E6%9E%97-%E6%BB%87%E6%B1%A0-%E9%87%8E%E8%8F%8C%E7%81%AB%E9%94%85-%E9%AB%98%E5%8E%9F%E9%9B%AA%E8%8A%B1%E7%89%9B",
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "涵盖云南老字号滇菜、过桥与豆花米线（如端仕小锅、建新园等）、原味汽锅鸡（福照楼）、野生菌火锅及各色甜点咖啡，邻近南强街夜市、祥云街亦选择如云，店铺可能变动。",
+        "insideOptions": "街区内部老字号、滇菜馆、网红小吃与茶室一应俱全",
+        "nearbyArea": "文明街、光华街、南强街巷及祥云街餐饮集群",
+        "localDishes": [
+          "豆花米线",
+          "小锅米线",
+          "汽锅鸡",
+          "烤乳扇",
+          "野生菌火锅"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi",
+          "https://global.hk01.com/%E6%97%85%E6%B8%B8/60341230/%E6%98%86%E6%98%8E%E6%97%85%E6%B8%B8%E6%94%BB%E7%95%A5-%E6%99%AF%E7%82%B9%E7%BE%8E%E9%A3%9F12%E6%8E%A8%E4%BB%8B-%E7%9F%B3%E6%9E%97-%E6%BB%87%E6%B1%A0-%E9%87%8E%E8%8F%8C%E7%81%AB%E9%94%85-%E9%AB%98%E5%8E%9F%E9%9B%AA%E8%8A%B1%E7%89%9B",
+          "https://travelnews.qunar.com/qa_strategy/kunming-self-driving-food-accommodation-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "综合多次踩点提及：老街是昆明少数原汁原味保留明清民国砖木古建筑与“纸片楼”（对月楼）之处，白天逛文玩老药铺、夜里享烟火气，但在节假日人潮高度集中打卡机位常须排队避人；街边售卖的伴手礼特产盒与银饰价格相对大型超市菜场偏高，挑选注意比价。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://global.hk01.com/%E6%97%85%E6%B8%B8/60341230/%E6%98%86%E6%98%8E%E6%97%85%E6%B8%B8%E6%94%BB%E7%95%A5-%E6%99%AF%E7%82%B9%E7%BE%8E%E9%A3%9F12%E6%8E%A8%E4%BB%8B-%E7%9F%B3%E6%9E%97-%E6%BB%87%E6%B1%A0-%E9%87%8E%E8%8F%8C%E7%81%AB%E9%94%85-%E9%AB%98%E5%8E%9F%E9%9B%AA%E8%8A%B1%E7%89%9B",
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-kunming-haigeng-park",
+    "name": "海埂公园",
+    "experience": {
+      "altitude": {
+        "value": "座落在滇池草海与外海之间海埂半岛湖滨（湖海拔约1886米，昆明城区平均约1891米）。无高反困扰，冬季水风偏寒且阳光透过湖面反射较强需涂防晒。",
+        "minMeters": 1886,
+        "maxMeters": 1891,
+        "altitudeRisk": "none",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E6%BB%87%E6%B1%A0",
+          "https://travelnews.qunar.com/qa_strategy/kunming-dianchi-haigeng-dam-haigeng-park-one-stop-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "全年较友好的临水公园，春夏赏荷清幽避暑、冬季观鸥氛围热烈。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "4–10月花季林木翠郁且清静宜纳凉野餐（春夏季多荷塘景观）；11–3月可步行连同海埂大坝喂观红嘴鸥（该期周末较拥塞）。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/kunming-dianchi-haigeng-dam-haigeng-park-one-stop-travel-guide",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "比邻海埂大坝与云南民族村并可直接沿湖木栈道步行无缝接连，内部由平坦草坪、林荫大道与环湖亲水步栈构成，全平缓路径较省力，老人、婴童手推车与单车散游均较友好。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "园区全域主要为平地草坪、木栈道及柏油道，无登山梯阶",
+        "alternatives": "支持园内租自行车闲游，亦可由园区换乘滇池高空索道直上西山免爬长坡",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/kunming-dianchi-haigeng-dam-haigeng-park-one-stop-travel-guide",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "园内仅设基础零食水饮点，出正门往旁侧步行约几百米便是民族村商圈与云南过桥米线老字号（建新园、桥香园）或湖景坊云南菜，也可短途打车到1903商圈，店铺可能变动。",
+        "insideOptions": "园内餐饮少、仅简易售货亭饮料小食",
+        "nearbyArea": "毗邻仅数百米外云南民族村大门与滇池路餐饮区（或1903商圈）",
+        "localDishes": [
+          "过桥米线",
+          "汽锅鸡",
+          "炸乳扇",
+          "野生菌菜品"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-yunnan-minzu-village-child-free",
+          "https://travelnews.qunar.com/qa_strategy/kunming-dianchi-haigeng-dam-haigeng-park-one-stop-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "两份攻略指出：相比大坝上的密集人潮，海埂公园树荫更浓、游客少一些且拍照空间宽裕；周末和观鸥旺季午后周边的滇池路和观景路容易堵车，建议坐地铁5号线下来再步行进场，且午后湖岸风大需为老人孩子带一件挡风外套。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/kunming-dianchi-haigeng-dam-haigeng-park-one-stop-travel-guide",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-kunming-haigeng-dam",
+    "name": "海埂大坝",
+    "experience": {
+      "altitude": {
+        "value": "横亘在滇池草海畔（水面约1886米，昆明城区平均约1891米），正对西山睡美人山；无高反风险，全露天旷堤无遮蔽、高原紫外线较强且湖风明显。",
+        "minMeters": 1886,
+        "maxMeters": 1891,
+        "altitudeRisk": "none",
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.kmxishan.com/info/339",
+          "https://zh.wikipedia.org/zh-cn/%E6%BB%87%E6%B1%A0"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "11月–次年3月观鸥有特色、节假日较拥挤；其他月份清净适于散步看落日。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "每年11月至次年3月越冬红嘴鸥大批抵昆成为全年客流最集中时段（早上较活跃）；其余月份4–10月游客相对较少、适合吹湖风看日落。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.kmxishan.com/info/339",
+          "https://travelnews.qunar.com/qa_strategy/kunming-dianchi-haigeng-dam-haigeng-park-one-stop-travel-guide",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "全长约2.4–2.5公里、宽度16米的笔直平坦硬质观景大堤，全程零阶梯零陡坡，婴儿车与轮椅均可平缓通行并沿堤长凳随时小憩，常与海埂公园并逛2–3小时。",
+        "level": "light",
+        "walkKm": 2.5,
+        "stairsOrSlope": "全长约2.4–2.5公里平坦硬质湖堤步径，无爬坡障碍",
+        "alternatives": "可搭地铁5号线至近旁站点（大坝/迎海站）步行即达；体力有限者沿堤可随时折返或乘公交接入",
+        "classification": "editorial",
+        "sourceUrls": [
+          "http://www.kmxishan.com/info/339",
+          "https://travelnews.qunar.com/qa_strategy/kunming-dianchi-haigeng-dam-haigeng-park-one-stop-travel-guide",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "坝体沿路多售鸥粮与移动小食车，正餐通常步行转赴不远处的民族村周边老店、滇池路野生菌火锅店或乘车去1903公园餐饮带解决，店铺可能变动。",
+        "insideOptions": "堤上仅设零食、饮料小亭及鸥粮卖点",
+        "nearbyArea": "周边民族村商圈、滇池路或1903购物公园",
+        "localDishes": [
+          "过桥米线",
+          "菌汤野生菌火锅",
+          "老昆明烤豆腐",
+          "炸洋芋"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多条实测经验总结：1）观鸥季周末观景路容易堵车且实施交通限行、停车不便，建议工作日早晨乘地铁前来；2）喂海鸥时头顶盘旋海鸥较多、易落鸟粪，建议戴帽并用专业鸥粮代替干硬馒头；3）全堤坝开阔少树阴，阴天也需注意防晒和防风着凉。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/kunming-dianchi-haigeng-dam-haigeng-park-one-stop-travel-guide",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html",
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-yn-kunming-cuihu",
+    "name": "翠湖公园",
+    "experience": {
+      "altitude": {
+        "value": "位于昆明市中心、紧邻五华山与云南陆军讲武堂，湖面及园区海拔约1890米（昆明城区平均1891米）；无高反不适，白天晴日紫外线较高。",
+        "minMeters": 1890,
+        "maxMeters": 1891,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E7%BF%A0%E6%B9%96_(%E6%98%86%E6%98%8E)",
+          "https://www.ynrd.gov.cn/html/2023/daibiaofengcai_0614/22799.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "四季适宜休闲，观鸥季11–3月白天热闹，平时清晨及傍晚较清幽。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "peak",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "peak"
+        },
+        "bestMonths": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "四季皆可游览：春可顺赏近邻圆通山樱花与翠湖郁金香、夏赏满池荷花、秋叶疏影；每年11月至次年3月因红嘴鸥群飞“翠湖观鸥”而客流增多。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E7%BF%A0%E6%B9%96_(%E6%98%86%E6%98%8E)",
+          "http://www.yn.xinhuanet.com/20261004/600927c31b534afc873820c288760d98/c.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "核心水面约15公顷，环湖一圈长度精巧紧凑、林木掩映并设多处长椅，周边步行可接讲武堂、文林街与昆明老街，全年龄及推婴儿车或老龄步行都较轻松。",
+        "level": "light",
+        "walkKm": null,
+        "stairsOrSlope": "平坦城市环湖园林小径与石桥，无陡阶山爬坡",
+        "alternatives": "城市多路公交与地铁环绕步行可达，适合不租车慢节奏城步",
+        "classification": "official",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E7%BF%A0%E6%B9%96_(%E6%98%86%E6%98%8E)",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html",
+          "http://www.yn.xinhuanet.com/20261004/600927c31b534afc873820c288760d98/c.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "翠湖周边及文林街、文化巷饮食集中，涵盖云南菜庭院餐厅、野生菌牛肉火锅、现烤宜良鸭、破酥包、老奶洋芋炒饵块与特色咖啡厅，店铺可能变动。",
+        "insideOptions": "园内有茶亭轻食饮品",
+        "nearbyArea": "翠湖北路/南路、文林街、文化巷及毗邻昆明老街",
+        "localDishes": [
+          "野生菌鲜牛肉火锅",
+          "宜良烤鸭",
+          "老昆明破酥包",
+          "老奶洋芋",
+          "炒饵块"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://global.hk01.com/%E6%97%85%E6%B8%B8/60341230/%E6%98%86%E6%98%8E%E6%97%85%E6%B8%B8%E6%94%BB%E7%95%A5-%E6%99%AF%E7%82%B9%E7%BE%8E%E9%A3%9F12%E6%8E%A8%E4%BB%8B-%E7%9F%B3%E6%9E%97-%E6%BB%87%E6%B1%A0-%E9%87%8E%E8%8F%8C%E7%81%AB%E9%94%85-%E9%AB%98%E5%8E%9F%E9%9B%AA%E8%8A%B1%E7%89%9B",
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi",
+          "https://www.sina.cn/gc/article/nixztkq6931927.html"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多次带老少家庭游玩反馈认为翠湖属于市中心稳妥且省力的选择（走累了出门随时可吃喝歇脚）；假期及周末白天周边停车位紧缺且桥堤聚满拍照游人，首选地铁公交并于上午十点前或傍晚前去较舒适。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://www.sina.cn/gc/article/nixztkq6931927.html",
+          "http://www.yn.xinhuanet.com/20261004/600927c31b534afc873820c288760d98/c.html",
+          "https://travelnews.qunar.com/ugc/kunming-3-day-old-street-dianchi"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-mct-5a-539",
+    "name": "西双版纳州中科院西双版纳热带植物园",
+    "experience": {
+      "altitude": {
+        "value": "坐落于北纬21°热带湿热谷地的勐腊县勐仑镇，植物园官方园史资料记述所处位置海拔约570米。无高原反应风险，热带晴热午间需防暑防晒并防范雨林蚊虫。",
+        "minMeters": 570,
+        "maxMeters": 570,
+        "altitudeRisk": "none",
+        "classification": "official",
+        "sourceUrls": [
+          "https://xtbg.ac.cn/2022/xyjj/xyls/202210/t20221013_6524066.html",
+          "https://zh.wikipedia.org/zh-cn/%E5%8B%90%E8%85%8A%E5%8E%BF"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "干凉季11–4月逛园温湿度较为舒适，7–9月王莲期、6月萤火虫季、4月泼水节与寒暑假游人较集中。",
+        "months": {
+          "1": "peak",
+          "2": "peak",
+          "3": "shoulder",
+          "4": "peak",
+          "5": "shoulder",
+          "6": "shoulder",
+          "7": "peak",
+          "8": "peak",
+          "9": "shoulder",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "peak"
+        },
+        "bestMonths": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          10,
+          11,
+          12
+        ],
+        "seasonalNotes": "典型热带季风区长夏无冬，园史记述年平均气温21.4℃：11月至次年4月干凉季体感宜人（冬季避寒游客多，4月泼水节热度高）；6月夜间可见萤火虫，7–9月为标志性大王莲叶片盛期，5–10月雨季较潮热多阵雨。",
+        "classification": "official",
+        "sourceUrls": [
+          "https://xtbg.ac.cn/2022/xyjj/xyls/202210/t20221013_6524066.html",
+          "https://www.weather.com.cn/cityintro/101291601.shtml",
+          "https://travelnews.qunar.com/qa_strategy/xishuangbanna-cas-tropical-botanical-garden-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "中国面积最大的植物园之一（约1125公顷、38个专类园并保存250公顷原始雨林）。西区植物景点丰富但各园跨度较远、烈日下纯靠徒步较耗体力和水分，建议购买按站召停电瓶车票（游西区一般耗时4–5小时）；东区为沟谷雨林大板根徒步带、体力要求明显偏高，体力一般者可仅游西区。",
+        "level": "hard",
+        "walkKm": null,
+        "stairsOrSlope": "西区路面较平缓但跨度较长；东区包含热带雨林沟谷自然徒步路线",
+        "alternatives": "建议购买西区或全园电瓶车票，园区各专类园站点间支持公交式往返接驳",
+        "classification": "official",
+        "sourceUrls": [
+          "https://xtbg.ac.cn/2022/ykfw/ryxz/",
+          "https://zh.wikipedia.org/zh-cn/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3%E7%83%AD%E5%B8%A6%E6%A4%8D%E7%89%A9%E5%9B%AD",
+          "https://travelnews.qunar.com/qa_strategy/xishuangbanna-cas-tropical-botanical-garden-travel-guide",
+          "https://www.thepaper.cn/newsDetail_forward_32144860"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "超大规模园区内餐饮布点较少（主要为游客中心及少数大站点米线、玉米与咖啡冷饮且选择有限），攻略多建议自带足够饮用水与干粮入园，或中午出西门外约两百米及赴勐仑镇吃本地傣味餐饮，店铺可能变动。",
+        "insideOptions": "仅游客中心与少数站点设有米线简餐及冷饮",
+        "nearbyArea": "西门外约200米街市及勐仑镇本地傣家餐厅群",
+        "localDishes": [
+          "傣味烧烤/包烧",
+          "菠萝饭",
+          "傣族米线",
+          "热带鲜切水果"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/xishuangbanna-cas-tropical-botanical-garden-travel-guide"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份实测提示要点：1）自驾与约车宜导航定位“中科院植物园西区停车场”，误设“大门”会落入远端游客中心增加接驳成本；2）天气湿热时尽量不硬徒步走完西区以免疲劳中暑；3）建议带高倍驱蚊液（普通花露水对雨林蚊虫效果有限）、穿轻薄长袖长裤防蚊，并尽量上午完成主要户外区；4）大王莲叶片拍照体验有体重限制且常需排队；5）提前请讲解有助于识别园区热带植物种类。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/qa_strategy/xishuangbanna-cas-tropical-botanical-garden-travel-guide",
+          "https://www.thepaper.cn/newsDetail_forward_32144860"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "placeId": "cn-mct-5a-494",
+    "name": "迪庆州普达措国家公园",
+    "experience": {
+      "altitude": {
+        "value": "高居滇西北亚高山地带，海拔介于最低点3200米（碧塔海东部金子沟）至最高点4159.1米（弥里塘北部山顶）；主要游览湖泊属都湖约3705米、碧塔海约3504–3539米、弥里塘亚高山牧场约3700米，高反风险属最高级别（high）。切忌栈道上跑跳，入香格里拉后须先适应海拔，携心脏病或未控制高血压长辈须谨慎评估高反、备齐氧气瓶与羽绒衣物。",
+        "minMeters": 3200,
+        "maxMeters": 4159,
+        "altitudeRisk": "high",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E6%99%AE%E8%BE%BE%E6%8E%AA%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
+          "https://visit-yunnan.com/zh/blog/pudacuo-national-park",
+          "https://travelnews.qunar.com/ugc/xianggelila-pudacuo-family-study-three-day"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "seasonality": {
+        "value": "6–10月草甸森林风光丰盈，11月静谧少人、可遇秋尾晨雾与初雪但气温偏冷且早晚近零下；务必行前查询碧塔海当前开放情况。",
+        "months": {
+          "1": "off",
+          "2": "off",
+          "3": "off",
+          "4": "shoulder",
+          "5": "peak",
+          "6": "peak",
+          "7": "peak",
+          "8": "peak",
+          "9": "peak",
+          "10": "peak",
+          "11": "shoulder",
+          "12": "off"
+        },
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "seasonalNotes": "6–10月为传统旺季（夏看草甸野花但多午后阵雨，9月下旬–10月层林泛黄、秋色丰富）。11月正属深秋入初冬平季（香格里拉市气象均值11月气温仅约2.0℃、平均最低-5.1℃、最高11.3℃，降雨减少）：此时游客少、环境静谧，11月上中旬仍可见秋后草甸色彩，中下旬渐入初冬偶见晨雾雾凇或初雪；早晚气温接近零下且部分生态栈道会按保护与防冻条件动态管制开放（12–3月严寒雪封、部分步道停开）。",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://zh.wikipedia.org/zh-cn/%E9%A6%99%E6%A0%BC%E9%87%8C%E6%8B%89%E5%B8%82",
+          "https://visit-yunnan.com/zh/blog/pudacuo-national-park",
+          "https://www.sohu.com/a/815044808_121703688",
+          "https://www.weather.com.cn/cityintro/101291301.shtml"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "walkingIntensity": {
+        "value": "私家车全免驶入，须统一乘景区环保大巴逐站停游属都湖、弥里塘（观景台短暂拍摄停留）与碧塔海。主力属都湖环湖木栈道全长约3.3公里，路面平整，边走边拍约需1.5–2小时（亦可用属都湖游船节省步程）；碧塔海完整原始森林步道长约4.2公里但依生态管理常见只开精华短段或观景台；受3500–3700米高海拔稀薄空气影响，走平缓木栈道也比平原更容易气喘疲乏，标准整圈半天约3–4小时。",
+        "level": "moderate",
+        "walkKm": 3.3,
+        "stairsOrSlope": "以维护良好的平坦环湖木栈道与林道为主，很少陡峭登山台阶（秋冬晨间易结霜露而发滑）",
+        "alternatives": "全程由景区环保观光大巴连接各片区景点，属都湖另配有游船可分段缩短徒步",
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/xianggelila-pudacuo-family-study-three-day",
+          "https://visit-yunnan.com/zh/blog/pudacuo-national-park",
+          "https://www.sohu.com/a/815044808_121703688"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "food": {
+        "value": "园区内餐饮服务有限（仅景区换乘驿站设便利站售零星热饮、简餐与牦牛肉干等），攻略多建议进园前自备保温杯热水及巧克力、青稞饼干等高热量食物应急补给，游毕回香格里拉市区享牦牛肉汤锅与藏式料理，店铺可能变动。",
+        "insideOptions": "仅中转站周边小铺供简要小吃热饮与牛干",
+        "nearbyArea": "出景区返回约30分钟车程外的香格里拉市区（独克宗古城及周边）",
+        "localDishes": [
+          "牦牛肉火锅",
+          "酥油茶",
+          "青稞饼",
+          "牦牛肉干"
+        ],
+        "classification": "editorial",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/xianggelila-pudacuo-family-study-three-day",
+          "https://visit-yunnan.com/zh/blog/pudacuo-national-park"
+        ],
+        "collectedAt": "2026-11-14"
+      },
+      "onTheGround": {
+        "value": "多份攻略一致汇总要点：1）11月等秋冬季节清晨属都湖木栈道表面易有霜露结冰而偏滑，务必着高摩擦防滑徒步鞋、洋葱式羽绒保暖与防风帽，并防止相机与手机在冷空气下掉电过快；2）高海拔开阔无遮蔽处紫外线较强，墨镜防晒霜需备好；3）因长期生态保护条例，碧塔海步道并非全年开放全线，赴园前须向官号或游客中心核实当日实际游览段范围；4）氧气罐提前在香格里拉城区备好往往比景区省钱。",
+        "classification": "ugc",
+        "sourceUrls": [
+          "https://travelnews.qunar.com/ugc/xianggelila-pudacuo-family-study-three-day",
+          "https://visit-yunnan.com/zh/blog/pudacuo-national-park",
+          "https://www.sohu.com/a/815044808_121703688"
+        ],
+        "collectedAt": "2026-11-14"
+      }
+    },
+    "updatedAt": "2026-11-14"
+  }
+]

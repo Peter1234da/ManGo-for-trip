@@ -1,0 +1,73 @@
+{
+  "sources": [
+    {
+      "url": "https://sight.qunar.com/11072",
+      "title": "宏村平台优待参考：11月秋假与学生、老人、儿童、残疾人条件",
+      "content": "去哪儿景区资料页有限摘录与摘要，非运营方公告或当前下单商品。页面提示适用期11月3—30日，活动文字写11月1—30日，保留两者区别；一般优待未写生效日。\n原文短引：不含研学团队\n摘要：去哪儿提示：2026年11月1—30日宏村对未满18岁散客免首道门票；研学团、景交及讲解不含，持有效证件现场核验，不需线上儿童票。运营方仍待核。\n原文短引：全日制本科及以下\n摘要：去哪儿常设表参考：全日制本科及以下学生半价，要求学生证或学信网及身份证；暂未取得运营方对应现行原文。\n原文短引：65周岁(含)以上\n摘要：去哪儿常设表参考：60至未满65岁老人半价，65岁及以上免票，均核身份证；运营方现行条件待核。\n原文短引：需到景区办公室\n摘要：去哪儿常设表参考：残疾人凭残疾证和身份证，到景区办公室核验并开入园证明后免费；办理地点及流程尚需运营方复核。\n原文短引：6周岁(含)以下\n摘要：去哪儿常设表参考：6岁及以下或身高不超过1.2米儿童免票；6岁以上至18岁未成年人半价。秋假活动另有日期与年龄条件，不混用。",
+      "sourceType": "other",
+      "author": "去哪儿",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:23:46.727740+00:00",
+      "queriedAt": "2026-11-10T12:23:46.727740+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-ah-huangshan-hongcun"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-ah-huangshan-hongcun",
+          "kind": "price",
+          "text": "去哪儿提示：2026年11月1—30日宏村对未满18岁散客免首道门票；研学团、景交及讲解不含，持有效证件现场核验，不需线上儿童票。运营方仍待核。",
+          "quote": "不含研学团队",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified",
+          "validFrom": "2026-11-01",
+          "validUntil": "2026-11-30"
+        },
+        {
+          "placeId": "cn-ah-huangshan-hongcun",
+          "kind": "price",
+          "text": "去哪儿常设表参考：全日制本科及以下学生半价，要求学生证或学信网及身份证；暂未取得运营方对应现行原文。",
+          "quote": "全日制本科及以下",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified"
+        },
+        {
+          "placeId": "cn-ah-huangshan-hongcun",
+          "kind": "price",
+          "text": "去哪儿常设表参考：60至未满65岁老人半价，65岁及以上免票，均核身份证；运营方现行条件待核。",
+          "quote": "65周岁(含)以上",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified"
+        },
+        {
+          "placeId": "cn-ah-huangshan-hongcun",
+          "kind": "price",
+          "text": "去哪儿常设表参考：残疾人凭残疾证和身份证，到景区办公室核验并开入园证明后免费；办理地点及流程尚需运营方复核。",
+          "quote": "需到景区办公室",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified"
+        },
+        {
+          "placeId": "cn-ah-huangshan-hongcun",
+          "kind": "price",
+          "text": "去哪儿常设表参考：6岁及以下或身高不超过1.2米儿童免票；6岁以上至18岁未成年人半价。秋假活动另有日期与年龄条件，不混用。",
+          "quote": "6周岁(含)以下",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified"
+        }
+      ]
+    }
+  ]
+}

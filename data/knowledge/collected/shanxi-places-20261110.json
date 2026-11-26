@@ -1,0 +1,4125 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-26547",
+      "name": "太原市晋祠天龙山景区",
+      "city": "太原",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "晋祠天龙山景区"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-e596c7805f502aa2",
+      "name": "汾河景区",
+      "city": "太原",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-eb598759f8f5e784",
+      "name": "太原植物园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-3476d58d40ff7d2b",
+      "name": "太原动物园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a73d929f52a5f0af",
+      "name": "清徐县六味斋云梦坞景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "清徐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e4f5f27804cb2976",
+      "name": "阳曲县青龙古镇景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "阳曲县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ef5a09193df788e3",
+      "name": "晋源区蒙山景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "晋源区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f1d2f1d23bb4b7a6",
+      "name": "太原市森林公园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4d9b71e1134fd46b",
+      "name": "清徐县宝源老醋坊景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "清徐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-039a7777a01569e3",
+      "name": "万柏林区中国煤炭博物馆煤海探秘景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "万柏林区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-36b204455a343df3",
+      "name": "清徐县紫林醋工业园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "清徐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-40c09cf946a447dc",
+      "name": "杏花岭区东湖醋园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "杏花岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-85c7c2f2e4eed7a8",
+      "name": "晋源区太原古县城景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "晋源区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e41d5645d87cc8ab",
+      "name": "万柏林区小井峪文化园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "万柏林区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d96007ff78f7eff6",
+      "name": "尖草坪区太钢工业文化园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "尖草坪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7ca10a3c0f4390dd",
+      "name": "古交市晋绥八分区(专署)旧址景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "古交市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-896d24dcfa834b11",
+      "name": "杏花岭区晋商博物院景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "杏花岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-48393d937dde166d",
+      "name": "娄烦县汾河水库景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "娄烦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-65903bca67467d97",
+      "name": "娄烦县高君宇故居纪念馆景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "娄烦县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f91f5bf820e7ecab",
+      "name": "阳曲县青草坡乡村庄园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "阳曲县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8dd8ceeb9b6d028b",
+      "name": "万柏林区龙华寺景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "万柏林区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-49b6bdfa27cc1ccb",
+      "name": "清徐县清泉山庄景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "清徐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e22664a5ad5d05a5",
+      "name": "尖草坪区中华傅山园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "尖草坪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5558cb4f6002c759",
+      "name": "小店区华辰农耕园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "小店区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-653d1139d1dfa3f9",
+      "name": "清徐县绿源生态农庄景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "清徐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a0a5d23376c7a875",
+      "name": "小店区太原蒙牛乳业景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "小店区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0eef08a10cb76b35",
+      "name": "万柏林区偏桥沟风情小镇景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "万柏林区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a9a7656f8da12d17",
+      "name": "杏花岭区采薇庄园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "杏花岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b09d0ed6b934f167",
+      "name": "清徐县马峪葡乡文化展示园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "清徐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-21646511715f9b26",
+      "name": "万柏林区桃花沟旅游景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "万柏林区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-41efa569a1986338",
+      "name": "清徐县晋韵文化产业园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "清徐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-65f0f97116ee6e49",
+      "name": "清徐县三晋奇石博物馆景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "清徐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-c6e3272a678995c9",
+      "name": "万柏林区玉泉山城郊森林公园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": "万柏林区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b0d51323ea3585b2",
+      "name": "太原市碑林公园景区",
+      "city": "太原",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-847",
+      "name": "大同市云冈石窟景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "云冈区",
+      "adcode": null,
+      "aliases": [
+        "云冈石窟景区",
+        "云冈区云冈石窟景区",
+        "云冈石窟"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-6ee01eed66c087ae",
+      "name": "云州区大同火山群景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "云州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fd50613f0c4b4ddd",
+      "name": "天镇县李二口长城景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "天镇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4ca8da9a6e7b37ae",
+      "name": "灵丘县平型关大捷景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "灵丘县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8a6915b74e523e9b",
+      "name": "平城区魏都水世界景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "平城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-629edd2b7ce1a586",
+      "name": "平城区大同方特欢乐世界景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "平城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d36086c054fb8497",
+      "name": "平城区大同古城墙景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "平城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6ba859ccb92ccd56",
+      "name": "云冈区晋华宫井下探秘游景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "云冈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5fc10426db8f2c6f",
+      "name": "浑源县北岳恒山景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "浑源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6070129a75d128e6",
+      "name": "平城区善化寺景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "平城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-eecf9200b3362922",
+      "name": "平城区华严寺景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "平城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-397f2a4fd107b698",
+      "name": "阳高县大泉山生态旅游区",
+      "city": "大同",
+      "province": "山西",
+      "district": "阳高县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fd50f24150b4f201",
+      "name": "天镇县慈云寺景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "天镇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6c70dd625063567b",
+      "name": "云州区梨园水庄嘉年华生态农业景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "云州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a45b9e8d8e518a54",
+      "name": "广灵县山水白羊旅游景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "广灵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9421eb577951745e",
+      "name": "左云县摩天岭景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "左云县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2cd2fa50e4de8d2f",
+      "name": "灵丘县空中草原旅游景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "灵丘县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d142d9c6f2d5bfd0",
+      "name": "云州区乌龙峡景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "云州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0c6ef2bf9a59d29b",
+      "name": "灵丘县猫山传统文化园景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "灵丘县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-58a1c9ea56ae90ef",
+      "name": "灵丘县花塔生态民俗景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "灵丘县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a54b5ffe941d6452",
+      "name": "云州区桑干河湿地公园景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "云州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b5b4b8fe061554f4",
+      "name": "阳高县镇边堡风景旅游区",
+      "city": "大同",
+      "province": "山西",
+      "district": "阳高县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-c3d78ce8f441907f",
+      "name": "灵丘县车河有机社区",
+      "city": "大同",
+      "province": "山西",
+      "district": "灵丘县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f25a63261949efc9",
+      "name": "阳高县守口堡风景旅游区",
+      "city": "大同",
+      "province": "山西",
+      "district": "阳高县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-aabfda0e9ac80ce1",
+      "name": "云州区土林生态旅游景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "云州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-56ac31176d22cb66",
+      "name": "灵丘县觉山寺旅游景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "灵丘县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-43e3a3aab430280a",
+      "name": "浑源县浑源州署景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "浑源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6ce25afba88d4815",
+      "name": "浑源县黄芪文化园景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "浑源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-425be4e539e01049",
+      "name": "广灵县广灵剪纸艺术博物馆",
+      "city": "大同",
+      "province": "山西",
+      "district": "广灵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-db850a5410838f9e",
+      "name": "云冈区大同煤矿万人坑遗址纪念馆",
+      "city": "大同",
+      "province": "山西",
+      "district": "云冈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9ef6480a9f48ae22",
+      "name": "平城区小石子景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "平城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-53ed2c08e760db8d",
+      "name": "平城区北魏印象嘉年华景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "平城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8d526b8d686edf8e",
+      "name": "平城区代王府景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "平城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2f5fcab7cf10799c",
+      "name": "灵丘县桃花山风景区",
+      "city": "大同",
+      "province": "山西",
+      "district": "灵丘县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7a17d116e2c8a6e9",
+      "name": "新荣区得胜堡(长城)文化旅游区",
+      "city": "大同",
+      "province": "山西",
+      "district": "新荣区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2b960cd8d8e0ad38",
+      "name": "应县木塔景区",
+      "city": "朔州",
+      "province": "山西",
+      "district": "应县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-525ae152d1e36edb",
+      "name": "右玉县右玉生态旅游景区",
+      "city": "朔州",
+      "province": "山西",
+      "district": "右玉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-091ad24ef74f5d89",
+      "name": "朔城区崇福寺景区",
+      "city": "朔州",
+      "province": "山西",
+      "district": "朔城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1573007115c5a50f",
+      "name": "怀仁市金沙滩生态旅游景区",
+      "city": "朔州",
+      "province": "山西",
+      "district": "怀仁市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8fbf7d2ce5828c3f",
+      "name": "平鲁区山西长良生态园景区",
+      "city": "朔州",
+      "province": "山西",
+      "district": "平鲁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-24a4b89a5872e08d",
+      "name": "怀仁市羲光农风生态旅游景区",
+      "city": "朔州",
+      "province": "山西",
+      "district": "怀仁市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ce54865a0c04e8ed",
+      "name": "怀仁市清凉山生态旅游景区",
+      "city": "朔州",
+      "province": "山西",
+      "district": "怀仁市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-cb71621d0c7e646d",
+      "name": "山阴县广武国际滑雪场景区",
+      "city": "朔州",
+      "province": "山西",
+      "district": "山阴县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-835",
+      "name": "忻州市五台山风景名胜区",
+      "city": "忻州",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "五台山风景名胜区",
+        "五台山风景区",
+        "五台山"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-762",
+      "name": "忻州市雁门关景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "代县",
+      "adcode": null,
+      "aliases": [
+        "雁门关景区",
+        "代县雁门关景区"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-e75f34a4af30cec5",
+      "name": "偏关县红门口地下长城景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "偏关县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e330338a988af67e",
+      "name": "繁峙县憨山文化旅游景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "繁峙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5fe841286b295925",
+      "name": "偏关县老牛湾景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "偏关县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9c6dd933584b19ee",
+      "name": "忻府区忻州古城",
+      "city": "忻州",
+      "province": "山西",
+      "district": "忻府区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-46e024cc6b8afbb5",
+      "name": "宁武县汾河源头景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "宁武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ccc5ef5f766c4775",
+      "name": "宁武县万年冰洞景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "宁武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-60a9a99ab5a2ccd7",
+      "name": "宁武县芦芽山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "宁武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7b0a3e959af7c58e",
+      "name": "原平市天涯山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "原平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-98dccf6f2c214d51",
+      "name": "定襄县河边民俗博物馆景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "定襄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-cb70cd2c22b73adc",
+      "name": "岢岚县宋家沟景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "岢岚县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4b66440359e36e6e",
+      "name": "忻府区禹王洞风景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "忻府区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-75d9b57219baf286",
+      "name": "繁峙县滹源景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "繁峙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-51491181e2b37122",
+      "name": "忻府区云中河景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "忻府区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2bbad898c15a0401",
+      "name": "静乐县天柱山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "静乐县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-112942d221075bf2",
+      "name": "忻府区苍龙山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "忻府区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-aaf3cb7834aab9ba",
+      "name": "岢岚县宋长城景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "岢岚县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7143235b20c750af",
+      "name": "保德县印象故城景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "保德县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-906e8a4d5e6308de",
+      "name": "五寨县五寨沟风景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "五寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e93f2867e1dd9aa7",
+      "name": "岢岚县岢岚古城景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "岢岚县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f16e990356114b5f",
+      "name": "原平市爱木图景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "原平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-75803009be97d973",
+      "name": "原平市柏枝山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "原平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0f3116b58d75eda3",
+      "name": "忻府区遗山园景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "忻府区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fcd930ba3f9159bb",
+      "name": "忻府区陀罗山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "忻府区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7d40a9f0cc6faf44",
+      "name": "代县杨家将忠武文化园景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "代县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b350b50a1009a4ba",
+      "name": "代县代州古城景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "代县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2030f141cc327300",
+      "name": "代县赵杲观景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "代县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a98a5f9610b95881",
+      "name": "宁武县悬空村景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "宁武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-75141c995b14b9f1",
+      "name": "宁武县宁化古城景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "宁武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b83f78d568fb99e9",
+      "name": "原平市野庄古村景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "原平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e815c081fa7073d5",
+      "name": "原平市大龙门牡丹山庄景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "原平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a0677b2fed17195f",
+      "name": "繁峙县龙虎山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "繁峙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-679048f044a78725",
+      "name": "河曲县黄河西口古渡景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "河曲县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b27c7d6f9a276b4d",
+      "name": "繁峙县公主文化旅游景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "繁峙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-75deb918c4b87bbb",
+      "name": "五台县森雅轩晋作木艺园景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "五台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-741d23d52a0b0d0d",
+      "name": "繁峙县韩庄长城景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "繁峙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-bf19e0730068a5bf",
+      "name": "忻府区貂蝉故里文化园景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "忻府区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fb11cf85df499942",
+      "name": "繁峙县秘磨岩景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "繁峙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5ef6a952ee29ac95",
+      "name": "定襄县七岩山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "定襄县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8a2e052bb640f2e6",
+      "name": "繁峙县桥儿沟景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "繁峙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e4fee9674622e43e",
+      "name": "繁峙县平型关景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "繁峙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-72f7c6705bdfea2f",
+      "name": "五台县五峰慧果沙棘产业园景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "五台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ccfa6c0fb2f0239c",
+      "name": "五台县徐向前元帅故居景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "五台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f15e7a7e27ec83f4",
+      "name": "宁武县马仑峡谷景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "宁武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-81d22f6d32ab92c9",
+      "name": "五台县驼梁景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "五台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e7d7cfe908cecf8b",
+      "name": "神池县荣庄子星河里景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "神池县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e325cc7caad41011",
+      "name": "神池县南山景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "神池县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-10715c0d8ba4fed7",
+      "name": "原平市高欢古战道景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "原平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-240a99ac2f808a4f",
+      "name": "代县白仁岩景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "代县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d5cd7bb10cdcbf35",
+      "name": "五台县百草绿源健康产业园景区",
+      "city": "忻州",
+      "province": "山西",
+      "district": "五台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0782e62f5d81f29a",
+      "name": "临县碛口景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "临县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-dd26724a25b18324",
+      "name": "兴县蔡家崖晋绥文化景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "兴县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-c53057cf5ceddf1d",
+      "name": "临县义居寺景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "临县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8040d75f84115eb0",
+      "name": "交城县玄中寺景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "交城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5d3ba630680c2640",
+      "name": "孝义市孝河湿地公园",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "孝义市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e05c806d25dc3982",
+      "name": "孝义市胜溪湖森林公园",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "孝义市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8d8a76d02d38cc1d",
+      "name": "汾阳市汾酒文化景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "汾阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0be75a65b09b4b99",
+      "name": "方山县北武当山风景名胜区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "方山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-00d3d39b62efd0c9",
+      "name": "汾阳市贾家庄文化生态旅游区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "汾阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-842e399613e1bb0a",
+      "name": "孝义市三皇庙景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "孝义市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a123ced0678b81c2",
+      "name": "交城县卦山景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "交城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-083162d84cb92995",
+      "name": "孝义市金龙山文化旅游景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "孝义市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-cabd04344d285c32",
+      "name": "兴县黑茶山四八烈士纪念地景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "兴县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7584e5cfbd1e923a",
+      "name": "离石区白马仙洞景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "离石区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6b3e0533e7b1c9f9",
+      "name": "临县正觉寺景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "临县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d0ffab37aeed7774",
+      "name": "临县南圪垛景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "临县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-00d2c11421bb3b60",
+      "name": "中阳县闹泥山庄景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "中阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-39201780666dd74c",
+      "name": "文水县刘胡兰纪念馆景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "文水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-67e5620c33f29197",
+      "name": "石楼县红军东征纪念馆景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "石楼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8a80ae2bcd36e5df",
+      "name": "岚县土豆花风景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "岚县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-819d81dbd76d23fd",
+      "name": "岚县白龙山景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "岚县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6e645feeefa86f60",
+      "name": "交城县如金温泉景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "交城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9d4324bb53cc3901",
+      "name": "文水县世泰湖景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "文水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-52173ef742c9ce8d",
+      "name": "汾阳市上林舍生态旅游景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "汾阳市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7a0195f405a431bc",
+      "name": "离石区千年旅游景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "离石区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ac6de5f8fac36692",
+      "name": "文水县苍儿会生态旅游区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "文水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-314276c232cbab12",
+      "name": "柳林县抖气河景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "柳林县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6e374b1681412984",
+      "name": "临县丛罗峪真武山景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "临县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fe5aa0d960e8a53c",
+      "name": "离石区彩家庄景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "离石区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5b12db19e54006c6",
+      "name": "离石区大东沟景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "离石区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f0ac2235de633a97",
+      "name": "交口县大麦郊红军东征文化旅游景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "交口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-cac916dfe6765b95",
+      "name": "石楼县黄河奇湾旅游景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "石楼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0924077b9e37ac85",
+      "name": "中阳县弓阳景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "中阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7aab03acf9801338",
+      "name": "中阳县神圪垯景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "中阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9cc2901b54b3edfa",
+      "name": "方山县于成龙廉政文化园景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "方山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ee035f6393286843",
+      "name": "兴县黄河奇石湾景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "兴县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6750d7daee2bceb7",
+      "name": "离石区王营庄农文旅科创小镇",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "离石区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5bd429bcd1cda315",
+      "name": "离石区安国寺景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "离石区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-22f1b8c9af80b42f",
+      "name": "孝义市仁义景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "孝义市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-c2441aaaaf1fd7ef",
+      "name": "中阳县阳坡景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "中阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-08a4439891181ce3",
+      "name": "中阳县阳坡塔景区",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "中阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9ffb5a7840412b72",
+      "name": "兴县蔚汾公园",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "兴县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fd905d89a85d4522",
+      "name": "兴县南山公园",
+      "city": "吕梁",
+      "province": "山西",
+      "district": "兴县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-778",
+      "name": "晋中市平遥古城景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "平遥县",
+      "adcode": null,
+      "aliases": [
+        "平遥古城景区",
+        "平遥县平遥古城景区",
+        "平遥古城"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-803",
+      "name": "晋中市绵山风景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "介休市",
+      "adcode": null,
+      "aliases": [
+        "绵山风景区",
+        "介休市绵山风景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26545",
+      "name": "晋中市乔家大院景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "祁县",
+      "adcode": null,
+      "aliases": [
+        "乔家大院景区",
+        "祁县乔家大院文化园区"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-498aa208a40fe8de",
+      "name": "榆次区小西沟文旅康养小镇",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9899f8060bb2e3b7",
+      "name": "榆次区后沟古村景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-16ab884c6a08b960",
+      "name": "榆次区乌金山景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7057bc531542cacd",
+      "name": "灵石县石膏山风景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "灵石县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-30bbe4ce3c1aefbc",
+      "name": "介休市张壁古堡景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "介休市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f567b98a2463cbc9",
+      "name": "榆次区九龙国际文化生态旅游区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4d3f63fa9e5d576e",
+      "name": "榆次区榆次老城景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1571961b1229c90a",
+      "name": "灵石县王家大院民居艺术馆",
+      "city": "晋中",
+      "province": "山西",
+      "district": "灵石县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b14ac627c0904405",
+      "name": "平遥县镇国寺景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "平遥县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2ed3a55ba2108a02",
+      "name": "榆次区常家庄园",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e8bcd11047d3394c",
+      "name": "平遥县双林寺景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "平遥县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-416ac8d0cf5a6866",
+      "name": "灵石县红崖峡谷景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "灵石县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-c7b118f416dd78c9",
+      "name": "昔阳县大寨景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "昔阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ef1b5e2d91654440",
+      "name": "左权县麻田八路军总部纪念馆景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "左权县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4595296324f013a6",
+      "name": "左权县太行龙泉旅游区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "左权县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-27d79a7363ec598d",
+      "name": "祁县昭馀古城茶商文化旅游区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "祁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b0eb5db7474be6c9",
+      "name": "榆次区潇河莲花湾景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-14d1ed171ef13c1b",
+      "name": "寿阳县寿阳方山景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "寿阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b1292787d90cfa01",
+      "name": "太谷区鑫炳记非遗文化园景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "太谷区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-cb576a8883f52cc7",
+      "name": "平遥县晋中战役博物馆景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "平遥县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b3c32bb8438d4f77",
+      "name": "平遥县横坡古村生态旅游区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "平遥县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6729fe4e821efcc7",
+      "name": "平遥县牛肉文化产业园",
+      "city": "晋中",
+      "province": "山西",
+      "district": "平遥县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-16cf6799a5c66e4d",
+      "name": "太谷区广誉远中医药文化产业园",
+      "city": "晋中",
+      "province": "山西",
+      "district": "太谷区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4b5727a46f55355f",
+      "name": "介休市虹霁寺景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "介休市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6a72409612ea4888",
+      "name": "太谷区润月山庄景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "太谷区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-bd56977b6447deed",
+      "name": "和顺县天凯庄园旅游景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "和顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-31c16798e4584f88",
+      "name": "太谷区阳邑小镇",
+      "city": "晋中",
+      "province": "山西",
+      "district": "太谷区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a58fe9465a69b6c3",
+      "name": "榆次区明乐庄园",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ac7292adfc316ab8",
+      "name": "榆次区小五台庄园旅游景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e3b43a1043cf9b55",
+      "name": "介休市南庄古村旅游区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "介休市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d1fa0d1aa2affab9",
+      "name": "榆次区黄土农言文化旅游区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-543804ed308b913c",
+      "name": "太谷区美宝山庄景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "太谷区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e6b5569a8f04f923",
+      "name": "榆次区老西醋博园旅游园区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4721880942dbf99a",
+      "name": "灵石县王家庄园景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "灵石县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-47963afa2c71060c",
+      "name": "左权县莲花岩景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "左权县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-bc40f050eaff390b",
+      "name": "左权县日月星风景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "左权县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6f67cb4e744e4b25",
+      "name": "左权县晋冀鲁豫边区临时参议会旧址纪念馆",
+      "city": "晋中",
+      "province": "山西",
+      "district": "左权县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-dc22c84bec5da2b0",
+      "name": "昔阳县石马寺景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "昔阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-385a8ae8f6461a79",
+      "name": "寿阳县龙栖湖景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "寿阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-cbce665bd0f41daa",
+      "name": "寿阳县祁寯藻故里景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "寿阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-32fc6c69db726f9d",
+      "name": "祁县红海玻璃文化艺术园",
+      "city": "晋中",
+      "province": "山西",
+      "district": "祁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-15d61124f057b02c",
+      "name": "昔阳县西南沟古村景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "昔阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-455122361ce8e1c7",
+      "name": "榆次区新星博学苑景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e41108707d4a0822",
+      "name": "介休市坂地农旅生态文化园",
+      "city": "晋中",
+      "province": "山西",
+      "district": "介休市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e4a561b06d82971e",
+      "name": "榆次区什贴古镇旱垣农耕文化园景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "榆次区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1580d271b750f2fe",
+      "name": "灵石县介山风景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "灵石县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0d5cd821381475eb",
+      "name": "昔阳县那年昔阳文化旅游景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "昔阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0710a29dd9dfa22c",
+      "name": "平遥县平遥源景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "平遥县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-004fd45f8e03a6c3",
+      "name": "寿阳县燕州小镇景区",
+      "city": "晋中",
+      "province": "山西",
+      "district": "寿阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1b475ecf7d7709f3",
+      "name": "盂县藏山旅游风景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "盂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-23adf1b0a097d9ae",
+      "name": "城区阳泉记忆·1947文化园",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8b3a6e0c66774d46",
+      "name": "城区小河古村评梅景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1530be64f42f300e",
+      "name": "盂县华北奕丰生态园",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "盂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a731e54a2dea1cf2",
+      "name": "盂县大汖温泉旅游度假景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "盂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8f73821b583e3e43",
+      "name": "郊区桃林沟景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "郊区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-85469ff954b3f249",
+      "name": "郊区翠枫山自然风景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "郊区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-3d9a324841cca73f",
+      "name": "平定县娘子关景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ee4caab65533d15a",
+      "name": "平定县红岩岭风景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6d8d7a541d1bc230",
+      "name": "盂县水神山景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "盂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b3cffebb87f5ef8a",
+      "name": "盂县大汖古村景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "盂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-98c378678a88a91c",
+      "name": "郊区狼峪抗战遗址公园",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "郊区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9cfa05b414db0fce",
+      "name": "平定县董寨龙潭峡谷景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8ec88547cbbaea5c",
+      "name": "盂县藏山翠谷景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "盂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-eaec0f75f0f57c60",
+      "name": "平定县固关长城景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1ce253affca1d8ef",
+      "name": "平定县平西抗战文化园",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0898bd2c91e96c00",
+      "name": "平定县瓦岭村柏岭山景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ffea4d62bb5a3482",
+      "name": "平定县上艾莲花山景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6926e674b8b54880",
+      "name": "平定县南庄抗战地道景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-663700b9ae0d6a81",
+      "name": "平定县七亘大捷景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0cb4dc8502bb5bff",
+      "name": "矿区银圆山庄景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "矿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-c32adeb7fd2991c9",
+      "name": "郊区关王庙景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "郊区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ed52fa9ceae74e64",
+      "name": "平定县冠山景区",
+      "city": "阳泉",
+      "province": "山西",
+      "district": "平定县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26271",
+      "name": "长治市太行山大峡谷八泉峡景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "壶关县",
+      "adcode": null,
+      "aliases": [
+        "太行山大峡谷八泉峡景区",
+        "壶关县太行山大峡谷八泉峡景区"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-9c096bfbfaac2e30",
+      "name": "壶关县欢乐太行谷景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "壶关县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-48cedd635815ab34",
+      "name": "上党区振兴小镇景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "上党区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5e47142d9ba56f29",
+      "name": "黎城县黄崖洞文化旅游区",
+      "city": "长治",
+      "province": "山西",
+      "district": "黎城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e45432c4925a1aa3",
+      "name": "平顺县太行水乡·赤壁悬流景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "平顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-901c591879e20121",
+      "name": "黎城县洗耳河景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "黎城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1eaee00145c36976",
+      "name": "武乡县八路军太行纪念馆景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "武乡县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d72f03a522464962",
+      "name": "武乡县太行溶洞风景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "武乡县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-05ceda5d0124d473",
+      "name": "襄垣县仙堂山景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "襄垣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fe644fc97a95f652",
+      "name": "武乡县八路军文化园景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "武乡县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a6a8fbfbd82d2957",
+      "name": "平顺县通天峡景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "平顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ecf476fe4dd00d85",
+      "name": "壶关县太行山大峡谷景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "壶关县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-305b19f6cd670eb1",
+      "name": "平顺县天脊山景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "平顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-bad95623d35643d6",
+      "name": "武乡县鲁艺下北漳旧址景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "武乡县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-dcc4e9d40332d54c",
+      "name": "沁源县宝灵山风景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "沁源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-42c44e64b86952ce",
+      "name": "潞州区漳泽湖国家城市湿地公园",
+      "city": "长治",
+      "province": "山西",
+      "district": "潞州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a449f4832026e351",
+      "name": "平顺县上党中药材文化园景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "平顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-42e4634c0f17a5bb",
+      "name": "潞州区太行军工文化园(刘伯承工厂旧址)",
+      "city": "长治",
+      "province": "山西",
+      "district": "潞州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e669cbefe9c0cc8f",
+      "name": "沁县二郎山景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "沁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-54a11d312a7c73e7",
+      "name": "长子县仙翁山木化石景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "长子县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-abbbf8543d018be4",
+      "name": "长子县潞酒文化园景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "长子县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-cb7f90cb0145e58f",
+      "name": "长子县紫云山景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "长子县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b9f6d0b021aac494",
+      "name": "沁源县丹雀小镇景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "沁源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-38763cf95a4574fe",
+      "name": "沁源县灵空山",
+      "city": "长治",
+      "province": "山西",
+      "district": "沁源县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f88de70913d16155",
+      "name": "黎城县丹泉小镇",
+      "city": "长治",
+      "province": "山西",
+      "district": "黎城县",
+      "adcode": null,
+      "aliases": [
+        "黎城县丹泉小镇景区"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-64db4cb24b3f2d56",
+      "name": "屯留区石泉海田园艺术庄园",
+      "city": "长治",
+      "province": "山西",
+      "district": "屯留区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f23fe77f2db626bb",
+      "name": "黎城县四方山景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "黎城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-13c9682c94266023",
+      "name": "屯留区老爷山景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "屯留区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-c0bae67e5220a99a",
+      "name": "潞城区八路军总部北村旧址景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "潞城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-083331e38d311b6a",
+      "name": "长子县九连环景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "长子县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-124f3c3ba3763e4a",
+      "name": "武乡县八路军总部王家峪旧址景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "武乡县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4dfd2c6f583817df",
+      "name": "潞城区神头之战纪念园景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "潞城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-49d2aabec568b899",
+      "name": "壶关县常平温泉小镇景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "壶关县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6d3634b9b39eaaa9",
+      "name": "壶关县太行双龙谷景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "壶关县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-66a26377cd054915",
+      "name": "武乡县八路军总部砖壁旧址景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "武乡县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-39e98f73ebb768c9",
+      "name": "沁县走马岭景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "沁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9daa38b4667e99e0",
+      "name": "平顺县九天圣母庙景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "平顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-75c1d8abca64f3a4",
+      "name": "潞州区神农峰景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "潞州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-26f44e44fdb8577d",
+      "name": "上党区五凤楼景区",
+      "city": "长治",
+      "province": "山西",
+      "district": "上党区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-825",
+      "name": "晋城市皇城相府生态文化旅游区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": [
+        "皇城相府生态文化旅游区",
+        "阳城县皇城相府生态文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-149214f2998b4a22",
+      "name": "阳城县析城山景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-efa7eb9b434f51b9",
+      "name": "城区司徒小镇景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1d6b74ee704aa619",
+      "name": "泽州县大阳古镇景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ee13a5280c5e92e9",
+      "name": "高平市羊头山炎帝文化旅游区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7fb7e3972c74d182",
+      "name": "沁水县湘峪古堡景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "沁水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-16d7964665194158",
+      "name": "阳城县郭峪古城景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fc55e4ba57d5f378",
+      "name": "阳城县海会书院景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9c7513ed9f7f8717",
+      "name": "陵川县太行山王莽岭景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-945fa17dde49bd07",
+      "name": "高平市炎帝陵生态文化旅游区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-130931dcab5f0fea",
+      "name": "泽州县珏山景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-bfa66af007b05aaf",
+      "name": "阳城县蟒河景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1d65bed2a86ee8f4",
+      "name": "沁水县柳氏民居景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "沁水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-727aef56af3edba3",
+      "name": "沁水县历山原生态农耕文化旅游区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "沁水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2a9b334b6581f7f8",
+      "name": "阳城县天官王府景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9547ee787dbca056",
+      "name": "高平市良户景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a5d90baa8d0eba2f",
+      "name": "陵川县金翠丈河旅游风景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1df36c8b9c011663",
+      "name": "城区古书院创意文化旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a734602ea7b3de30",
+      "name": "陵川县好梦松庙▪太行驿站旅游风景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-60dfbabbd66687d8",
+      "name": "泽州县晋钢智造工业旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-c548335a5d8ac256",
+      "name": "陵川县锡崖沟水镇景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d3fe7e06f02f99dc",
+      "name": "陵川县自在荒野旅游风景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8724d769b0632993",
+      "name": "泽州县晋城中科环保科普园",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7be939c502ebaa61",
+      "name": "陵川县古驿浙水旅游风景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4c727bcea9fd2912",
+      "name": "泽州县二十里铺旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-280a2870982dd669",
+      "name": "阳城县鹿鸣谷景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7df83bfc056a00dc",
+      "name": "阳城县中华山根祖文化旅游区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-32e538ed47e1c0d1",
+      "name": "沁水县赵树理故居文化旅游区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "沁水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4dfbf8cb802be732",
+      "name": "沁水县鹿台山景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "沁水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-06889a1d2e13f142",
+      "name": "阳城县太行茱萸湾景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2210a033b77e52ff",
+      "name": "陵川县七彩太行旅游区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-584224db6876b57d",
+      "name": "高平市丹朱岭工业旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-33b7e0411b0c3935",
+      "name": "高平市七佛山旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b75d222cabbd0267",
+      "name": "高平市釜山景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-977f5930aed16c6c",
+      "name": "城区卧龙山旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-595e32ee219d745e",
+      "name": "阳城县动感横河景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-aefb876666b6aaf2",
+      "name": "陵川县黄围山景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a1d7ab1928f9725c",
+      "name": "高平市喜镇苏庄景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4b87cf653e172bc5",
+      "name": "高平市卧龙湾景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fb2182a759699832",
+      "name": "泽州县高都古镇景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-70b87062294b9dba",
+      "name": "阳城县町店战斗纪念园景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a00a3e80b3c22c36",
+      "name": "泽州县山里泉景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-b8e024823dbe9a2d",
+      "name": "阳城县砥洎城景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-3753eb3a4d59b58c",
+      "name": "阳城县布政李府景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f0d2625e8a2765e6",
+      "name": "泽州县可寒山旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9eec65c344cec51c",
+      "name": "阳城县孙文龙纪念馆",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ea73c512f41a7530",
+      "name": "高平市大粮山景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8ca2dbc6bfb2e4e2",
+      "name": "泽州县聚寿山景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "泽州县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-40f271445e4267ff",
+      "name": "高平市清云寺生态公园景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fc6f18194288460a",
+      "name": "阳城县小尖山景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-de0e4cd4f46f27b4",
+      "name": "阳城县河阳商道古镇景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a513f0f2f7f491ad",
+      "name": "高平市长平之战纪念馆景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0ccb27e365a9421a",
+      "name": "高平市古香中庙景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "高平市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-db5f3e7441acba2d",
+      "name": "阳城县三利生态园旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-64681e6e16c07b84",
+      "name": "阳城县阳之源醋文化工业园(源源醋业景区)",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4ab7b1db991efb67",
+      "name": "阳城县画家圪塔旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e72a8aeec6b1b10f",
+      "name": "阳城县西山旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-15f80441c6c9d345",
+      "name": "阳城县红色枪杆旅游景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "阳城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-775bf172c1cb2dee",
+      "name": "陵川县秦家庄田园康养景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-bbbad937e06eddd3",
+      "name": "陵川县太行秘境葫芦谷景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f7703b65e558629d",
+      "name": "陵川县西溪文化旅游区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-296dccd8b3ddebc9",
+      "name": "沁水县太岳抗日根据地(东西峪)旧址",
+      "city": "晋城",
+      "province": "山西",
+      "district": "沁水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2c918d4307d061cb",
+      "name": "沁水县胡家掌十六院",
+      "city": "晋城",
+      "province": "山西",
+      "district": "沁水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2f0d33183d7f38b3",
+      "name": "陵川县凤凰欢乐谷景区",
+      "city": "晋城",
+      "province": "山西",
+      "district": "陵川县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-757",
+      "name": "临汾市洪洞大槐树寻根祭祖园旅游景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "洪洞县",
+      "adcode": null,
+      "aliases": [
+        "洪洞大槐树寻根祭祖园旅游景区",
+        "洪洞大槐树寻根祭祖园景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-749",
+      "name": "临汾市云丘山景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "乡宁县",
+      "adcode": null,
+      "aliases": [
+        "云丘山景区",
+        "乡宁县云丘山景区"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-e7e8cac7511be840",
+      "name": "黄河壶口瀑布旅游区(山西省临汾市)",
+      "city": "临汾",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4796f84bc85b284f",
+      "name": "尧都区尧帝陵景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "尧都区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6ad144b618dc1b28",
+      "name": "霍州市霍州署景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "霍州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0830b76003e294f1",
+      "name": "霍州市中镇霍山七里峪景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "霍州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7136393a4635d27d",
+      "name": "乡宁县戎子酒庄景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "乡宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ac45014fd761913e",
+      "name": "襄汾县尧京酒庄",
+      "city": "临汾",
+      "province": "山西",
+      "district": "襄汾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fcfde3cbd0ee90b9",
+      "name": "襄汾县荷花小镇旅游景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "襄汾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e4042f9e26fbfdfb",
+      "name": "永和县黄河乾坤湾景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "永和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-25ff16f5a78a0dbc",
+      "name": "襄汾县龙澍峪旅游景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "襄汾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f94717124093a82d",
+      "name": "尧都区尧庙-华门景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "尧都区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7f542cd4d938c967",
+      "name": "蒲县柏山东岳庙",
+      "city": "临汾",
+      "province": "山西",
+      "district": "蒲县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1b61486b5f73d519",
+      "name": "古县牡丹文化旅游景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "古县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0fc135db96c3baa8",
+      "name": "侯马市彭真故居纪念馆",
+      "city": "临汾",
+      "province": "山西",
+      "district": "侯马市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a99fe44bce574385",
+      "name": "曲沃县晋园景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "曲沃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5be6bf70337b510b",
+      "name": "汾河文化生态景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4e538a7bb36faa58",
+      "name": "吉县人祖山景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "吉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-3a38152ab6cbe9f0",
+      "name": "曲沃县晋国博物馆",
+      "city": "临汾",
+      "province": "山西",
+      "district": "曲沃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f452e6d490cc7a0e",
+      "name": "隰县小西天景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "隰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-eba52c2d5f9128a1",
+      "name": "洪洞县广胜寺景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "洪洞县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5991027843832412",
+      "name": "安泽县小李村太岳行署旧址景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "安泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-265835e005623b6c",
+      "name": "曲沃县建邦·通才钢铁冶金公园",
+      "city": "临汾",
+      "province": "山西",
+      "district": "曲沃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d2d137a6a11cb033",
+      "name": "隰县中国梨博园景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "隰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a849eeba0c196331",
+      "name": "霍州市冯南垣景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "霍州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-985ebcdba2bf472a",
+      "name": "洪洞县中镇霍山兴唐寺景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "洪洞县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-201d56564415c85d",
+      "name": "襄汾县唐人居家居文化园景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "襄汾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-47400f7fb20e72dc",
+      "name": "乡宁县峰岭景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "乡宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9a474dc732568236",
+      "name": "浮山县寨圪塔康养景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "浮山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-04c6316f00ad1dbc",
+      "name": "大宁县马斗关景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "大宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d347150255e053ab",
+      "name": "汾西县师家沟景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "汾西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-3a93f33622ced5d6",
+      "name": "襄汾县丁陶风情街文化旅游景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "襄汾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-55d563b1b48a6bef",
+      "name": "安泽县荀子文化园",
+      "city": "临汾",
+      "province": "山西",
+      "district": "安泽县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-9a4bf315eafd0e95",
+      "name": "襄汾县山西光大工业旅游示范园区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "襄汾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-95222f46b66c0f95",
+      "name": "曲沃县石桥堡红色文化景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "曲沃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-6d9cf1a654ec250a",
+      "name": "曲沃县磨盘岭休闲农业观光园",
+      "city": "临汾",
+      "province": "山西",
+      "district": "曲沃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2f7f7cf89acab954",
+      "name": "曲沃县朝阳沟景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "曲沃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-688c1dae672a7e4b",
+      "name": "曲沃县诗经山水景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "曲沃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-4d97067d1b4a9051",
+      "name": "曲沃县春秋晋国城景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "曲沃县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-74ba167558f045a0",
+      "name": "翼城县佛爷山景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "翼城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1ae511d3c5ebdb6a",
+      "name": "吉县克难城旅游区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "吉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a5c3249a20d4e610",
+      "name": "翼城县翼城古城景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "翼城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-2a7f33485a511461",
+      "name": "洪洞县红军八路军纪念馆",
+      "city": "临汾",
+      "province": "山西",
+      "district": "洪洞县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-aba0f8b6082920e9",
+      "name": "洪洞县明代监狱景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "洪洞县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-24bf5d3630e98796",
+      "name": "霍州市许村朱家大院景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "霍州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-49042ae77ee17504",
+      "name": "浮山县东陈古村落景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "浮山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-bc7d1f11c5d2d90d",
+      "name": "襄汾县丁村民俗博物馆景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "襄汾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-514b85ee86de30cb",
+      "name": "古县霍山云顶小镇生态旅游景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "古县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-132096a0131d48ee",
+      "name": "永和县楼山景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": "永和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d9626ebc65811b8e",
+      "name": "临汾经济开发区甘亭智造工业园景区",
+      "city": "临汾",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-c273645356dcef87",
+      "name": "关公故里文化旅游景区",
+      "city": "运城",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "运城关公故里文化旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-ff5666b8613a1419",
+      "name": "永济市尧王台景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "永济市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-53dd62ead5f57c0b",
+      "name": "盐湖区凤凰谷景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "盐湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1e17f0e5e0cbe88d",
+      "name": "万荣县后土祠景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "万荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e81e2fd4a18277cb",
+      "name": "垣曲县望仙大峡谷景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "垣曲县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-341bc94272aad759",
+      "name": "盐湖区舜帝陵景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "盐湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-d33dc303af2ab97d",
+      "name": "河津市黄河大梯子崖景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "河津市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7f806218cd4f7f39",
+      "name": "河津市黄河龙门景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "河津市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-97d3f4a7c4fbe6f1",
+      "name": "夏县堆云洞景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "夏县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-153e61730c340697",
+      "name": "夏县司马光祠景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "夏县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f867a84461acc848",
+      "name": "运城盐湖景区",
+      "city": "运城",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7053bcad3ab3e063",
+      "name": "新绛县绛州署景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "新绛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5a5967671c654d77",
+      "name": "芮城县永乐宫景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "芮城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-89e5e57bccb281dd",
+      "name": "万荣县李家大院景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "万荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-853faa5d1daa12cd",
+      "name": "永济市普救寺景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "永济市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-3442676f037c77c4",
+      "name": "芮城县大禹渡黄河景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "芮城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a940b448d960747e",
+      "name": "永济市神潭大峡谷景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "永济市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-76e11db1f819cb85",
+      "name": "芮城县圣天湖景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "芮城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-022df6af1d063a0b",
+      "name": "垣曲县历山景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "垣曲县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-3b1f01177ae246f7",
+      "name": "永济市鹳雀楼景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "永济市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-061d6618259e691f",
+      "name": "永济市五老峰景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "永济市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a267083e733cec84",
+      "name": "稷山县板枣公园景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "稷山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-dc67ca64ea28cf8b",
+      "name": "绛县绛北大峡谷景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "绛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-697251eaae036d6d",
+      "name": "盐湖区河东池盐文化博览园景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "盐湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e3f430b5fc6b0354",
+      "name": "芮城县城隍庙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "芮城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-5bf9676267457b05",
+      "name": "河津市古今天下景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "河津市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f85715299c6e42f6",
+      "name": "稷山县大佛寺景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "稷山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-522c16cf04808b95",
+      "name": "临猗县临晋县衙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "临猗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-21ef97134c74a239",
+      "name": "夏县格瑞特庄园景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "夏县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-e9158393fcce7472",
+      "name": "平陆县周仓文化园景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "平陆县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-69e620be69c37d84",
+      "name": "夏县瑶台山景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "夏县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-25b52edf10d933eb",
+      "name": "闻喜县建龙钢铁文化创意园景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "闻喜县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a2fdf4819a7c4f2b",
+      "name": "芮城县印象风陵渡景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "芮城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f04d28cc6d280bc7",
+      "name": "万荣县孤峰山景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "万荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8c02d994174fb45e",
+      "name": "新绛县龙兴寺景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "新绛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-23038012554d2b1d",
+      "name": "芮城县西侯度遗址景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "芮城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-695bf27472ac9bc1",
+      "name": "万荣县万泉文庙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "万荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f6d11dd6703c16aa",
+      "name": "闻喜县中华宰相村景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "闻喜县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-436469d9a238a516",
+      "name": "万荣县飞云楼景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "万荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-eae66801b0f398fe",
+      "name": "盐湖区常平关帝家庙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "盐湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ffef55d7da1e3420",
+      "name": "万荣县薛瑄故里景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "万荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-8629ced336cdba30",
+      "name": "稷山县稷王庙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "稷山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-3df2223b24aaa58e",
+      "name": "新绛县福胜寺景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "新绛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-f408bb3e582f35cd",
+      "name": "万荣县稷王庙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "万荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-1e91af5184f5dc28",
+      "name": "新绛县白台寺景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "新绛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ea122975b45346e6",
+      "name": "绛县紫云寺景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "绛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-455a8476ffaa7985",
+      "name": "临猗县傅作义故居景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "临猗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-a14bd3105a4610bb",
+      "name": "永济市蒲津渡遗址博物馆景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "永济市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-7dc6d9ccda9c7fd4",
+      "name": "新绛县绛州文庙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "新绛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-ecefa95a2108eb7d",
+      "name": "万荣县黄河文化雕塑博览园景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "万荣县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-fc158d47cce26a80",
+      "name": "盐湖区关王庙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "盐湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-0148c5b0ac295fba",
+      "name": "河津市真武庙景区",
+      "city": "运城",
+      "province": "山西",
+      "district": "河津市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanxi-493823aa77129edc",
+      "name": "晋祠博物馆",
+      "city": "太原",
+      "province": "山西",
+      "district": "晋源区",
+      "adcode": null,
+      "aliases": [
+        "晋祠",
+        "太原市晋祠博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-shanxi-340fb0b9bc7f2840",
+      "name": "山西博物院",
+      "city": "太原",
+      "province": "山西",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "晋博"
+      ]
+    }
+  ]
+}

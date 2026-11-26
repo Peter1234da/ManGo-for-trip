@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>偏好记忆</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-sheet); color: var(--ink); font-family: var(--font-sans);">
+
+  <div class="mg-topbar" style="padding-top: 12px;">
+    <div class="mg-topbar__lead"><a href="Settings.dc.html" class="mg-icon-btn mg-press" aria-label="返回设置"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></div>
+    <div style="font-size: 16px; line-height: 20px; font-weight: 600;">偏好记忆</div>
+    <div class="mg-topbar__trail"></div>
+  </div>
+
+  <div style="flex: 1; overflow: hidden; padding: 8px 16px 24px;">
+    <div class="mg-group">
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">让 ManGo 记住偏好</span><span class="mg-cell__sub">从对话里学，每次记下都会在对话里告诉你</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="让 ManGo 记住偏好"></button></div>
+    </div>
+
+    <div class="mg-section-label">出行</div>
+    <div class="mg-group" style="margin-top: 0;">
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">不坐索道</span><span class="mg-cell__sub">来自 今天 的对话</span></span><button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="删除这条：不坐索道"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></div>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">喜欢人少、能慢慢走的地方</span><span class="mg-cell__sub">来自 10/18 的对话</span></span><button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="删除这条：喜欢人少"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></div>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">飞机选靠窗座位</span><span class="mg-cell__sub">你手动添加</span></span><button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="删除这条：靠窗座位"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></div>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">两人每天预算 ¥800 以内</span><span class="mg-cell__sub">来自 10/20 的对话</span></span><button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="删除这条：每天预算"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></div>
+    </div>
+
+    <div class="mg-section-label">吃</div>
+    <div class="mg-group" style="margin-top: 0;">
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">少辣</span><span class="mg-cell__sub">来自 10/20 的对话</span></span><button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="删除这条：少辣"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></div>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">早上要有咖啡</span><span class="mg-cell__sub">你手动添加</span></span><button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="删除这条：早上咖啡"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></div>
+    </div>
+
+    <div class="mg-section-label">同行的人</div>
+    <div class="mg-group" style="margin-top: 0;">
+      <div class="mg-cell"><span class="mg-initial" style="background: var(--mango-cream); color: var(--ink);">林</span><span class="mg-cell__main"><span class="mg-cell__title">小林 · 喜欢拍照</span><span class="mg-cell__sub">排行程时留出拍照时间</span></span><button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="删除这条：小林喜欢拍照"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></div>
+      <button class="mg-cell" type="button"><span class="mg-initial"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 18px; height: 18px;"><path d="M12 5v14M5 12h14"/></svg></span><span class="mg-cell__main"><span class="mg-cell__title">手动添加一条</span></span></button>
+    </div>
+
+    <div class="mg-group">
+      <button class="mg-cell mg-cell--danger" type="button"><span class="mg-cell__main"><span class="mg-cell__title">清空全部记忆</span></span></button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

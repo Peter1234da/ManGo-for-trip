@@ -1,0 +1,347 @@
+{
+  "sources": [
+    {
+      "url": "https://www.mingshisanling.com/ticket.html",
+      "title": "明十三陵分陵定价与季节参考",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：淡季为当年11月1日至次年3月31日\n摘要：网站列旺季4/1—10/31、淡季11/1—次年3/31；长陵旺45/淡30元，定陵60/40元，昭陵与神路均30/20元，四处分列，不是同一通票。\n原文短引：淡季：8：30～17：00\n摘要：网站预约页写旺季8:00—17:30、淡季8:30—17:00，但未给独立停检；较新媒体转载另称营业换季10/8、16:30止检。两种口径保留，不把票价换季等同营业换季。",
+      "sourceType": "operator",
+      "author": "明十三陵景区网站",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "price",
+          "text": "网站列旺季4/1—10/31、淡季11/1—次年3/31；长陵旺45/淡30元，定陵60/40元，昭陵与神路均30/20元，四处分列，不是同一通票。",
+          "quote": "淡季为当年11月1日至次年3月31日",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "opening_hours",
+          "text": "网站预约页写旺季8:00—17:30、淡季8:30—17:00，但未给独立停检；较新媒体转载另称营业换季10/8、16:30止检。两种口径保留，不把票价换季等同营业换季。",
+          "quote": "淡季：8：30～17：00",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.mingshisanling.com/page/ticket_notice.html",
+      "title": "明十三陵购票须知｜优惠与窗口",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：旺季成人票价\n摘要：购票表列长陵旺季半价22元、淡季15元；定陵30/20，昭陵和神路15/10。长陵22元按原表保留，不自行算成22.5元；当前商品再核。\n原文短引：全日制大学本科及以下学历学生\n摘要：须知列6岁以上至18岁、本科及以下全日制学生、社保金领取者、港澳台青少年凭证半价；≤6岁或≤1.2米儿童、现役军人、离休、残疾及指定养老卡等免票，老人写60岁以上，含60边界另核。\n原文短引：以上均需本人持有效证件到窗口办理\n摘要：以上优待要求本人持有效证件到窗口；页面列十三陵购票8:30—16:30，未标季节。退改、放票、证件线上操作与联票有效期未说明。",
+      "sourceType": "operator",
+      "author": "明十三陵景区网站",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "price",
+          "text": "购票表列长陵旺季半价22元、淡季15元；定陵30/20，昭陵和神路15/10。长陵22元按原表保留，不自行算成22.5元；当前商品再核。",
+          "quote": "旺季成人票价",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "price",
+          "text": "须知列6岁以上至18岁、本科及以下全日制学生、社保金领取者、港澳台青少年凭证半价；≤6岁或≤1.2米儿童、现役军人、离休、残疾及指定养老卡等免票，老人写60岁以上，含60边界另核。",
+          "quote": "全日制大学本科及以下学历学生",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "pitfall",
+          "text": "以上优待要求本人持有效证件到窗口；页面列十三陵购票8:30—16:30，未标季节。退改、放票、证件线上操作与联票有效期未说明。",
+          "quote": "以上均需本人持有效证件到窗口办理",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.mingshisanling.com/page/bus_line.html",
+      "title": "明十三陵接近交通｜自驾与公交线索",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：直行长陵、左转定陵和昭陵\n摘要：网站自驾指引：G6至昌平西关环岛，北入京银路后转昌赤路，经神路、七孔桥至岔路，直行长陵，左转定陵昭陵。不是四处步行连通或同一停车入口。\n原文短引：德胜门乘坐872路公交车直达明十三陵\n摘要：网站列德胜门872至十三陵，德胜门西345快到西环南路换872/878/昌67；地铁仅写昌平线西山口，未给最后接驳。线路未标日期，班次末班、准确下车站和地铁后续待核。",
+      "sourceType": "operator",
+      "author": "明十三陵景区网站",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "transport",
+          "text": "网站自驾指引：G6至昌平西关环岛，北入京银路后转昌赤路，经神路、七孔桥至岔路，直行长陵，左转定陵昭陵。不是四处步行连通或同一停车入口。",
+          "quote": "直行长陵、左转定陵和昭陵",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "transport",
+          "text": "网站列德胜门872至十三陵，德胜门西345快到西环南路换872/878/昌67；地铁仅写昌平线西山口，未给最后接驳。线路未标日期，班次末班、准确下车站和地铁后续待核。",
+          "quote": "德胜门乘坐872路公交车直达明十三陵",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://item.btime.com/477p0cq45gm8ciqrip308oqrkmm",
+      "title": "十三陵运营时间更新转载｜10月8日起口径",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：停止售检票时间：16:30\n摘要：北京时间所载昌平文旅运营表：长陵、定陵、昭陵、神路10/8—次年3/31为8:30—17:00，16:30停止售检票。原页未显示发布日期，具体年份和出行日仍待运营方复核。\n原文短引：也可在景区现场窗口购票\n摘要：该运营表列昌平文旅集团微信渠道、小程序和官方抖音，也可现场窗口买票；仅普通景区购票渠道参考，不套用到景陵等预约讲解项目。",
+      "sourceType": "other",
+      "author": "北京时间（载昌平文旅集团运营表）",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "opening_hours",
+          "text": "北京时间所载昌平文旅运营表：长陵、定陵、昭陵、神路10/8—次年3/31为8:30—17:00，16:30停止售检票。原页未显示发布日期，具体年份和出行日仍待运营方复核。",
+          "quote": "停止售检票时间：16:30",
+          "status": "unverified",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "pitfall",
+          "text": "该运营表列昌平文旅集团微信渠道、小程序和官方抖音，也可现场窗口买票；仅普通景区购票渠道参考，不套用到景陵等预约讲解项目。",
+          "quote": "也可在景区现场窗口购票",
+          "status": "unverified",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202512/t20251221_4354344.html",
+      "title": "景陵2025开放报道｜预约陵寝与常规陵区区别",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：参观需跟随园区讲解进行\n摘要：2025/12/21政府门户转载报道：长陵、定陵、昭陵、神路常规开放；康陵、永陵、思陵、景陵需预约。景陵自12/22起线上预约讲解并随讲解参观；2026实际场次价格另核，不据此认为13陵全部可自由进入。",
+      "sourceType": "other",
+      "author": "北京市政府门户转载北京日报",
+      "publishedAt": "2025-12-21",
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "pitfall",
+          "text": "2025/12/21政府门户转载报道：长陵、定陵、昭陵、神路常规开放；康陵、永陵、思陵、景陵需预约。景陵自12/22起线上预约讲解并随讲解参观；2026实际场次价格另核，不据此认为13陵全部可自由进入。",
+          "quote": "参观需跟随园区讲解进行",
+          "status": "unverified",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.mingshisanling.com/mausoleum.html?c_id=1",
+      "title": "长陵看点｜建筑与祾恩殿",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：建筑规模最大、营建时间最早\n摘要：长陵网站介绍突出建筑规模及早期营建，景点展示含祾恩殿、明楼、龙趺碑亭；用于建筑观察路线，不把图示建筑当作当日室内开放或可登楼承诺。",
+      "sourceType": "operator",
+      "author": "明十三陵景区网站",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "features",
+          "text": "长陵网站介绍突出建筑规模及早期营建，景点展示含祾恩殿、明楼、龙趺碑亭；用于建筑观察路线，不把图示建筑当作当日室内开放或可登楼承诺。",
+          "quote": "建筑规模最大、营建时间最早",
+          "status": "sourced",
+          "subject": {
+            "type": "part",
+            "name": "长陵"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.mingshisanling.com/mausoleum.html?c_id=2",
+      "title": "定陵看点｜地下宫殿与出土文物",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：第一座按国家计划发掘的明陵\n摘要：定陵特色是考古发掘后的地下宫殿及出土文物展示，可与长陵地面建筑主题区分。特定展室临时关闭、地宫入口与无障碍仍须单独核验。",
+      "sourceType": "operator",
+      "author": "明十三陵景区网站",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "features",
+          "text": "定陵特色是考古发掘后的地下宫殿及出土文物展示，可与长陵地面建筑主题区分。特定展室临时关闭、地宫入口与无障碍仍须单独核验。",
+          "quote": "第一座按国家计划发掘的明陵",
+          "status": "sourced",
+          "subject": {
+            "type": "part",
+            "name": "定陵"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.mingshisanling.com/mausoleum.html?c_id=4",
+      "title": "神路看点｜石雕与碑亭",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：石雕艺术博物馆\n摘要：总神道网站展示石像生、华表、神功圣德碑亭、大红门及棂星门等，适合石雕与陵寝轴线主题；图示完整景观不能替代施工期间可达范围。",
+      "sourceType": "operator",
+      "author": "明十三陵景区网站",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "features",
+          "text": "总神道网站展示石像生、华表、神功圣德碑亭、大红门及棂星门等，适合石雕与陵寝轴线主题；图示完整景观不能替代施工期间可达范围。",
+          "quote": "石雕艺术博物馆",
+          "status": "sourced",
+          "subject": {
+            "type": "part",
+            "name": "总神道"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://sight.qunar.com/13825",
+      "title": "十三陵平台施工提示｜神路绕行与定陵一展待复核",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：最终统一由北门出景区\n摘要：去哪儿转载施工提示称神路大宫门、碑亭及北侧部分路段延至2027/6/30，售票处南侧停车场至7/13；临时路线南进北出、两侧绕行。龙凤门所列结束日2026/10/30已过，不推断已复开。原公告待核。\n原文短引：开放时间另行通知\n摘要：平台另称定陵一展自6/28起闭展、复开另告，地宫及其他展室正常；页面提示有效至12/31不是承诺复开日，年份与现状须运营方再核。\n原文短引：7周岁(含)至未满18周岁\n摘要：平台儿童优惠写未满7岁且≤1.3米、学生增加未满25岁条件，与景区网站年龄身高规则不同；仅记录分歧，当前资格不自行择一或合并。",
+      "sourceType": "other",
+      "author": "去哪儿景点页",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "pitfall",
+          "text": "去哪儿转载施工提示称神路大宫门、碑亭及北侧部分路段延至2027/6/30，售票处南侧停车场至7/13；临时路线南进北出、两侧绕行。龙凤门所列结束日2026/10/30已过，不推断已复开。原公告待核。",
+          "quote": "最终统一由北门出景区",
+          "status": "unverified",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "pitfall",
+          "text": "平台另称定陵一展自6/28起闭展、复开另告，地宫及其他展室正常；页面提示有效至12/31不是承诺复开日，年份与现状须运营方再核。",
+          "quote": "开放时间另行通知",
+          "status": "unverified",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "price",
+          "text": "平台儿童优惠写未满7岁且≤1.3米、学生增加未满25岁条件，与景区网站年龄身高规则不同；仅记录分歧，当前资格不自行择一或合并。",
+          "quote": "7周岁(含)至未满18周岁",
+          "status": "unverified",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.mingshisanling.com/page/instruction.html",
+      "title": "十三陵游览提示｜雨天与文物保护",
+      "content": "公开原页摘要，范围与来源时点保留；未核实际出行日执行。\n原文短引：严禁攀登陵墙、围栏、明楼及石像生等建筑物\n摘要：景区须知提示雨雷天防滑、照看老人儿童、窄道顺序通行；禁攀陵墙、明楼、围栏及石像生，静园后不得露宿。实际楼台开放、地宫台阶与连续无障碍待核。",
+      "sourceType": "operator",
+      "author": "明十三陵景区网站",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:58:39.726273+00:00",
+      "queriedAt": "2026-11-10T12:58:39.726273+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1231"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1231",
+          "kind": "pitfall",
+          "text": "景区须知提示雨雷天防滑、照看老人儿童、窄道顺序通行；禁攀陵墙、明楼、围栏及石像生，静园后不得露宿。实际楼台开放、地宫台阶与连续无障碍待核。",
+          "quote": "严禁攀登陵墙、围栏、明楼及石像生等建筑物",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    }
+  ]
+}

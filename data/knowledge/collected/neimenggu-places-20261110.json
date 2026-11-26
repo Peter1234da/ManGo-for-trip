@@ -1,0 +1,4429 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-26429",
+      "name": "呼伦贝尔市呼伦贝尔大草原·莫尔格勒河景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "呼伦贝尔大草原·莫尔格勒河景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1333",
+      "name": "兴安盟阿尔山-柴河旅游景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "阿尔山—柴河旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1320",
+      "name": "赤峰市阿斯哈图石林景区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "阿斯哈图石林景区",
+        "阿斯哈图石林"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1365",
+      "name": "鄂尔多斯市响沙湾旅游景区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": "达拉特旗",
+      "adcode": null,
+      "aliases": [
+        "响沙湾旅游景区",
+        "响沙湾"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1342",
+      "name": "鄂尔多斯市成吉思汗陵旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": "伊金霍洛旗",
+      "adcode": null,
+      "aliases": [
+        "成吉思汗陵旅游区",
+        "成吉思汗陵"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1308",
+      "name": "阿拉善盟胡杨林旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "胡杨林旅游区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1350",
+      "name": "呼伦贝尔市中俄边境旅游区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": "满洲里市",
+      "adcode": null,
+      "aliases": [
+        "中俄边境旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-ed1e90bd96f9d276",
+      "name": "呼和浩特市昭君博物院",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7b007ff98ff4056f",
+      "name": "蒙牛工业旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4a54a0e159852316",
+      "name": "伊利草原乳文化旅游景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-242c8dbc93dc49b9",
+      "name": "呼和浩特神泉生态旅游景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-559c0850e927387b",
+      "name": "内蒙古敕勒川草原文化旅游区(哈素海)",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d8f28814fc639e85",
+      "name": "大青山太伟运动休闲度假村",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6152b6ea2f1d0396",
+      "name": "内蒙古博物院",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": "赛罕区",
+      "adcode": null,
+      "aliases": [
+        "内蒙古博物院新馆"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-b14e65edc259948d",
+      "name": "呼和浩特市大召历史文化旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26548",
+      "name": "呼和浩特市老牛湾黄河大峡谷旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "老牛湾黄河大峡谷旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-91c5ca6f219c4a61",
+      "name": "呼和浩特市蒙亮民族风情园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-177e8b1fcaa33186",
+      "name": "南山旅游景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-01f0e0cc6be242cf",
+      "name": "乌兰夫纪念馆旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-687a8ec2f6507144",
+      "name": "奥威马文化生态旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-15d55f65bea33818",
+      "name": "蒙草•草博园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-327b45ecbf94a01f",
+      "name": "内蒙古自治区赛马场",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-894be617b7e2e989",
+      "name": "老牛坡红色文化旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-edf9c7f012694acb",
+      "name": "乌兰夫故居红色文化旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2f34d483f013449f",
+      "name": "黄河麦野谷生态休闲旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-db1a5eccd8ca22ea",
+      "name": "莫尼山非遗小镇",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-af6a8ab2b9f614f6",
+      "name": "大青山红色旅游景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fc4aa456b8ebf462",
+      "name": "草原之门文化旅游景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5be39980202838e3",
+      "name": "五当召旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-53f174a0881a8c7b",
+      "name": "北方重工工业旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2cf7567d608b0c13",
+      "name": "南海湿地景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-26ad76437f7074f2",
+      "name": "美岱召旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-74681e60147369ac",
+      "name": "敕勒川风景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-57daa8c2e3c2f63c",
+      "name": "梅力更风景旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d030c2dd17d1d7d2",
+      "name": "百灵那达慕园区旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-31018e5aafb50515",
+      "name": "吉穆斯泰旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-94156d9d3dee766e",
+      "name": "春坤山生态旅游景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7dc9f06209bb99a6",
+      "name": "包头花舞人间旅游景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-37b173ee402a8ce5",
+      "name": "达茂旗诗画草原旅游景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1c1446a718c48c14",
+      "name": "希拉穆仁草原丝路梦郡景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-70a9c0d075ef3af2",
+      "name": "呼伦贝尔市陈巴尔虎旗呼和诺尔旅游景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4fea9e387aa33132",
+      "name": "世界反法西斯战争海拉尔纪念园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f526053e514c22dd",
+      "name": "呼伦贝尔市中国达斡尔民族园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b612665a3b823ad1",
+      "name": "莫尔道嘎国家森林公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f2742217edf56286",
+      "name": "呼伦贝尔市布苏里北疆军事文化旅游区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-788e0e9f9b28b5f8",
+      "name": "红花尔基樟子松国家森林公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e2cd673951a10a1a",
+      "name": "呼伦贝尔市巴尔虎蒙古部落旅游区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6515c1090b41505a",
+      "name": "根河源国家湿地公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4d36ba556d921f10",
+      "name": "根河敖鲁古雅使鹿部落旅游景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4a77a274ba3b40f8",
+      "name": "额尔古纳湿地景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-cc2363568ed091bf",
+      "name": "达尔滨湖国家森林公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3fa4465f08497e05",
+      "name": "诺干湖旅游度假区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1235850e459377a3",
+      "name": "白桦林景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f586dd82bf766fcb",
+      "name": "额尔古纳国家湿地公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d83c0ce7dc04f929",
+      "name": "拓跋鲜卑历史文化园景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-25331e64a83c8086",
+      "name": "额尔古纳市乌兰山景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d8ec25369a2af484",
+      "name": "扎兰屯市金龙山休闲度假旅游区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8ac0d794c0e60af1",
+      "name": "扎赉诺尔猛犸旅游区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9e3211135b109f67",
+      "name": "海神圣泉旅游区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-76c7b1a3a9c96e68",
+      "name": "奥伦布坎森林文化旅游区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-cd2cf3f49266a3aa",
+      "name": "五角枫生态旅游景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-57c72fff1e498adb",
+      "name": "翰嘎利湖休闲旅游度假区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3bee3939a83122e2",
+      "name": "乌兰毛都草原风景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4deedc0164a59fd4",
+      "name": "察尔森水库风景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6b18b166007cdc4c",
+      "name": "成吉思汗庙景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-447ed6c47c78bcef",
+      "name": "天骄天骏生态旅游度假区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dccc9a18e6dd5ec4",
+      "name": "通辽市科左后旗大青沟旅游景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a11f097ea4144adc",
+      "name": "通辽市奈曼旗蒙古王府",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5cf4868f23b96b8d",
+      "name": "通辽市库伦三大寺景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fde29e3b8cdd0d9d",
+      "name": "通辽市科左中旗孝庄园旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ada99b8bc0449517",
+      "name": "通辽市奈曼旗孟家段湿地旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-104441274e101a09",
+      "name": "通辽市奈曼旗宝古图沙漠旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fac94e84b5af4f79",
+      "name": "内蒙古哈民考古遗址公园",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-767f05f6443fbb31",
+      "name": "通辽市科左中旗珠日河草原旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-55347d508b05dda1",
+      "name": "通辽市科左后旗草甘沙漠风景旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-89e5ccac07e865ed",
+      "name": "王府博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-493a376a37327ab2",
+      "name": "达里湖旅游区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-bdf5022604c382fe",
+      "name": "美林谷滑雪场",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-701313768a0e09c6",
+      "name": "敖汉温泉城",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7d3d151cf92ee7fa",
+      "name": "道须沟生态旅游区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-993aacd4435b2bfb",
+      "name": "玉龙沙湖旅游区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3e030665becc8821",
+      "name": "召庙景区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-80075cad586307f0",
+      "name": "紫蒙湖景区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5403bbccc3f8c7ab",
+      "name": "赤峰博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-65b937d92e03f609",
+      "name": "锡林浩特市贝子庙旅游景区贝子庙",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-065b0e132a219925",
+      "name": "中国马都核心区文化生态旅游区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-99bfa8c15ef00b95",
+      "name": "乌拉盖九曲弯景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-89ce2d7a46c2e93e",
+      "name": "乌拉盖管理区布林泉景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e218feec67eda6bf",
+      "name": "乌拉盖野狼谷景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6925d2da39cf5cd1",
+      "name": "多伦湖景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8a85e6f291a4f9a5",
+      "name": "西乌珠穆沁旗蒙古汗城旅游景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4b10b8e3bc1a8441",
+      "name": "西乌珠穆沁旗乌兰五台旅游景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-24b471bc15531964",
+      "name": "元上都遗址旅游区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f90c8637e93df11a",
+      "name": "太仆寺旗御马苑旅游景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ad3684d4359361e5",
+      "name": "格根塔拉草原旅游中心",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5e89e9c31eb1a152",
+      "name": "乌兰察布市岱海旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-92b3f78f0cf435bf",
+      "name": "乌兰察布市察尔湖旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9660a1ba29912d50",
+      "name": "乌兰察布市苏木山旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dd0fadbcd6a3bcf2",
+      "name": "辉腾锡勒黄花沟草原旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-124576135bd8ef56",
+      "name": "林胡古塞旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c06fc40ee14e8c43",
+      "name": "集宁战役红色纪念园",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d23357ba5850ccfa",
+      "name": "红召九龙湾生态旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-48bf61f92e551cc7",
+      "name": "岱海国际滑雪场",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ab94377fc597483c",
+      "name": "集宁区日光草原·大河湾旅游度假区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a187f612434a45d8",
+      "name": "红石崖生态旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-bf398398a60b5927",
+      "name": "蒙根花万通生态旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-cfd129630ddc4db3",
+      "name": "银肯塔拉沙漠绿洲自然生态旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b6de9b2f32057f7e",
+      "name": "恩格贝旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7b6e0cac091e6aa7",
+      "name": "布龙湖温泉度假区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d3f598e6fa125f1b",
+      "name": "碧海阳光温泉旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-aba99ef6534bd7b4",
+      "name": "鄂尔多斯草原旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-98884a669bc9b90e",
+      "name": "三盛公水利风景区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-657ec623f98c7344",
+      "name": "亿利库布其七星湖沙漠生态旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1c6cc912b85621bc",
+      "name": "萨拉乌苏旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-82f3606b0894cf06",
+      "name": "乌审走马文化旅游度假区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2288aeecfbc1caed",
+      "name": "康巴什旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d5285876127a5911",
+      "name": "苏泊罕草原旅游景区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d15aba2e2268d792",
+      "name": "鄂尔多斯文化产业园景区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-79337b3f9f5017ea",
+      "name": "颐和生态文化博览园",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8deb10d9570f770e",
+      "name": "准格尔召旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7209dde4f0ba3999",
+      "name": "油松王旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7f00e6b2e139d96f",
+      "name": "水镜湖休闲度假旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dfc9b633e4638fc1",
+      "name": "准格尔黄河大峡谷旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c899c969701e8f18",
+      "name": "大沙头生态文化旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-36047b2e465e4175",
+      "name": "城川红色文化旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-041f3a2c3b2f4804",
+      "name": "马兰花草原旅游景区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ea99fbe13360c8e8",
+      "name": "九城宫旅游度假区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-38cb698fca887e25",
+      "name": "东联动漫城",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fe43454b469f251c",
+      "name": "鄂尔多斯野生动物园",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-30f743b2116746a1",
+      "name": "万家惠欢乐世界旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dc87e50a26c58441",
+      "name": "鄂尔多斯羊绒工业旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3064aeb4fa1acb64",
+      "name": "鄂尔多斯草原丝路文化景区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a637b289c9de0a81",
+      "name": "鄂尔多斯赛车小镇",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a787a1e097d29ed6",
+      "name": "纳林湖生态旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4d174c892cb3c1f9",
+      "name": "黄河河套文化旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-416a40a490380cfc",
+      "name": "黄河三盛公国家水利风景区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-85f280e2b6128299",
+      "name": "河套酒业工业旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-947899755206d850",
+      "name": "河套农耕文化博览园",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c3750f9bc5b14275",
+      "name": "内蒙古五原抗战纪念园",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7a683a55d9de4313",
+      "name": "乌梁素海生态旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5c4229278f5fd91e",
+      "name": "乌兰布和沙海湖旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a863380c314fcba9",
+      "name": "金沙湾生态旅游景区",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0e9551ba95ba3303",
+      "name": "乌海市蒙根花生态休闲区",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1d4dd9762c824bcf",
+      "name": "阳光田宇国际酒庄",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-cc376f5a4f3724f9",
+      "name": "当代中国书法艺术馆景区",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-cb0d6da3576ae89e",
+      "name": "乌海湖休闲度假旅游区",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3960a1a099adf9b3",
+      "name": "阿拉善盟广宗寺(南寺)生态旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e6d979a232fda1cc",
+      "name": "阿左旗腾格里沙漠天鹅湖生态旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dd31afbb444b503d",
+      "name": "阿拉善盟贺兰山福因寺(北寺)旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fbae86de93452043",
+      "name": "阿拉善盟腾格里达来月亮湖沙漠生态旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e3fe25f5ec62e5d4",
+      "name": "阿拉善左旗定远营古城旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6ce3ad4ad150a6de",
+      "name": "阿拉善梦想沙漠汽车航天乐园景区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-55f046b6f18faf66",
+      "name": "阿右旗巴丹吉林沙漠景区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c5180435815df599",
+      "name": "额济纳旗大漠胡杨生态旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-96def72cd5a4a1de",
+      "name": "东风航天城旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5a9d5478d5f82b41",
+      "name": "额济纳黑城 ̇弱水胡杨风景区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1aa7bd4bcf6b8855",
+      "name": "阿拉善盟通湖草原旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5f903ee377140168",
+      "name": "金沙堡地生态旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6fcac2d1b4bc6046",
+      "name": "额济纳旗居延海景区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-75f07ee8ea84c65e",
+      "name": "额济纳旗古居延泽景区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8d8baebc36956c02",
+      "name": "策克口岸国际文化旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9f47ce8cc0e53e4a",
+      "name": "二连浩特市国门景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": "二连浩特市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8ed9b57a72bb3a3a",
+      "name": "二连浩特市国家地质公园景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": "二连浩特市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f1e77962af266c05",
+      "name": "上京契丹辽文化产业园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-969ea7ca0e18ad26",
+      "name": "呼和浩特市席力图召",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-67e4c5dcb7aa1070",
+      "name": "五塔寺博物馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c863d175bc43dc7d",
+      "name": "和硕恪靖公主府博物馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b367007d16289253",
+      "name": "东方甘迪尔蒙古风情园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-cf878e81b8de89b9",
+      "name": "白石生态旅游度假区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-405da93592b90c29",
+      "name": "大青山野生动物园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ba239d9538b40cf2",
+      "name": "盛乐博物馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7715c34ef5d957b9",
+      "name": "内蒙古将军衙署博物院",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "将军衙署博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-1e642664001b2cc6",
+      "name": "呼和浩特市南湖公园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "南湖湿地公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-e81a7f8dffeb24ac",
+      "name": "呼和浩特市阳光半岛生态园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1209318ec590e8e0",
+      "name": "山水瑶景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fdab4833420f8291",
+      "name": "蒙树生态科技园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-77fc94e733c4ae6c",
+      "name": "三主粮燕麦产业园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f493d90711a2d709",
+      "name": "贾力更烈士纪念馆红色旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6aeecc16bd44b381",
+      "name": "大青山红色文化公园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d23c6f6ce44a558c",
+      "name": "内蒙古自治区展览馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f1aacbaaf0c67e8c",
+      "name": "塞外桃园生态旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8056a8066e338ecb",
+      "name": "黄河印象神泉山庄旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9b3a749a0d4b6a46",
+      "name": "小草种子乐园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1cadffc3fde04948",
+      "name": "乌素图杏花谷",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-155db6109342f18c",
+      "name": "马鬃山度假区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b67fd30a331ccce7",
+      "name": "内蒙古自然博物馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9bdba07c1e6611be",
+      "name": "泉寿湾生态旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9382a5e3d7df444a",
+      "name": "小肥羊调味食品工业旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0a837d5412472454",
+      "name": "南星现代农业景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-859d109605c4b32f",
+      "name": "红格尔敖包旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-94a6d8a88df11364",
+      "name": "包钢工业旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "包钢工业旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-f9bf18edd58402cf",
+      "name": "包头科学技术馆",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-323405b72abec753",
+      "name": "包头市黄河谣文化旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-714a22f1b66bc722",
+      "name": "白云鄂博草原英雄小姐妹事迹展览馆景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-28fc7c047307729e",
+      "name": "内蒙古七彩大地旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2972054dcc2a84a3",
+      "name": "赛汗塔拉城中草原",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9b4e74ecf27548f4",
+      "name": "马鞍山生态旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3d0bf94f2cd50116",
+      "name": "希拉穆仁花海旅游景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-eb678b7f0958ece6",
+      "name": "包头古城文化旅游景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-38ef6bb5d9265e97",
+      "name": "海拉尔国家森林公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-947d90df4d39da5b",
+      "name": "呼伦贝尔相约敖包景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f7b42d804218c3ae",
+      "name": "呼伦贝尔市牙克石市云龙山庄",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0b86bd64b38002db",
+      "name": "新巴尔虎左旗甘珠尔景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-afcba43a06c3e247",
+      "name": "呼伦贝尔古城",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e66ba378597552a7",
+      "name": "一代天骄中电生态草原度假区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-72242e6f7bf04d85",
+      "name": "鹿鸣山庄",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1915cc0307c92037",
+      "name": "呼伦贝尔市陈巴尔虎博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d5ac02fd1253ca11",
+      "name": "朝鲜族第一家园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-19918bd235e2bea6",
+      "name": "黑山头列夫湿地庄园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-59da9168738c74b1",
+      "name": "中科丽丽娅俄罗斯民族文化旅游区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a3c1c8d316475b2d",
+      "name": "白音哈达草原景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-00a39d761591b9d3",
+      "name": "额尔古纳市奥洛契庄园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-70de13c23915049d",
+      "name": "鄂伦春自治旗阿里河国家森林公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0c42a403218236b3",
+      "name": "呼伦贝尔历史博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a4477a015c978f90",
+      "name": "根河市满归伊克萨玛国家森林公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-bb81107f817b2154",
+      "name": "内蒙古民族解放纪念馆",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "内蒙古民族解放纪念馆"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-344a03bc99eb48c5",
+      "name": "巴彦敖包生态度假村",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-603989bf4791da0e",
+      "name": "阿尔山口岸景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "阿尔山口岸景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-d33d87bdc8272292",
+      "name": "中影制作基地(图什业图亲王府)",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "中影制作基地"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-8e2a74833d90ba83",
+      "name": "巴日嘎斯台乡兴安农村第一党支部纪念馆景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-91af6c6c8a448061",
+      "name": "内蒙古兴安伊利工业旅游区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-53550dd186501799",
+      "name": "内蒙古自治区兴安盟突泉县明星湖旅游度假村景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0257dd59529ccf71",
+      "name": "内蒙古自治区兴安盟突泉县赛银花现代农业生态园景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6a5e2fe11caf9418",
+      "name": "蒙牛乳业旅游工业景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-af7d038c5bf0d63f",
+      "name": "好力保文化旅游景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-eecdcfe924bd4b0e",
+      "name": "图牧吉国家级自然保护区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-42a6c415298c1aa2",
+      "name": "内蒙古通辽市博物馆",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-613f69d1fe54a2ea",
+      "name": "通辽市开鲁县古榆园景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-203847538c82c5f1",
+      "name": "通辽市开鲁县麦新纪念馆景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-25fde5c40148810e",
+      "name": "通辽市经济技术开发区蒙牛乳业工业旅游园区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-497ce6eb087d9b59",
+      "name": "库伦旗银沙湾旅游景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b4ba6ef80872cc2d",
+      "name": "内蒙古自治区通辽市奈曼旗苏勒德旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-20c123da42c9ba1c",
+      "name": "通辽市科尔沁区世源温泉景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-27f14a16e33933d1",
+      "name": "通辽市科尔沁区蒙古王工业旅游景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "蒙古王工业旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-8272e4e7347b829a",
+      "name": "通辽市开鲁县烈士陵园景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-be6236ea6128ab40",
+      "name": "新州博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-51b61b261e7ea8c2",
+      "name": "世界地质公园博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c5698cde33380530",
+      "name": "龙口旅游休闲度假区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-40213e3da8a113ba",
+      "name": "皇家漫甸旅游区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b97fee45668bacfe",
+      "name": "巴林石展览馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-eceae7138d3e2fd4",
+      "name": "赛罕乌拉自然生态和辽文化旅游度假区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6134cff88ad8ae6b",
+      "name": "巴林民俗博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-cd5888db72f084b2",
+      "name": "红酒庄园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a864669ad64335db",
+      "name": "辽上京博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-57e5756da06d384f",
+      "name": "山戎部落旅游区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0a3712a1ca14168f",
+      "name": "东山生态产业园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-10521cfbf02a68dd",
+      "name": "和润景区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-252eb62398948ec1",
+      "name": "红山文化博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1833542bd16346bb",
+      "name": "林西博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f5571a22f06f323d",
+      "name": "大光顶子旅游区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "大光顶子旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-c0b37dd44213fc4e",
+      "name": "锡林郭勒职业学院研学旅游基地旅游区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0c4f5fa47b82f2a5",
+      "name": "首放 锡林郭勒奶酪文化产业园",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-50f5925ed7f5cbfc",
+      "name": "锡林郭勒旅游那达慕风情园",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8a16868f4245ced9",
+      "name": "多伦县白音部落",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8d6fc665448c640c",
+      "name": "西乌旗哈布其盖旅游景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4c76ceb7786ff121",
+      "name": "正蓝旗上都湖原生态旅游景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2d837ba26712b7e8",
+      "name": "东乌珠穆沁旗乌里雅斯太景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e6a4d0d4dfc1879c",
+      "name": "乌拉盖管理区芍药谷景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-25e8b602deb4b23e",
+      "name": "正镶白旗星空文化旅游营地",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "正镶白旗星空文化旅游营地"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-bb9d663e491a977b",
+      "name": "太仆寺旗风情马镇度假旅游区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8459f40ee133c910",
+      "name": "集宁皮革城",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a8637600390ea816",
+      "name": "集宁区霸王河主题公园",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-64779195d4f5591f",
+      "name": "伊利乌兰察布乳品厂",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5f4b7cf66b07732b",
+      "name": "不冻河西苑生态旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-03dac3d95ebc85c6",
+      "name": "金基平地泉水世界",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-86650cf09ac4bec7",
+      "name": "东壕赖旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d88c0847d3b0c385",
+      "name": "集宁路文化商贸旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-58e93fd74c200026",
+      "name": "察哈尔右翼中旗阴山优麦旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7fca62fa77007067",
+      "name": "卓资县明星沟旅游区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "明星沟旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-b7dd41680d3ed220",
+      "name": "丰镇隆盛庄古镇旅游景区",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d6853743174f3ec6",
+      "name": "察右后旗乌兰哈达火山地质公园",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-645db48a3ac71ffe",
+      "name": "库布其沙漠旅游景区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e3b399c7a1edfd79",
+      "name": "昭君城旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-67b2ab596062fde8",
+      "name": "锡林塔拉草原旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-239e91ccbe39e9ae",
+      "name": "察汗部落旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9621bf6fa4ecccb8",
+      "name": "乌审召旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-eac4adf3087cd61b",
+      "name": "博源生态旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f51814f23757bcbf",
+      "name": "红海子湿地旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c14f090e17929060",
+      "name": "伊景园城市沙山旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d914dbb193860d2b",
+      "name": "三段地革命历史博物馆",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a165a6c9b5eba236",
+      "name": "甘霖乌素旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "甘霖乌素旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-80d650755264de5e",
+      "name": "桃力民红色文化景区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ebbe6aa480498a38",
+      "name": "准能矿山生态旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3565db647d7184df",
+      "name": "黄河稻渔生态观光园",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b1c6ce4da3b6a248",
+      "name": "莫尼山泉旅游区(乌拉特部落)",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a4c7e1e2773a828e",
+      "name": "公田农庄",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e330a562928eb042",
+      "name": "巴彦淖尔市自然博物馆",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-701102e8f5ff745d",
+      "name": "五原县历史文化博物馆",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d9e89edae25d3570",
+      "name": "磴口县蒙牛乳业工业旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a521ffae1c4e8ca6",
+      "name": "浩彤现代农业观光园",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dad307875fc8a799",
+      "name": "塞城生态文化旅游景区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-24cd6ea13c351022",
+      "name": "圣牧集团工业旅游景区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6d71a3541c2c37aa",
+      "name": "驼铃驿站旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-053ba4c3cad587c8",
+      "name": "啸天现代农业旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0a76f7cc4a96c22f",
+      "name": "乌拉特前旗大中矿业工业旅游景区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-db570d3f2a2da05d",
+      "name": "磴口县内蒙古兵团博物馆",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-63e3656291955d22",
+      "name": "汉森庄园",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8f86c41972338e6c",
+      "name": "吉奥尼葡萄酒庄园",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "乌达区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a7699abb7605564f",
+      "name": "黄河西行客栈",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b55374e01224e598",
+      "name": "图海山文化旅游区",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c4451cadee935eac",
+      "name": "阿拉善博物馆",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-550408c2d069ca3b",
+      "name": "阿拉善大漠奇石文化产业园",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7c577fb4b87385d0",
+      "name": "蒙根花布拉格夏宫",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": "满洲里市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ad8010a3181616c2",
+      "name": "呼和浩特市云滚洞避暑山庄",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-81c4924e3d72d57d",
+      "name": "呼和浩特市石峡口旅游度假区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9d4fbc1d11b0aa07",
+      "name": "海日瀚羊胎素生物技术研发中心",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f9cdb73bcc171a3c",
+      "name": "内蒙古大漠文化创意园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d755cdff29ab3aea",
+      "name": "世纪呼白酒业旅游区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5fd473207d0529fa",
+      "name": "内蒙古崖柏博物馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-35eb160d6639fc00",
+      "name": "清水河博物馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f649a96c7c647b4c",
+      "name": "大盛魁博物馆集群",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "大盛魁博物馆集群"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-e4b85d104fd0bd73",
+      "name": "星辰逸园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a091fb2b4aba5fec",
+      "name": "呼和浩特博物馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-44195141e89ca8d6",
+      "name": "呼和浩特古城文化园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0ae43301dc5f09db",
+      "name": "希拉穆仁孙氏旅游中心",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-df0896637837f22c",
+      "name": "包头博物馆",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5001894462c49145",
+      "name": "秦长城景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8627f9b7ced15aab",
+      "name": "毕力格泰民族食品景区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-98c046c1d106ad16",
+      "name": "固阳县田丰农牧业产业化示范园",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-868ab4cc518ceeac",
+      "name": "小召子民俗文化旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-01cbc6e24525fe45",
+      "name": "戎王羊绒文化产业园旅游区",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1e5cf9b751d085b5",
+      "name": "王若飞纪念馆",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dadd0389e73635a3",
+      "name": "达茂旗红色教育主题公园",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4e5c17abed63e3f2",
+      "name": "鄂伦春民族博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9bfb3aabcb27f30b",
+      "name": "牙克石凤凰山滑雪场",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "牙克石市凤凰山滑雪场"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-fb7f5104f41f63ef",
+      "name": "呼伦贝尔市中国达斡尔民族博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-65559f558d04d2ed",
+      "name": "新巴尔虎右旗巴尔虎博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-66c52a4a8d72f1ce",
+      "name": "牙克石市喇嘛山国家森林公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-efbf6de43d0f6d84",
+      "name": "牙克石市图里河鹤祥园度假村",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-100f51cab28f712e",
+      "name": "额尔古纳市室韦魅力名镇景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-debe8ca62bed5320",
+      "name": "鄂温克博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c5bfe1a6af8832b5",
+      "name": "阿荣旗抗联英雄园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b1e1a1faf2d47379",
+      "name": "呼伦贝尔市中东铁路博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3bfa029f01168279",
+      "name": "海拉尔区哈克遗址博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a903af059ea36077",
+      "name": "额尔古纳哈乌尔河景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e389fe0a65ec6f59",
+      "name": "牙克石市玉溪公园景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-442c328ee06441e4",
+      "name": "鄂温克族自治旗民族文化产业创业园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-585b6b03108558bd",
+      "name": "克一河兴安国家森林公园",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0f6bbbb6a6f07df1",
+      "name": "呼伦贝尔市民族博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ac47f7046e87a802",
+      "name": "呼伦贝尔市苍狼白鹿冰雪运动基地",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-edd4669cba8a76b7",
+      "name": "三河牛文化景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "三河牛文化景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-0e69082c4dce17d5",
+      "name": "呼伦湖景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "呼伦湖旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-a4a27ab1a3d2817d",
+      "name": "内蒙古冰上运动训练中心景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "内蒙古冰上运动训练中心景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-aac7374df1e51db2",
+      "name": "新巴尔虎右旗思歌腾博物馆",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2f710d0e24478ebd",
+      "name": "乌兰毛都草原自然度假区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-274c66d22ef20c84",
+      "name": "巴彦塔拉·秘境河谷生态文化旅游区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7c1a851de0635930",
+      "name": "博格达山旅游景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9a11f7636e06dcb2",
+      "name": "绰尔河农耕博物馆",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-bc5fd4b05c675a74",
+      "name": "多兰湖公园",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dc264da689ddbbc4",
+      "name": "科尔沁右翼前旗雪村滑雪场",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f235bcb1bea6c179",
+      "name": "内蒙古自治区兴安盟突泉县曙光现代农业循环经济园区景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e0e114016985e25a",
+      "name": "内蒙古自治区兴安盟突泉县金柱家庭农场景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0eff34e7bdc90bfc",
+      "name": "内蒙古自治区兴安盟突泉县突泉温泉滑雪场景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6c7af198544016de",
+      "name": "内蒙古自治区兴安盟突泉县聚美恒果四季采摘园景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8fdd1eabe698afae",
+      "name": "内蒙古自治区兴安盟突泉县突泉县额木特森林地质公园景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5793a6bb8d70d812",
+      "name": "白狼林俗景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1447967122c9883b",
+      "name": "白狼峰景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a70d00a884b1db30",
+      "name": "科尔沁右翼中旗博物馆",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-32c96211e577acb3",
+      "name": "神骏湾生态体验区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-816f8b254f0bc639",
+      "name": "敖包相会兴安稻海风景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a872e199dd366e6d",
+      "name": "洮儿河湿地风光景区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0a929520d4571199",
+      "name": "通辽市奈曼旗青龙山洼旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-066ec467be2d070f",
+      "name": "通辽市扎鲁特旗东湖旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-ae88c39f9ba3f0ca",
+      "name": "通辽市经济技术开发区湛露温泉度假城旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4ae91dd180d2f8d1",
+      "name": "霍林郭勒市博物馆",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-314352cfd78902d1",
+      "name": "通辽市扎鲁特旗山地草原旅游区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6d3caa15c0f335e3",
+      "name": "通辽市扎鲁特旗乌力格尔博物馆",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-32d4e011f96056ea",
+      "name": "金和谷小镇",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-83927f9943b99157",
+      "name": "柴胡栏子烈士陵园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-3da33e04ba1db44d",
+      "name": "赤峰伊利乳业有限责任公司",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-62ed0aa58cc56d20",
+      "name": "赤峰昭乌达羊绒制品有限责任公司",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d0d702b60334d753",
+      "name": "宁城国家地质公园博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-12100205f6c42057",
+      "name": "宁城国家地质公园道虎沟古生物化石保护区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-feb3db3e5f1073dc",
+      "name": "杜鹃山旅游风景区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-122632d22a5fa31b",
+      "name": "黑里河漂流",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b4158d2f25009341",
+      "name": "大坝沟景区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-14f724a85da69cb1",
+      "name": "植物园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-129c830ade80168f",
+      "name": "红山公园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9671552f4ca6d824",
+      "name": "南山生态园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-79692beccf0f2081",
+      "name": "红山湖",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7acc9fdbecba5f99",
+      "name": "楚东艺术农业博览园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-040ed8ba3eae68ee",
+      "name": "蒙古汗廷文化园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-601c6b5f28338016",
+      "name": "汗苏鲁国际生态观光牧场",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-39ab396ada48817e",
+      "name": "契丹博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2abfd775bc8e1083",
+      "name": "翁根毛都沙漠旅游度假村",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-54b25d7e38f4ea4f",
+      "name": "二道井子博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e29ac67d5bc25f57",
+      "name": "阿敦塔拉旅游区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-21918c9b5c445b53",
+      "name": "辽中京博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dadc256170577c0a",
+      "name": "辽代历史文化博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8b5cd8245a350043",
+      "name": "辽上京国家考古遗址公园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-98fa75b52f0276c5",
+      "name": "格斯尔传习所",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e8e5c1bd086a3a5b",
+      "name": "阿鲁科尔沁旗博物馆",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9f39d098cf59b76c",
+      "name": "福山生态旅游区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d67e7a659d2075de",
+      "name": "马鞍山国家森林公园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-837a4f3bd26d8612",
+      "name": "绿缘生态观光园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-35e5ad2c9afe7239",
+      "name": "海辰海洋乐园",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b30121fcaaf6dc58",
+      "name": "红山花卉市场",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-355facb099e3f5ab",
+      "name": "锡林郭勒盟锡林河草原旅游度假村",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b82fbea87d1e41e2",
+      "name": "乌拉盖管理区乞颜部落景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6ae0b2ab0aaba32e",
+      "name": "锡林郭勒盟多伦县山西会馆",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "多伦县山西会馆"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-22b5ef9947ec88b6",
+      "name": "锡林郭勒盟镶黄旗蒙古马文化博物馆",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-92b5b0f2b8ef0b75",
+      "name": "苏尼特博物馆",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-289d8118213b1800",
+      "name": "三河缘旅游景区",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b8c1a4b1dcd3fdc3",
+      "name": "外事旅游接待中心",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-dc8ebafc36557ba3",
+      "name": "老虎山公园",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b637b092a85e8a72",
+      "name": "祥辉现代农业观光园",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a8f9c6b6bbbddaff",
+      "name": "陶日木庙旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e110690c02b97341",
+      "name": "库布齐神光响沙旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-db9e56001c5e9cea",
+      "name": "吉祥福慧寺",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2d5810765e947d81",
+      "name": "陶亥召",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c6337ca6255f75df",
+      "name": "鄂尔多斯国家生态公园",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-016d8448bf3f0265",
+      "name": "城川红色秘密交通站陈列馆",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-abd3cbdffa073b6b",
+      "name": "杭锦旗综合博物馆",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-8e3405b880261981",
+      "name": "磴口县博物馆",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-426d5c9437959370",
+      "name": "镜海旅游度假村",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e718ee54822d62f1",
+      "name": "青春湖旅游区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5de2ab371f58460a",
+      "name": "风蚀冰臼地质公园",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "风蚀冰臼地质公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-038d0dcd6114703d",
+      "name": "乌拉特博物馆",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-9c93e91058ea92bc",
+      "name": "乌拉特中旗博物馆",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f238b5da65384ff3",
+      "name": "海流图生态园",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-440d60317ae25e8b",
+      "name": "宝日汗图旅游度假区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-275b6213152ff7f4",
+      "name": "河套非遗小镇",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-512a83ea93d994ab",
+      "name": "万泉湖生态旅游度假区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-931b09202f5d9a72",
+      "name": "乌拉特国际敖包文博园",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-36f57c368e2b07b2",
+      "name": "乌拉特国际蒙古包文博园",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5ca970df78dd0208",
+      "name": "塞外塔拉·杭盖部落草原旅游度假景区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e6c24f6ac4f654e3",
+      "name": "临河区黄河湾步行街",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7774ea753144dff6",
+      "name": "天赋河套”总部基地旅游景区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fac2f2fd2363d5bc",
+      "name": "鲜农万亩设施农业旅游景区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1b5a3583f5458ec5",
+      "name": "川井苏木国防小镇",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "川井苏木国防小镇旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-9a8b7a487cba311c",
+      "name": "乌海市植物园",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d1bc1ce338a9d748",
+      "name": "乌海市煤炭博物馆",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-f998012f48ba5a6b",
+      "name": "北方家居文化博物馆",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c7a09d955e0ffe59",
+      "name": "乌海市科技馆",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-02bcb57678ecf05a",
+      "name": "乌海市青山翰墨园",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b661aa62d65a203b",
+      "name": "润森教育基地",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-01cffe61ba9136f4",
+      "name": "乌海第一党支部",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-56ae10a91600c791",
+      "name": "王元地村",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a0de5471f51a1045",
+      "name": "中河源生态休闲农业园",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-b24e5122908a39c3",
+      "name": "绿色生态农业产业园",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-da4c5498a854d296",
+      "name": "云飞酒庄",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-bbc4ca7ec6963499",
+      "name": "沙漠传奇酒业工业旅游景区",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海勃湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fb59037970e8a801",
+      "name": "内蒙古小三线军工文化园",
+      "city": "乌海",
+      "province": "内蒙古",
+      "district": "海南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-049b980c0ff7dad7",
+      "name": "阿拉善和彤池盐湖生态旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-92f9146c17724c9f",
+      "name": "阿拉善右旗敖包山旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-4c3892f05bc0ea14",
+      "name": "阿拉善右旗额日布盖峡谷旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "阿拉善右旗额日布盖峡谷旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-87fca5dbadd1b310",
+      "name": "阿拉善右旗海森楚鲁怪石旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-85f2e4e7da25b3e7",
+      "name": "阿拉善右旗阿拉腾特布希庙旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c84f5d563e23573f",
+      "name": "阿拉善右旗博物馆",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a9e7bc0cba881a94",
+      "name": "阿拉善右旗创业孵化园",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0210dfa1314e8b2c",
+      "name": "阿拉善右旗雅布赖镇九棵树旅游景区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c27986a1812d1d61",
+      "name": "额济纳博物馆",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-73ad0ef381e32c27",
+      "name": "阿拉善盟金沙蒙古大营度假区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-eaafae4bf86626bc",
+      "name": "内蒙古蒙草阿拉善本土植物教育研究基地",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2ab537b105ad8656",
+      "name": "阿拉善和硕特婚礼雕塑公园(贺兰草原)",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-82e436cadfb9ca8c",
+      "name": "阿拉善左旗万泉湖旅游区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-2bb654e1404f8069",
+      "name": "阿拉善右旗曼德拉山岩画景区",
+      "city": "阿拉善盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e079883431da29b4",
+      "name": "土城子考古遗址公园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-34de0e6f271ed375",
+      "name": "呼和浩特雕塑艺术馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-907aca6718d9ab7e",
+      "name": "大黑河军事文化乐园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d35708f253c2e7cc",
+      "name": "乌素图国家森林公园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-799b61fd96d3be58",
+      "name": "燕京啤酒工业旅游景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-a9f9c7435847fa14",
+      "name": "好汉山明长城国家文化公园",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e1adb91063991761",
+      "name": "丰州故城景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d44b1cadc958df73",
+      "name": "呼和浩特城市规划展示馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-e11caa12dc8f781a",
+      "name": "托克托县耕稼陶渔旅游景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-1801f2668f6b7133",
+      "name": "哈达门景区",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d96af5166cac97b3",
+      "name": "武川博物馆",
+      "city": "呼和浩特",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-7edd8abdfb727376",
+      "name": "包头黄河国家文化公园",
+      "city": "包头",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-c0208bacadef1f42",
+      "name": "中国冷极村",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-bdb64cac53a767c6",
+      "name": "草原在这里景区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-d797faec4306e741",
+      "name": "好森沟国家森林公园",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0734b56b2b7f2d23",
+      "name": "黑羊山旅游度假区",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-02db72c7f7b1692e",
+      "name": "科尔沁区和佑农业景区",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fbc921a637514baf",
+      "name": "库伦旗博物馆",
+      "city": "通辽",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-6e74717c76dbdcee",
+      "name": "桦木沟景区",
+      "city": "赤峰",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-597f7a78f9c54a4a",
+      "name": "乌拉盖玉龙湾草原风情摄影文化旅游基地",
+      "city": "锡林郭勒盟",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-5a437abf82267bb4",
+      "name": "四子王旗博物馆",
+      "city": "乌兰察布",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-cb3b3a9b4c1df7ef",
+      "name": "夜鸣沙旅游区",
+      "city": "鄂尔多斯",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-fd5375a061a253b1",
+      "name": "金马湖畔旅游度假区",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-0e36de09461059c7",
+      "name": "内蒙古河套文化博物院",
+      "city": "巴彦淖尔",
+      "province": "内蒙古",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-neimenggu-593aa3e9751273a3",
+      "name": "阿尔山国家森林公园",
+      "city": "兴安盟",
+      "province": "内蒙古",
+      "district": "阿尔山市",
+      "adcode": null,
+      "aliases": [
+        "阿尔山国家级森林公园"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-bffbf7ef19f32992",
+      "name": "满洲里国门游览区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": "满洲里市",
+      "adcode": null,
+      "aliases": [
+        "满洲里国门景区",
+        "国门游览区"
+      ]
+    },
+    {
+      "id": "cn-local-neimenggu-622d1d1491aeb2f6",
+      "name": "满洲里套娃游览区",
+      "city": "呼伦贝尔",
+      "province": "内蒙古",
+      "district": "满洲里市",
+      "adcode": null,
+      "aliases": [
+        "满洲里套娃景区",
+        "套娃游览区"
+      ]
+    }
+  ]
+}

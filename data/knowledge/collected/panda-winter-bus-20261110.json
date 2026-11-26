@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "url": "https://www.gochengdu.cn/en/article/column_167083285087556/4951",
+      "title": "熊猫基地冬季408、409与直通车：2026-11-05转载参考",
+      "content": "GoChengdu 2026-11-05转载，署名来源Home in Chengdu。以下为有限摘录与中文摘要，完整抓取原页留存采集目录。运营方原公告未取得，冬季结束日期未给出，出行前复核。\n原文短引：Panda Base: 07:25-17:50\n摘要：GoChengdu 2026-11-05转载参考：409冬季：军区总医院站07:15—17:30，基地西门返程07:25—17:50，2元。\n原文短引：Panda Base: 07:35-17:50\n摘要：GoChengdu 2026-11-05转载参考：408冬季：熊猫大道D口07:15—17:30，基地南门返程07:35—17:50，2元。\n原文短引：Panda Base: 07:30-17:45\n摘要：GoChengdu 2026-11-05转载参考：408区间冬季：熊猫大道A口07:15—17:30，基地南门返程07:30—17:45，2元。\n原文短引：Chunxi Road: 09:00-16:00\n摘要：GoChengdu 2026-11-05转载参考：直通车2号线冬季：春熙路09:00—16:00，基地南门返程10:00—17:30，9.9元。\n原文短引：Weekends and Statutory Holidays Only\n摘要：GoChengdu 2026-11-05转载参考：直通车5号线冬季仅周末及法定节假日：武侯祠12:00—15:30，基地南门返程10:30—16:30，9.9元。",
+      "sourceType": "other",
+      "author": "GoChengdu（转载Home in Chengdu）",
+      "publishedAt": "2026-11-05",
+      "collectedAt": "2026-11-10T12:15:03.684927+00:00",
+      "queriedAt": "2026-11-10T12:15:03.684927+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-proposed-dedfbb83d20b1ade"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-proposed-dedfbb83d20b1ade",
+          "kind": "transport",
+          "text": "GoChengdu 2026-11-05转载参考：409冬季：军区总医院站07:15—17:30，基地西门返程07:25—17:50，2元。",
+          "quote": "Panda Base: 07:25-17:50",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified",
+          "validFrom": "2026-11-01"
+        },
+        {
+          "placeId": "cn-mct-proposed-dedfbb83d20b1ade",
+          "kind": "transport",
+          "text": "GoChengdu 2026-11-05转载参考：408冬季：熊猫大道D口07:15—17:30，基地南门返程07:35—17:50，2元。",
+          "quote": "Panda Base: 07:35-17:50",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified",
+          "validFrom": "2026-11-01"
+        },
+        {
+          "placeId": "cn-mct-proposed-dedfbb83d20b1ade",
+          "kind": "transport",
+          "text": "GoChengdu 2026-11-05转载参考：408区间冬季：熊猫大道A口07:15—17:30，基地南门返程07:30—17:45，2元。",
+          "quote": "Panda Base: 07:30-17:45",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified",
+          "validFrom": "2026-11-01"
+        },
+        {
+          "placeId": "cn-mct-proposed-dedfbb83d20b1ade",
+          "kind": "transport",
+          "text": "GoChengdu 2026-11-05转载参考：直通车2号线冬季：春熙路09:00—16:00，基地南门返程10:00—17:30，9.9元。",
+          "quote": "Chunxi Road: 09:00-16:00",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified",
+          "validFrom": "2026-11-01"
+        },
+        {
+          "placeId": "cn-mct-proposed-dedfbb83d20b1ade",
+          "kind": "transport",
+          "text": "GoChengdu 2026-11-05转载参考：直通车5号线冬季仅周末及法定节假日：武侯祠12:00—15:30，基地南门返程10:30—16:30，9.9元。",
+          "quote": "Weekends and Statutory Holidays Only",
+          "subject": {
+            "type": "mixed"
+          },
+          "status": "unverified",
+          "validFrom": "2026-11-01"
+        }
+      ]
+    }
+  ]
+}

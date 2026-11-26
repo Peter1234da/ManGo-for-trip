@@ -1,0 +1,107 @@
+<div id="mango-startup-motion" data-mg-splash="hold" data-theme="light">
+  <style>
+    __PRODUCT_CSS__
+    #mango-startup-motion { font-family: var(--mg-font-sans); --preview-width: 390px; --preview-height: 844px; }
+    #mango-startup-motion .motion-stage { display: flex; justify-content: center; padding: 0; }
+    #mango-startup-motion .motion-phone { position: relative; width: min(100%, 390px); aspect-ratio: 390 / 844; overflow: hidden; border-radius: 24px; isolation: isolate; background: var(--mg-bg-page); }
+    #mango-startup-motion .motion-phone .mg-screen { width: 100%; max-width: none; height: 100%; --mg-viewport-height: var(--preview-height); }
+    #mango-startup-motion .motion-phone .mg-splash { position: absolute; }
+    #mango-startup-motion .motion-phone .mg-splash__word { width: clamp(225px, calc(var(--preview-width) * .675), 330px); }
+    #mango-startup-motion .motion-phone .mg-splash[hidden] { display: none; }
+    #mango-startup-motion .motion-phone .mg-login__field { outline: none; }
+    #mango-startup-motion .motion-controls { margin-top: 14px; }
+    #mango-startup-motion .motion-status { min-width: 5em; }
+    #mango-startup-motion .motion-phone img { max-width: none; }
+    #mango-startup-motion .motion-phone .mg-login__others img { width: 20px; height: 20px; }
+    #mango-startup-motion .motion-phone .mg-login__terms { color: var(--mg-ink); }
+  </style>
+  <div class="motion-stage viz-dotted-background">
+    <div class="motion-phone" role="img" aria-label="ManGo 启动页向下流动，登录页和小团团依次浮现的动效预览"></div>
+  </div>
+  <div class="motion-controls viz-row">
+    <button type="button" class="btn btn-primary" data-play>播放过渡</button>
+    <span class="motion-status text-small text-muted" aria-live="polite" data-status>启动页</span>
+  </div>
+  <template data-scene>
+    <div class="mg mg-screen mgs-login" data-step="welcome" style="position:relative;overflow:hidden" inert>
+      <div class="mg-login__bands" aria-hidden="true">__BANDS__</div>
+      <div class="mg-login__bot">__MASCOT__</div>
+      <div class="mg-login__dock">
+        <div class="mg-login__bar">
+          <div class="mg-login__layer mg-login__phone">
+            <span class="mg-login__prefix">+86</span>
+            <input class="mg-login__field" type="tel" placeholder="手机号" aria-label="手机号（动效演示）" readonly />
+            <button type="button" class="mg-icon-btn mg-icon-btn--solid mg-send" disabled aria-label="获取验证码（动效演示）"><img class="mg-icon" src="__CHEVRON__" alt="" /></button>
+          </div>
+        </div>
+        <div class="mg-login__more">
+          <div class="mg-login__others">
+            <button type="button" class="mg-icon-btn" aria-label="微信登录（动效演示）"><img src="__WECHAT__" alt="" /></button>
+            <button type="button" class="mg-icon-btn" aria-label="Apple 登录（动效演示）"><img src="__APPLE__" alt="" /></button>
+            <button type="button" class="mg-icon-btn" aria-label="邮箱登录（动效演示）"><img src="__MAIL__" alt="" /></button>
+          </div>
+          <button type="button" class="mg-login__guest">游客试用</button>
+        </div>
+      </div>
+      <p class="mg-login__terms">继续即表示同意用户协议和隐私政策</p>
+    </div>
+    <div class="mg-splash" data-phase="show" aria-hidden="true">
+      <svg width="0" height="0" class="mg-splash__defs" focusable="false">
+        <defs><clipPath id="mango-motion-flow-edge" clipPathUnits="objectBoundingBox"><path d="__EDGE__" /></clipPath></defs>
+      </svg>
+      <div class="mg-splash__sheet">
+        <div class="mg-splash__sauce" style="clip-path:url(#mango-motion-flow-edge)"></div>
+        <img class="mg-splash__word" src="__WORDMARK__" width="328" height="78" alt="" draggable="false" />
+      </div>
+    </div>
+  </template>
+  <script>
+    (() => {
+      const root = document.getElementById('mango-startup-motion');
+      const phone = root.querySelector('.motion-phone');
+      const template = root.querySelector('[data-scene]');
+      const button = root.querySelector('[data-play]');
+      const status = root.querySelector('[data-status]');
+      const timers = [];
+      let run = 0;
+      function later(callback, delay) { timers.push(setTimeout(callback, delay)); }
+      function mount() {
+        timers.splice(0).forEach(clearTimeout);
+        root.dataset.mgSplash = 'hold';
+        phone.replaceChildren(template.content.cloneNode(true));
+        status.textContent = '启动页';
+      }
+      function size() {
+        root.style.setProperty('--preview-width', `${phone.clientWidth}px`);
+        root.style.setProperty('--preview-height', `${phone.clientHeight}px`);
+      }
+      function finish() {
+        const splash = phone.querySelector('.mg-splash');
+        if (!splash || splash.hidden) return;
+        splash.hidden = true;
+        later(() => { delete root.dataset.mgSplash; status.textContent = '登录页'; }, __RISE_LEFT_MS__);
+      }
+      phone.addEventListener('animationend', event => {
+        if (event.target.classList.contains('mg-splash__sheet') && ['mg-sauce-fall', 'mg-splash-fade'].includes(event.animationName)) finish();
+      });
+      button.addEventListener('click', async () => {
+        const current = ++run;
+        mount();
+        size();
+        button.textContent = '再看一次';
+        await Promise.allSettled([...phone.querySelectorAll('img')].map(image => image.decode()));
+        if (current !== run) return;
+        later(() => {
+          root.dataset.mgSplash = 'leaving';
+          phone.querySelector('.mg-splash').dataset.phase = 'flow';
+          status.textContent = '背景下流';
+          later(finish, __FALL_LIMIT_MS__);
+        }, __HOLD_MS__);
+      });
+      mount();
+      size();
+      const resize = new ResizeObserver(size);
+      resize.observe(phone);
+    })();
+  </script>
+</div>

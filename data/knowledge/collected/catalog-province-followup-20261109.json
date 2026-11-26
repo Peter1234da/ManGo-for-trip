@@ -1,0 +1,127 @@
+{
+  "scope": "14条旧云南目录省份补全。原有城市、名称、ID、别名、区县与区划码不改。依据已关联地点来源及云南省民政厅行政区划表，原文截至2026年8月31日。",
+  "places": [
+    {
+      "id": "cn-yn-lijiang-zhongyi-market",
+      "city": "丽江",
+      "name": "丽江古城-古城忠义市场",
+      "aliases": [
+        "忠义市场",
+        "古城忠义市场"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-lijiang-shuhe",
+      "city": "丽江",
+      "name": "束河古镇",
+      "aliases": [
+        "束河"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-lijiang-baisha",
+      "city": "丽江",
+      "name": "白沙古镇",
+      "aliases": [
+        "白沙"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-lijiang-heilongtan",
+      "city": "丽江",
+      "name": "黑龙潭",
+      "aliases": [
+        "丽江黑龙潭",
+        "黑龙潭公园"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-dali-zhoucheng",
+      "city": "大理",
+      "name": "周城",
+      "aliases": [
+        "周城村"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-dali-xizhou",
+      "city": "大理",
+      "name": "喜洲古镇",
+      "aliases": [
+        "喜洲"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-dali-oldtown",
+      "city": "大理",
+      "name": "大理古城",
+      "aliases": [],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-dali-caicun",
+      "city": "大理",
+      "name": "才村码头",
+      "aliases": [
+        "才村"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-dali-longkan",
+      "city": "大理",
+      "name": "龙龛码头",
+      "aliases": [
+        "龙龛"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-kunming-ethnic-village",
+      "city": "昆明",
+      "name": "云南民族村",
+      "aliases": [
+        "民族村"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-kunming-yunnan-museum",
+      "city": "昆明",
+      "name": "云南省博物馆",
+      "aliases": [
+        "云博"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-kunming-oldstreet",
+      "city": "昆明",
+      "name": "昆明老街",
+      "aliases": [],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-kunming-haigeng-dam",
+      "city": "昆明",
+      "name": "海埂大坝",
+      "aliases": [],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-kunming-cuihu",
+      "city": "昆明",
+      "name": "翠湖公园",
+      "aliases": [
+        "翠湖"
+      ],
+      "province": "云南"
+    }
+  ]
+}

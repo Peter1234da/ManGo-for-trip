@@ -1,0 +1,6431 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-321",
+      "name": "合肥市三河古镇景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥西县",
+      "adcode": null,
+      "aliases": [
+        "三河古镇景区",
+        "肥西三河古镇",
+        "三河古镇"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-009895f743cc3548",
+      "name": "合肥野生动物园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-63f8c98afc5c9c7c",
+      "name": "合肥植物园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "蜀山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fac45b84e7aaf6d3",
+      "name": "渡江战役总前委旧址",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b9b6df7b2e618821",
+      "name": "大圩生态旅游景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-59b55ba45babc8e3",
+      "name": "中国(合肥)非物质文化遗产园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "长丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2102341a020e62dc",
+      "name": "肥西老母鸡家园(肥西县吉祥农业山庄景区)",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a7350b44d6bc4cb9",
+      "name": "合肥紫蓬山国家森林公园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d938042bcfae0d07",
+      "name": "合肥三国遗址公园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-08a9dc2da7e13b9c",
+      "name": "安徽岱山湖旅游度假区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-27ab4a98cfff4abe",
+      "name": "安徽省博物院",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐阳区",
+      "adcode": null,
+      "aliases": [
+        "安徽博物院",
+        "安徽省博物馆",
+        "安徽博物院蜀山馆",
+        "安徽博物院庐阳馆"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-4847c685e6bfa7b6",
+      "name": "合肥包公园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ee147d55beef0b75",
+      "name": "徽园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c6345c68483823d6",
+      "name": "滨湖国家森林公园景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fa7b740abab08292",
+      "name": "巢湖姥山岛景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-31a0e8fc63f2e92d",
+      "name": "冶父山森林公园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-79b08310202ae0fc",
+      "name": "中国半汤郁金香高地景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b944c2087f4e35c5",
+      "name": "合肥李鸿章故居陈列馆",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-befde34969817b7e",
+      "name": "紫微洞景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8fa8b24642cbeed0",
+      "name": "庐阳区三十岗乡生态农业旅游区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-80bfcc2fd806545e",
+      "name": "金孔雀温泉度假村",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6a1372777d058ead",
+      "name": "官亭林海",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f660e588cfffe1c0",
+      "name": "长临古街景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3429ffa3880a9fc9",
+      "name": "铭传故里",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-75c575f18d89311c",
+      "name": "合肥融创乐园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5decaf6248e6f11d",
+      "name": "渡江战役纪念馆(安徽名人馆)",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e4baa4570307d31f",
+      "name": "祥源花世界",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d3352f30547ae177",
+      "name": "合柴1972景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-daad8a111ee4672f",
+      "name": "肥西县小井庄",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fb6289473713130d",
+      "name": "安徽省美术馆",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-532f0f3ba7d0234a",
+      "name": "包公故里",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c18b162df34940c8",
+      "name": "周瑜文化园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-71e1def7b52eec43",
+      "name": "李克农故居",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-890bbdd8075c3cb4",
+      "name": "巢湖市博物馆",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-24b64e935e200268",
+      "name": "东庵森林公园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1eed93f764dd41a6",
+      "name": "庐江虎洞生态旅游区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6a0cfdd28222dd64",
+      "name": "果树老街",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-817029dd8a523d41",
+      "name": "金大地东西街",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "蜀山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5d7be66376f02edb",
+      "name": "合肥市淮河路步行街",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐阳区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b52e3112e0a84a02",
+      "name": "伊利集团合肥工业园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "长丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3a86659b5df294ab",
+      "name": "大蜀山文化陵园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0be8add842466548",
+      "name": "银屏山景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-396db63393910f06",
+      "name": "牌坊民族特色村寨",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ed4d146f042fdc9c",
+      "name": "冯玉祥旧居",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-82b621ef55b5b9ef",
+      "name": "洪家疃古村落",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-84b4254586920fc3",
+      "name": "罍街",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-08328a897e25398b",
+      "name": "刘园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "蜀山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-dcddf67142381e34",
+      "name": "庐江名人馆",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c59e1bdc16caa0d2",
+      "name": "荣事达“双创”基地",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "长丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-101f685c27c732fa",
+      "name": "合肥杜集鸟岛景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "长丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f86740ed5dc258df",
+      "name": "天鸣花海景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-17608dab82cbbb95",
+      "name": "三冲巢湖源",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f8167ec98af43bfe",
+      "name": "庐江阳家墩景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-86306647d6f46e70",
+      "name": "肥东县博物馆",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a2577d2fd63d2620",
+      "name": "长江180艺术街区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "瑶海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8044d4b8deb5e3a6",
+      "name": "牛角大圩生态示范园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "包河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2b89b6b896719439",
+      "name": "合肥海洋世界",
+      "city": "合肥",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2654155b5a9249a4",
+      "name": "肥东四顶山景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b3c0ab2382fb3dd9",
+      "name": "巢湖尖山湖逸趣园景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "巢湖市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-44d96bbaa2150be9",
+      "name": "庐江独山景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4882186f2ab35ec8",
+      "name": "合肥北乡双河景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "长丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-13d74c6f5d1b0bbd",
+      "name": "合肥桃花源景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "长丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e720585afb665d15",
+      "name": "肥东老湖洞生态旅游景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "肥东县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a6e7b364420fcb34",
+      "name": "岱鳌山旅游景区",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "庐江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-180f4506af49267b",
+      "name": "青年创意田园",
+      "city": "合肥",
+      "province": "安徽",
+      "district": "瑶海区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ab3a0166ee85a321",
+      "name": "相山风景区",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "相山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-aa2991de72136493",
+      "name": "四季榴园景区",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "烈山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f284cb604f614e1f",
+      "name": "南湖景区",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "烈山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-57e5843b77ae017a",
+      "name": "濉溪古城",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "濉溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9a32ea83c86c19df",
+      "name": "淮北市博物馆",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "相山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-63a9b2a0fe7ae09c",
+      "name": "南山景区",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "杜集区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c8cdfd61f9517aff",
+      "name": "淮海战役双堆集烈士陵园",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "濉溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c6979c56221493ee",
+      "name": "五铺农场",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "濉溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5d40b3d92c15751e",
+      "name": "小李家红色旅游景区",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "濉溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-49f7a07e1338b002",
+      "name": "段园葡萄小镇",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "杜集区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-43b330ca21770bb0",
+      "name": "隋唐运河古镇",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "相山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e510dcc3502dc3a6",
+      "name": "柳江口旅游景区",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "濉溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e145731d49796e29",
+      "name": "高岳现代农业示范园景区",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "杜集区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5711ecee9b2f95e7",
+      "name": "七彩和村景区",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "烈山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f64eb62f80c01954",
+      "name": "凤凰山绿色食品博览园",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "相山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3290c70f880cd374",
+      "name": "淮海战役总前委旧址(文昌宫)",
+      "city": "淮北",
+      "province": "安徽",
+      "district": "濉溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1b8cd6ec89b9f2f2",
+      "name": "亳州市安徽古井酒文化博览园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a049f31adc03f4ea",
+      "name": "亳州市花戏楼景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7f75f77a48001170",
+      "name": "亳州博物馆景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-179a726f703c4ece",
+      "name": "涡阳天静宫景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "涡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7b7b29fdbc665adf",
+      "name": "亳州市曹操地下运兵道景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e66ef9998df4422f",
+      "name": "亳州市南京巷钱庄景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9b997ac8631a4c24",
+      "name": "蒙城博物馆",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "蒙城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-dfb2bfa4bfcdc99a",
+      "name": "亳州市展览馆",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e73a15af7aa5b998",
+      "name": "林拥城·药都林海景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e21dcb39cb6e26e3",
+      "name": "陈抟庙景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-46de4352d9475e8d",
+      "name": "观音寺景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b73b4b9741b3a3a6",
+      "name": "康美中药城",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5f077087d04a9c27",
+      "name": "华祖庵景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1efcd8be5b8a07cd",
+      "name": "道德中宫景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-963a1b235fb2bea8",
+      "name": "汤王温泉景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-84504e7d5cd519ac",
+      "name": "润耕天下景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-70b8ad38935d3433",
+      "name": "皖北红色纪念园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0d226117ba61cb07",
+      "name": "魏武祠",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4c6aa2e84009d671",
+      "name": "建安文化广场",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-171585cdb8c87ad3",
+      "name": "神农谷智慧药市景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1a5b92b948e297a5",
+      "name": "曹氏家族墓群景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6afb9bebde773ab8",
+      "name": "金不换亳州酒文化生态博览园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-214c228dcd764709",
+      "name": "蒙城雪枫公园——板桥集战斗纪念馆",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "蒙城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e5a90717cdd9caf0",
+      "name": "蒙城县泽漆园.健身休闲氧吧",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "蒙城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f32545c6d4da0cea",
+      "name": "芡河现代农业示范园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "蒙城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0b40c4702f9860ae",
+      "name": "恋蝶谷景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "蒙城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5090eea6da9b3849",
+      "name": "蒙城庄子祠",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "蒙城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b013ac47bf8f514f",
+      "name": "涡阳县曹市镇辉山红色景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "涡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6a2d80eb28110514",
+      "name": "义门古镇景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "涡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1f2e3db37cc54907",
+      "name": "涡阳高炉家•徽酒颐园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "涡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-850b4bcc575b1a5d",
+      "name": "涡阳县新四军四师纪念馆",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "涡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e8073a02628d8d5e",
+      "name": "利辛印象江南生态园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "利辛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-31e5c720b3cc6dd6",
+      "name": "利辛县治未病养心园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "利辛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-99df2d22d4db50d2",
+      "name": "白鹭洲风景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "利辛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-17f9be69aac8541d",
+      "name": "武子古酿酒文化产业园景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "利辛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d28191d63f1d834d",
+      "name": "涡阳文化艺术中心",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "涡阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ec075476f222900c",
+      "name": "利辛西淝河湿地文化园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "利辛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-01adf68b1eb899fe",
+      "name": "华佗国药药博园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-00c7a0aae3869490",
+      "name": "百药科技园林",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7f912eaa9f2cac3f",
+      "name": "亳州植物科普园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-442de8291597b6d7",
+      "name": "利辛县阳光四季花海景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "利辛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-215d8542ecb9a43f",
+      "name": "亳州市协和成中医药健康旅游景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ff4996f282e7bacb",
+      "name": "兵器博物馆",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b7cb4127f8993099",
+      "name": "华佗牡丹园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-334ae839842b8542",
+      "name": "古井白酒小镇会客厅",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c948f25118b16c71",
+      "name": "蒙城立仓荷花龙虾基地",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "蒙城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7dd16a2438bb2303",
+      "name": "蒙城县双锁山风景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "蒙城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fbe8fcefd51c053c",
+      "name": "利辛青青草原景区",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "利辛县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7c6e177706219d04",
+      "name": "华佗百草园",
+      "city": "亳州",
+      "province": "安徽",
+      "district": "谯城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-435ec6cb59b5f9ea",
+      "name": "萧县皇藏峪国家森林公园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "萧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1694ff21eae70242",
+      "name": "灵璧奇石文化园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "灵璧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cb8cef5d6f79de18",
+      "name": "灵璧现代农业博览园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "灵璧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3ddf8e30d18829d1",
+      "name": "宿州市博物馆",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3846b9a80a5cecd9",
+      "name": "宿州新汴河景区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ca8aa1b93f0237a8",
+      "name": "砀山梨树王景区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "砀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7655d1b48f7886c7",
+      "name": "萧县蔡洼淮海战役红色旅游景区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "萧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0cdd3f8eda2a16a1",
+      "name": "灵璧虞姬文化园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "灵璧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8a3de3bc454dc1db",
+      "name": "灵璧钟馗酒文化博物馆",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "灵璧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6a3796099ab3a73b",
+      "name": "泗县皖东北革命根据地暨江上青烈士纪念园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "泗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-51ceffd4703a99b3",
+      "name": "泗县清水湾公园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "泗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a091d7c2abbb4f32",
+      "name": "萧县饮马泉山庄",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "萧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5a4aa637fbe7ce4a",
+      "name": "砀山天鹅洲风景区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "砀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9f84ffed14d84c5d",
+      "name": "宿州野生动物园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ccfed35b7ab96eab",
+      "name": "泗县运河人家景区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "泗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cceb7d3e6f189ce0",
+      "name": "埇桥区关湖音乐村",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-639ace7f7088a310",
+      "name": "灵璧天一园景区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "灵璧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8c3a36a88e8a901a",
+      "name": "埇桥区现代农业主题公园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-03d20cb86c68a3a4",
+      "name": "泗县博物馆",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "泗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0302861caf0924ea",
+      "name": "埇桥区国口酒博园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-081a69e15b5fc3c3",
+      "name": "砀山古城",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "砀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8b52cc3b50352556",
+      "name": "宿马园区绿地衢坊街",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4ef431d8e11e3eb4",
+      "name": "泗县石龙湖国家湿地公园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "泗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-017c4243a4f41bff",
+      "name": "宿州市科技馆",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7dbfe18de1a39575",
+      "name": "埇桥五柳景区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cfc39fcd86c97337",
+      "name": "宿州美术馆",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-76eb1f4460fc6052",
+      "name": "宿州城市规划展览馆",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5c60c695a796b0d0",
+      "name": "埇桥西山花海",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7456283f8025a136",
+      "name": "宿州市植物园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "埇桥区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-084260c0e153d91c",
+      "name": "泗县烈士陵园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "泗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b968702e76d7f6ac",
+      "name": "泗县科技馆",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "泗县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ed72a7bee0a2139c",
+      "name": "萧县岱湖旅游区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "萧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3bb5b6b8ce92efca",
+      "name": "砀山梨小萌欢乐果园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "砀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bc47797ec74f2701",
+      "name": "萧县葡堤原乡休闲旅游区",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "萧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f77651939c354f8a",
+      "name": "萧县丁里郭庄知青园",
+      "city": "宿州",
+      "province": "安徽",
+      "district": "萧县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0c4544ce0fa905bb",
+      "name": "蚌埠市张公山风景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "禹会区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7675510e8301396f",
+      "name": "蚌埠市禾泉农庄景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "禹会区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ba08ab4f5be3a865",
+      "name": "蚌埠市龙子湖景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "龙子湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5077474caa7de202",
+      "name": "蚌埠市博物馆",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "蚌山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9a8c7495faf26adc",
+      "name": "垓下遗址景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "固镇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e6d0681e0556326c",
+      "name": "蚌埠市白乳泉景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "怀远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a5592b442ba7481d",
+      "name": "蚌埠市四方湖旅游景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "怀远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1945f1c9e9bd338b",
+      "name": "安徽省龙亢农场景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "怀远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6a2647344cd3e0a6",
+      "name": "蚌埠市沱湖湿地风景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "五河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1fc83e08701ab50b",
+      "name": "蚌埠市天井湖风景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "五河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-be1cb2732f6b96d5",
+      "name": "蚌埠市许慎文化公园",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "固镇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3ff0fe1f0c51113e",
+      "name": "固镇县博物馆",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "固镇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6062e41aead188d5",
+      "name": "津浦铁路固镇站遗址公园",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "固镇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2d07d818c94753dc",
+      "name": "固镇县谷阳城遗址景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "固镇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1941dd4f704a5367",
+      "name": "蚌埠市涂山景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "禹会区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-19f1be81e4e3cbc7",
+      "name": "蚌埠市三汊河国家湿地公园",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "淮上区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5ac3a1b7b605abe5",
+      "name": "卫食园",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "淮上区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8886bd8a46b9d5df",
+      "name": "皖酒集团",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d7828403aab95d62",
+      "name": "蚌埠海贝海洋乐园",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "蚌山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4fea86b5745ec4cb",
+      "name": "亚太石榴文化博览园",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "怀远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6663a62bb3f6f90e",
+      "name": "蚌埠市九和收藏馆",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "五河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-81fe42f806aff568",
+      "name": "蚌埠市漴河景观带",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "五河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-311367cc026280e3",
+      "name": "蚌埠市沟东梨园景区",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "五河县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-093a7c4a493e2a9a",
+      "name": "蚌埠市汤和墓古迹园",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "龙子湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8b4b3461f4689dd2",
+      "name": "固镇烈士陵园(淮北西大门抗战烈士陵园)",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "固镇县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ad348c6d864fea21",
+      "name": "渡江战役总前委孙家圩子旧址",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": "蚌山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ec6aa3f92c709f81",
+      "name": "安徽中烟蚌埠卷烟厂",
+      "city": "蚌埠",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-325",
+      "name": "阜阳市八里河风景区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍上县",
+      "adcode": null,
+      "aliases": [
+        "八里河风景区",
+        "颍上县八里河旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-2b14f015c143e042",
+      "name": "阜阳市生态乐园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍泉区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8ce95f14ca7d38e3",
+      "name": "魔幻之都文化旅游景区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "临泉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a57fc103e9876276",
+      "name": "颍上县迪沟旅游区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍上县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ee2d0681c2b44abe",
+      "name": "颍上县尤家花园·五里湖湿地旅游区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍上县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bd939faf8e28af29",
+      "name": "颍上县明清苑景区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍上县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-620df7dca3bb4080",
+      "name": "阜南县枫柏岗景区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "阜南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-669a2d7e459e62b6",
+      "name": "颍州区金种子文化产业园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b90a7b2ae7bce0d7",
+      "name": "太和环球嘉年华游乐园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "太和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-35b59d1834d35c44",
+      "name": "颍州区颍州西湖",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b520ad5fd9a53990",
+      "name": "临泉县木一博览园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "临泉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f7e2e1124d003bd3",
+      "name": "临泉县千里跃进大别山纪念馆暨魏野畴纪念馆",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "临泉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-74d6159e54aa3d40",
+      "name": "临泉县中环格林童话乐园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "临泉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0f0183ffdf8fcd33",
+      "name": "临泉县长官杂技小镇",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "临泉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-817b28207399a4fd",
+      "name": "临泉县博物馆",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "临泉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ba74afaa032ad497",
+      "name": "颍东区程文炳宅院",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-acf09a65acd36dad",
+      "name": "颍东欢乐城",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c08c67ea8667ae8c",
+      "name": "颍上县小张庄旅游区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍上县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ebafc56df4957453",
+      "name": "颍上县淮罗庄台生态旅游风景区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍上县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f389e8b78a1a6dc9",
+      "name": "颍上县管仲酒业工业旅游区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍上县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c1635d79c4ab9a24",
+      "name": "阜南县焦陂酒文化博览园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "阜南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-259cd32d1c4b651e",
+      "name": "阜阳植物园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fee4b92f661e1e3b",
+      "name": "颍州区卡登堡精酿啤酒旅游体验基地",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-62f7443b3ed9b364",
+      "name": "阜阳尧泰(汉海)海洋公园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8469ae93bcb32a37",
+      "name": "颍州区558文化创意产业园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5a89c235adac282f",
+      "name": "颍州区阜阳颍淮花园景区",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2de4cca30648bc25",
+      "name": "太和县有机良庄休闲旅游度假村",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "太和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-28f6ea12f9bbd7c0",
+      "name": "太和县博物馆",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "太和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-714593278bcf16ec",
+      "name": "太和县沙颍河汽车露营地管理有限公司",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "太和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-34ad64fb38502814",
+      "name": "界首市博物馆",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "界首市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-820d8acc3e09454e",
+      "name": "界首市翰墨文化园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "界首市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-aead91c2b0d0eec2",
+      "name": "界首市颍南植物园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "界首市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f1b8ef7492c26de6",
+      "name": "临泉县滑集园艺场",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "临泉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bd36f208117a88cc",
+      "name": "阜阳市青颍公园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍泉区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d096396b2fa7a157",
+      "name": "阜南县淮河公园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "阜南县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-69055e556b817085",
+      "name": "颍州区文峰公园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-babaa58fa3bafc30",
+      "name": "阜阳市博物馆",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-357c08d0cdd65d80",
+      "name": "阜阳市科技馆",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "颍州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a9b278f8e3e70a15",
+      "name": "文王贡酒工业文化园",
+      "city": "阜阳",
+      "province": "安徽",
+      "district": "临泉县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-180e480009dc1b35",
+      "name": "八公山国家地质公园",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "八公山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-aa05539e4bc3422b",
+      "name": "天宝双遗文化园",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "八公山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2a0f666e0946c893",
+      "name": "寿县古城暨八公山风景区",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c5c025d1e4bfd5bf",
+      "name": "寿春楚文化博物馆",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-82b33a1b9b311129",
+      "name": "上窑旅游景区",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "大通区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0f472f268d81bbf4",
+      "name": "焦岗湖旅游景区",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "毛集实验区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fc3162354c0fad56",
+      "name": "焦岗湖影视城",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "毛集实验区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0c2fbbb2ffcaa5a2",
+      "name": "龙湖景区",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "田家庵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0216cd4b77fa3995",
+      "name": "正阳关玄帝庙公园",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8f7176b909e7a1ea",
+      "name": "孙叔敖纪念馆",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e49fefb06d94da09",
+      "name": "孙氏宗祠(孙家鼐纪念馆)",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f61c9eeacccbdf00",
+      "name": "寿州孔庙",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-33296fa364833576",
+      "name": "清真寺",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c847dee33f3560bb",
+      "name": "报恩寺",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f9c773b37d03f270",
+      "name": "安徽省第一面党旗纪念园",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-84b42057b09e7aee",
+      "name": "恒大阳光半岛",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4576efb5a7fdead9",
+      "name": "宝根园农庄",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-681f7e37b4b2534a",
+      "name": "豆腐主题文化园(寿县八公山豆腐文化陈列馆)",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8a75f4447f8c17a0",
+      "name": "茅仙洞旅游景区",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "凤台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-004e3ce7d3802288",
+      "name": "淮上明珠景区",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "凤台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0df54be15d3243f2",
+      "name": "高塘人家",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "大通区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6a32e4e1e861b342",
+      "name": "淮南市大通万人坑教育馆",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "大通区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e6bd0fb32f5a98f2",
+      "name": "市博物馆",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "田家庵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-39170ef8c5303928",
+      "name": "煤炭工业文化教育研学基地",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "田家庵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c1fa1dcd86906097",
+      "name": "淮南东辰生态园",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "潘集区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ac552c7b2e062b38",
+      "name": "武庙寻趣园",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "潘集区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5c30705cb5a2758e",
+      "name": "益益休闲牧场",
+      "city": "淮南",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0e3c47c632186310",
+      "name": "1952城市记忆街区",
+      "city": "淮南",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a648d391ae04f93a",
+      "name": "凤台抗日民主纪念园",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "潘集区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e8d3408bd1422080",
+      "name": "方振武故居",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d25fb9076d51f562",
+      "name": "方振武烈士陵园",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-eb0ca9a749da3657",
+      "name": "寿县隐贤泰山古庵",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cd95fb06a1d9f5fc",
+      "name": "寿县隐贤老街",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-138f523dd970d5ff",
+      "name": "寿县珍珠泉",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4f7d837663ff7b14",
+      "name": "寿县淮南王墓",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-366688db6840f482",
+      "name": "寿县正阳关老街",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "寿县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4818a83f3ea43b0a",
+      "name": "玉兔DIY体验馆",
+      "city": "淮南",
+      "province": "安徽",
+      "district": "凤台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26435",
+      "name": "滁州市琅琊山景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "琅琊区",
+      "adcode": null,
+      "aliases": [
+        "琅琊山景区"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-13e3caa97263375c",
+      "name": "池杉湖湿地公园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "来安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cb83f4f87d02ecb6",
+      "name": "吴敬梓纪念馆",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-dbd69002d3f00f5c",
+      "name": "狼巷迷谷风景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fd15f0161044f5cc",
+      "name": "小岗村乡村旅游区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bac29654dccab4d3",
+      "name": "韭山洞风景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5f78f192822a82b6",
+      "name": "明皇陵风景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5d137cf14e341e92",
+      "name": "皇甫山景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "南谯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3c3421f55f196a8c",
+      "name": "滁州市博物馆",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "南谯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-898bb5f38f4054be",
+      "name": "釜山生态旅游区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "天长市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4284a4e83fbbe7f5",
+      "name": "汊河旅游度假区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "天长市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b161c32418cf2584",
+      "name": "龙岗抗大八分校纪念馆(古镇)",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "天长市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-686b8f5d1494267e",
+      "name": "井亭生态旅游度假区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "天长市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f4d554b9d2fc7794",
+      "name": "天长市红草湖旅游景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "天长市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9a7f57f7080417a4",
+      "name": "八岭湖生态休闲旅游区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "明光市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f27365a77e0be04a",
+      "name": "嘉山县抗日民主政府纪念馆",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "明光市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6d37b42347a2b9b0",
+      "name": "黄寨草原静港营地",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "明光市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f7d63dfb4582c680",
+      "name": "皖东烈士陵园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "来安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a65230ad19a2902d",
+      "name": "百思德生态园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "来安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fe00aff8363089a4",
+      "name": "神山国家森林公园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a55654b428ef3826",
+      "name": "太平文化街区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4514d60a73035479",
+      "name": "大墅龙山旅游度假区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-51ba4c6f463190e4",
+      "name": "荒草圩农耕文化园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-966eb829a867f4fe",
+      "name": "南屏山省级森林公园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0f1ec826e0a9bc7a",
+      "name": "鼓楼风景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3a881c1ce1a5885e",
+      "name": "龙兴寺风景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c18ea082d183b6eb",
+      "name": "凤阳烈士陵园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-99778015940d627a",
+      "name": "凤阳县博物馆",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4f4b85318fb5aebf",
+      "name": "令狐山风景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "定远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a1303651d04a9553",
+      "name": "包公文化园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "定远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1b593ae1a2aadfa2",
+      "name": "定远古城",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "定远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2ef5ffaeeefc2a51",
+      "name": "中共中央中原局第三次会议旧址(定远)",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "定远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-582344f5438c7b94",
+      "name": "元气森林滁州工业旅游景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "琅琊区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ab9ea27f8da88411",
+      "name": "金甲溪森林漂流",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "南谯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1398c9ecf820a092",
+      "name": "滁州福囍文旅小镇",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "南谯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5543aec10aca83f2",
+      "name": "悠兰山蓝莓生态园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "南谯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6fbfd058c3fd0cba",
+      "name": "九天峰旅游度假区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "南谯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fa5fe2aa11595e1f",
+      "name": "护国寺景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "天长市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a76c7e8d9fa853c9",
+      "name": "天长市国粹经典书画名家艺术馆",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "天长市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a0da406977e4722e",
+      "name": "女山地质公园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "明光市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9bf4aefa1f90ea78",
+      "name": "龙山风景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b36ef6c46284dde7",
+      "name": "三塔寺风景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0b240aa29d6bce35",
+      "name": "钟楼景区",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "凤阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ed659747504121a0",
+      "name": "藕塘烈士陵园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "定远县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b889cdc4fd6927b3",
+      "name": "太平集中心村",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "南谯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e5cefe148a416a13",
+      "name": "天长市文化艺术中心",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "天长市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7386130b1f02e92e",
+      "name": "疯狂拖拉机农场亲子乐园",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "全椒县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-21a7b658fbf835e4",
+      "name": "方家港樱花谷",
+      "city": "滁州",
+      "province": "安徽",
+      "district": "来安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-327",
+      "name": "六安市天堂寨旅游景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": [
+        "天堂寨旅游景区",
+        "天堂寨景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-318",
+      "name": "六安市万佛湖风景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "舒城县",
+      "adcode": null,
+      "aliases": [
+        "万佛湖风景区",
+        "万佛湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-4b33f0c73a05b3e5",
+      "name": "临淮岗景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍邱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-75bc7d490277aa75",
+      "name": "红军广场景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e9aa14f963b5bd0d",
+      "name": "小南京乡村旅游扶贫示范区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6d33316f2bc5064a",
+      "name": "响洪甸水库景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ed154fbc6ccf887c",
+      "name": "龙津溪地景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b383f3ca81650d51",
+      "name": "大别山玉博园景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a9f662489d2c5f0f",
+      "name": "梅山水库景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7a50b1c6a0faab37",
+      "name": "燕子河大峡谷景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-eb260cded7094e51",
+      "name": "大别山主峰景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3c928e6e01bf142c",
+      "name": "铜锣寨景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-eb0de90a9fd814f1",
+      "name": "南岳山景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d1ac40b77f7a451e",
+      "name": "佛子岭景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1b97be4e0e4ed068",
+      "name": "霍山大峡谷",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5a6bc5d1e93126dd",
+      "name": "六万情峡景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2a6dbbdcab0c35fb",
+      "name": "万佛山景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "舒城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-67f22de6c53b5ffb",
+      "name": "大别山石窟风景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3bcb74bce278bfa5",
+      "name": "东石笋风景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-29f301f898dad72d",
+      "name": "悠然南山度假区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4c680e90352105c4",
+      "name": "龙井沟",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0efd99eef99ea02c",
+      "name": "皖西大裂谷景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-93cfa3f697c0def6",
+      "name": "皖西博物馆",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1cfd3cf5845eee66",
+      "name": "悠然蓝溪文化旅游度假景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b76bb85cb22b6f08",
+      "name": "大别山风情谷景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d05850e6cc4b8c65",
+      "name": "梦幻海洋大世界",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d7b1a54a87a70d2b",
+      "name": "九公寨",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f4a3b1b450761206",
+      "name": "独山革命旧址群",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-024565088f5d1a06",
+      "name": "横排头景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e9006942cc813f42",
+      "name": "大湾景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-683ae615d3d438dd",
+      "name": "霍邱县烈士陵园景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍邱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-73487695481b7a42",
+      "name": "金日晟铁矿文博园",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍邱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e83b49f10c263fed",
+      "name": "金安矿业园",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍邱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cfb48baaa20ac5a1",
+      "name": "马鬃岭景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-527bfeccb9b87b5d",
+      "name": "斑竹园红色小镇",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fb4df583b5fb9ff5",
+      "name": "茶山花海景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2d2002007aedbdfe",
+      "name": "汤家汇红旅小镇景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3bc0b0282daeee7e",
+      "name": "天水涧漂流景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2f9742a21333b6fb",
+      "name": "符桥景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-868ce0b000d8f4f3",
+      "name": "毛主席视察舒茶纪念馆",
+      "city": "六安",
+      "province": "安徽",
+      "district": "舒城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fdb5f3a57365df9a",
+      "name": "文翁研学旅游小镇",
+      "city": "六安",
+      "province": "安徽",
+      "district": "舒城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2aea86429f8b3c91",
+      "name": "新四军四支队旧址",
+      "city": "六安",
+      "province": "安徽",
+      "district": "舒城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-97472ad7b017062d",
+      "name": "飞霞公园",
+      "city": "六安",
+      "province": "安徽",
+      "district": "舒城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-90f190fa6bd9c7ba",
+      "name": "大别山狼谷",
+      "city": "六安",
+      "province": "安徽",
+      "district": "舒城县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b7eb018e092e067e",
+      "name": "皖西烈士陵园",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-14ae985d8f6e74ea",
+      "name": "大华山风景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-491bf0e6cad7cb99",
+      "name": "六安市职业技术学院",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-00eb1a85b4c880a3",
+      "name": "六安市昭庆寺",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-582dbbf0e85877eb",
+      "name": "九仙尊石斛文化产业园",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-76c1384988d4ac3b",
+      "name": "紫荆花怡养小镇景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3eaf062af0be6357",
+      "name": "十里溪",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ddf15b8c44b27cf9",
+      "name": "石斛小镇",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5afe445c9d8ac2e8",
+      "name": "屋脊水乡",
+      "city": "六安",
+      "province": "安徽",
+      "district": "霍山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-eeb00765fa2c0efd",
+      "name": "林水寨",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3149326bd612d3c2",
+      "name": "花样果岭",
+      "city": "六安",
+      "province": "安徽",
+      "district": "叶集区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4d8b99d1db81fbaf",
+      "name": "悬剑山景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-accca9d93a3da85f",
+      "name": "双河道观",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d29a2ea64b0b47fc",
+      "name": "洪道人尖",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-be79d3ee3c6116bc",
+      "name": "鄂豫皖红军纪念园",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9b0e87e82bdb85a5",
+      "name": "金刚台景区",
+      "city": "六安",
+      "province": "安徽",
+      "district": "金寨县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6410f22928373de5",
+      "name": "黄巢尖",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b8199b58a947468e",
+      "name": "十八盘万亩竹海",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ac20e334b044a009",
+      "name": "许继慎纪念园",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-439be042a8762f1f",
+      "name": "南门塔",
+      "city": "六安",
+      "province": "安徽",
+      "district": "裕安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-317",
+      "name": "马鞍山市长江采石矶文化生态旅游区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "雨山区",
+      "adcode": null,
+      "aliases": [
+        "长江采石矶文化生态旅游区",
+        "采石风景区"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-c9d1c3103b266bfd",
+      "name": "濮塘国家度假公园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "花山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2885eece6745ae2a",
+      "name": "安徽大青山野生动物世界",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "当涂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8f7895b56ebf5896",
+      "name": "大青山李白文化旅游区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "当涂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-07cae1008d8d3187",
+      "name": "褒禅山景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b1af3f2423a01f66",
+      "name": "太湖山景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2fe3cf9c56658ea9",
+      "name": "香泉旅游区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-60c396fd12269431",
+      "name": "鸡笼山—半月湖景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7191b3a6d646b8d5",
+      "name": "德化堂古床博物馆",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "雨山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d8b818f24e4d5d0e",
+      "name": "凌家滩国家考古遗址公园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0df890a9f11e68cb",
+      "name": "横山风景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "博望区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-130c3c46bd44f96c",
+      "name": "天门山景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a06a9d436ff51cb7",
+      "name": "郑蒲港圣祥冰雪世界",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6e83415fcabb7415",
+      "name": "甑山生态园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "当涂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6f87be24500f97d7",
+      "name": "金色田园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "当涂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-73bc51d724ccd317",
+      "name": "桃花缘生态休闲农场",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "当涂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e81b4eb809738b7d",
+      "name": "马钢3A旅游景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "花山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-340d32302c3b529f",
+      "name": "秀山生态果园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "花山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-893c77cb5774b8af",
+      "name": "伍子胥古道",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a7ba0dc6a03886ad",
+      "name": "和平使命综合射击拓展基地",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3a9a10626030cae6",
+      "name": "运漕老街",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e0bb9a080ca30ff3",
+      "name": "含山博物馆",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6d3c9941c931bfef",
+      "name": "大渔滩省级湿地公园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cecb80ec8c14b34b",
+      "name": "六衖石头部落",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "含山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-12b8e693eda74d8b",
+      "name": "台创园农业嘉年华景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5d6f8422bd893c76",
+      "name": "陋室-镇淮古街景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-197de74bb88af192",
+      "name": "林海生态园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cefc3a827a3b1e7d",
+      "name": "霸王祠景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f91bc795a787268e",
+      "name": "功桥茗闻天下旅游区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "和县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-173ca9d678cc56e2",
+      "name": "朱然文化园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "雨山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-804e79a5a67d518c",
+      "name": "蒙牛乳业景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "雨山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-38bdc1a2cda21d74",
+      "name": "马鞍山市博物馆",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "雨山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-954afcf6dff31ee3",
+      "name": "凹山地质文化公园",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "雨山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-30585fbda13ca8a0",
+      "name": "白象山矿工业旅游景区",
+      "city": "马鞍山",
+      "province": "安徽",
+      "district": "当涂县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-320",
+      "name": "芜湖市方特旅游区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "鸠江区",
+      "adcode": null,
+      "aliases": [
+        "方特旅游区",
+        "芜湖方特旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-ed49e4d4518ddca3",
+      "name": "红色山水涧风景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "无为市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e785189a688d55ec",
+      "name": "大浦乡村世界景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "南陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bfddad4c5200c1cd",
+      "name": "丫山景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "南陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-95862bb567c638d4",
+      "name": "王稼祥纪念园",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ee7446d928c494e5",
+      "name": "雨耕山文化旅游景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8d548d46cd9d1258",
+      "name": "鸠兹风景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-34ef4a99055e4ac5",
+      "name": "赭山公园",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c47608eed8cfa692",
+      "name": "鸠兹古镇风景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "鸠江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b7c4d289a4e94175",
+      "name": "枕水官巷景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "湾沚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f2febbe1d737618f",
+      "name": "陶辛水韵旅游区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "湾沚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b00a435419517bec",
+      "name": "马仁奇峰森林风景旅游区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "繁昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-245f93da0d5b4e45",
+      "name": "泊山洞风景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "无为市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c5282a17ee26c567",
+      "name": "西九华风景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "无为市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8f4eacf6b8222484",
+      "name": "天井山森林公园",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "无为市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-15ef3b8320d1c712",
+      "name": "三公山旅游景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "无为市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-22da010ca75878f4",
+      "name": "无为市万年台景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "无为市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f68ab319f2e36649",
+      "name": "霭里景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "南陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-aebac4c2b7577405",
+      "name": "板石岭景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "南陵县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6801a45343b0260f",
+      "name": "芜湖科技馆",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2a0e7bee087af996",
+      "name": "汀棠公园景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9d21897361a11d0d",
+      "name": "芜湖市烈士陵园",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-368ffb9d5caeefbc",
+      "name": "滨江公园景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-360e7d8fffa0bab7",
+      "name": "芜湖古城",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "镜湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-32ecaab25c9b4749",
+      "name": "芜湖市博物馆景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "鸠江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1ce58a037e5572d3",
+      "name": "雕塑公园景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "鸠江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fcc3830ef71759a1",
+      "name": "芜湖市规划展示馆景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "鸠江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8b68615c4f5b9d47",
+      "name": "松鼠小镇",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "弋江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a11291fbab37aa4e",
+      "name": "途居龙山露营地景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7d4b89c2d054cb2c",
+      "name": "红杨山汽车体育公园",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "湾沚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b020757c5172b5a7",
+      "name": "绿荣山庄景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "湾沚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3b419d2c91082e91",
+      "name": "西河古镇景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "湾沚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-390ac9d80ae06c00",
+      "name": "益然香木榨文化产业园景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "湾沚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6fb489976df1b84d",
+      "name": "鸠兹湾艺创共富乡村",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "湾沚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f4fea73419b43e33",
+      "name": "板子矶景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "繁昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0baceb5688445222",
+      "name": "纸鸢香草庄园景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "繁昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c23efdd76e9283ca",
+      "name": "芜湖市响水涧景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "弋江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-821528aca6913cf3",
+      "name": "和平森林公园景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "湾沚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-449753d0c2f84674",
+      "name": "繁昌区烈士陵园红色旅游景区",
+      "city": "芜湖",
+      "province": "安徽",
+      "district": "繁昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-326",
+      "name": "宣城市龙川景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "绩溪县",
+      "adcode": null,
+      "aliases": [
+        "龙川景区",
+        "绩溪县龙川景区"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-6ab2dc3b90600740",
+      "name": "敬亭山风景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宣州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-aa9024bc5901a4f5",
+      "name": "宣州区宣酒文化园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宣州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-51b23862dad43bf5",
+      "name": "安徽扬子鳄景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宣州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b17a0de5d2350046",
+      "name": "宣城市龙泉洞景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宣州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c2d890860b478520",
+      "name": "官塘湖景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宣州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-89f6ba20ef594bfa",
+      "name": "宣城市宣州区水东古镇景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宣州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e6d144b6bbde87d5",
+      "name": "郎溪县观天下景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "郎溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cf63e3b7c1841743",
+      "name": "广德市太极洞景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d774b4a8c1f45731",
+      "name": "广德市箐箐庄园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-71f445493d79b261",
+      "name": "宁国市恩龙世界木屋村",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宁国市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-467dbdaa1440db29",
+      "name": "宁国市夏霖九天银瀑景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宁国市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5fa2c52e46e2b466",
+      "name": "宁国市青龙湾原生态旅游度假区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宁国市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ff59dc86606b2044",
+      "name": "绩溪县鄣山大峡谷景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "绩溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-71a2f421704a73aa",
+      "name": "绩溪县徽杭古道景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "绩溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0ce86af6eb2f68e7",
+      "name": "泾县云岭新四军军部旧址纪念馆",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-aee4686907f840c9",
+      "name": "泾县皖南事变烈士陵园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-099ceb10e70a316c",
+      "name": "宣城市泾县桃花潭景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-30fd859a6760eafd",
+      "name": "泾县宣纸文化园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a1823239bb03070b",
+      "name": "宣城市水墨汀溪旅游景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2771b73413531607",
+      "name": "宣城市泾县查济景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e9fa36ed6ea21d7d",
+      "name": "泾县黄田景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-dae98e6ae6c70b4e",
+      "name": "旌德县江村景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "旌德县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-006b4223edc16036",
+      "name": "旌德县朱旺景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "旌德县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-46fc5c4c05331972",
+      "name": "宣州区十八湾大峡谷景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宣州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-17bf2569c1822a28",
+      "name": "郎溪县杜鹃花谷景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "郎溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2ba3e5897f39f09c",
+      "name": "郎溪县大佛山养心谷风景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "郎溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bb962bef6e4efe56",
+      "name": "郎溪县美迪花世界",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "郎溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4aec83c11c3eebee",
+      "name": "广德市灵山大峡谷",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6d23054e99155a6d",
+      "name": "广德市海棠小镇景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7fce956dfb153efe",
+      "name": "广德市云景牛山景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c4200c24ec22c175",
+      "name": "广德市笄山竹海景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cd83d9527053de7f",
+      "name": "广德市桃姑迷宫景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ce3b0eeb9a78a846",
+      "name": "茅田山风景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2812568d387e803b",
+      "name": "宁国市千秋畲族文化园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宁国市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fcefb3b5d41fa5fb",
+      "name": "宁国市华东大裂谷景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宁国市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6541e368fa926a37",
+      "name": "宁国市西村景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宁国市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2d0ad37d7a676802",
+      "name": "宁国市山门风景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "宁国市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-795088bb254e0a94",
+      "name": "泾县王稼祥故居纪念馆",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ee37459e89a9e293",
+      "name": "泾县月亮湾景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d9663264aea43a0c",
+      "name": "泾县月亮湾水上乐园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b538a0dcb1a14ca9",
+      "name": "泾县江南第一漂景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-927e4c840a43cc74",
+      "name": "泾县赤滩景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e82ccf79b69cff1c",
+      "name": "泾县马头养生观光园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d61e7d0e61ee1e48",
+      "name": "泾县绿林谷景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-98d72f6688524dd0",
+      "name": "安徽省宣城市泾县汉唐纸坊景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f4adecfda015530e",
+      "name": "安徽省宣城市泾县皖南野生动物园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "泾县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c5e3096cf6ec0921",
+      "name": "绩溪县上庄景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "绩溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-07794c34921074d5",
+      "name": "绩溪县紫园景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "绩溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-867dcf5e1377348f",
+      "name": "绩溪县博物馆",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "绩溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-493b820410846c7a",
+      "name": "绩溪县家朋乡尚村景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "绩溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-06b45809cde87c8e",
+      "name": "旌歙古道景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "旌德县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fe6e911824446b10",
+      "name": "旌德县三溪镇路西景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "旌德县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-21321a5c64b593eb",
+      "name": "旌德县文庙景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "旌德县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ab5e76db48ce7a0b",
+      "name": "旌德县宣砚文化园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "旌德县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-407a7e98fe5e7a15",
+      "name": "旌德县版书镇龙川景区",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "旌德县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-44d085c42251c4a6",
+      "name": "郎溪县伍员山水农业公园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "郎溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-10d02d21ce080baa",
+      "name": "郎溪县国肽科技馆",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "郎溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e5cd5d282e0edfbb",
+      "name": "郎溪县泰清茶蕴谷",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "郎溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2f2611e96309760e",
+      "name": "广德市横山国家森林公园",
+      "city": "宣城",
+      "province": "安徽",
+      "district": "广德市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-09028a592526b4e4",
+      "name": "浮山风景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "枞阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d4c0f6e4f2e01931",
+      "name": "汉武生态文化园",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "枞阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-40fe8a6d175bd43e",
+      "name": "天井湖景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "铜官区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1353c6ac2a8850aa",
+      "name": "永泉旅游度假区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "义安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-38effbf2239fc014",
+      "name": "凤凰山景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "义安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d4ddab80b34e9d90",
+      "name": "铜陵市博物馆景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "铜官区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3e2d7f64d864db10",
+      "name": "大通古镇景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "郊区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b8df9cad32b77f9e",
+      "name": "西湖湿地景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "铜官区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7cbb72c660445c24",
+      "name": "梧桐花谷景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "义安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-140623f98dcc4b46",
+      "name": "犁桥水镇景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "义安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b1d6e228749a6d2b",
+      "name": "三公山景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "枞阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bc12821e20c98f96",
+      "name": "白云岩景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "枞阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7f8c462fd13e3a46",
+      "name": "城山农夫园景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "义安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e3a235b9097c142e",
+      "name": "方园景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "枞阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d470f3a68974bc4f",
+      "name": "左光斗纪念馆景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "枞阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-03ea75b23ff9060d",
+      "name": "铜官山1978文创园",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "铜官区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9317535663c23ca9",
+      "name": "梦思康百合庄园景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "义安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1f96284859a5346a",
+      "name": "金牛洞古采矿遗址景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "义安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-13d9138d160de72b",
+      "name": "铜陵市科技馆景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "铜官区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-237061104dcc9089",
+      "name": "铜陵市植物园景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "铜官区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3c45fb499f8c5f05",
+      "name": "铜陵气象科普公园景区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "铜官区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a5d22172b14fcf14",
+      "name": "大山生态旅游区",
+      "city": "铜陵",
+      "province": "安徽",
+      "district": "郊区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-332",
+      "name": "池州市九华山风景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "九华山风景区",
+        "九华山"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-9eec7c34921e464f",
+      "name": "九子岩景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d6f161d99144dcc8",
+      "name": "池州市九华秋浦胜境.大王洞景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c6ff78f666f513ec",
+      "name": "杏花村旅游区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-411be2635f955422",
+      "name": "九华天池景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-77f2629f4625e464",
+      "name": "牯牛降风景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a3ccfd9b8d342d88",
+      "name": "怪潭景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cc5c8ae7c4d76b1b",
+      "name": "蓬莱仙洞旅游景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bc863da4d49eeb37",
+      "name": "秋浦河旅游景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6a6621a0beb7d375",
+      "name": "莲峰云海旅游景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a933ae9a9879af51",
+      "name": "九天仙寓景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "东至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bb2ac82631bce272",
+      "name": "大愿文化园景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-280ebf2359921d2d",
+      "name": "鱼龙洞景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-64ac2d315952a6a3",
+      "name": "石台县仙寓山景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-34afad2d17bb5acb",
+      "name": "贵池区秀山门博物馆",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-55efa8212d1cb2f1",
+      "name": "醉山野景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0c6a574dbc5ffa36",
+      "name": "九华神龙谷景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-47d3f1eed3a773cc",
+      "name": "齐山·平天湖风景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-83b7cd6ee288b032",
+      "name": "情缘谷漂流",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3faa9747f0dadc54",
+      "name": "齐春生态庄园",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4a3561fb29993088",
+      "name": "清源山景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-06be7c57b91386eb",
+      "name": "池州市博物馆",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0c93f40cc33b3b72",
+      "name": "历山景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "东至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-84521332b8158046",
+      "name": "杏花村文化旅游区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-da746096dab17c58",
+      "name": "池州市烈士陵园",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9002f2befbf8829e",
+      "name": "益林农庄",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-49c7d32094375ad4",
+      "name": "德懋堂",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fcc19d3ac8e4351c",
+      "name": "天下粮仓1949主题文化游览园",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-37a4a2b0d5d64dcc",
+      "name": "东至县黎痕红色旅游景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "东至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-23bbf6f2837b0e1e",
+      "name": "石台县西黄山富硒农旅景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c3b3d3ace7aba3ca",
+      "name": "青阳县博物馆",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-676385c9a6c4151f",
+      "name": "石门高景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-127efa593f90fcfd",
+      "name": "石台屏风里慢谷景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "石台县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4cf23f502ea7d20c",
+      "name": "九华后海景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f41ef3437e488f7b",
+      "name": "霄坑景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d22068e53e50b592",
+      "name": "元四景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a0acf64c4b2cfed9",
+      "name": "东至县香隅休闲农业观光园景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "东至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0ff1abb6416628b1",
+      "name": "星空之城景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "东至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d9f053e9616dbd4e",
+      "name": "红色宋冲景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3444ee8cac3d835b",
+      "name": "南溪古寨景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "东至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-05eb17f58ac8932b",
+      "name": "东流古镇景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "东至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0b0622f496cb1511",
+      "name": "渚湖姜景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "贵池区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d7858467c67ee996",
+      "name": "五梅岭景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0ea6e878ba7f0eef",
+      "name": "东至县华龙洞古人类遗址景区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "东至县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3dda1a2117c4db2b",
+      "name": "屈原文化旅游区",
+      "city": "池州",
+      "province": "安徽",
+      "district": "青阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-329",
+      "name": "安庆市天柱山风景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": [
+        "天柱山风景区",
+        "天柱山景区",
+        "天柱山"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-4917c42bbf26741b",
+      "name": "潜山白马潭生态旅游景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-79cef766857f8b9a",
+      "name": "潜山山谷流泉文化园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-671a92c162bb6754",
+      "name": "潜山县天龙关景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2de32dccda7534b6",
+      "name": "潜山县皖光苑",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7a1516c81a8ce3ec",
+      "name": "天仙峡景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3f4d9bf9eb69c817",
+      "name": "安庆巨石山生态文化旅游区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a064aad14ef62248",
+      "name": "大龙山乌龙溪景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4e17c3fc6d474584",
+      "name": "菱湖公园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "大观区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a2680c05bb9b0cd1",
+      "name": "独秀园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "大观区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9284c0c2ee1215ad",
+      "name": "太湖县花亭湖景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "太湖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-86e07204a432b36f",
+      "name": "太湖五千年文博园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "太湖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d027cbcf177f58e2",
+      "name": "桐城活海欢乐水世界",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ba627139cc7e382e",
+      "name": "桐城嬉子湖生态景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f1ddd41b091f3911",
+      "name": "安庆市桐城孔城老街",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c2b602f64216baad",
+      "name": "孔雀东南飞景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "怀宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f8b5889eff7b4aa8",
+      "name": "宿松县石莲洞旅游景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宿松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-da19f980c8a7a79e",
+      "name": "安庆市宿松白崖寨风景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宿松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-81bc8789d16460df",
+      "name": "明堂山景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9efac2ab0c95ee6d",
+      "name": "岳西天峡景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c1b0cd8295c24b3a",
+      "name": "大别山彩虹瀑布景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-82d492a94a9fb94c",
+      "name": "岳西妙道山旅游景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8da27e9b8c1ff437",
+      "name": "天悦湾养生度假区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-223486f179d04a13",
+      "name": "青云峡景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-13aa150edf3b31cc",
+      "name": "天柱大峡谷景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6ce6e587e23588f5",
+      "name": "司空山景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-53ed21a24ea10341",
+      "name": "桐城文庙-六尺巷景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-59099be3a75fbe15",
+      "name": "红军中央独立第二师司令部旧址",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fb059b0e7476d59f",
+      "name": "小孤山景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宿松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-14847b5bbede1b39",
+      "name": "红二十八军军政旧址",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-eba5a41d6c63c6b8",
+      "name": "板仓旅游区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bf7d4813e800abfd",
+      "name": "赵朴初故居陈列馆",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "迎江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6148a3777d54df45",
+      "name": "九曲河漂流景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-db38b3f69d870ceb",
+      "name": "独秀山观音湖景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "怀宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ab67ea63bee2561a",
+      "name": "海子文化园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "怀宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-82c5f6e0c9654276",
+      "name": "邓石如·邓稼先故居",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-380f691f1cf822f9",
+      "name": "望虎园林景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f6647637fdedfa6a",
+      "name": "官庄镇德馨庄景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d85d8a26befd0d61",
+      "name": "查冲生态农业观光园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-726f1f20128c15d9",
+      "name": "灵山石树景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-430e8e7f5f98e621",
+      "name": "美好甜园生态园",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "大观区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c41226c684d567dc",
+      "name": "玉雕文化产业园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2ed8c908294fe04d",
+      "name": "潘铺生态休闲农庄",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4e509153eb36da18",
+      "name": "鲍冲湖景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-adc54a68bc3bf66c",
+      "name": "龙湫池景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c61823d438831909",
+      "name": "中联(天柱山)露营地",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4e0e60c13c199187",
+      "name": "薛家岗遗址公园",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5a80cc66557b5f13",
+      "name": "叶笃正生平陈列馆",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4c32428807a49b2e",
+      "name": "罗岭镇严凤英故居",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e8f155c85d310385",
+      "name": "雷池湿地度假小镇",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "望江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-67b3e68452191eaa",
+      "name": "罗河谷景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "太湖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-00d3d85483a49217",
+      "name": "黄铺田园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0056cce1d6f03147",
+      "name": "安庆市烈士陵园",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宜秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2a5fd59db2dea903",
+      "name": "玖玖花海景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "太湖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b4142fa8831b8e4a",
+      "name": "龙潭古寨景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "太湖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d5d15b43d6de8c9e",
+      "name": "蔡家畈古村落景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "太湖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d50396de0cdd70e4",
+      "name": "刘邓大军刘家畈会议旧址",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "太湖县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7891b2431ddedc34",
+      "name": "大歇岭文化旅游景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a000bfe9a6a953c4",
+      "name": "大别山滑雪乐园",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-251c8fc41d45bd7e",
+      "name": "春耕园景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "怀宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-a880916afa907fda",
+      "name": "魔幻森林",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f8eacc049e2417d7",
+      "name": "花间塘乡村旅游风情区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cb1981319e06d69d",
+      "name": "大别山烈士陵园",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-50cb8b72c32adbc7",
+      "name": "罗汉山红色旅游景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "宿松县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5eee88df5f8b6566",
+      "name": "白水湾景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "潜山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d76025cbe4313177",
+      "name": "香茗山景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "望江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2f6071910797cf54",
+      "name": "王步文故居",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-1c2103b597062795",
+      "name": "烈士陵园",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e8c3f3a5cd9e1ca6",
+      "name": "披雪瀑景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-245df2b3098841ee",
+      "name": "黄镇生平事迹陈列馆",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "迎江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7e2056685968d848",
+      "name": "独秀山景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "怀宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-aac7250a62aaddfc",
+      "name": "三色蒋潭旅游景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "桐城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-20c173cadf8c99ad",
+      "name": "飞旗寨景区",
+      "city": "安庆",
+      "province": "安徽",
+      "district": "岳西县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-333",
+      "name": "黄山市黄山风景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "黄山风景区"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-b1091bd6f3df3657",
+      "name": "皖南古村落(西递)",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-ah-huangshan-hongcun",
+      "name": "宏村景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": [
+        "宏村",
+        "黟县宏村",
+        "皖南古村落(宏村)"
+      ]
+    },
+    {
+      "id": "cn-local-anhui-d57ccba91d8071b8",
+      "name": "古徽州文化旅游区(唐模)",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "徽州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-408654cb85dffe7c",
+      "name": "古徽州文化旅游区(呈坎)",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "徽州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-27f44e80f788f86c",
+      "name": "古徽州文化旅游区(潜口民宅)",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "徽州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6bacad217a4be357",
+      "name": "古徽州文化旅游区(牌坊群.鲍家花园)",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0915caf88221de54",
+      "name": "古徽州文化旅游区(徽州古城)",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6ecf1b5bf45648b0",
+      "name": "花山谜窟",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "屯溪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-d2c5e1beea4baf5c",
+      "name": "安徽省黄山市东黄山旅游度假区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黄山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-06fac375382a1bfb",
+      "name": "安徽省黄山市黄山区翡翠谷景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黄山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-266cc02763dd95d5",
+      "name": "太平湖风景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黄山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-8a148765ffab8f5c",
+      "name": "安徽省黄山市黄山区九龙瀑景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黄山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6fbd12c6bb583464",
+      "name": "新安江山水画廊",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-9e3b7ec36e6cd42c",
+      "name": "雄村景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4c0942c15523b90b",
+      "name": "齐云山风景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-dfbe4ee8e6ebda24",
+      "name": "赛金花-归园景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-ea3512f9088c2191",
+      "name": "南屏景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-19c1025a09528a26",
+      "name": "牯牛降",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "祁门县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-681e80cc6a34e06c",
+      "name": "黄山芙蓉谷旅游开发有限公司",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黄山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4c3d4fe5400ad876",
+      "name": "新安江滨水旅游区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "屯溪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5cf78e5ba6ad5e72",
+      "name": "打鼓岭",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-160987e37f123233",
+      "name": "古城岩风景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b51cd8c19a50b55f",
+      "name": "新四军军部",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "徽州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-825d74c5972b54aa",
+      "name": "黎阳in巷",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "屯溪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-fde3e12367e923b6",
+      "name": "屏山景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-e78b2269d3b23765",
+      "name": "祥源祁红产业文化博览园",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "祁门县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f9a6677b579c1b8c",
+      "name": "谢裕大茶博园",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "徽州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c466ee95996ab0b2",
+      "name": "许村古村落",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-6100f554e40e2a44",
+      "name": "三溪风景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-929fbed4d647a72c",
+      "name": "木坑",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c43eac9bae50fd14",
+      "name": "徽州大峡谷",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-7214cc9507aa2926",
+      "name": "徽州糕饼博物馆",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "屯溪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-c42f915a889081b5",
+      "name": "黄山松萝茶文化博览园",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-167baabf9f2fb9f7",
+      "name": "徽茶文化博物馆",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "徽州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3952ff86a8d6e9bb",
+      "name": "金紫祠景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "徽州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-49e291185a780827",
+      "name": "山中天谷景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-cc2f51d1ffd1eae5",
+      "name": "黟县古城景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b6cbb4299a89c8d9",
+      "name": "无极雪矿泉水科普基地",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "徽州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-4fc3a1b0b88b7907",
+      "name": "屯之谷景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0873ba1626a8cff1",
+      "name": "歙县山水画廊丝绸文化园",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-69e5031b72a1f2fc",
+      "name": "黟县西汉广德王国古都景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-74d01dd45c85829a",
+      "name": "黄山市佳龙豆腐文化园",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-39e2cd7a2dfeabd1",
+      "name": "黄山市中国供销主题园景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-542f9eb5c9fe4332",
+      "name": "程大位故居",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "屯溪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-3b2af2e76d96a769",
+      "name": "戴震纪念馆",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "屯溪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-f5f35679ccb1ca65",
+      "name": "夹溪河漂流",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-5957e12933a9ef49",
+      "name": "木雕楼",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-b99b25f1e6a565bb",
+      "name": "五里景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-0fadb06d3a71cc77",
+      "name": "深冲景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "黟县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-2cb7085a30e4adcd",
+      "name": "北岸瞻淇景区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "歙县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-313da39cbafb2c7e",
+      "name": "盛榨堂古法木榨文化园",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-bc48787c234247b2",
+      "name": "祁红小镇文化博览园",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "祁门县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-anhui-af650005094d2691",
+      "name": "徽艺御宝文博园",
+      "city": "黄山",
+      "province": "安徽",
+      "district": "休宁县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-330",
+      "name": "黄山市皖南古村落-西递宏村",
+      "city": "黄山",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "皖南古村落-西递宏村"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-323",
+      "name": "黄山市古徽州文化旅游区",
+      "city": "黄山",
+      "province": "安徽",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "古徽州文化旅游区"
+      ]
+    }
+  ]
+}

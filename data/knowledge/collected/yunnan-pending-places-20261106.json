@@ -1,0 +1,52 @@
+{
+  "run": "2026-11-06-daily",
+  "importEligible": false,
+  "importStatus": "not_attempted_service_unavailable",
+  "sources": [
+    {
+      "url": "https://www.xtbg.ac.cn/2022/ykfw/ryxz/",
+      "canonicalUrl": "https://www.xtbg.ac.cn/2022/ykfw/ryxz/",
+      "title": "中国科学院西双版纳热带植物园入园须知（入口与开放范围参考）",
+      "sourceType": "official",
+      "author": "中国科学院西双版纳热带植物园",
+      "publishedAt": null,
+      "collectedAt": "2026-11-06",
+      "validFrom": null,
+      "validUntil": null,
+      "city": "勐腊",
+      "region": "西双版纳",
+      "locations": [
+        "云南省西双版纳傣族自治州勐腊县勐仑镇中国科学院西双版纳热带植物园"
+      ],
+      "placeIds": [],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：东门入口为工作通道\n整理摘要（非逐字原文）：植物园官方入园须知区分三个入口：西门在勐仑出口往镇方向，吊桥在勐仑镇江边，东门供工作通行及住宿游客车辆进出。页面列西门08:00—18:00、吊桥07:30—18:30；西园为主要游览区，东园仅指定区域对游客开放。以上为无发布日期的常设页面口径，未取得2026年11月营业、预约、票价或临时关闭公告，不作为当天执行事实。地点为云南省西双版纳州勐腊县勐仑镇，不是景洪市热带花卉园。",
+      "contentFingerprint": "sha256:4b1d98b621a78ad050de489b3bb0a4694b771012b09dda6d413a284a476de311",
+      "acquisition": {
+        "method": "web.run open",
+        "date": "2026-11-06",
+        "scope": "必要短引文及明确整理摘要，非全文存档"
+      },
+      "applicability": "页面未标发布/修订日期；URL中的2022不作为发布日期。开放时段仅为页面列示，适用起止未知，出发前复核。",
+      "collectionStatus": "pending_place_association",
+      "topics": [
+        "entrance",
+        "opening_hours",
+        "accessible_area"
+      ],
+      "proposedPlaces": [
+        {
+          "city": "勐腊",
+          "region": "西双版纳",
+          "name": "中国科学院西双版纳热带植物园",
+          "aliases": [
+            "勐仑植物园"
+          ],
+          "basis": "官方标题、入园须知及页尾县镇地址；当前数据库不可连接，未核定目录成员资格，不分配编号。"
+        }
+      ]
+    }
+  ]
+}

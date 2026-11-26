@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>对话修改行程</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-page); color: var(--ink); font-family: var(--font-sans);">
+
+  <div class="mg-topbar" style="position: absolute; top: 0; left: 0; right: 0; z-index: 2; padding-top: 12px;">
+    <div class="mg-topbar__lead"><a href="Main.dc.html" class="mg-icon-btn mg-press" aria-label="返回"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></div>
+    <span></span>
+    <div class="mg-topbar__trail"><button class="mg-icon-btn mg-press" type="button" aria-label="更多" aria-expanded="true" style="opacity: 0;"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="18" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></button></div>
+  </div>
+
+  <div class="mg-popover" data-in="" role="menu" style="top: 12px; right: 16px; width: 214px; z-index: 3;">
+    <a href="Canvas.dc.html" class="mg-menu-item" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4.5L3.5 6.5v13L9 17.5l6 2 5.5-2v-13L15 6.5 9 4.5zM9 4.5v13M15 6.5v13"/></svg><span>打开行程画布</span></a>
+    <button class="mg-menu-item" type="button" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg><span>在聊天中查找</span></button>
+    <a href="Share.dc.html" class="mg-menu-item" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14.5V4M8 8l4-4 4 4"/><path d="M5 11.5v7A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-7"/></svg><span>分享与协作</span></a>
+    <a href="Memory.dc.html" class="mg-menu-item" role="menuitem"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.75"/><circle cx="12" cy="10" r="3"/><path d="M6.6 18.1c1.3-1.9 3.1-2.9 5.4-2.9s4.1 1 5.4 2.9"/></svg><span>ManGo 记住的偏好</span></a>
+  </div>
+
+  <div class="mg-thread" style="flex: 1; overflow: hidden; padding-top: 68px; justify-content: flex-end;">
+    <div class="mg-bubble mg-bubble--user">第二天下午别坐索道了，换个人少点的</div>
+    <div style="align-self: flex-start; margin: 8px 0 -4px 2px; width: 36px; height: 43px;" aria-hidden="true"><mango-bot static="" style="width: 36px; display: block; --mango-shadow: transparent;"></mango-bot></div>
+    <div class="mg-bubble mg-bubble--bot">换成周城，步行就到，下午人比索道少很多：</div>
+
+    <div style="align-self: flex-start; width: 92%; border-radius: var(--radius-card); background: var(--fill-100); padding: 14px 16px 12px; display: flex; flex-direction: column; gap: 10px;">
+      <div style="font-size: 12px; line-height: 16px; color: var(--ink-muted);">改动 1 处 · 第 2 天 14:00</div>
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <div style="font-size: 14px; line-height: 20px; color: var(--ink-muted); text-decoration: line-through;">苍山洗马潭索道 · ¥560</div>
+        <div style="font-size: 16px; line-height: 22px; font-weight: 500;">周城扎染坊 → 蝴蝶泉 <sup style="font-size: 10px; color: var(--ink-muted);">4</sup></div>
+        <div style="font-size: 13px; line-height: 18px; color: var(--ink-muted);">下午客流约为索道的四成 · 两人省 ¥420</div>
+      </div>
+      <div style="display: flex; gap: 8px;">
+        <button class="mg-press" type="button" style="flex: 1; height: 40px; border: 0; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 15px; font-weight: 500;">应用</button>
+        <button class="mg-press" type="button" style="flex: none; height: 40px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--fill-200); font-size: 15px;">保留原来的</button>
+      </div>
+    </div>
+
+    <div class="mg-notice"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>已更新行程“大理 · 两人周末”</span></div>
+    <div class="mg-bubble mg-bubble--user">以后都别给我们排索道</div>
+    <div style="align-self: flex-start; margin: 8px 0 -4px 2px; width: 36px; height: 43px;" aria-hidden="true"><mango-bot static="" style="width: 36px; display: block; --mango-shadow: transparent;"></mango-bot></div>
+    <div class="mg-bubble mg-bubble--bot">记下了，之后的行程都不再安排索道。</div>
+    <a href="Memory.dc.html" class="mg-notice" style="text-decoration: underline; text-underline-offset: 3px;"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.75"/><circle cx="12" cy="10" r="3"/><path d="M6.6 18.1c1.3-1.9 3.1-2.9 5.4-2.9s4.1 1 5.4 2.9"/></svg><span>已记住偏好“不坐索道”</span></a>
+    <div class="mg-bubble mg-bubble--user">晚饭找个本地人去的</div>
+    <div style="align-self: flex-start; margin: 8px 0 -4px 2px; width: 36px; height: 43px;" aria-hidden="true"><mango-bot static="" state="thinking" style="width: 36px; display: block; --mango-shadow: transparent;"></mango-bot></div>
+    <div class="mg-bubble mg-bubble--bot" aria-label="ManGo 正在思考"><span class="mg-typing"><i></i><i></i><i></i></span></div>
+  </div>
+
+  <div style="padding: 10px 16px 24px;">
+    <div class="mg-composer">
+      <button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="更多功能"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      <input class="mg-composer__input" placeholder="说说想怎么改" aria-label="消息">
+      <button class="mg-icon-btn mg-icon-btn--solid mg-send mg-press" type="button" aria-label="语音对话"><svg class="mg-icon mg-send__voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 10.5v3M8.25 7.5v9M12 4.5v15M15.75 7.5v9M19.5 10.5v3"/></svg><svg class="mg-icon mg-send__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg></button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

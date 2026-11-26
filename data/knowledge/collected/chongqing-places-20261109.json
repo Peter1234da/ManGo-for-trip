@@ -1,0 +1,3012 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-1272",
+      "name": "大足石刻景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": [
+        "重庆大足石刻景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1259",
+      "name": "小三峡-小小三峡旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫山县",
+      "adcode": null,
+      "aliases": [
+        "重庆巫山小三峡—小小三峡"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1247",
+      "name": "喀斯特旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "武隆区",
+      "adcode": null,
+      "aliases": [
+        "重庆武隆喀斯特旅游区（天生三桥·仙女山·芙蓉洞）"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1238",
+      "name": "桃花源旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": [
+        "重庆酉阳桃花源景区"
+      ]
+    },
+    {
+      "id": "cn-local-chongqing-0c514118a6846f27",
+      "name": "重庆万盛黑山谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "黑山谷",
+        "万盛黑山谷"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1222",
+      "name": "金佛山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南川区",
+      "adcode": null,
+      "aliases": [
+        "重庆南川金佛山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1211",
+      "name": "四面山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": [
+        "重庆江津四面山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1196",
+      "name": "龙缸景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": [
+        "重庆云阳龙缸景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1188",
+      "name": "阿依河景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "彭水县",
+      "adcode": null,
+      "aliases": [
+        "重庆彭水阿依河景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1184",
+      "name": "濯水景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "黔江区",
+      "adcode": null,
+      "aliases": [
+        "重庆黔江濯水景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26324",
+      "name": "白帝城•瞿塘峡景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": [
+        "重庆奉节白帝城·瞿塘峡景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26443",
+      "name": "武陵山大裂谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": [
+        "重庆涪陵武陵山大裂谷景区"
+      ]
+    },
+    {
+      "id": "cn-local-chongqing-815c4c7ce043abe4",
+      "name": "重庆丰都名山风景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "丰都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-06bc2d24fc9c9346",
+      "name": "重庆聂荣臻元帅陈列馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-81b9db9a114c4fbb",
+      "name": "重庆忠县石宝寨",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "忠县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-435838051d8e761d",
+      "name": "重庆人民大礼堂及人民广场",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f23995f8c6978ea5",
+      "name": "重庆歌乐山森林公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "沙坪坝区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ddc13e43ae00628d",
+      "name": "重庆缙云山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e18b8d9f14ee8d04",
+      "name": "重庆北泉风景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4bfb6bfdeb0b9efe",
+      "name": "重庆歌乐山烈士陵园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "沙坪坝区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3ef26b5d5d571b62",
+      "name": "重庆南山植物园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fd8459ec95fbfb09",
+      "name": "重庆乐和乐都景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "永川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6861d1115c6cec4b",
+      "name": "重庆红岩革命纪念馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a9d40bad094f6d18",
+      "name": "重庆丰都雪玉洞景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "丰都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b78d8c5bdf244852",
+      "name": "重庆云阳张飞庙",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ef7f7801dc90645e",
+      "name": "重庆黔江小南海旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "黔江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-9ac5ce02fc7c11e5",
+      "name": "重庆湖广会馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-96bf71dc1b35dfe9",
+      "name": "重庆磁器口古镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "沙坪坝区",
+      "adcode": null,
+      "aliases": [
+        "磁器口古镇",
+        "磁器口"
+      ]
+    },
+    {
+      "id": "cn-local-chongqing-d1fabc223d4b70c7",
+      "name": "重庆统景温泉风景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c1770ca9b2c9f47b",
+      "name": "重庆中国三峡博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-47e4b6cb56af4177",
+      "name": "重庆洪崖洞民俗风貌区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": [
+        "洪崖洞",
+        "洪崖洞民俗风貌区"
+      ]
+    },
+    {
+      "id": "cn-local-chongqing-db9c519ac2816963",
+      "name": "重庆海兰云天温泉度假区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-26b3c8b96009d1fd",
+      "name": "重庆动物园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-7d7741833db1dde1",
+      "name": "重庆贝迪颐园温泉度假区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-1e9d346af923158b",
+      "name": "重庆科技馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-bf37e4910f47f60f",
+      "name": "重庆观音桥商圈都市旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-494f8acdfbc3d2ac",
+      "name": "重庆华岩旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b7ce322f87de2c94",
+      "name": "重庆龚滩景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b7337e3aab08057e",
+      "name": "重庆加勒比海水世界景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fa5877a1b3339131",
+      "name": "重庆石柱大风堡景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-856561a56e5fd7ae",
+      "name": "重庆潼南杨闇公故里景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "潼南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-73b8d29cb78f47a1",
+      "name": "重庆万州大瀑布群旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ac78e120b734b517",
+      "name": "重庆綦江古剑山风景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "綦江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f306369046f7eb3a",
+      "name": "重庆长寿湖旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "长寿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4210e9277383212a",
+      "name": "重庆开州刘伯承同志纪念馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-942dd0d4b0635401",
+      "name": "重庆巫溪红池坝景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-29ba86b4e3f99b4b",
+      "name": "重庆酉阳龙潭古镇景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fe51604c6a4ec9ba",
+      "name": "重庆白鹤梁水下博物馆景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a2926ca736546276",
+      "name": "重庆中国民主党派历史陈列馆景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c80166f89955bd3c",
+      "name": "重庆永川茶山竹海旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "永川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-8ed72d438ec9d1ef",
+      "name": "重庆合川钓鱼城景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "合川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0dc85b4f3b632769",
+      "name": "重庆铁山坪森林公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-bea64454eea35bc3",
+      "name": "重庆北碚金刀峡景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0bb589963edc65aa",
+      "name": "重庆长寿菩提古镇文化旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "长寿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f08a63dc252145f8",
+      "name": "重庆云阳三峡梯城景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2d4a6136ff1dc321",
+      "name": "重庆园博园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-eed382d458757968",
+      "name": "重庆璧山观音塘湿地公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "璧山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-5129d8e6f760f417",
+      "name": "重庆奉节天坑地缝景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-682eb5a9d524e1f0",
+      "name": "巫峡·神女景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫山县",
+      "adcode": null,
+      "aliases": [
+        "重庆巫山巫峡·神女景区"
+      ]
+    },
+    {
+      "id": "cn-local-chongqing-4e76dab9dc057ef9",
+      "name": "重庆铜梁安居古城",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "铜梁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-371ba4ea9d25ce1a",
+      "name": "重庆潼南大佛寺",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "潼南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-375666ededdbbf3a",
+      "name": "重庆开州汉丰湖景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-64ef4fd8c6b6089e",
+      "name": "重庆荣昌万灵古镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "荣昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f57a61e10b7eb62b",
+      "name": "重庆周君记火锅食品工业旅游体验园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4148c8e2e8b66577",
+      "name": "重庆东温泉风景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4053a0ddb96bcc5b",
+      "name": "重庆合川涞滩古镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "合川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ddb3d17500082afb",
+      "name": "重庆涪陵武陵山国家森林公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-480b93c1e8a20833",
+      "name": "重庆涪陵大木花谷·林下花园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-1400e9dedd66436f",
+      "name": "重庆铜梁黄桷门奇彩梦园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "铜梁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-dfd514189f1d1afb",
+      "name": "重庆巴南中泰天心佛文化旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6899668b1753be48",
+      "name": "重庆江津陈独秀旧居陈列馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-17fef710f47c0efc",
+      "name": "重庆城口亢谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "城口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-8f4c25bc98dbef5f",
+      "name": "重庆彭水蚩尤九黎城景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "彭水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-480478aeaf99aac4",
+      "name": "重庆石柱千野草场",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-46772f7179a6788b",
+      "name": "重庆黔江城市大峡谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "黔江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0c0f34ad1a690545",
+      "name": "重庆自然博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-1e03c06c6fb73b27",
+      "name": "重庆巴南丰盛古镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-eb6c5e2602129530",
+      "name": "重庆长寿菩提山文化旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "长寿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-02a24cf8a0d7b643",
+      "name": "重庆梁平滑石古寨",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "梁平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-566e118efdd7cf6c",
+      "name": "重庆黔江土家十三寨",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "黔江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-56af4ecdd9b35014",
+      "name": "重庆南岸长嘉汇弹子石老街",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-88fa59435d9bb80d",
+      "name": "重庆彭水摩围山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "彭水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fac15b4c3c318538",
+      "name": "重庆融汇温泉小镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "沙坪坝区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ad7b5732aa345b29",
+      "name": "重庆两江国际影视城",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ae5c4436bbbcf479",
+      "name": "重庆市黔江神龟峡景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-44f7557359fb2437",
+      "name": "重庆巫山文峰景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6c337435a9b14c00",
+      "name": "重庆长江索道景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-26f15a27af4ae5b6",
+      "name": "重庆黔江爱莉丝庄园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "黔江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-45b01abc3c69d445",
+      "name": "重庆秀山西街民俗文化景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "秀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-83caf814d70d8681",
+      "name": "重庆垫江牡丹樱花世界景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "垫江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-39fc23e44ed506d3",
+      "name": "重庆市彭水乌江画廊景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "彭水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2263e32b7213c344",
+      "name": "重庆潼南双江古镇景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "潼南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0e22cc4a1559e446",
+      "name": "重庆丰都南天湖景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "丰都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d6e309120763e671",
+      "name": "重庆保税体验旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4d0139084b24c6a5",
+      "name": "重庆丰都九重天景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "丰都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d4cb6271fc0917f9",
+      "name": "重庆秀山凤凰山花灯民俗文化旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "秀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ac120359fc19290f",
+      "name": "重庆抗战遗址博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-dd591341ca27b925",
+      "name": "重庆綦江国家地质公园老瀛山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "綦江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-9d9e9c44b9ce85c9",
+      "name": "重庆建川博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c02238dd8a8d3272",
+      "name": "重庆涪陵816工程景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a0d9b51684d4c6e6",
+      "name": "重庆梁平百里竹海观音洞",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "梁平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a0ca526f87010c41",
+      "name": "重庆鎏嘉码头景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-477f89b3b58bc9f3",
+      "name": "重庆际华园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-10b85bb17e992d1b",
+      "name": "重庆奉节龙桥河景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a1a410a630cf66f9",
+      "name": "重庆奉节夔州博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4272ffd465de3bfc",
+      "name": "重庆巫山博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-69cc8d3f4b540745",
+      "name": "重庆黔江水车坪景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "黔江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3c5d6bae39d8e40a",
+      "name": "重庆武隆白马山天尺情缘景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "武隆区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-51682a922d34fd31",
+      "name": "重庆欢乐谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-785a51d90d41392d",
+      "name": "重庆石柱万寿山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-567cf7f3fe746b6e",
+      "name": "重庆武隆龙水峡地缝",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "武隆区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a7539de3876642db",
+      "name": "重庆垫江恺之峰旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "垫江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-40703845ef7719cb",
+      "name": "重庆铜梁玄天湖景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "铜梁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-92da2a6900f621a7",
+      "name": "重庆汉海海洋公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f0754b2995155c10",
+      "name": "重庆石笋山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-af4049ddaa8fac82",
+      "name": "重庆江津会龙庄景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-94de69becfac06b7",
+      "name": "重庆三峡移民纪念馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fdb00e72fa413035",
+      "name": "重庆忠县白公祠文博景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "忠县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2fab86404e030fa8",
+      "name": "重庆奉节三峡之巅景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-26453f2d7e1c3f24",
+      "name": "重庆黔江官村景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "黔江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-821da6305bd9a767",
+      "name": "重庆江津中山古镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-47b4b6a9525a0055",
+      "name": "重庆开州龙头嘴森林公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-1c096f049ea45418",
+      "name": "重庆万州三峡平湖旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-42a69c5c97c7cf67",
+      "name": "重庆市潼南区陈抟故里景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "潼南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-48db2601363d3195",
+      "name": "重庆武隆芙蓉江",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "武隆区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b1303a2f9fbcbda8",
+      "name": "重庆石柱西沱古镇 景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": [
+        "重庆石柱西沱古镇景区"
+      ]
+    },
+    {
+      "id": "cn-local-chongqing-7981b0a4705a5384",
+      "name": "重庆奉节县青龙镇大窝景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-9ff9679ad34cc25d",
+      "name": "重庆江津区聂荣臻故里景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3617551427abf857",
+      "name": "重庆璧山秀湖景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "璧山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-35e2cb48b6eec8eb",
+      "name": "重庆云阳歧山草原景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-28d2b51e2d2814b8",
+      "name": "重庆奉节县三峡原乡景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-aa13b29942a44a40",
+      "name": "重庆仙女山归原小镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "武隆区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b788ee47fbb0887b",
+      "name": "重庆石柱七曜山广寒宫景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-af0a6f136eab7e65",
+      "name": "重庆城口土城红军老街景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "城口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2e868f5fbbb5940b",
+      "name": "重庆巴南南温泉旅游风景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b2aa00bb7691f139",
+      "name": "重庆巴南融汇西流沱滨江旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4be832be741cd418",
+      "name": "重庆市开州博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c3b3f1d61df7260b",
+      "name": "重庆秀山洪安边城旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "秀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-62879222c25810cf",
+      "name": "万州三峡古枫香园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-11050019113f299d",
+      "name": "重庆大鹅岭旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-7cabe15c1134a718",
+      "name": "重庆市江北区鸿恩寺公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-7e1a680580d28ffe",
+      "name": "重庆巴南天坪山云林天乡景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ee3b65d0a5bfb1c9",
+      "name": "大足香国公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d18f48b4a99839a1",
+      "name": "南川神龙峡景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fb93c823b40b29ce",
+      "name": "云阳环湖绿道旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-64b40e18f9d5420e",
+      "name": "重庆巫溪灵巫洞景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-95accf9bdc3c0e13",
+      "name": "重庆酉阳叠石花谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-5ce97c974e0873ab",
+      "name": "重庆酉阳松鼠丛林乐园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3a206705d1419c30",
+      "name": "万州凤凰花果山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-46a19cf84637f0f3",
+      "name": "重庆工业文化博览园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大渡口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-5cda07ed06cec303",
+      "name": "大足区棠香人家景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-9692d09280798579",
+      "name": "重庆梁平双桂湖国家湿地公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "梁平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2cd24b18ea2781a5",
+      "name": "重庆酉阳花田梯田景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b4d4864f8e26eec0",
+      "name": "忠县三峡橘乡田园综合体",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "忠县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-60a5956844ee0677",
+      "name": "重庆巫山·三峡之光旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fc64b856f8e13da3",
+      "name": "巫山天路下庄景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d8f214fddeec2cdb",
+      "name": "垫江三合湖湿地公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "垫江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d6a050684c59b84e",
+      "name": "万盛老街",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-5354d25d82528d69",
+      "name": "石柱太阳湖景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fde85af6c52683d8",
+      "name": "重庆开州童话森林王国",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a0b3bd9f53ac3f99",
+      "name": "酉阳酉水河湾景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c04077989f84db70",
+      "name": "重庆市规划展览馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-622d58d4bd8ebe44",
+      "name": "重庆美心红酒小镇景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a644d3188fd77b54",
+      "name": "重庆大渡口金鳌田园综合体",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大渡口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c8dc9c12684a4ad3",
+      "name": "重庆永川松溉古镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "永川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a943ee2aa3b7dbae",
+      "name": "重庆刘帅故里·红色周都景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-14304b5bdbdd132b",
+      "name": "重庆梁平双桂田园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "梁平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f45229498e8426e3",
+      "name": "重庆石柱毕兹卡乐园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-da052535cba53652",
+      "name": "兰英大峡谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4249cc7a2745584f",
+      "name": "重庆万盛西部菌谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0da373522fccafdc",
+      "name": "重庆酉阳南腰界景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-992cc6a41f687c43",
+      "name": "重庆酉阳楠木湾景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b33b945b8820bb4a",
+      "name": "重庆荣昌安陶小镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "荣昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-8b78b5b088f3b853",
+      "name": "重庆开州竹溪生态乐园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e528d093f349bd81",
+      "name": "重庆荣昌夏布小镇景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "荣昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-bd004598e26d1880",
+      "name": "重庆忠县皇华城景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "忠县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c720574469173dfb",
+      "name": "重庆彭水周家寨旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "彭水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6815f30fa4a948a6",
+      "name": "重庆天赐温泉生态旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-820d9f8e8e58c6f5",
+      "name": "重庆市鳄鱼中心",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6e8daa115f953311",
+      "name": "重庆海石公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "沙坪坝区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2fd981a62111bf47",
+      "name": "重庆渝北龙兴古镇景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-15c4a9b28184b092",
+      "name": "重庆巴南云篆山",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c46a5e3fefc54911",
+      "name": "重庆华生园金色蛋糕梦幻王国",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大渡口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0baa83bb2c45aba4",
+      "name": "重庆沙坪坝抗战名人旧居（郭沫若·张治中·冯玉祥）",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "沙坪坝区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-213e7dd4f268984a",
+      "name": "重庆大渡口南海温泉中心",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大渡口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ca0f9cab1a752b20",
+      "name": "重庆南川黎香湖湿地生态园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e17c5d7d33e509a1",
+      "name": "重庆綦江博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "綦江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-56302c2f250ed187",
+      "name": "重庆南川生态大观园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3c22aee028ced544",
+      "name": "重庆北碚静观花木生态旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-eed52584fddf6da9",
+      "name": "重庆北碚印盒李花生态旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2f8b0932c631df4d",
+      "name": "重庆宝林博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-dd91690799dba5ce",
+      "name": "重庆合川文峰街",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "合川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a8c45dd4fa11364a",
+      "name": "重庆荣昌安陶博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "荣昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c2d6dfb81c1e6ecc",
+      "name": "重庆渝中嘉西村—怡园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a9e3a5310862fe97",
+      "name": "重庆綦江高庙坝生态旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "綦江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e645f2e64d780e3e",
+      "name": "重庆江津石门大佛景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-02785276ff887b9f",
+      "name": "重庆江津塘河古镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-1918ac13fa604609",
+      "name": "重庆高新区虎峰山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2bcb6439c6166da5",
+      "name": "重庆高新区九凤山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0cd1d582ae37b7c6",
+      "name": "重庆万州西游洞",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6bee7156110e0f3b",
+      "name": "重庆铜梁博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "铜梁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-57fa79e3350c8eab",
+      "name": "重庆大足海棠香国历史文化风情城",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3c4728185f553e0d",
+      "name": "重庆铜梁桂花博览园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "铜梁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d7003cf3dde27300",
+      "name": "重庆映像金阳历史风貌区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-83fbbd84e6591ec3",
+      "name": "重庆秀山大溪酉水风景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "秀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-bff84d000b46a3b1",
+      "name": "重庆万州同鑫蔬菜大观园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-dde7129e50797728",
+      "name": "重庆奉节鑫鼎农业生态观光园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-cea390e5af521308",
+      "name": "重庆北碚放牛坪景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6f9d440e1ad8e32a",
+      "name": "重庆开州盛山植物园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c3f3d4f7831092df",
+      "name": "重庆北碚西山坪苓茏苑",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "北碚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-99049314038978e6",
+      "name": "荷和原乡",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "铜梁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-faa810eae195e78f",
+      "name": "重庆合川友缘山庄",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "合川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0d5dfa159ba29f00",
+      "name": "重庆药用植物园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-8164f8e85c27c838",
+      "name": "重庆万盛金蝶湖文化公园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-56f28a248294021e",
+      "name": "重庆市亚源生态农业观光园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-aa4d49695bb662c4",
+      "name": "重庆石柱万寿古寨景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-071030e83778c5c3",
+      "name": "重庆涪陵•古今花海景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-bf65459cca872b3c",
+      "name": "重庆中华·梁平柚海",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "梁平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-609f820338150188",
+      "name": "重庆万盛科技馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-679f6e1007535914",
+      "name": "重庆巫溪观峰村景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e56bd2f08c7ec093",
+      "name": "重庆巫溪红池云乡旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-dd9092ac0c1ee648",
+      "name": "重庆垫江李花源景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "垫江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e7c40b95cf659f4d",
+      "name": "重庆奉节茅草坝滑雪场景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-da2ff97642af8eda",
+      "name": "重庆彭水罗家坨苗寨景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "彭水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-471bfae2ebd6b43c",
+      "name": "重庆彭水泉水渔都景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "彭水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b6343eb408e3763c",
+      "name": "重庆江津骆騋山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e4160b1fd350a89a",
+      "name": "重庆垫江仙草园中医文化旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "垫江县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e622e3303250e69b",
+      "name": "重庆城口乡土岚天景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "城口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3e9f219da5ae11e9",
+      "name": "重庆万州七星谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-5a943f6869d6e6f8",
+      "name": "重庆江津科技馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c04e32f857f9f61d",
+      "name": "重庆永川博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "永川区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6bd692c2365f6c1e",
+      "name": "重庆璧山东岳体育公园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "璧山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-23038c1627a9a792",
+      "name": "重庆梁平川西渔村景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "梁平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f54b1e0d58d1aa16",
+      "name": "重庆忠县灌湖水乡景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "忠县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b8875e56b7c4f046",
+      "name": "重庆云阳三峡农耕园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-59651e3ddc48d4d7",
+      "name": "重庆大足大有田园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-89cc50220dff924e",
+      "name": "重庆绿色星球科普乐园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3db801fe0837849a",
+      "name": "重庆市九龙坡区中共四川省临委会扩大会议会址（周贡植故居）",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c63d7766e2448aea",
+      "name": "大足雍溪里景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-117900380ed5c4c7",
+      "name": "重庆丰都小官山古民居旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "丰都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e1c5130b7325e233",
+      "name": "重庆彭水阿依林海景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "彭水县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2e8218b8268ee846",
+      "name": "重庆梁平百里竹海·猎神景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "梁平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-39f9fcc98ca0b561",
+      "name": "开州开心之洲游乐城",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-db505fd7ed607912",
+      "name": "万盛经开区博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a97206d661ae106f",
+      "name": "万州大唐荔园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a2dc6ca644c80c63",
+      "name": "重庆荣昌唯美陶瓷博览中心",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "荣昌区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-aebf7e1eeefcd222",
+      "name": "丰都石里红枫景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "丰都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-271765390fc7d021",
+      "name": "巫溪耕歌龙池景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0af013d4d5d652d2",
+      "name": "巫溪县一线天景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a99ab48c8db323ca",
+      "name": "巫溪兰英天路景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-2ae181048109ca20",
+      "name": "大足老家·观音岩原乡风貌区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-47bcd87b6c59be22",
+      "name": "重庆欢乐海底世界",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-17735d1d4fdfd8be",
+      "name": "重庆钢铁工业旅游景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "长寿区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-5e10199b32457024",
+      "name": "重庆酉阳石泉苗寨",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a038c937dc218214",
+      "name": "重庆清栖谷汉韵文化景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-27c66897ff8e59a9",
+      "name": "重庆九龙坡英雄湾景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e77ed279ca561b0a",
+      "name": "重庆城口打锣岩景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "城口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fc7c97dfad386c1b",
+      "name": "丰都杜氏庄园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "丰都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b700fa2da4b07463",
+      "name": "重庆云阳花千谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d862693b7a4c6226",
+      "name": "云阳三国印巷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-813df70ac74a01f6",
+      "name": "万盛龙涎瀑布景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-95ac517c0db9006e",
+      "name": "重庆华熙国际体育中心",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-277d2b6a4ccf7933",
+      "name": "重庆市巫溪县巫甸园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-7d51cbba617c90a6",
+      "name": "重庆市巫溪县晚李主题公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-457b25e74ab36219",
+      "name": "重庆大足隆平五彩田园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-5028f6ddfdec252e",
+      "name": "重庆万州鲁班江湾景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b1b74fd4d1f69783",
+      "name": "重庆德庄大火锅园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d7156197351624e1",
+      "name": "潼南区马龙山卧佛景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "潼南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-01b308887263c2d8",
+      "name": "酉阳县红石林景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "酉阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-36be8b6f5ffdac4b",
+      "name": "石柱县藤子沟景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "石柱县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-510a909ddabf273a",
+      "name": "涪陵区点易园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-ec13895d2bfd9fb2",
+      "name": "涪陵区陈万宝庄园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b0556b166aee5459",
+      "name": "万盛王家坝景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-174dc8a3fcd40630",
+      "name": "重庆沙坪坝佛罗伦萨小镇",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "沙坪坝区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0d686455aa3be047",
+      "name": "重庆大足巴蜀雅楠景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "大足区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-42478dd271823edd",
+      "name": "重庆开州七彩仁和景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-fad476371b50bedd",
+      "name": "重庆武隆高山番茄谷景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "武隆区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-bfeabb37bd979489",
+      "name": "重庆九龙坡彩云湖国家湿地公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-9d8d31469f9a3bd5",
+      "name": "重庆木洞古镇景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-dd5e96a36c6cd91c",
+      "name": "重庆首创奥莱欧式风情旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巴南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-9aa0bc97be787803",
+      "name": "重庆奉节水驿三沱景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e144783d6f56f78a",
+      "name": "城口县亢家寨景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "城口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d9826deb69882131",
+      "name": "重庆巴人博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "九龙坡区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-15f5c28179908283",
+      "name": "重庆市江津区鲁能美丽乡村景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "江津区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-917c9de8ec386627",
+      "name": "忠县天子山景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "忠县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-e57fa0501b62b5e4",
+      "name": "重庆秀山兴隆坳生态农业旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "秀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-bd501bcc5e795e0b",
+      "name": "重庆秀山川河盖景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "秀山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-382a353c95ce4b0e",
+      "name": "城口县八台天寨·星空营地",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "城口县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d65a23aa438cc7c4",
+      "name": "重庆大韩民国临时政府旧址陈列馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-29847545feda7beb",
+      "name": "重庆市南岸岚苑景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-58e61e6847f79e0a",
+      "name": "重庆宋庆龄纪念馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-7daa066f8a922513",
+      "name": "重庆竹林公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4df7f96ec9d4fce5",
+      "name": "重庆万县“九五”惨案纪念馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "万州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c3c59764564bb1ca",
+      "name": "重庆涪陵沙溪温泉",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4c5eaa4a500e33be",
+      "name": "重庆綦江石壕红军烈士墓",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "綦江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-04b5b79f99fa7686",
+      "name": "重庆铜梁邱少云烈士纪念馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "铜梁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-60c04d39fe983ff8",
+      "name": "重庆奉节西部新区滨河公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b57ffac1fc431475",
+      "name": "重庆丰都江池横梁景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "丰都县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f4c65b4358824b7f",
+      "name": "重庆涪陵李蔚如故里",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-afbaa260374d45af",
+      "name": "重庆涪陵巴山夜雨休闲旅游区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-9833e8c702225f5d",
+      "name": "重庆开州温泉仙女洞",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "开州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-44e4e6091cdb61bb",
+      "name": "重庆璧山三担湖公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "璧山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3ba701d702017ebb",
+      "name": "重庆铜梁西部农林大世界",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "铜梁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-88e6946153bdf863",
+      "name": "重庆奉节夔门欢乐谷",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0e71510b44573346",
+      "name": "重庆奉节县空谷度假村",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-b68d23a1b7456199",
+      "name": "重庆奉节县铭阳农庄",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "奉节县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-9308d813f607b12e",
+      "name": "重庆云阳县枣康源景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a5e8f8fb2c6e1266",
+      "name": "重庆云阳县锣鼓宕风景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-a1fe1f43ab3e0f04",
+      "name": "涪陵四川红军第二路游击队烈士陵园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3b6608ad1f90ba29",
+      "name": "重庆云阳绿岛景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-7253273cb611602d",
+      "name": "重庆云阳映山红公园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-926f78e9365045a1",
+      "name": "重庆云阳龙缸滑雪场",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-22554125a97518a3",
+      "name": "重庆云阳三峡阳菊生态园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0db4eaa2237e5534",
+      "name": "重庆云阳石佛山生态农业园",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-4ed35ac6922d3452",
+      "name": "重庆涪陵方坪茶舍",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-bb43cbde7d9cecf4",
+      "name": "重庆云阳蔈草镇党群教育实践基地",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-62b408705769062e",
+      "name": "重庆云阳栖霞油菜花景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-c96d0f89d2d61bec",
+      "name": "重庆云阳青云寨景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-0a40a9aa7b897edc",
+      "name": "重庆云阳彭咏梧纪念馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-31af8c8a648d4e72",
+      "name": "重庆巫溪县博物馆",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-8092800bad6adeec",
+      "name": "重庆巫溪古路镇青龙洞景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-3b4074d29e1ebf40",
+      "name": "重庆巫溪胜利乡洪仙岩景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "巫溪县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-30ad80428431dbab",
+      "name": "云阳洞鹿坝景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-031b46a79eae1dfe",
+      "name": "云阳牛丫头景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-01cc5ca845474a08",
+      "name": "云阳农坝云峰山避暑纳凉景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-1f7f86fef7d52e86",
+      "name": "云阳富柿茶园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-d706452fad96f69c",
+      "name": "弋阳国民师范学校",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "涪陵区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6978b3ba9555e3da",
+      "name": "云阳桃源人家景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "云阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-6249ddab263dc469",
+      "name": "重庆市广益中学校园景区",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "南岸区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-chongqing-f2fa0698694f878d",
+      "name": "解放碑步行街",
+      "city": "重庆",
+      "province": "重庆",
+      "district": "渝中区",
+      "adcode": null,
+      "aliases": [
+        "解放碑",
+        "重庆解放碑步行街"
+      ]
+    }
+  ]
+}

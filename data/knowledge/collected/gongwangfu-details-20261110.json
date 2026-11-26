@@ -1,0 +1,265 @@
+{
+  "sources": [
+    {
+      "url": "https://www.pgm.org.cn/pgm/daolan/daolan.shtml",
+      "title": "恭王府官网导览｜开放与北海北接近路线",
+      "content": "官网公开资料摘要；旧发布日期按原页保留，具体出行日执行另核。\n原文短引：每周一闭馆（法定节假日除外）\n摘要：官网导览：08:30开馆、16:00止售、16:10止入、17:00闭馆，常规周一休馆（法定节假日除外）。临时公告另核。\n原文短引：北海北站下车\n摘要：地铁6号线北海北B东北口出，经三座桥胡同或龙头井街方向前往1号门；页面所列200米、300米是沿街路段，不当作出口至馆门全程距离。\n原文短引：停车位极为有限\n摘要：官网列公交3、4、13、42、107、111、118、612及观光3线至北海北门；周边停车紧张，建议公共交通。班次与末班须另核。",
+      "sourceType": "official",
+      "author": "文化和旅游部恭王府博物馆",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:48:56.542612+00:00",
+      "queriedAt": "2026-11-10T12:48:56.542612+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1225"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "opening_hours",
+          "text": "官网导览：08:30开馆、16:00止售、16:10止入、17:00闭馆，常规周一休馆（法定节假日除外）。临时公告另核。",
+          "quote": "每周一闭馆（法定节假日除外）",
+          "status": "sourced",
+          "subject": {
+            "type": "venue"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "transport",
+          "text": "地铁6号线北海北B东北口出，经三座桥胡同或龙头井街方向前往1号门；页面所列200米、300米是沿街路段，不当作出口至馆门全程距离。",
+          "quote": "北海北站下车",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "transport",
+          "text": "官网列公交3、4、13、42、107、111、118、612及观光3线至北海北门；周边停车紧张，建议公共交通。班次与末班须另核。",
+          "quote": "停车位极为有限",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.pgm.org.cn/pgm/cgzl/201808/0091ebe1dfe345fa8936574adbb6a4d6.shtml",
+      "title": "恭王府参观指南｜服务点与台阶提示",
+      "content": "官网公开资料摘要；旧发布日期按原页保留，具体出行日执行另核。\n原文短引：观众服务中心位于1号门内以东\n摘要：官网指南：1号门内东侧服务中心提供寄存、充电、热水、轮椅及婴儿车借用，设老年服务窗口；借还、押金、库存和寄存尺寸待核。\n原文短引：母婴室、第三卫生间位于广场东侧\n摘要：母婴室、第三卫生间位于广场东侧；馆内台阶与山石较多，不能据有轮椅借用就判全程无障碍。\n原文短引：讲解器自助租赁柜位于二宫门处\n摘要：头宫门两侧分别设人工讲解聘请与设备租赁处，二宫门设自助柜；价格、语言及预约另核。",
+      "sourceType": "official",
+      "author": "文化和旅游部恭王府博物馆",
+      "publishedAt": "2018-08-16",
+      "collectedAt": "2026-11-10T12:48:56.542612+00:00",
+      "queriedAt": "2026-11-10T12:48:56.542612+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1225"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "pitfall",
+          "text": "官网指南：1号门内东侧服务中心提供寄存、充电、热水、轮椅及婴儿车借用，设老年服务窗口；借还、押金、库存和寄存尺寸待核。",
+          "quote": "观众服务中心位于1号门内以东",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "pitfall",
+          "text": "母婴室、第三卫生间位于广场东侧；馆内台阶与山石较多，不能据有轮椅借用就判全程无障碍。",
+          "quote": "母婴室、第三卫生间位于广场东侧",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "pitfall",
+          "text": "头宫门两侧分别设人工讲解聘请与设备租赁处，二宫门设自助柜；价格、语言及预约另核。",
+          "quote": "讲解器自助租赁柜位于二宫门处",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.pgm.org.cn/pgm/pwfw/202307/3cbdbeee2c9d4c6584c6a8afbab7b21a.shtml",
+      "title": "恭王府购票须知｜票种、实名预约与退票",
+      "content": "官网公开资料摘要；旧发布日期按原页保留，具体出行日执行另核。\n原文短引：门票价格：40元/人\n摘要：官网2023须知：普通票40元；≤6岁或≤1.2米儿童免票，6岁以上至18岁及全日制本科及以下学生半票；入境青少年凭有效身份证明或学生证件享学生半票。\n原文短引：60周岁（含）以上老年人\n摘要：离休干部、残疾人凭证到服务中心换免票；≥60岁、现役军人及消防综合救援人员凭证半价。妇女节、儿童节、建军节另有指定对象优惠，不能当常年政策。\n原文短引：最早可于参观十日前20:00开始预订\n摘要：2023须知：参观前10日20:00起实名预订，每证每入馆日1票；个人每单最多5票、每日最多2单。\n原文短引：请到综合服务处兑换入馆凭证\n摘要：二代身份证原件可刷证；护照等非二代证件及未带、丢损证件者到综合服务处换凭证，学生另验学生证。\n原文短引：门票当日一次有效\n摘要：当日一次有效，检票后不退；未用票最迟参观日22:00前原平台申请退款，成功后5日内原账户到账。16:00前退不计爽约，60日内累计3次爽约限制预约60日。",
+      "sourceType": "official",
+      "author": "文化和旅游部恭王府博物馆",
+      "publishedAt": "2023-07-24",
+      "collectedAt": "2026-11-10T12:48:56.542612+00:00",
+      "queriedAt": "2026-11-10T12:48:56.542612+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1225"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "price",
+          "text": "官网2023须知：普通票40元；≤6岁或≤1.2米儿童免票，6岁以上至18岁及全日制本科及以下学生半票；入境青少年凭有效身份证明或学生证件享学生半票。",
+          "quote": "门票价格：40元/人",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "price",
+          "text": "离休干部、残疾人凭证到服务中心换免票；≥60岁、现役军人及消防综合救援人员凭证半价。妇女节、儿童节、建军节另有指定对象优惠，不能当常年政策。",
+          "quote": "60周岁（含）以上老年人",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "pitfall",
+          "text": "2023须知：参观前10日20:00起实名预订，每证每入馆日1票；个人每单最多5票、每日最多2单。",
+          "quote": "最早可于参观十日前20:00开始预订",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "pitfall",
+          "text": "二代身份证原件可刷证；护照等非二代证件及未带、丢损证件者到综合服务处换凭证，学生另验学生证。",
+          "quote": "请到综合服务处兑换入馆凭证",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "pitfall",
+          "text": "当日一次有效，检票后不退；未用票最迟参观日22:00前原平台申请退款，成功后5日内原账户到账。16:00前退不计爽约，60日内累计3次爽约限制预约60日。",
+          "quote": "门票当日一次有效",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    },
+    {
+      "url": "https://www.pgm.org.cn/pgm/zxgg/202611/cbfcaeacd88b4f41845667200acb2478.shtml",
+      "title": "恭王府2026年11月局部维护｜明道斋、香雪坞",
+      "content": "官网公开资料摘要；旧发布日期按原页保留，具体出行日执行另核。\n原文短引：11月17日恢复开放\n摘要：明道斋2026/11/10—11/15内部维护暂停接待，公告计划11/17恢复；仅该建筑，不代表全馆关闭或复开已实测。\n原文短引：期间暂停接待参观\n摘要：香雪坞2026/11/10—11/15内部维护暂停接待，公告计划11/17恢复；仅该建筑，实际复开须再核。",
+      "sourceType": "official",
+      "author": "文化和旅游部恭王府博物馆",
+      "publishedAt": "2026-11-06",
+      "collectedAt": "2026-11-10T12:48:56.542612+00:00",
+      "queriedAt": "2026-11-10T12:48:56.542612+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1225"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "closure",
+          "text": "明道斋2026/11/10—11/15内部维护暂停接待，公告计划11/17恢复；仅该建筑，不代表全馆关闭或复开已实测。",
+          "quote": "11月17日恢复开放",
+          "status": "sourced",
+          "subject": {
+            "type": "part",
+            "name": "明道斋"
+          },
+          "validFrom": "2026-11-10",
+          "validUntil": "2026-11-15"
+        },
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "closure",
+          "text": "香雪坞2026/11/10—11/15内部维护暂停接待，公告计划11/17恢复；仅该建筑，实际复开须再核。",
+          "quote": "期间暂停接待参观",
+          "status": "sourced",
+          "subject": {
+            "type": "part",
+            "name": "香雪坞"
+          },
+          "validFrom": "2026-11-10",
+          "validUntil": "2026-11-15"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pgm.org.cn/pgm/zxgg/202611/11b12a2e0a17433ba0f74357e33ed566.shtml",
+      "title": "恭王府方塘2026年11月清淤｜夜间与闭馆日施工",
+      "content": "官网公开资料摘要；旧发布日期按原页保留，具体出行日执行另核。\n原文短引：清淤施工统一安排在夜间及闭馆日进行\n摘要：花园方塘2026/11/9—11/30清淤，施工安排夜间及闭馆日；公告未宣布白天全馆停开，现场局部围挡仍需注意。",
+      "sourceType": "official",
+      "author": "文化和旅游部恭王府博物馆",
+      "publishedAt": "2026-11-03",
+      "collectedAt": "2026-11-10T12:48:56.542612+00:00",
+      "queriedAt": "2026-11-10T12:48:56.542612+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1225"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "pitfall",
+          "text": "花园方塘2026/11/9—11/30清淤，施工安排夜间及闭馆日；公告未宣布白天全馆停开，现场局部围挡仍需注意。",
+          "quote": "清淤施工统一安排在夜间及闭馆日进行",
+          "status": "sourced",
+          "subject": {
+            "type": "part",
+            "name": "花园方塘"
+          },
+          "validFrom": "2026-11-09",
+          "validUntil": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "url": "https://www.pgm.org.cn/pgm/yllx/201808/5c357ef441cd443c934aba3d414bcd54.shtml",
+      "title": "恭王府官网两小时路线图｜图中文字与编辑使用提示",
+      "content": "官网2018路线图已实际查看，原图保存在raw/two-hour.jpg；图标题人工转录：推荐路线—2小时路线\n摘要：已辨读官网两小时路线图，主要覆盖府邸中西路、后罩楼与花园，再经箭道、东路离开；图含银安殿、锡晋斋、西洋门、福字碑、怡神所等点位。旧图不保证所有室内场所、洞内或演出当前可入。",
+      "sourceType": "official",
+      "author": "文化和旅游部恭王府博物馆",
+      "publishedAt": "2018-08-08",
+      "collectedAt": "2026-11-10T12:48:56.542612+00:00",
+      "queriedAt": "2026-11-10T12:48:56.542612+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-5a-1225"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-5a-1225",
+          "kind": "features",
+          "text": "已辨读官网两小时路线图，主要覆盖府邸中西路、后罩楼与花园，再经箭道、东路离开；图含银安殿、锡晋斋、西洋门、福字碑、怡神所等点位。旧图不保证所有室内场所、洞内或演出当前可入。",
+          "quote": "推荐路线—2小时路线",
+          "status": "sourced",
+          "subject": {
+            "type": "mixed"
+          }
+        }
+      ]
+    }
+  ]
+}

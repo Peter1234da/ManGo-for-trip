@@ -1,0 +1,10 @@
+.activity { display:flex; flex-direction:column; gap:6px; padding:12px 2px; }
+/* Three dots after the line, breathing one after another. */
+.trail { display:inline-flex; gap:4px; margin-left:6px; vertical-align:middle; }
+.trail i { display:block; width:4px; height:4px; border-radius:50%; background:currentColor; opacity:.35; animation:mango-trail 1.2s ease-in-out infinite; }
+.trail i:nth-child(2) { animation-delay:.18s; }
+.trail i:nth-child(3) { animation-delay:.36s; }
+.label { font-size:13px; color:var(--mg-ink-muted); }
+@keyframes mango-trail { 0%,100% { opacity:.25; } 50% { opacity:.85; } }
+.activity[data-reduced] .trail i { animation:none; }
+@media (prefers-reduced-motion:reduce) { .trail i { animation:none; } }

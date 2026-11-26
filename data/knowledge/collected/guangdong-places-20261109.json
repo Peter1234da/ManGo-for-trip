@@ -1,0 +1,6852 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-715",
+      "name": "广州市番禺区长隆旅游度假区",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": [
+        "番禺区长隆旅游度假区",
+        "广州市长隆旅游度假区",
+        "长隆旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-665",
+      "name": "广州市白云区白云山景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "adcode": null,
+      "aliases": [
+        "白云区白云山景区",
+        "广州市白云山风景区",
+        "白云山风景名胜区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-bba25e0d07f362fb",
+      "name": "中山纪念堂",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": [
+        "广州市中山纪念堂"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-2984f95c18031abd",
+      "name": "莲花山旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": [
+        "广州市番禺莲花山旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-e0c88e2efd82db77",
+      "name": "宝墨园",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": [
+        "广州市宝墨园"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-ce998ec3a40f21c6",
+      "name": "黄花岗公园",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": [
+        "广州市黄花岗公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-ae065e522ecc8d90",
+      "name": "南越王博物院(王墓展区)景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": [
+        "广州市南越王博物院(王墓展区)景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-c5140ea6a3e18c6f",
+      "name": "碧水湾温泉度假村",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": [
+        "广州市从化碧水湾温泉度假村"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-6d616231b4d3f37e",
+      "name": "越秀公园",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": [
+        "广州市越秀公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-e6a185242b7148f2",
+      "name": "陈家祠",
+      "city": "广州",
+      "province": "广东",
+      "district": "荔湾区",
+      "adcode": null,
+      "aliases": [
+        "广东民间工艺博物馆",
+        "陈氏书院",
+        "广州市陈家祠旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-f5c35a1cfbcc8976",
+      "name": "华南植物园",
+      "city": "广州",
+      "province": "广东",
+      "district": "天河区",
+      "adcode": null,
+      "aliases": [
+        "中国科学院华南植物园"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-683547c107c8e70d",
+      "name": "广州烈士陵园",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": [
+        "广州起义烈士陵园"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-c8929fb1d4cdfb24",
+      "name": "广州动物园",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-466e9b6c691fc026",
+      "name": "广东科学中心",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-de2e22013668c27d",
+      "name": "九龙湖旅游度假区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": [
+        "广州市九龙湖度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-492d01a852a5e8fb",
+      "name": "石头记矿物园",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": [
+        "广州市石头记矿物园"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-a23c5badc1bd4ba6",
+      "name": "南海神庙",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": [
+        "广州市南海神庙景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-6fba08a17be5a152",
+      "name": "正佳广场商贸旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "天河区",
+      "adcode": null,
+      "aliases": [
+        "广州市正佳广场商贸旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-6c495e871ad91a7d",
+      "name": "广州白水寨旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": [
+        "广州市白水寨旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-b9d46eb95eefaae1",
+      "name": "岭南印象园",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": [
+        "广州市岭南印象园旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-21d00075e7e4bb44",
+      "name": "南沙滨海湿地景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "adcode": null,
+      "aliases": [
+        "广州市南沙滨海湿地景区"
+      ]
+    },
+    {
+      "id": "cn-mct-proposed-7c9627f2c14ee106",
+      "name": "广州塔旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "广州塔",
+        "广州市广州塔景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-9dda36843e651546",
+      "name": "南沙天后宫",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "adcode": null,
+      "aliases": [
+        "广州市南沙天后宫"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-4c38f90f4ee5b2ad",
+      "name": "北京路文化旅游区(含南越王宫博物馆)",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": [
+        "广州市北京路文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-abd5a6fcc3e31ebf",
+      "name": "沙湾古镇",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": [
+        "广州市沙湾古镇景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-b1f46f2a67439f05",
+      "name": "广州神农草堂中医药博物馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-a3c7e17e89a581f7",
+      "name": "广州市西关永庆坊旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "荔湾区",
+      "adcode": null,
+      "aliases": [
+        "西关永庆坊"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-8f37466ec25e8a00",
+      "name": "广州市石门国家森林公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-1e049073e523d8ea",
+      "name": "广州市中国共产党第三次全国代表大会会址纪念馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-6a02b254cdac56b5",
+      "name": "广州市毛泽东同志主办农民运动讲习所旧址纪念馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-44d99576107988b2",
+      "name": "广州市广州起义纪念馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-79833096d3f484dc",
+      "name": "广州市黄埔军校旧址纪念馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-26477540a5068fff",
+      "name": "广州市融创文旅城旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-94767f9a1c6e23f7",
+      "name": "广州市城市规划展览中心旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-0edff9ed07cd6a6a",
+      "name": "广州市余荫山房景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-84716456d7cf79be",
+      "name": "广州市海珠湿地公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "海珠湿地公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-f6589183c609c49c",
+      "name": "广州市七彩澳游世界旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-699dc873f145b45e",
+      "name": "广州市天人山水旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-0e24a82a0a29ebe9",
+      "name": "广州市帽峰山森林公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c1300d43ab01aa01",
+      "name": "广州市十九路军淞沪抗日将士陵园",
+      "city": "广州",
+      "province": "广东",
+      "district": "天河区",
+      "adcode": null,
+      "aliases": [
+        "十九路军淞沪抗日阵亡将士陵园"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-7657fa000268cf33",
+      "name": "广州洪秀全故居纪念馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": [
+        "洪秀全故居"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-c95a123a2f27fc2d",
+      "name": "广州市溪头旅游村",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": [
+        "从化溪头旅游村"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-5bf8f989a3f93d27",
+      "name": "广州市增城何仙姑景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": [
+        "增城何仙姑景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-2d0a2ffed10dffd4",
+      "name": "广州宝趣玫瑰世界",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": [
+        "从化宝趣玫瑰世界"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-b32b7758a58e81f0",
+      "name": "广州市十香园纪念馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "十香园纪念馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-170fbda910344d81",
+      "name": "广州市邓世昌纪念馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "邓世昌纪念馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-25b0a88059291a4c",
+      "name": "广州市潘鹤雕塑艺术园",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "潘鹤雕塑艺术园"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-1a010aae0127d5f8",
+      "name": "广州市梯面红山村景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": [
+        "梯面红山村"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-c0aefaff8744753d",
+      "name": "广州市花都炭步镇塱头古村景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": [
+        "塱头古村"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-80f7efc6ab5c046d",
+      "name": "广州市珠江琶醍啤酒文化创意艺术区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "珠江琶醍啤酒文化创意艺术区(珠江--英博国际啤酒博物馆)"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-ae7d1121e46fc6ca",
+      "name": "广州市中国皮具产业文化创意园",
+      "city": "广州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-74647b0de26219db",
+      "name": "广州市太古仓码头",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "太古仓码头景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-6f116372547c1de0",
+      "name": "广东修学旅游体验园(广东省旅游职业技术学校)",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "adcode": null,
+      "aliases": [
+        "广东修学旅游体验园"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-ba8a27cbf5098473",
+      "name": "广州市大埔围美丽乡村景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": [
+        "大埔围美丽乡村景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-4a20acc3bdb02f91",
+      "name": "广州市永华艺术馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": [
+        "永华艺术馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-92d5f0fc2160bd1d",
+      "name": "广州市星罗纪大森林景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": [
+        "星罗纪大森林景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-76f7125514b433ad",
+      "name": "广东环亚美容化妆品博物馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6b3f8bdb50bb1620",
+      "name": "广州市迪士普音响博物馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f0c451fb10075215",
+      "name": "广州市陈李济中药文化园",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "陈李济中药文化园"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-32dc040c330a4258",
+      "name": "广州地铁博物馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-dac28897a79fd0fb",
+      "name": "广东省凉茶博物馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-00ffc9f3d3eedf14",
+      "name": "广州博物馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4466b0d716215412",
+      "name": "广州市孙中山大元帅府纪念馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": [
+        "孙中山大元帅府纪念馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-2c03fc2faebca4f1",
+      "name": "广州市辛亥革命纪念馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": [
+        "辛亥革命纪念馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-4c1055e628b66756",
+      "name": "广州艺术博物院(广州美术馆)景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0562391c0f52f39d",
+      "name": "广州市1978电影小镇",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": [
+        "1978电影小镇"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-7d365290b07f2cfa",
+      "name": "广州近代史博物馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-56b1eba6d2a6fe33",
+      "name": "广州市福山循环经济产业园",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-dec895421ab3c09b",
+      "name": "广州山谷国际旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": [
+        "客天下·广州生态旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-24f2b6c2654c336e",
+      "name": "广州市流溪河森林公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8e5d36fa0e042d80",
+      "name": "广州市正果老街旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-598b08fe1459b598",
+      "name": "广州市世间香境七溪地景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2fdaf8b65f5f2612",
+      "name": "广州市南平静修小镇旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c5c1b81895d03e4d",
+      "name": "广州市南粤先贤馆-五仙古观文化旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6eff1a85480dadc3",
+      "name": "广州市香蜜山生态旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1f540896298c70a0",
+      "name": "中国(广州)超高清视频创新产业示范园旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-747724ab077cca7e",
+      "name": "广州市麦田生态园旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bd9e9531f1fb0f66",
+      "name": "广州市仙村循环经济园旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b8c3d6b8ae0c2fc6",
+      "name": "广州市沙面·西堤旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "荔湾区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-694e8b21917a9802",
+      "name": "广州市南沙十八罗汉森林公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "adcode": null,
+      "aliases": [
+        "广州市南沙十八罗汉山森林公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-e5d777130ffeed3f",
+      "name": "广州市花都宝桑园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e876c0d549ccc147",
+      "name": "广州市赤坭循环经济园旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a1684860993410dc",
+      "name": "广州市从化国医园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7b4eb8c292d87a95",
+      "name": "广州市紫泥堂文化创意园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8fc275a5475fe327",
+      "name": "广州市咏声动画科技馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-71695f23e2117346",
+      "name": "广州市增城区瓜岭村——岭南古韵水乡文化旅游景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0830fdabfd4cc603",
+      "name": "广州市资政大夫祠景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-55fa89c49d53ef60",
+      "name": "广州市白江湖森林公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-92a08eed4cb1cda3",
+      "name": "广州市西坊大院文化旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "adcode": null,
+      "aliases": [
+        "广州西坊大院文化旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-3ef739591e34d21d",
+      "name": "广州市黄埔古港景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a4fd88930c4eaae5",
+      "name": "广州市云纱星韵非遗文化园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cf375b3254c6ac5b",
+      "name": "广州市文化馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1a18d24c335033b0",
+      "name": "广州迳下乡村旅游景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8cc09bd3f5014618",
+      "name": "广州市南沙都市农业实验园(南沙明珠农业公园)景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "adcode": null,
+      "aliases": [
+        "湾区都市农业公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-29ed38ace62f663a",
+      "name": "广州市北纬23°8'森林营地旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": [
+        "北纬23°8'森林营地旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-3229d5b619c4f707",
+      "name": "广州市生态设计小镇旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": [
+        "生态设计小镇旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-126c469208d8c5e0",
+      "name": "广州市增城蒙花布乡村旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": [
+        "增城蒙花布乡村旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-c4902595ab07a1bd",
+      "name": "广州白云湖景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a659acfb7f2a6bab",
+      "name": "广东省方志馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "天河区",
+      "adcode": null,
+      "aliases": [
+        "广东省方志馆旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-3d0762bd8c8ea4ad",
+      "name": "广州市蝴蝶谷生态旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": [
+        "蝴蝶谷生态旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-a917b0b5319fce55",
+      "name": "广州市花都御盛国际马术庄园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": [
+        "花都御盛国际马术庄园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-dfa310e0fddc556c",
+      "name": "广州钧明欢乐世界景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6ddc21a1cf0e2abe",
+      "name": "广州市幸福里历史文化街区景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": [
+        "幸福里历史文化街区景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-cb9d7209fb581336",
+      "name": "广州水博苑景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-973a91074eeb2955",
+      "name": "广州市猎德现代化都市旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "天河区",
+      "adcode": null,
+      "aliases": [
+        "猎德现代化都市旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-9e047e25d94aba29",
+      "name": "广州越秀风行生态田园旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fb2776f748e2372e",
+      "name": "广州市莲塘春色休闲旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": [
+        "莲塘春色休闲旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-93a77fb6858a6fc8",
+      "name": "广州市购书中心景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "天河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6024044589bc81b5",
+      "name": "广州市濠迳亲子地质公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "adcode": null,
+      "aliases": [
+        "濠迳亲子地质公园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-e8d3b13f84949071",
+      "name": "广州市美华航空航天科普基地景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "adcode": null,
+      "aliases": [
+        "美华航空航天科普基地景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-b2e7a8edbf49aeea",
+      "name": "广州市人和园-世界农旅之窗景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "adcode": null,
+      "aliases": [
+        "人和园-世界农旅之窗景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-57b0a64657dab28d",
+      "name": "广州市广东利泰智农生态农业观光园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "adcode": null,
+      "aliases": [
+        "广东利泰智农生态农业观光园景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-16d625917da4e7bb",
+      "name": "广州市融德里历史文化街区景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "adcode": null,
+      "aliases": [
+        "融德里历史文化街区景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-0ae251d4d9ff339d",
+      "name": "广州市千泷沟大瀑布旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "adcode": null,
+      "aliases": [
+        "千泷沟大瀑布旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-3f99b2028eb74a30",
+      "name": "广州市大岗循环经济产业园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-708",
+      "name": "深圳市南山区华侨城旅游度假区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "南山区华侨城旅游度假区",
+        "深圳市华侨城旅游度假区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-688",
+      "name": "深圳市龙华区观澜湖休闲旅游区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "龙华区观澜湖休闲旅游区",
+        "深圳市观澜湖休闲度假区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-7db5aaf0cef40fec",
+      "name": "深圳市仙湖植物园",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5cf507a4f4522134",
+      "name": "深圳市西部海上田园旅游区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e4b6b940440973ff",
+      "name": "深圳市观澜山水田园农庄景区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ed5e6846b1b8fd4b",
+      "name": "深圳市野生动物园",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-382cb7f9c3a963a5",
+      "name": "深圳市青青世界旅游区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-25db0eaa4837642f",
+      "name": "深圳市东部华侨城旅游度假区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4e514bf64a8d153c",
+      "name": "深圳市光明农场大观园景区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f5ae87b6f236c063",
+      "name": "水底山旅游度假区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-458080c8c588e88d",
+      "name": "深圳市欢乐港湾旅游景区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9b8f49e29e12bdf6",
+      "name": "深圳市“地王观光•深港之窗”景区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-308fdc577d0077e6",
+      "name": "深圳市华强北步行街景区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-88090670c2f88044",
+      "name": "深圳市玫瑰海岸文化旅游度假区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-38ff0664d5a9bbd5",
+      "name": "深圳市光明(红满庭)红木文化小镇景区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-dda8e36ab74b9be8",
+      "name": "深圳市百师园非遗旅游区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3ad9fc2dcb0c8264",
+      "name": "深圳市甘坑古镇文化旅游区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f3ad1675561de1f4",
+      "name": "深圳市东山鹿嘴旅游区",
+      "city": "深圳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-26d84e32305eff6b",
+      "name": "珠海市圆明新园",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4f327c3748c2acff",
+      "name": "珠海市罗西尼工业旅游景区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6ca4457d32345106",
+      "name": "珠海市御温泉度假村景区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c4c9e8a2a0b28337",
+      "name": "珠海市东澳岛旅游度假区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-80d6f5437def226f",
+      "name": "珠海市外伶仃岛旅游度假区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f9ad1ae3433d0cf7",
+      "name": "珠海市汤臣倍健透明工厂景区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d2a633bb0b965519",
+      "name": "珠海市桂山岛风景区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f9399615da52dc2e",
+      "name": "珠海市星乐度·露营小镇景区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e3db2810b5a82373",
+      "name": "珠海市横琴丽新创新方旅游区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cd57c239f8c0136b",
+      "name": "珠海市大门口湿地公园景区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8316f5c3b4a64bdf",
+      "name": "珠海市大画西游梦工厂景区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d07c1b7c970cb662",
+      "name": "珠海市岭南大地百草园景区",
+      "city": "珠海",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d71dcd7e7bc927ae",
+      "name": "汕头市礐石风景名胜区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-72e0d589b02d5331",
+      "name": "汕头市中海龙虎滩旅游区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f6e271230d97e6ea",
+      "name": "汕头市南澳岛生态旅游区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-37c3c81981795c29",
+      "name": "汕头市澄海区莲华乡村旅游区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a6b6923adb5d2b02",
+      "name": "汕头市蓝水星欢乐世界",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7493a83250089067",
+      "name": "汕头市前美古村侨文化旅游区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0db6d956e24d0aef",
+      "name": "汕头市潮阳莲花峰风景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1ed0be6dc61f0143",
+      "name": "汕头市妈屿岛旅游区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-15e6ae038cff42b4",
+      "name": "汕头市潮阳区和平大峰风景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a6902458e762ee88",
+      "name": "汕头市中山公园",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e62bf79e4cda1a1c",
+      "name": "汕头市潮南区东华潮乡旅游景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0fa3a6746875f408",
+      "name": "汕头市广东丹樱生态园景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-68008dfee5a93c8b",
+      "name": "汕头市红场大南山红色旅游景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-70b64e70bc9b2466",
+      "name": "汕头市金寿生态园景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d8e3fd9ffae99f84",
+      "name": "汕头市宝奥玩具文旅产业园景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6e74420e1e574d22",
+      "name": "汕头市小公园开埠区旅游区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9a3c8bc0ec163e06",
+      "name": "汕头市桥陈红色旅游区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c9d8d0700566f7fc",
+      "name": "汕头市仙城翠湖旅游区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d2e7ed9648ea7a43",
+      "name": "汕头市东湖社区景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-23f68d40853459cc",
+      "name": "汕头市绿梦欢乐世界景区",
+      "city": "汕头",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-637",
+      "name": "佛山市南海区西樵山景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "南海区西樵山景区",
+        "佛山市西樵山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-620",
+      "name": "佛山市顺德区长鹿旅游休博园",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "顺德区长鹿旅游休博园",
+        "佛山市长鹿旅游休博园"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-029efb2611088da1",
+      "name": "佛山市三水荷花世界",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a9eb38d2e847e9f3",
+      "name": "佛山市三水森林公园",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d8d83c602043aa1a",
+      "name": "佛山市清晖园",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4e22118c1120b5c5",
+      "name": "佛山市南风古灶旅游区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-aa531a42164bbc63",
+      "name": "佛山市南海湾森林生态园",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1380967ea873793b",
+      "name": "佛山市(顺德区)陈村花卉世界",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ddd0da26641d44f3",
+      "name": "佛山市顺德罗浮宫国际家具艺术博览中心景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c18c9769a2e7842f",
+      "name": "佛山市祖庙博物馆",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-184fe5373341a3d9",
+      "name": "佛山市皂幕山旅游风景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4f0cb7dc884069e6",
+      "name": "佛山市盈香心动乐园景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-12c506b29075ff68",
+      "name": "佛山市南海平洲玉器街景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f92dd24356ba37a9",
+      "name": "佛山市乐从国际家居汇展中心景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-844d861bf3d3c623",
+      "name": "佛山市中央电视台南海影视城景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2f98babb6da453d6",
+      "name": "佛山市梦里水乡景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d4fe8ea022a62ea8",
+      "name": "佛山市史努比缤纷世界景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-97e44456165c8a41",
+      "name": "佛山市紫南文化旅游区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f0becd9727a60614",
+      "name": "佛山市顺德区周大福珠宝文化中心",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-91b2b974382e6b99",
+      "name": "佛山市顺德区杏坛逢简水乡",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9fa21fc915ad0a63",
+      "name": "佛山市南国丝都丝绸博物馆景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-33f6527ed3c64204",
+      "name": "佛山市禅城区柏林艺术馆",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8f0e33ae05f89df4",
+      "name": "佛山市南海区九江双蒸博物馆",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0ca9a42cf8707408",
+      "name": "佛山市碧江金楼景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-95bf17f63be7ffd7",
+      "name": "佛山市陈太吉酒庄景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5014ab4f508a0f18",
+      "name": "佛山市容桂渔人码头景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fbe40c3d9ab863c4",
+      "name": "佛山市三水区百威(佛山)啤酒工业旅游体验园",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-33900045c3b01d4f",
+      "name": "佛山市佛罗伦萨小镇景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f5122032500fe6cc",
+      "name": "佛山市创意园文化旅游景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2cc5097e9975278d",
+      "name": "佛山市顺德区岭南和园景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f4428a7a0a7b9c2c",
+      "name": "佛山市顺德区欢乐海岸PLUS景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2d01c1143c8044dd",
+      "name": "佛山市高明区娅米的阳光城堡景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-95a690136c1cb33b",
+      "name": "佛山市文创古镇景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-321f2c1c8d04a915",
+      "name": "佛山市三水区南丹山森林王国景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d1f24431ba02c8a6",
+      "name": "佛山市梁园景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-87e5f2debd498454",
+      "name": "佛山市高明区三谭故里红色文化旅游区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d4aeec5c219fd333",
+      "name": "佛山市顺德区黄连古村景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cb5c4a1484d69b42",
+      "name": "佛山市顺德区李小龙乐园景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-da5ee8c7e62cb3ee",
+      "name": "佛山市岭南金融博物馆景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1a91db29d5c604c5",
+      "name": "佛山市西樵松塘翰林村景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e416d7c16a7e9855",
+      "name": "佛山市南海区赤山古村文化旅游景区",
+      "city": "佛山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-649",
+      "name": "韶关市仁化县丹霞山景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "仁化县丹霞山景区",
+        "韶关市丹霞山景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-065af363c8929fe6",
+      "name": "韶关市曹溪温泉假日度假村",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ec93b522dae650ee",
+      "name": "韶关市广东大峡谷景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2a6fae84e511918f",
+      "name": "韶关市云门山生态文化旅游区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-56b5c3c05999ac9d",
+      "name": "韶关市古佛洞天景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-181d045e95c37b7e",
+      "name": "韶关市丽宫旅游区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-afa705b920912a12",
+      "name": "韶关市南岭国家森林公园",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d1d53d56488a4852",
+      "name": "韶关市珠玑古巷·梅关古道景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-941bc937bee8adff",
+      "name": "韶关市新丰云天海原始森林度假村景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-91ce44293805cf29",
+      "name": "韶关市经律论文化旅游小镇景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e36bad90dc828fa1",
+      "name": "韶关市东华山风景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b5a3a25f0ab80cf7",
+      "name": "韶关市始兴县满堂客家大围景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cba8b4bfa2393d8c",
+      "name": "韶关市帽子峰旅游景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c788f7d379b83a8f",
+      "name": "韶关市乳源县天井山森林公园",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3aa0fcf8553fd5df",
+      "name": "韶关市三龙谷(龙王潭)生态旅游区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-48af758e96b36196",
+      "name": "韶关市金鸡岭风景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-903242667b05c02a",
+      "name": "韶关市乳源仙门奇峡景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-28f1340da0ee7fc5",
+      "name": "韶关市新丰江源温泉旅游度假山庄",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8947332254d12a49",
+      "name": "韶关市马坝人遗址景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b313ae73d7e0adf7",
+      "name": "韶关市仁化县石塘古村景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bfee8c07c2a1a5ed",
+      "name": "韶关市枫日泉生态温泉度假村景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a581b9ec0bd54c1f",
+      "name": "韶关市梅兰谷风景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0395ad10a07fd72e",
+      "name": "韶关市五马寨生态园景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-96738d2478558011",
+      "name": "韶关市乐昌九福兰花公园",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4ce6d385c169c51b",
+      "name": "韶关市香草世界森林公园",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7a1e95b3107a3b4a",
+      "name": "韶关市金喆园景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-56ff382db7b5cde2",
+      "name": "韶关市江尾农耕文化园景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-357f3de50b5880d6",
+      "name": "韶关市凡口国家矿山公园",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f4732ae3c8c84968",
+      "name": "韶关市始兴县红梨村景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-58811f29ccd6075f",
+      "name": "韶关市始兴县开心农庄景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7b436efc604a68b2",
+      "name": "韶关市翁源县湖心坝客家群楼景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f403bd51281051cd",
+      "name": "韶关市南雄市三佳农业公园景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-65a2d0584bad4cfb",
+      "name": "韶关市新丰县云髻山景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9d044fa61c18891f",
+      "name": "韶关市曲江区百林湾景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e79e8c16db27bc55",
+      "name": "韶关市仁化县丹霞灵溪景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9433fc2f9ad418af",
+      "name": "韶关市广东核工业教育基地景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9cee728f79f59baf",
+      "name": "韶关市蓝山源旅游区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1b388aff80d94fed",
+      "name": "韶关市乳源山城水都阳光湖农旅公园景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9dcaa744e8f28ffe",
+      "name": "韶关市山外山文旅园景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-052f72658f2b9464",
+      "name": "韶关市多彩韶钢—工业文化园景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0f411591c5aa46f5",
+      "name": "韶关市南雄泉水谷旅游景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-91227686edac0871",
+      "name": "韶关市始兴红围景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7a5e1e07a467c65d",
+      "name": "韶关市恩村古村景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-db859199d45a7d38",
+      "name": "韶关市南岭诗意文化康养园景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4cc019f28ac8f6d2",
+      "name": "韶关市华南教育历史研学基地(坪石)景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a667a59c7cb8b775",
+      "name": "韶关岭南红叶世界景区",
+      "city": "韶关",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26556",
+      "name": "河源市万绿湖风景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "万绿湖风景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-3f401ba1879f838f",
+      "name": "河源市御临门温泉度假区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d1433502d0f7fd04",
+      "name": "河源市和平温泉之都旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b05fee1f08bc4311",
+      "name": "河源市苏家围·东江画廊旅游景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c935948f63f0961b",
+      "name": "河源市叶园温泉旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-72dc4fd87c4a4596",
+      "name": "河源市客天下水晶温泉国际旅游度假区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9c3c969e800f1d76",
+      "name": "河源市巴伐利亚庄园",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3d6525948421391d",
+      "name": "河源市恐龙文博园景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f18cf52ccb78dd78",
+      "name": "河源市霍山旅游风景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3a4f035218d55667",
+      "name": "河源市佗城景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bbe206ee41f26c39",
+      "name": "河源市黄龙岩畲族风情旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-211210d772a5eab0",
+      "name": "河源市九连山原始森林度假村景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3ae80351f334189f",
+      "name": "河源市越王山风景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-52f021385cdf3e05",
+      "name": "河源市东江野战俱乐部景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a8ea09078334f739",
+      "name": "河源市源城区大水井特色民宿文化旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c5a7e299bf2f1bf2",
+      "name": "河源市和平县荣佳国韵温泉度假村",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-318f0cbf4b5789a1",
+      "name": "河源市龙川县五色茶岭景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-80581fc9c35096e4",
+      "name": "河源市源城区野趣沟旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-95e96bac13611041",
+      "name": "河源市龙川县绿油花果树小镇景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-06b006dd6e6b01b1",
+      "name": "河源市紫金县苏区革命旧遗址群景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-184568ee9e77c758",
+      "name": "河源市和平县林寨古村景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8ecc398962387fac",
+      "name": "河源市东源县仙坑古村景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7eb6973621285789",
+      "name": "河源市啸仙故里文化旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-94a13d800da59c4b",
+      "name": "河源市东源县仙湖茶园旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cdd48a629f336fd8",
+      "name": "河源市东源县南园古村景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-43683c6fc90c8d47",
+      "name": "河源市和平县水背古村阳明文化旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-12f4c4b3b5cae867",
+      "name": "河源国家高新技术开发区百家鲜客家女奇妙乐园景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-455b474b8088125c",
+      "name": "河源市东源县康禾云溪温泉旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-83f72bceafbe55a8",
+      "name": "河源市源城区农夫山泉万绿湖工业旅游景区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-705ec0035368bb59",
+      "name": "河源市龙川县甘陂畲族村旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a5ca8ec19bb4c86e",
+      "name": "河源市水坑生态娱乐旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1a7a456b384d5cef",
+      "name": "河源市新丰江电站大坝旅游区",
+      "city": "河源",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-674",
+      "name": "梅州市梅县区雁南飞茶田景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "梅县区雁南飞茶田景区",
+        "梅州市雁南飞茶田景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-b2ff23193d2dcbaa",
+      "name": "梅州市雁山湖国际花园度假村",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-873a9a87848797d1",
+      "name": "梅州市叶剑英纪念园",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2f532f032386691a",
+      "name": "梅州市灵光寺旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-12e29c396db751d2",
+      "name": "梅州市客天下景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-716fe187745703e6",
+      "name": "梅州市长潭旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e0f2d23a4469be6c",
+      "name": "梅州市百侯名镇旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e93c5f906e113c7a",
+      "name": "梅州市泰安楼客家文化旅游产业园",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9fe75d424fa70a92",
+      "name": "梅州市五指石风景名胜区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-162567fadfe4113e",
+      "name": "梅州市神光山旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d8eec791aac4e8d1",
+      "name": "梅州市鹿湖温泉度假村",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-807dfc93cb8cb86b",
+      "name": "梅州市熙和湾客乡文化产业园",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b2ccc5bbf5c62af3",
+      "name": "梅州市张弼士故居旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d9e986b16ead6501",
+      "name": "梅州市韩山历史文化旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ee875ec5fcd017b8",
+      "name": "梅州市球王故里文化旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3c204d7bfb0020e8",
+      "name": "梅州市南寿峰旅游景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-44ce294249cabfa3",
+      "name": "梅州市三河坝战役纪念园景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c564c82868696949",
+      "name": "梅州市五华热矿泥山庄景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-eacf5ff5bead3e5e",
+      "name": "梅州市益塘水库旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f1f0e864dec84462",
+      "name": "梅州市龙鲸河漂流旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7c84b05f5a7f3ce6",
+      "name": "梅州市富大陶瓷工业旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ed8d89a07219baa9",
+      "name": "梅州市坪山梯田旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-096403788f1b3ada",
+      "name": "梅州市江畔人家休闲度假区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6ec0efa680a2b8f6",
+      "name": "梅州市上举相思谷景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7c9a1f47b388e541",
+      "name": "梅州市松溪河风景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-771406e213e2eaa7",
+      "name": "梅州市爱丽丝庄园(樱花谷)景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-36a80a0dfac9f1fe",
+      "name": "梅州市金穗休闲旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3be9d6cfc36680e9",
+      "name": "梅州市李光耀祖居旅游景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1c8f4f9c62449988",
+      "name": "梅州市龙归寨瀑布景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8618c5246683b6d9",
+      "name": "梅州市曼佗山庄景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f99d41d67731b544",
+      "name": "梅州市北塘乡村旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-be8f322461e26e0c",
+      "name": "梅州市月形山乡村旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ae1e57ae174fd094",
+      "name": "梅州市汉光超顺农旅园景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1f4bff65e00e80a1",
+      "name": "梅州市大观天下文化旅游产业园景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-32669391675c99bf",
+      "name": "梅州市瑞山生态旅游度假区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-86efd8087f653702",
+      "name": "梅州市大埔县西岩山茶乡度假村",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c0e13045cacd5905",
+      "name": "梅州市丰顺县粤东大峡谷景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f56c06ff264163e2",
+      "name": "梅州市丰顺县御逸温泉度假村",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cf6f369b2bfb80f0",
+      "name": "梅州市五华县新丰寨旅游景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-467ad155a68a49da",
+      "name": "梅州市中国客家博物馆景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6905a33c387fb286",
+      "name": "梅州市客都人家文化旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cefc1475bab1b0f7",
+      "name": "梅州市平远县南台卧佛山景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-300d54a024c295e4",
+      "name": "梅州市蕉岭县卡拉比-丘数学世界旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-23bc949831a7f76f",
+      "name": "梅州市中国内地现代足球发源地-五华元坑遗址景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d3c4b44373256ddf",
+      "name": "梅州市五华县双龙山旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7e958ec7c1f9340a",
+      "name": "梅州市兴宁粤东云山谷生态旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6f73a0dbd1830d36",
+      "name": "梅州市兴宁珍珠红诚意酒城旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f5aea9b9c557d957",
+      "name": "梅州市平远县大河背景区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-96f121e2fca5f28b",
+      "name": "梅州市蕉岭县丘成桐祖居文化旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cbc9affd3789b437",
+      "name": "梅州市丰顺县铜鼓峰生态旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c9a8e26d6aef00a8",
+      "name": "梅州市南药梅片特色产业旅游区",
+      "city": "梅州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-606",
+      "name": "惠州市博罗县罗浮山景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "博罗县罗浮山景区",
+        "惠州市罗浮山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-515",
+      "name": "惠州市惠城区惠州西湖旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "惠城区惠州西湖旅游景区",
+        "惠州市西湖旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-7a09b9ce3a40dca1",
+      "name": "惠州市龙门县南昆山生态旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f895410c7eb4565a",
+      "name": "惠州市龙门铁泉旅游度假区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-49898999acacdeff",
+      "name": "惠州市南昆山大观园生态度假区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-dea9b4ddba7ed821",
+      "name": "惠州市海滨温泉旅游度假区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0792f752c1d6ebde",
+      "name": "惠州·巽寮国际滨海旅游度假区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ca6785d2dda83a39",
+      "name": "惠州市尚天然花海温泉小镇",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-688c500c677a4ded",
+      "name": "惠州市叶挺将军纪念园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-66d034b0144053ab",
+      "name": "惠州市五矿·哈施塔特旅游小镇",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-88aca5230b516b26",
+      "name": "惠州市南昆山云顶旅游度假区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fa0eb007758a7b31",
+      "name": "惠州市大亚湾红树林城市湿地公园",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-85971ba0fe03bbf7",
+      "name": "惠州市香溪堡旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cf60e78d366ac91d",
+      "name": "惠州市碧海湾旅游度假区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1b1400fd4d7b0977",
+      "name": "惠州市广东伊利工业园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-341300c2f2302e13",
+      "name": "惠州市高潭中洞红色旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-993992b82b0574b6",
+      "name": "惠州市广东航天农业科技生态园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-609b24e568500eda",
+      "name": "惠州市海天堂景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-44d030f175e72bc6",
+      "name": "惠州市劲家庄景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-93a5c98687f0dec6",
+      "name": "惠州市亚维浓生态园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a761641148790e61",
+      "name": "惠州市东平窑陶瓷文化园旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-10e990024ff5bff9",
+      "name": "惠州市清水湖农庄景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3874ff563ac5d1f2",
+      "name": "惠州市海龟湾旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-415282dfe2881d65",
+      "name": "惠州市广东梁化国家森林公园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0a11ffa7ef12673b",
+      "name": "惠州市惠阳环境园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1a14787f2fe16366",
+      "name": "惠州市雅居乐白鹭湖体育旅游小镇景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6d7f8ff4d74f4a08",
+      "name": "惠州市上良民宿生态旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3541509f7308371b",
+      "name": "惠州市博罗李艺金钱龟生态园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2ca593830d775435",
+      "name": "惠州市凤悦·秋长谷里旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9381372dbd3a8b7b",
+      "name": "惠州市源茵生态园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5eb99d9b0c234278",
+      "name": "惠州市客家婆景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0ebd145f7427b9b9",
+      "name": "惠州市富力万洞古村旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-008081ba5490ce63",
+      "name": "惠州市上东瑶乡风情旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3c1f288c3d83e25d",
+      "name": "惠州市雷公峡生态旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fa0c78412e09c99b",
+      "name": "惠州市南昆山居度假景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2dcddd80a4ee1535",
+      "name": "惠州市千花洲旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8c4d0f3720a44014",
+      "name": "惠州市横江贸宝旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5791769057d5228b",
+      "name": "惠州市白马易吉旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f7a7a65d46511229",
+      "name": "惠州市栖野·绿石河谷旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-183e83898faec673",
+      "name": "惠州市龙门山下白芒坑景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-019c6918bc8cbcb5",
+      "name": "惠州市墨园古村旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d88094ba5b99b571",
+      "name": "惠州市怀安原乡生态旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3039367c5b995fa3",
+      "name": "惠州市寿昌湖旅游景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-434a0857ad81cae5",
+      "name": "惠州市兰门田园康养生态旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2964e766e144968a",
+      "name": "惠州市高潭旅游区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-367439fcc541d807",
+      "name": "惠州市南宝玉宝文化产业园景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8da93eb0a263aee9",
+      "name": "惠州市惠阳区邓承修故居、邓仲元旧居主题文化展示馆景区",
+      "city": "惠州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5bd118cf9b675ed2",
+      "name": "汕尾市玄武山旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e2ffc7dd180ecea9",
+      "name": "汕尾市凤山祖庙旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0833e5b472abbf56",
+      "name": "汕尾市海丰莲花山度假村",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d605786a11ffe0e3",
+      "name": "汕尾市红海湾旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-92cf671468128b34",
+      "name": "汕尾市海丰红宫红场旧址·彭湃烈士故居红色旅游景区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-17bc24da81f36928",
+      "name": "汕尾市陆河县螺洞世外梅园旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3722c60f18c241fb",
+      "name": "汕尾市海丰县新山红色旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8bbe887fa0a91b32",
+      "name": "汕尾市陆丰福山妈祖旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f90daab8e47df294",
+      "name": "汕尾市铜鼎山旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-80970836005ce1bb",
+      "name": "汕尾市城区晨洲蚝乡旅游景区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-faa89c0a1406b5d0",
+      "name": "汕尾市陆丰金厢滨海红色旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9cd4918083076215",
+      "name": "汕尾市海丰莲花村生态旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3f042cfd45444230",
+      "name": "汕尾市红海湾东尾红色文化旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-57406adb7e3b5f4a",
+      "name": "汕尾市老德头海洋文化园旅游景区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5d70db51ae158761",
+      "name": "汕尾市陆河螺溪谷旅游景区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-eb82fc6b1c9b615a",
+      "name": "汕尾市红色欢乐谷旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a7b95aac650366b7",
+      "name": "汕尾市陆丰上海外滩旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f5447a4182994fd9",
+      "name": "汕尾市海丰县大湖滨海生态旅游区",
+      "city": "汕尾",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2cb267b4cbd67b55",
+      "name": "东莞市鸦片战争博物馆",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0a39007a56906672",
+      "name": "东莞市松山湖生态景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cc48fcebae311e18",
+      "name": "东莞市广东观音山国家森林公园",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8fa862d967aa1668",
+      "name": "东莞市科学技术博物馆",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b734af1f2017dfec",
+      "name": "东莞市龙凤山庄影视旅游区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cb366317edd35571",
+      "name": "东莞市香市动物园",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1f9239f4091cd809",
+      "name": "东莞市展览馆",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-503516d68b6e7663",
+      "name": "东莞市广东东江纵队旧址景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ed0cd403720a6340",
+      "name": "东莞市清溪银瓶山森林公园景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e7916401c75e0b80",
+      "name": "东莞市南社村和塘尾村古建筑群景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0ad7af8980f63ca1",
+      "name": "东莞市可园博物馆景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bf0634dd6bb9cebb",
+      "name": "东莞市逸颐艺舍博物馆景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-664cf63985145ecd",
+      "name": "东莞市隐贤山庄",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-214fdb3e7ecd7fc3",
+      "name": "东莞市香市文化旅游区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-643b3bab43564424",
+      "name": "东莞市华阳湖湿地公园景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5ed2e51a7b81d75c",
+      "name": "东莞市唯美陶瓷博物馆景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9d4322a61220b34e",
+      "name": "东莞市仙溪福地欧公文化景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0be6319a026d6d92",
+      "name": "东莞市稻香饮食文化旅游区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9223910a6056d9bb",
+      "name": "东莞市寮步牙香街文化旅游区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-eac2b2c5378d42d7",
+      "name": "东莞市鑫源食品文化体验区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a2ccd7fa0e2a246c",
+      "name": "东莞市清溪大王山森林公园景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3547bfdc15c4c4c8",
+      "name": "东莞市黄大仙公园景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ca8db1a66d834d43",
+      "name": "东莞市粤晖园旅游景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a92eeff671135cdb",
+      "name": "东莞市太粮米饭探知馆景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0d4b3e1c88d25bac",
+      "name": "东莞市茶酒文旅博览园景区",
+      "city": "东莞",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-521",
+      "name": "中山市孙中山故里旅游区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "孙中山故里旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-432890a0e02c03e7",
+      "name": "中山市詹园景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-462f7aa54d1dff9c",
+      "name": "中山市中国(大涌)红木文化博览城景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-923a409b6089b63f",
+      "name": "中山市中山华艺广场景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c4c2e3f3cf359d87",
+      "name": "中山市咀香园工业旅游景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fe52ad29381e3f60",
+      "name": "中山市仙踪龙园景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-18f31212a8c25fed",
+      "name": "中山市卓旗山庄景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b246bf47cab39e09",
+      "name": "中山市星光联盟·全球品牌灯饰中心景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a46fd662bef0470e",
+      "name": "中山市大信·新都汇古镇店景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a54d5c8a5b2b81b3",
+      "name": "中山市创益文化园景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e49816f8b2b82093",
+      "name": "中山市大盛陶艺景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ccabb0f9583636f9",
+      "name": "中山市参宫野参文化博物馆景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9745e5e56d58c573",
+      "name": "中山市泉林欢乐世界景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8fc0a5e39b52c7b1",
+      "name": "中山市荔景苑景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d9dfdc6355d42f03",
+      "name": "中山市大尖山露营公园景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d68c266c907dd5ca",
+      "name": "中山市左步村乡村旅游景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-eb880d64c4b25919",
+      "name": "中山市罗三妹山“不走回头路”主题公园景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-abaaa06655e88ff9",
+      "name": "中山市孙文西路文化旅游步行街景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-156a7ca035411711",
+      "name": "中山市火炬开发区厨邦酱油文化博览馆景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d0eb5c31f49b6092",
+      "name": "中山市博物馆旅游景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ddd67e484330c819",
+      "name": "中山市粤丰环保科普研学基地景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-43298f4cc7baa8ee",
+      "name": "中山市桂南村乡村旅游景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f9882f064754601e",
+      "name": "中山市曹边村乡村旅游景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b2fef791bc94f587",
+      "name": "中山市三角镇迪茵湖田家舍生态农场",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-339d1d1442707629",
+      "name": "中山市丫髻山宥南旅游景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4948482640fc5c4c",
+      "name": "中山市南桥村红色旅游景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-92c4459cfc96ddcf",
+      "name": "中山市里溪·鲤印象景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a6e8198ccdaf9ce8",
+      "name": "中山市灯都古镇·灯文化博物馆",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b78084fff1455d4a",
+      "name": "中山市龙泉博物馆景区",
+      "city": "中山",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-500",
+      "name": "江门市开平市开平碉楼文化旅游区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "开平市开平碉楼文化旅游区",
+        "江门市开平碉楼文化旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-5625841983d49c09",
+      "name": "江门市金山温泉旅游度假区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0dc347b579c90447",
+      "name": "江门市圭峰山风景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-129cf7468178f9f9",
+      "name": "江门市新会古兜温泉旅游度假村",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d3ea2254e1f4d575",
+      "name": "江门市锦江温泉旅游度假区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-de8bdbe71ac103e1",
+      "name": "江门市川岛旅游度假区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2049828d0953aea7",
+      "name": "江门市康桥温泉景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-be25a81ba2ff36e2",
+      "name": "江门市山泉湾旅游景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0dfbd27c982e6fcc",
+      "name": "江门市那琴半岛地质海洋公园",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b36d9c37a2a45513",
+      "name": "江门市大雁山风景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c25f8590f485149d",
+      "name": "江门市恩平泉林黄金小镇休闲旅游区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-391acc2f46f1797d",
+      "name": "江门市华侨城古劳水乡景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8e5d85f692f152f4",
+      "name": "江门市启超故里·小鸟天堂文化旅游区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8c30383701a73f9a",
+      "name": "江门市新会古典家具城景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2093cd330adfe20e",
+      "name": "江门市新会区宝骏小冈香业城景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c2502827e6314a55",
+      "name": "江门市石板沙疍家风情岛",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3f3384d2c5eb60b6",
+      "name": "江门市开平博物馆",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b06cf70f8ce362bc",
+      "name": "江门市周文雍陈铁军烈士纪念园",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c213c35609bba14b",
+      "name": "江门市恒大泉都旅游度假区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f0339a8e4a109727",
+      "name": "江门市台山市华侨文化博物馆",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7268f18c4e19f54e",
+      "name": "江门市台山颐和温泉养生度假区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-31aa9a1392d8455b",
+      "name": "江门市伍炳亮黄花梨艺博馆",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c96a76e9665ac2ce",
+      "name": "江门市台山喜运来温泉度假区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-dcd0984d4bce82df",
+      "name": "江门市长廊生态园",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e67d97a506515402",
+      "name": "江门五邑华侨华人博物馆",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4993e5f1bd1cd1b4",
+      "name": "江门市歇马举人村景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fc2e445794b33c4a",
+      "name": "江门市五丰村东南亚风情旅游区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-063c10957d9ccc4d",
+      "name": "江门市林基路红色教育基地景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-42b8c25e03d55e66",
+      "name": "江门市启明里景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e8924d16c2d50cdc",
+      "name": "江门市瑷露德玛芦荟庄园景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8cb1885b409a2563",
+      "name": "江门市海口埠景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7bf87154ab2cb1b8",
+      "name": "江门市鹤山香草地景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-318560c5da12f029",
+      "name": "江门市开平大沙里欢茶谷景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0d3c07502a631714",
+      "name": "江门市新会京梅功夫侨村景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bcdb7a7cf5e91fc9",
+      "name": "江门市杜阮凉瓜田园综合体旅游景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-08d06c3f84955c11",
+      "name": "江门市白水带缤纷乐园景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bbcf6270dbe821b1",
+      "name": "江门市新会泓达堂陈皮庄园",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8f30fb98f663d2a2",
+      "name": "江门市台山桂水村旅游景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-96df27f33f0dd2fc",
+      "name": "江门市开平凤仪里旅游区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-94f81e32f0aa9e38",
+      "name": "江门市恩平冯如故里文化旅游区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bd41d89d8b9b9eb2",
+      "name": "江门市米仓村·簕菜文化创意园景区",
+      "city": "江门",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-1194",
+      "name": "阳江市江城区海陵岛大角湾海上丝路旅游区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "江城区海陵岛大角湾海上丝路旅游区",
+        "阳江市海陵岛大角湾海上丝路旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-20264d51e8b0b21a",
+      "name": "阳江市凌霄岩风景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0a854416b55f119a",
+      "name": "阳江市阳西咸水矿温泉景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2746e6ebcdf6d845",
+      "name": "阳江市春湾风景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a72cf8d7dfaf3df4",
+      "name": "阳江市阳东区大澳渔村旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-948fb708bfac50f7",
+      "name": "阳江市阳江十八子集团工业旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-14b276401b01d422",
+      "name": "阳江市阳西县沙扒湾海天旅游区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1716a9cb87c8785e",
+      "name": "阳江市江城区冼夫人冯盎将军文化公园",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-312b05662f139b15",
+      "name": "阳江市阳东福兴生态园景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c807b80fcba30ad7",
+      "name": "阳江市漆艺院旅游区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1245f735b6062ac3",
+      "name": "阳江市海陵岛北洛秘境景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1ee3755b34c342db",
+      "name": "阳江市敏捷欢乐黄金海岸景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-459ad64b4e158943",
+      "name": "阳江市阳帆豆豉工业旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4737db2b9ac24d14",
+      "name": "阳江市阳西月亮湾滨海旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cc154c80046e02c5",
+      "name": "阳江市阳东区寿长河红树林湿地公园景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-72b692d662ad27e7",
+      "name": "阳江市阳西县七贤书院景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3067979d91cd4cfb",
+      "name": "阳江市十里泉城温泉旅游区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e5f29d7aa3fcc4a7",
+      "name": "阳江市云山绿湖旅游度假村景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8bb698ecad0b04d0",
+      "name": "阳江市阳春市崆垌岩旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-67d977592266a9c6",
+      "name": "阳江市阳东区恩阳台独立大队红色旅游区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-efe53d3d37e69fb8",
+      "name": "阳江市阳江十八子四合院旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a4ab90c1e68ecca5",
+      "name": "阳江市阳西县边海红色展馆旅游区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f08e7b1cde4e077e",
+      "name": "阳春市春湾镇高村乡村旅游区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-eca64e8fbbcdc968",
+      "name": "阳江市张小泉工业旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4769759db2e4b3e7",
+      "name": "阳江市海陵岛红树林湿地公园景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ebdcfb23cecc91cb",
+      "name": "阳江市阳春潭簕红色展馆旅游区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-84e30e18a578f2d7",
+      "name": "阳江横山红色展馆旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-93acaf3932ca31b6",
+      "name": "阳江市程村红树林生态旅游景区",
+      "city": "阳江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3d082a4d2421a6cf",
+      "name": "湛江市湖光岩风景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-72dacef8b6f2b98c",
+      "name": "湛江市蓝月湾温泉度假邨",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-703a5ff6ebc12a3c",
+      "name": "湛江市金沙湾滨海休闲旅游区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a89e9538fe4348fa",
+      "name": "湛江市三岭山森林公园",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b6266b6b725866d4",
+      "name": "湛江市茂德公鼓城度假区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0e3d8e571a039d33",
+      "name": "湛江市鼎龙湾国际海洋旅游区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e1633626df08e699",
+      "name": "湛江市遂溪孔子文化城景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-799a5fd6a52d8e6e",
+      "name": "湛江市雷州天成台旅游度假村",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e7c6eee36a7494ff",
+      "name": "湛江市螺岗小镇景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-79cef0f90e08629a",
+      "name": "湛江市廉江市田园寨田园综合体景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c7250f6b4685e824",
+      "name": "湛江市廉江樱花公园景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-24f7ee44602ae39f",
+      "name": "湛江市茂德公大观园",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-02fe30bb2200d00f",
+      "name": "湛江市品胜天鹅湖旅游景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-142761cb2f351bef",
+      "name": "湛江市特呈全域旅游岛景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a61667bfb2f5e5ca",
+      "name": "湛江市廉江鳄鱼生态公园旅游景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-899a3d92221fb543",
+      "name": "湛江市廉江谢鞋山旅游风景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-04171d9ddcf1f51f",
+      "name": "湛江市角尾乡放坡村旅游景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-af909a1d70797a53",
+      "name": "湛江市赤坎老街旅游景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3bc3f5c7143ea7fd",
+      "name": "湛江市角尾乡灯楼角景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-adabc6a3b1a2a77d",
+      "name": "湛江军事文化博览园景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-da00aab3489b5cd7",
+      "name": "湛江市遂溪鱼龙湖休闲度假村景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0e10466c4ef00b77",
+      "name": "湛江市徐闻菠萝的海景区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a65d6d62ebadd3d3",
+      "name": "湛江市雷州西湖公园",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-78c81a2e59d13178",
+      "name": "湛江市雷州雷祖祠游览区",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a40291150659c3fa",
+      "name": "湛江市雷州三元塔公园",
+      "city": "湛江",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e1d2e93f801c5f48",
+      "name": "茂名市放鸡岛海上游乐世界",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5ec16a05f188066d",
+      "name": "茂名市广东茂名森林公园",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e2523ba6a4e88e53",
+      "name": "茂名市电白御水古温泉度假区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7d853091c048ba72",
+      "name": "茂名市浪漫海岸景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d4dd2a5953b05926",
+      "name": "茂名市南海旅游岛·中国第一滩景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-670162037f7e4292",
+      "name": "茂名市冼太夫人故里文化旅游景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3164abd0d38d4bb2",
+      "name": "茂名市广垦(茂名)国家热带农业公园",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a4f570a3d9d9c111",
+      "name": "茂名市信宜窦州古城景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d284da1273823125",
+      "name": "茂名市高州仙人洞旅游景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d3ca22ad009f2928",
+      "name": "茂名市柏桥荔博园",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5d7fa0a6cafd13a7",
+      "name": "茂名市信宜莲花湖庄园景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-81632be230dc8219",
+      "name": "茂名市西江温泉度假村",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fc190f94807ee141",
+      "name": "茂名市天马山生态旅游区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0da682b8864e346d",
+      "name": "茂名市电白区水东忠良街沉香特色步行街景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-604e710b7560c510",
+      "name": "茂名市电白区六韬珠宝创意产业园景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-94359de505891949",
+      "name": "茂名市茂南区南越·1959文化创意街景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5606eceedf884854",
+      "name": "茂名市高州古郡水城景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0810c9dc4949dd45",
+      "name": "茂名市牙象大地艺术公园景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1106231720316839",
+      "name": "茂名市石根山风景旅游区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a0562571a7a35855",
+      "name": "茂名市高州市粤龙山风景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-44f5abf7ab72bfae",
+      "name": "茂名市化州学宫(孔庙)景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8ce7432fe7e9d94c",
+      "name": "茂名市化州化橘红历史文化产业园景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-12a80f770d45c18f",
+      "name": "茂名市广东南路革命柑村文化旅游景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c48a158ec3723cef",
+      "name": "茂名市建国生态天鹅湖旅游区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-030b65a22a44ceb2",
+      "name": "茂名市沙琅新城公园景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c5073f7968e4f3ea",
+      "name": "茂名市高州冼太庙景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-aec7e2137849a7b0",
+      "name": "茂名市高州岭南凤凰园景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a553b548b01f0681",
+      "name": "茂名市信宜山水双合景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cdfd2649ad7457f8",
+      "name": "茂名市玉湖风景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3636467dc052e022",
+      "name": "茂名市电白鹅凰嶂旅游景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-10aebb1884f5352e",
+      "name": "茂名市高州古丁梯田景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9ebdc0dbf7e6eafa",
+      "name": "茂名市信宜三华李主题公园景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-10f2a7d137b2ae99",
+      "name": "茂名市马安竹海旅游景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4a38d9a144ee0edc",
+      "name": "茂名市信宜市窦州里文化创意街景区",
+      "city": "茂名",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-509",
+      "name": "肇庆市端州区星湖旅游景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "端州区星湖旅游景区",
+        "肇庆市星湖旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-6fbdca5355aac144",
+      "name": "肇庆市龙母祖庙景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-951e745fba25820a",
+      "name": "肇庆市盘龙峡景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6cfb256e46632971",
+      "name": "肇庆市德庆学宫景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-126efc85ed8d8e80",
+      "name": "肇庆市封开龙山景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f8289e2f4d35b596",
+      "name": "肇庆市四会奇石河景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-2c9e3fdf2185862d",
+      "name": "肇庆市高要猫爪谷景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0a37eefcacb61daa",
+      "name": "肇庆市广宁绥江竹海生态旅游区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0814c4743c31dfa2",
+      "name": "肇庆市封开贺江碧道画廊景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ffb95032d34f2111",
+      "name": "肇庆市澳雪国际工业旅游园景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e4cd4cf61639d650",
+      "name": "肇庆市包公文化园",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bd7e7c2c59b48226",
+      "name": "肇庆市广东四会玉器博览城景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-615f3a8c517a14a1",
+      "name": "肇庆市德庆县三元塔景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0a5ab461e403cba4",
+      "name": "肇庆市阅江楼景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-45e7aa80a8c97068",
+      "name": "肇庆市广宁油茶文化博览园",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fe1b4460ac056da7",
+      "name": "肇庆市西江酒文化展馆",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5097f3c62768da7f",
+      "name": "肇庆市恒大世纪梦幻城",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-97a33172be0ac436",
+      "name": "肇庆市紫云谷风景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7e2a81347924b0a6",
+      "name": "肇庆市砚阳湖景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4eabf582f9e78735",
+      "name": "肇庆市四会市山湖生态旅游度假区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1a39f4058fe23704",
+      "name": "肇庆市封开广信文化园景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-eede467ec0ca6f91",
+      "name": "肇庆市怀集华辰玫瑰园景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-39028abed3eddf8d",
+      "name": "肇庆市高要金钟山景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c5815a9b36f088d8",
+      "name": "肇庆市封开千层峰景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e1c0b6473b14ad84",
+      "name": "肇庆市封开大斑石景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7830bfd7eb4518e0",
+      "name": "肇庆市北岭山森林公园景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4d16a09a77ecef57",
+      "name": "肇庆市广宁县宝锭山景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-56e502217636eb30",
+      "name": "肇庆市香满源千年酱油坊景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e710f3bb004f644f",
+      "name": "肇庆市德庆无比酒业景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ed9b63d95cb9cb84",
+      "name": "肇庆市鼎湖区砚洲岛景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-19678d7fe2c1203d",
+      "name": "肇庆市高要区黎槎古村八卦景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1a8868336d2880ba",
+      "name": "肇庆市四会LIVE直播基地景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-75dced929c8590f7",
+      "name": "肇庆市广宁红色江美旅游区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4111c36291ac9659",
+      "name": "肇庆市高要绿地樾湖生态园景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-aa06c114c535c151",
+      "name": "肇庆市封开县黄岩洞景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b50cd56084e2a36a",
+      "name": "肇庆市怀集寻源谷景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-79d85a21b24ecbf0",
+      "name": "肇庆市怀集红霞湾牛仙谷景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-616e191d41e618fc",
+      "name": "肇庆市怀集塔山森林公园景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-da516694d251aae6",
+      "name": "肇庆市怀集宿安红色景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5edaae9bd10b38cb",
+      "name": "肇庆市德庆巢顶山茶业公园景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0aa496f71470e6ac",
+      "name": "肇庆市高新区橡果美立方景区",
+      "city": "肇庆",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-656",
+      "name": "清远市连州市地下河旅游景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "连州市地下河旅游景区",
+        "清远市连州地下河旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-aff616bf8b3808fa",
+      "name": "清远市河中温泉旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e7dee071280d63e2",
+      "name": "清远市碧桂园假日半岛故乡里旅游度假区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-da6072a5da5e57ae",
+      "name": "清远市黄腾峡生态旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-37a294b87459de7b",
+      "name": "清远市清新区玄真漂流景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-23adfa150a0c4b66",
+      "name": "清远市聚龙湾旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-dfe2fe7e6a955b98",
+      "name": "清远市宝晶宫景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7364aabe05b199ba",
+      "name": "清远市广东第一峰旅游风景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c2ab590332d9bff6",
+      "name": "清远市湟川三峡-龙潭文化生态旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-985e51e0376532a5",
+      "name": "清远市森波拉度假森林景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b3d6734cd300424a",
+      "name": "清远市新银盏温泉景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c9274a9459493ed2",
+      "name": "清远市广东瑶族博物馆景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-acc3a44f4d1bff7e",
+      "name": "清远市南岗千年瑶寨景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-88e9ebc74f5d44f0",
+      "name": "清远市古龙峡生态旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-44f6aaf4814f5a71",
+      "name": "清远市洞天仙境生态旅游度假区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-dad60c968ed665a8",
+      "name": "清远市九龙峰林小镇景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5acc6420d20fc828",
+      "name": "清远市金子山原生态休闲度假旅游景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1c8de46fa31c4ac5",
+      "name": "清远市积庆里仙湖旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7564d3b77fa166b0",
+      "name": "清远市熹乐谷温泉旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bf962ffc1d7c2c95",
+      "name": "清远市连南瑶族自治县万山朝王景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e797135d5bf88e79",
+      "name": "清远市狮子湖国际休闲旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-88803f517633e962",
+      "name": "清远市清新区太和古洞风景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b81e1ceeb4ae62f0",
+      "name": "清远市英德茶叶世界景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7133571a958a02d0",
+      "name": "清远市九州驿站-天门沟景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-226c61a4660d9fe9",
+      "name": "清远市连山壮瑶山城景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8fa2efa00dbadeca",
+      "name": "清远市英德仙桥地下河景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e282ac606f8305b6",
+      "name": "清远市牛鱼嘴原始生态风景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3c04dfd98fc7b51a",
+      "name": "清远市清城区美林湖景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0eee6a0d98d62075",
+      "name": "清远市英德浈阳峡风景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0325e7210a6ce4ea",
+      "name": "清远市佛冈田野绿世界景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-488ca27d96368591",
+      "name": "清远市连山皇后山生态观光茶庄园景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-165d021fd30c77dc",
+      "name": "清远市连山壮瑶族自治县永梅蒙峒古村",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-b08be0c08129aa3d",
+      "name": "清远市飞霞景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e21b938f9e5f0858",
+      "name": "清远市徐家庄生态旅游景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6699c5f5c6d0a49f",
+      "name": "清远市欧家梯田观光旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0dc02dd3179706c3",
+      "name": "清远市神峰关景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-a365fec10eb3f57c",
+      "name": "清远市天子山旅游景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f503b86b009643f4",
+      "name": "清远市清新区笔架山旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5b492871c5e0f4b8",
+      "name": "清远市东村之恋生态旅游景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4bbc056acfe9169d",
+      "name": "清远市连山壮族瑶族自治县鹰扬关景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-98d8374766aa017d",
+      "name": "清远市连南瑶族自治县油岭民俗瑶寨景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7190dcd94c2c1492",
+      "name": "清远市奥园英德巧克力王国旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3d463a28723c766e",
+      "name": "清远市清泉湾生态旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-16e9e47ce7932ec8",
+      "name": "清远市英德宝墩湖生态旅游景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e9babb165c170d8a",
+      "name": "清远市广东峡天下景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-eaf6e339affd4133",
+      "name": "清远湖蝶湾旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-33f5c3e9cebfa76d",
+      "name": "清远市英德市 T 三峰林茶谷景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-280ad0b314e8511a",
+      "name": "清远市英德市亚婆田·白水寨生态旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3ec035a2ec66ec91",
+      "name": "清远市连州市丰阳镇畔水乡村旅游景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-df83ae8ea192d766",
+      "name": "清远市连州市瑶安瑶族风情旅游景区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1fdeee005ec843bb",
+      "name": "清远市连山壮族瑶族自治县壮瑶风采非遗旅游区",
+      "city": "清远",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-412245e7d02532cb",
+      "name": "潮州市绿岛旅游山庄",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-51794389e0bfc649",
+      "name": "潮州市淡浮收藏院",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-79c56baeb81c30dd",
+      "name": "潮州市紫莲森林度假村景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-194085ab7911af20",
+      "name": "潮州市韩文公祠",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-98dae1a3b5c7f956",
+      "name": "潮州市广济桥文物旅游景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-abf8b107f83493d8",
+      "name": "潮州市东山湖度假村景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c37e7abd79c2cd06",
+      "name": "潮州市绿太阳景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6f51bdb51b630901",
+      "name": "潮州市凤凰山天池景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5c27779f6e4952c8",
+      "name": "潮州市百师园创意馆",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-3a9ff5658e930b9c",
+      "name": "潮州市凤翔峡旅游景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bdfe02dc43b35fdb",
+      "name": "潮州市西湖公园旅游景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fa1f427b56520fb5",
+      "name": "潮州市饶平县石壁山风景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-eb0f9745d86005a0",
+      "name": "潮州市展翠佛手果文旅生态园景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7923d7d987b32bdc",
+      "name": "潮州市许驸马府景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8f8228f085e28275",
+      "name": "潮州市饶平县西澳岛风景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-504914628a3d3e90",
+      "name": "潮州市潮州古城文化旅游区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d85964b75ca956cf",
+      "name": "潮州市饶平县青岚怪臼谷景区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6149e4b093ef4a41",
+      "name": "潮州市潮安区龙湖古寨旅游区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ba1da91cf9bf45f0",
+      "name": "潮州市潮安区基泰中草药文化旅游区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-55e5044f686e3a44",
+      "name": "潮州市湘桥区社光休闲文化旅游区",
+      "city": "潮州",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-63c0db291d68a664",
+      "name": "揭阳市阳美玉都旅游景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d79633414e987a19",
+      "name": "揭阳市揭西黄满寨瀑布旅游区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ffe7c3812972d11c",
+      "name": "揭阳市广东望天湖生态旅游度假区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-8f23e2bc255b6547",
+      "name": "揭阳市大洋国际生态旅游区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-093daacd44e5c798",
+      "name": "揭阳市京明温泉度假村",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-aa3b25c2ba549c3a",
+      "name": "揭阳市世铿院",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d4060ac49eb6bc59",
+      "name": "揭阳市揭东万竹园旅游景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fa469348c4cb97f5",
+      "name": "揭阳市普宁德安里旅游景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fc66d5bff27b42f0",
+      "name": "揭阳市惠来县海滨度假村景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-98560a86ae1e82ef",
+      "name": "揭阳市大南山八国风情园",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-fa099640a74da125",
+      "name": "揭阳市揭西樱山花谷景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-0567980540446b30",
+      "name": "揭阳市普宁盘龙湾温泉度假村",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-40704229a20f4a88",
+      "name": "揭阳市揭西山湖村乡村旅游景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-c05ad4ab671cbaa7",
+      "name": "揭阳市惠来锦铧公园",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-224073a69e8bc670",
+      "name": "揭阳市惠来滨荷湾旅游景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-96e89f4f1ff7887c",
+      "name": "揭阳市揭阳学宫景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-29ea9694f735517f",
+      "name": "揭阳市市外桃园旅游区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-989509bef2c3ea3c",
+      "name": "揭阳市利泰飞鹅岭农业公园景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-517e03007d184d4c",
+      "name": "揭阳市揭西大鹿农业公园景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-91a391e0d5be4bfc",
+      "name": "揭阳市“八一”南昌起义南下部队指挥部军事决策会议旧址景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-d934ca71febfe8b7",
+      "name": "揭阳市丁日昌纪念馆景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-1f072e3174d81f13",
+      "name": "揭阳岐山文化博览园景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f1575f447c754050",
+      "name": "揭阳市普宁登峰乡村文化旅游景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-4e63fc10b1efc764",
+      "name": "揭阳市普宁新溪古村滨河景区",
+      "city": "揭阳",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-22e3f61f72f719f6",
+      "name": "云浮市六祖故里旅游度假区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-5a3e3ff8fb1d7c31",
+      "name": "云浮市翔顺金水台温泉小镇景区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-49cbd34526b4c51a",
+      "name": "云浮市广东天露山旅游度假区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-9a78eee06dc79850",
+      "name": "云浮市蟠龙洞景区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-7fd10ab0b0eecb01",
+      "name": "云浮市郁南县大王山国家森林公园",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-66e1546f0993e21a",
+      "name": "云浮市悦天下生态旅游区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-bc041ba77feb395b",
+      "name": "云浮市新兴县青山绿水温泉旅游度假区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-ed6d977b6d86aa80",
+      "name": "云浮市新兴县天堂小镇旅游景区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-6c0f7e1069ebc69b",
+      "name": "云浮市南江田园文化旅游小镇景区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-deb31d80c0591ddf",
+      "name": "云浮市新兴县禅域小镇景区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-591dd891f73c7b03",
+      "name": "云浮市衍生健康医药旅游景区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-60914c3e76ab60a9",
+      "name": "云浮市新兴县象窝山生态园景区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-f84e984c084c766e",
+      "name": "云浮市罗定长岗坡文化休闲旅游区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-469904abee191837",
+      "name": "云浮市罗定梁家庄园景区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-e4f4627059445f6e",
+      "name": "云浮市罗定蔡廷锴将军故居旅游区",
+      "city": "云浮",
+      "province": "广东",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangdong-cdd6b72a077d2ee1",
+      "name": "深圳世界之窗",
+      "city": "深圳",
+      "province": "广东",
+      "district": "南山区",
+      "adcode": null,
+      "aliases": [
+        "世界之窗(深圳)",
+        "世界之窗"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-27409036326d3c6f",
+      "name": "深圳锦绣中华民俗村",
+      "city": "深圳",
+      "province": "广东",
+      "district": "南山区",
+      "adcode": null,
+      "aliases": [
+        "锦绣中华",
+        "锦绣中华民俗村",
+        "锦绣中华民俗文化村",
+        "中国民俗文化村"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-f4b2a580305abf66",
+      "name": "深圳博物馆同心路馆(古代艺术)",
+      "city": "深圳",
+      "province": "广东",
+      "district": "福田区",
+      "adcode": null,
+      "aliases": [
+        "深博同心路馆",
+        "深圳博物馆古代艺术馆",
+        "同心路馆(古代艺术)"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-3c65b443674c5722",
+      "name": "深圳博物馆金田路馆(历史民俗)",
+      "city": "深圳",
+      "province": "广东",
+      "district": "福田区",
+      "adcode": null,
+      "aliases": [
+        "深博金田路馆",
+        "深圳博物馆历史民俗馆",
+        "金田路馆(历史民俗)"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-752ad4dec07652b9",
+      "name": "深圳改革开放展览馆",
+      "city": "深圳",
+      "province": "广东",
+      "district": "福田区",
+      "adcode": null,
+      "aliases": [
+        "改革开放展览馆",
+        "大潮起珠江展览馆"
+      ]
+    },
+    {
+      "id": "cn-local-guangdong-a10468d36e9f6c41",
+      "name": "东江游击队指挥部旧址",
+      "city": "深圳",
+      "province": "广东",
+      "district": "罗湖区",
+      "adcode": null,
+      "aliases": [
+        "东江游击队指挥部",
+        "鸿安酒家旧址"
+      ]
+    }
+  ]
+}

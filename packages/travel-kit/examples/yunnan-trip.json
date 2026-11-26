@@ -1,0 +1,1071 @@
+{
+  "title": "云南八天 · 昆明湖畔、大理村落、丽江古镇",
+  "city": "yunnan",
+  "cityName": "云南三城",
+  "dayCount": 8,
+  "evidence": {
+    "sources": [
+      {
+        "id": "yunnan-kunming-citywalk-20261026",
+        "title": "昆明转型：“旅游过境地”的留客之道",
+        "url": "https://www.ynxc.gov.cn/html/2025/zsdt_1201/3030892.html",
+        "publishedAt": "2025-12-01T09:40:11+08:00",
+        "queriedAt": "2026-10-26T07:46:21Z",
+        "provider": "official-editorial",
+        "siteName": "云南省委宣传部 · 云南日报",
+        "excerpt": "连接昆明老街与翠湖的空中栈道"
+      },
+      {
+        "id": "yunnan-zhoucheng-craft-20261026",
+        "title": "大理市喜洲镇周城扎染铺出乡村致富路",
+        "url": "https://mzzj.yn.gov.cn/html/2021/difangdongtai_0330/39127.html",
+        "publishedAt": "2021-03-30T14:28:39+08:00",
+        "queriedAt": "2026-10-26T07:46:21Z",
+        "provider": "official-editorial",
+        "siteName": "云南省民族宗教事务委员会",
+        "excerpt": "白族扎染是周城人世代传承的手工技艺"
+      },
+      {
+        "id": "yunnan-lijiang-heritage-20261026",
+        "title": "丽江古城",
+        "url": "https://www.neac.gov.cn/seac/c103627/202310/1168374.shtml",
+        "publishedAt": "2023-10-22",
+        "queriedAt": "2026-10-26T07:46:21Z",
+        "provider": "official-editorial",
+        "siteName": "国家民族事务委员会",
+        "excerpt": "大研古城（含黑龙潭景区）"
+      },
+      {
+        "id": "yunnan-haigeng-renovation-20261026",
+        "title": "昆明滇池文旅地标迎来升级 海埂公园更新改造项目启动",
+        "url": "https://society.yunnan.cn/system/2026/08/26/034137276.shtml",
+        "publishedAt": "2026-08-26T18:55:01+08:00",
+        "queriedAt": "2026-10-26T07:46:21Z",
+        "provider": "official-editorial",
+        "siteName": "云南网",
+        "excerpt": "海埂公园（滇池绿道）更新改造项目启动建设"
+      }
+    ],
+    "facts": [
+      {
+        "kind": "pitfall",
+        "text": "这是完整体验示例，假设第1天上午抵达昆明、第8天下午或晚上离开丽江。卡片中的钟点是建议时段，未填写出发日期，不能视为已核验的营业或预订时间。",
+        "sourceIds": [],
+        "quote": "",
+        "status": "unverified",
+        "tags": []
+      },
+      {
+        "kind": "transport",
+        "text": "昆明住2晚、大理住3晚、丽江住2晚；住宿名称、接送地址、跨城列车或航班、票价与余票均待确认。跨城移动保留半天，实际到达较晚时先删当日游览。",
+        "sourceIds": [],
+        "quote": "",
+        "status": "unverified",
+        "tags": []
+      },
+      {
+        "kind": "weather",
+        "text": "出发日期未定，天气、季节性景观、拥挤度与临时封路待核实；本示例不承诺看到海鸥、日落或特定花期。",
+        "sourceIds": [],
+        "quote": "",
+        "status": "unverified",
+        "tags": []
+      },
+      {
+        "kind": "transport",
+        "text": "资料记载翠湖与昆明老街之间有城市步行连接；本示例将两处放在同一天，实际路线与耗时以高德结果和现场为准。",
+        "sourceIds": [
+          "yunnan-kunming-citywalk-20261026"
+        ],
+        "quote": "连接昆明老街与翠湖的空中栈道",
+        "status": "sourced",
+        "tags": []
+      },
+      {
+        "kind": "pitfall",
+        "text": "周城有白族扎染传统；本示例安排村落与手工艺参观，体验店、预约和费用仍待核实。",
+        "sourceIds": [
+          "yunnan-zhoucheng-craft-20261026"
+        ],
+        "quote": "白族扎染是周城人世代传承的手工技艺",
+        "status": "sourced",
+        "tags": []
+      },
+      {
+        "kind": "transport",
+        "text": "国家民委资料把黑龙潭列入大研古城组成部分；本示例将黑龙潭与丽江古城安排在同一天。",
+        "sourceIds": [
+          "yunnan-lijiang-heritage-20261026"
+        ],
+        "quote": "大研古城（含黑龙潭景区）",
+        "status": "sourced",
+        "tags": []
+      },
+      {
+        "kind": "closure",
+        "text": "2026年8月的资料记载海埂公园启动更新改造；当前施工范围和通行情况待核实。本示例不把海埂公园作为必到点。",
+        "sourceIds": [
+          "yunnan-haigeng-renovation-20261026"
+        ],
+        "quote": "海埂公园（滇池绿道）更新改造项目启动建设",
+        "status": "sourced",
+        "tags": []
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "yunnan-arrival",
+      "day": 0,
+      "period": 0,
+      "name": "抵达昆明，寄存行李",
+      "cityName": "昆明",
+      "time": "上午抵达为示例假设；住宿选翠湖／老街片区，具体酒店待定",
+      "type": "arrive",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-lunch-1",
+      "day": 0,
+      "period": 1,
+      "name": "米线午餐与短暂休息",
+      "cityName": "昆明",
+      "time": "12:00 建议午餐，先在住处附近坐一会；店铺待选",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-cuihu",
+      "day": 0,
+      "period": 1,
+      "name": "翠湖公园",
+      "cityName": "昆明",
+      "time": "14:00 建议湖边散步，不必绕完整圈",
+      "type": "place",
+      "placeQuery": "翠湖公园",
+      "assetId": "kunming-cuihu",
+      "evidence": {
+        "sources": [
+          {
+            "id": "yunnan-kunming-citywalk-20261026",
+            "title": "昆明转型：“旅游过境地”的留客之道",
+            "url": "https://www.ynxc.gov.cn/html/2025/zsdt_1201/3030892.html",
+            "publishedAt": "2025-12-01T09:40:11+08:00",
+            "queriedAt": "2026-10-26T07:46:21Z",
+            "provider": "official-editorial",
+            "siteName": "云南省委宣传部 · 云南日报",
+            "excerpt": "连接昆明老街与翠湖的空中栈道"
+          }
+        ],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "翠湖公园的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "翠湖公园的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "翠湖公园的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "transport",
+            "text": "翠湖与昆明老街有城市步行连接；具体入口、路线和耗时以地图为准。",
+            "sourceIds": [
+              "yunnan-kunming-citywalk-20261026"
+            ],
+            "quote": "连接昆明老街与翠湖的空中栈道",
+            "status": "sourced",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-kunming-old",
+      "day": 0,
+      "period": 1,
+      "name": "昆明老街",
+      "cityName": "昆明",
+      "time": "16:00 建议转去老街，挑一两条街走走",
+      "type": "place",
+      "placeQuery": "昆明老街",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "昆明老街的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "昆明老街的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "昆明老街的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-dinner-1",
+      "day": 0,
+      "period": 2,
+      "name": "老街附近吃云南菜",
+      "cityName": "昆明",
+      "time": "18:00 建议晚餐；先看菜单与价格，再选餐厅",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-rest-1",
+      "day": 0,
+      "period": 2,
+      "name": "回住处，早点休息",
+      "cityName": "昆明",
+      "time": "20:00 建议回住处；抵达较晚可删去老街，不补赶景点",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-breakfast-2",
+      "day": 1,
+      "period": 0,
+      "name": "早餐后前往滇池片区",
+      "cityName": "昆明",
+      "time": "08:30 建议吃早餐；道路出行时间看高德，餐厅待选",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-dianchi-dam",
+      "day": 1,
+      "period": 0,
+      "name": "海埂大坝",
+      "cityName": "昆明",
+      "time": "10:00 建议看湖、散步；是否有海鸥取决于到访季节",
+      "type": "place",
+      "placeQuery": "海埂大坝",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "海埂大坝的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "海埂大坝的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "海埂大坝的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-lunch-2",
+      "day": 1,
+      "period": 1,
+      "name": "滇池片区午餐",
+      "cityName": "昆明",
+      "time": "12:30 建议午餐，留出坐下休息的时间",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-ethnic-village",
+      "day": 1,
+      "period": 1,
+      "name": "云南民族村",
+      "cityName": "昆明",
+      "time": "14:00 建议选部分村寨慢逛；门票、预约与演出安排待核实",
+      "type": "place",
+      "placeQuery": "云南民族村",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "云南民族村的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "云南民族村的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "云南民族村的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-dinner-2",
+      "day": 1,
+      "period": 2,
+      "name": "回住宿片区吃晚饭",
+      "cityName": "昆明",
+      "time": "18:00 建议晚餐；不再跨城去远处夜市",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-rest-2",
+      "day": 1,
+      "period": 2,
+      "name": "休息，整理转城行李",
+      "cityName": "昆明",
+      "time": "20:00 建议核对次日车次、出发车站和进站要求",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-breakfast-3",
+      "day": 2,
+      "period": 0,
+      "name": "早餐与退房",
+      "cityName": "昆明",
+      "time": "上午按实际车次安排；预留到车站和进站时间",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-to-dali",
+      "day": 2,
+      "period": 0,
+      "name": "昆明 → 大理",
+      "cityName": "大理",
+      "time": "上午作为转城时段；列车、车站、发到时刻与车票待确认",
+      "type": "leave",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-stay-dali",
+      "day": 2,
+      "period": 1,
+      "name": "入住大理，午餐后休息",
+      "cityName": "大理",
+      "time": "抵达后安顿行李；以古城周边为3晚住宿基地，酒店待选",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-dali-old",
+      "day": 2,
+      "period": 1,
+      "name": "大理古城",
+      "cityName": "大理",
+      "time": "15:30 建议熟悉住处周边与古城；晚到则移到第4天",
+      "type": "place",
+      "placeQuery": "大理古城",
+      "assetId": "dali-old-town",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "大理古城的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "大理古城的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "大理古城的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-dinner-3",
+      "day": 2,
+      "period": 2,
+      "name": "古城附近晚餐",
+      "cityName": "大理",
+      "time": "18:00 建议吃白族家常菜；餐厅与价格到店前核对",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-rest-3",
+      "day": 2,
+      "period": 2,
+      "name": "回同一住处休息",
+      "cityName": "大理",
+      "time": "20:00 建议休息，明天只走洱海西岸的一小段",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-breakfast-4",
+      "day": 3,
+      "period": 0,
+      "name": "慢慢吃早餐",
+      "cityName": "大理",
+      "time": "08:30 建议早餐；从古城住宿基地出发",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-erhai-longkan",
+      "day": 3,
+      "period": 0,
+      "name": "龙龛码头",
+      "cityName": "大理",
+      "time": "10:00 建议沿湖散步；不预设日出时间，不承诺季节景观",
+      "type": "place",
+      "placeQuery": "龙龛码头",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "龙龛码头的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "龙龛码头的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "龙龛码头的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-lunch-4",
+      "day": 3,
+      "period": 1,
+      "name": "龙龛附近午餐",
+      "cityName": "大理",
+      "time": "12:30 建议就近吃饭休息，具体店铺待选",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-erhai-caicun",
+      "day": 3,
+      "period": 1,
+      "name": "才村码头",
+      "cityName": "大理",
+      "time": "14:30 建议换一段湖岸；是否步行或乘车，按高德和体力决定",
+      "type": "place",
+      "placeQuery": "才村码头",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "才村码头的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "才村码头的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "才村码头的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-dinner-4",
+      "day": 3,
+      "period": 2,
+      "name": "回古城吃晚饭",
+      "cityName": "大理",
+      "time": "18:00 建议晚餐，仍住同一住宿基地",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-rest-4",
+      "day": 3,
+      "period": 2,
+      "name": "留一晚自由时间",
+      "cityName": "大理",
+      "time": "20:00 建议休息或在住处附近喝茶，不加跨区域行程",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-breakfast-5",
+      "day": 4,
+      "period": 0,
+      "name": "早餐后去喜洲",
+      "cityName": "大理",
+      "time": "08:30 建议早餐；当天往返，不搬运行李",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-xizhou",
+      "day": 4,
+      "period": 0,
+      "name": "喜洲古镇",
+      "cityName": "大理",
+      "time": "10:00 建议看白族民居与街巷；田野景色随季节变化",
+      "type": "place",
+      "placeQuery": "喜洲古镇",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "喜洲古镇的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "喜洲古镇的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "喜洲古镇的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-lunch-5",
+      "day": 4,
+      "period": 1,
+      "name": "喜洲午餐",
+      "cityName": "大理",
+      "time": "12:30 建议尝喜洲粑粑和家常菜，消费前确认价格",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-zhoucheng",
+      "day": 4,
+      "period": 1,
+      "name": "周城村",
+      "cityName": "大理",
+      "time": "14:30 建议参观扎染与村落；体验项目需另查预约和费用",
+      "type": "place",
+      "placeQuery": "周城村",
+      "evidence": {
+        "sources": [
+          {
+            "id": "yunnan-zhoucheng-craft-20261026",
+            "title": "大理市喜洲镇周城扎染铺出乡村致富路",
+            "url": "https://mzzj.yn.gov.cn/html/2021/difangdongtai_0330/39127.html",
+            "publishedAt": "2021-03-30T14:28:39+08:00",
+            "queriedAt": "2026-10-26T07:46:21Z",
+            "provider": "official-editorial",
+            "siteName": "云南省民族宗教事务委员会",
+            "excerpt": "白族扎染是周城人世代传承的手工技艺"
+          }
+        ],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "周城村的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "周城村的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "周城村的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "pitfall",
+            "text": "周城有白族扎染传统，具体体验场所和活动不是本行程的已订项目。",
+            "sourceIds": [
+              "yunnan-zhoucheng-craft-20261026"
+            ],
+            "quote": "白族扎染是周城人世代传承的手工技艺",
+            "status": "sourced",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-dinner-5",
+      "day": 4,
+      "period": 2,
+      "name": "返回古城，吃晚餐",
+      "cityName": "大理",
+      "time": "18:00 建议晚餐；按实际道路情况提前返程",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-rest-5",
+      "day": 4,
+      "period": 2,
+      "name": "整理行李，准备去丽江",
+      "cityName": "大理",
+      "time": "20:00 建议休息，核对次日列车与进站时间",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-breakfast-6",
+      "day": 5,
+      "period": 0,
+      "name": "早餐与退房",
+      "cityName": "大理",
+      "time": "上午按实际车次安排；从古城去车站的道路耗时另查",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-to-lijiang",
+      "day": 5,
+      "period": 0,
+      "name": "大理 → 丽江",
+      "cityName": "丽江",
+      "time": "上午作为转城时段；列车时刻、余票和票价待确认",
+      "type": "leave",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-stay-lijiang",
+      "day": 5,
+      "period": 1,
+      "name": "入住丽江，午餐后休息",
+      "cityName": "丽江",
+      "time": "抵达后安顿；选古城外围便于接送的住处，连续住2晚",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-heilongtan",
+      "day": 5,
+      "period": 1,
+      "name": "黑龙潭公园",
+      "cityName": "丽江",
+      "time": "15:30 建议游览；晚到或当日无法入园就跳过，直接休息",
+      "type": "place",
+      "placeQuery": "黑龙潭公园",
+      "evidence": {
+        "sources": [
+          {
+            "id": "yunnan-lijiang-heritage-20261026",
+            "title": "丽江古城",
+            "url": "https://www.neac.gov.cn/seac/c103627/202310/1168374.shtml",
+            "publishedAt": "2023-10-22",
+            "queriedAt": "2026-10-26T07:46:21Z",
+            "provider": "official-editorial",
+            "siteName": "国家民族事务委员会",
+            "excerpt": "大研古城（含黑龙潭景区）"
+          }
+        ],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "黑龙潭公园的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "黑龙潭公园的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "黑龙潭公园的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "transport",
+            "text": "黑龙潭属于大研古城组成部分，本示例与古城同日安排，实际道路衔接以地图为准。",
+            "sourceIds": [
+              "yunnan-lijiang-heritage-20261026"
+            ],
+            "quote": "大研古城（含黑龙潭景区）",
+            "status": "sourced",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-dinner-6",
+      "day": 5,
+      "period": 2,
+      "name": "古城外围晚餐",
+      "cityName": "丽江",
+      "time": "18:00 建议晚餐，找能坐下来休息的地方",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-lijiang-old",
+      "day": 5,
+      "period": 2,
+      "name": "丽江古城",
+      "cityName": "丽江",
+      "time": "19:00 建议沿水道走一段夜景；不强求逛完所有街巷",
+      "type": "place",
+      "placeQuery": "丽江古城",
+      "assetId": "lijiang-old-town",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "丽江古城的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "丽江古城的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "丽江古城的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-breakfast-7",
+      "day": 6,
+      "period": 0,
+      "name": "早餐后去白沙",
+      "cityName": "丽江",
+      "time": "09:00 建议早餐；当天仍住丽江同一住处",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-baisha",
+      "day": 6,
+      "period": 0,
+      "name": "白沙古镇",
+      "cityName": "丽江",
+      "time": "10:00 建议逛村落与街巷；壁画等收费点另查，不默认包含",
+      "type": "place",
+      "placeQuery": "白沙古镇",
+      "assetId": "lijiang-baisha",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "白沙古镇的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "白沙古镇的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "白沙古镇的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-lunch-7",
+      "day": 6,
+      "period": 1,
+      "name": "白沙午餐与喝茶",
+      "cityName": "丽江",
+      "time": "12:30 建议午餐，空出休息时间，具体店铺待选",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-shuhe",
+      "day": 6,
+      "period": 1,
+      "name": "束河古镇",
+      "cityName": "丽江",
+      "time": "14:30 建议沿水边与街巷慢走；按高德实际道路转场",
+      "type": "place",
+      "placeQuery": "束河古镇",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "束河古镇的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "束河古镇的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "束河古镇的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-dinner-7",
+      "day": 6,
+      "period": 2,
+      "name": "束河附近晚餐",
+      "cityName": "丽江",
+      "time": "18:00 建议吃饭后回住宿基地，交通方式待选",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-rest-7",
+      "day": 6,
+      "period": 2,
+      "name": "休息，核对返程信息",
+      "cityName": "丽江",
+      "time": "20:00 建议收拾行李，确认机场／车站与出发时间",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-breakfast-8",
+      "day": 7,
+      "period": 0,
+      "name": "早餐与收拾行李",
+      "cityName": "丽江",
+      "time": "08:30 建议早餐；示例按下午或晚间返程安排",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-zhongyi-market",
+      "day": 7,
+      "period": 0,
+      "name": "忠义市场",
+      "cityName": "丽江",
+      "time": "09:30 建议短逛；早班返程直接删去此项，具体营业待核实",
+      "type": "place",
+      "placeQuery": "忠义市场",
+      "evidence": {
+        "sources": [],
+        "facts": [
+          {
+            "kind": "opening_hours",
+            "text": "忠义市场的到访日开放时间与预约要求待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "price",
+            "text": "忠义市场的门票、体验项目及其他费用待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          },
+          {
+            "kind": "closure",
+            "text": "忠义市场的临时关闭、施工与道路通行情况待核实。",
+            "sourceIds": [],
+            "quote": "",
+            "status": "unverified",
+            "tags": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "yunnan-checkout-8",
+      "day": 7,
+      "period": 1,
+      "name": "退房与取行李",
+      "cityName": "丽江",
+      "time": "中午作为示例时段；实际退房规则以酒店为准",
+      "type": "rest",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-lunch-8",
+      "day": 7,
+      "period": 1,
+      "name": "返程前吃午餐",
+      "cityName": "丽江",
+      "time": "12:30 建议就近用餐；不要为了吃饭压缩进站或值机时间",
+      "type": "food",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-return",
+      "day": 7,
+      "period": 1,
+      "name": "前往机场／车站返程",
+      "cityName": "丽江",
+      "time": "按实际班次倒推离店时间；出发地点、班次与接送均待确认",
+      "type": "leave",
+      "routeRole": "context"
+    },
+    {
+      "id": "yunnan-home-8",
+      "day": 7,
+      "period": 2,
+      "name": "返程途中用餐与休息",
+      "cityName": "丽江",
+      "time": "傍晚按实际返程进度安排，不再增加景点",
+      "type": "rest",
+      "routeRole": "context"
+    }
+  ]
+}

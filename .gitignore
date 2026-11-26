@@ -1,0 +1,71 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/.vinext/
+/out/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+next-env.d.ts
+
+# Maintained Vite plugin and worker sources.
+!/build/
+/build/*
+!/build/sites-vite-plugin.LICENSE
+!/build/sites-vite-plugin.ts
+!/build/sites-worker.ts
+
+/dist/
+/.wrangler/
+# Checkout-local execution profile and tool state; never publish them.
+/.sites-runtime/
+/.agents/
+/.codex/
+/outputs/
+/work/
+
+# 本地开发密钥
+/.dev.vars
+
+# cpolar 分享版的独立打包拷贝
+/share-dist/
+
+# 本地产物：数据库备份、采集中间件、浏览器截图等体积大，不进 git；只保留质量计划与验收文档
+/artifacts/*
+!/artifacts/quality-program/
+!/artifacts/scenic-experience-20261114/
+
+# TypeScript incremental build cache (changes on every tsc run)
+/tsconfig.tsbuildinfo
+
+# 由 scripts/sync-offline-view.mjs 在每次 dev/build 前从 components/mango/travel/offline-view.mjs 生成
+/public/offline-view.mjs

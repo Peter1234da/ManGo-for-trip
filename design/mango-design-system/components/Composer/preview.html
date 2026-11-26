@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Composer</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  .stage { position: relative; height: 380px; overflow: hidden; max-width: 430px; margin: 0 auto; display: flex; flex-direction: column; }
+  .mg-thread { flex: 1; overflow-y: auto; justify-content: flex-end; }
+  .bar { padding: var(--mg-space-2) var(--mg-space-4) var(--mg-space-4); }
+</style>
+</head>
+<body class="mg">
+  <div class="stage" data-mg-stage>
+    <div class="mg-thread" id="t"><div class="mg-bubble mg-bubble--bot">想去哪儿？告诉我日期和预算就行。</div></div>
+    <div class="bar">
+      <div class="mg-composer" id="c">
+        <button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="更多功能" data-mg-icon="plus"
+          data-mg-menu='[{"icon":"spark","label":"发现目的地"},{"icon":"map","label":"新建行程"},{"icon":"camera","label":"拍照识别景点"},{"icon":"photo","label":"上传截图或文件"},{"icon":"clock","label":"定时提醒"}]'></button>
+        <input class="mg-composer__input" placeholder="向 ManGo 提问" aria-label="消息" value="">
+        <button class="mg-icon-btn mg-icon-btn--solid mg-send mg-press" type="button" aria-label="发送">
+          <svg class="mg-icon mg-send__voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 10.5v3M8.25 7.5v9M12 4.5v15M15.75 7.5v9M19.5 10.5v3"/></svg>
+          <svg class="mg-icon mg-send__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+<script>
+  const t = document.getElementById('t');
+  ManGo.composer(document.getElementById('c'), text => {
+    ManGo.converse({ thread: t, text, reply: '收到：“' + text + '”。我先查一下航班和天气。', wait: 900 });
+  });
+</script>
+</body>
+</html>

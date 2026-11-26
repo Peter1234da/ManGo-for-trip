@@ -1,0 +1,1197 @@
+/* ManGo screens: page sizing and the few rules the screens declared themselves.
+   Component styles come from design/mango-design-system/components/mango-ui.css. */
+
+/* The mockups are 390 × 844 phone frames; on a device a screen fills the viewport. */
+.mg-screen { width: 100%; max-width: 430px; height: var(--mg-viewport-height,100dvh); margin: 0 auto; }
+.mg-screen.mgs-settings { height: auto; min-height: var(--mg-viewport-height,100dvh); }
+/* As weak as the mockups' bare `a {}` so component classes (.mg-notice …) still win. */
+:where(.mg) a { color: inherit; text-decoration: none; }
+
+/* Button labels stay on one line; button groups may still wrap between controls. */
+.mg :is(button, [role="button"], .mg-btn) { white-space: nowrap; }
+.mg :is(.mg-btn, .mg-chip) { flex-shrink: 0; }
+.mg .mg-chip { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.mg-send__stop { display: block; width: 13px; height: 13px; border-radius: 3px; background: currentColor; }
+.mg-popover-scrim { position: absolute; inset: 0; z-index: 49; }
+
+/* Follow-up options: one per row, full width, with an arrow — easy to spot and tap. */
+.mg-reply-options { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 6px 0 8px; border-top: 1px solid var(--mg-fill-100); }
+.mg .mg-reply-option {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  width: 100%; height: auto; min-height: 44px; padding: 10px 4px; border-radius: 0;
+  font-size: 15px; line-height: 21px; font-weight: 400; text-align: left; white-space: normal;
+  border: 0; border-bottom: 1px solid var(--mg-fill-100); color: var(--mg-ink);
+  background: transparent; box-shadow: none;
+  transition: transform 140ms ease, background 140ms ease;
+}
+.mg .mg-reply-option::after { content: "↳"; flex: none; color: var(--mg-ink-muted); font-size: 15px; transform: scaleX(-1); }
+.mg .mg-reply-option:hover { background: color-mix(in srgb, var(--mg-fill-100) 45%, transparent); }
+/* 保存/先不保存 stay a compact pair of buttons under the trip card. */
+.mg-trip-replies { flex-direction: row; border-top: 0; gap: 8px; }
+.mg .mg-trip-replies .mg-reply-option { width: auto; min-height: 36px; padding: 0 16px; border-radius: 999px; border-bottom: 0; font-size: 14px; background: color-mix(in srgb, var(--mg-fill-100) 45%, var(--mg-bg-page)); }
+.mg .mg-trip-replies .mg-reply-option::after { content: none; }
+/* One reply = one block of prose. */
+.mg-bubble:has(.mg-reply-prose) { max-width: min(92%, 620px); padding: 14px 18px; }
+.mg-reply-prose { font-size: 16px; line-height: 27px; }
+.mg-reply-prose p { margin: 0; }
+.mg-reply-prose p + p { margin-top: 12px; }
+.mg-reply-prose b { font-weight: 600; }
+/* Itineraries and lists: full width on the page, no bubble — day, time of day, stop. */
+.mg-reply-flat { align-self: stretch; max-width: 680px; padding: 2px 4px; color: var(--mg-ink); overflow-wrap: anywhere; animation: mg-reply-flat-in var(--mg-dur-base, 300ms) ease-out both; }
+@keyframes mg-reply-flat-in { from { opacity: 0; } to { opacity: 1; } }
+.mg-reply-flat.mg-reply-prose > * + * { margin-top: 10px; }
+.mg-reply-flat .mg-reply-day { margin: 26px 0 0; font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: .01em; }
+.mg-reply-flat .mg-reply-day:first-child { margin-top: 4px; }
+.mg-reply-flat .mg-reply-period { margin-top: 16px; font-size: 13px; line-height: 18px; color: var(--mg-ink-muted); }
+.mg-reply-flat .mg-reply-period + .mg-reply-stop, .mg-reply-flat .mg-reply-day + .mg-reply-period { margin-top: 6px; }
+.mg-reply-flat .mg-reply-stop { padding-left: 12px; border-left: 2px solid color-mix(in srgb, var(--mg-ink) 14%, transparent); }
+.mg-reply-flat .mg-reply-stop + .mg-reply-stop { margin-top: 8px; }
+.mg-reply-flat .mg-reply-gap { display: inline-block; width: .9em; }
+.mg-reply-flat .mg-reply-tips { margin-top: 18px; padding: 10px 14px; border-radius: 14px; background: var(--mg-surface); font-size: 14px; line-height: 22px; color: var(--mg-ink-muted); }
+.mg-reply-flat .mg-reply-tips p + p { margin-top: 4px; }
+.mg-reply-flat .mg-reply-tips + p { margin-top: 16px; }
+.mg .mg-reply-option:active {
+  transform: translateY(1px) scale(.98);
+  box-shadow: none;
+}
+.mg-save-dialog {
+  width: min(340px, calc(100vw - 40px)); max-height: calc(100dvh - 48px); margin: auto; padding: 0;
+  border: 1px solid color-mix(in srgb, var(--mg-surface) 68%, transparent); border-radius: 32px;
+  background: color-mix(in srgb, var(--mg-surface) 93%, transparent); color: var(--mg-ink);
+  font-family: var(--mg-font-sans); box-shadow: 0 24px 80px rgb(0 0 0 / 20%), 0 4px 16px rgb(0 0 0 / 8%);
+  backdrop-filter: blur(24px) saturate(140%); -webkit-backdrop-filter: blur(24px) saturate(140%);
+}
+.mg-save-dialog[open] { animation: mg-alert-in 180ms ease-out both; }
+.mg-save-dialog::backdrop { background: rgb(12 18 28 / 25%); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); animation: mg-alert-backdrop-in 180ms ease-out both; }
+.mg-save-dialog__body { padding: 26px 24px 27px; text-align: left; }
+.mg-save-dialog__body h2 { margin: 0 0 12px; font-size: 20px; line-height: 26px; font-weight: 600; letter-spacing: -.3px; }
+.mg-save-dialog__body p { margin: 0; font-size: 14px; line-height: 21px; color: var(--mg-ink-muted); }
+.mg-save-dialog__body .mg-save-dialog__error { margin-top: 10px; color: var(--mg-danger); }
+.mg-save-dialog__actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 0 18px 18px; }
+.mg-save-dialog__actions button {
+  appearance: none; width: 100%; min-width: 0; min-height: 48px; padding: 12px 10px; border: 0; border-radius: 999px;
+  font: inherit; font-size: 15px; line-height: 22px; font-weight: 600; white-space: nowrap; cursor: pointer;
+  transition: transform 140ms ease, filter 140ms ease;
+}
+.mg-save-dialog__actions button:active { transform: scale(.98); filter: brightness(.96); }
+.mg-save-dialog__actions button:focus-visible { outline: 2px solid var(--mg-ink); outline-offset: 3px; }
+.mg-save-dialog__actions .mg-save-dialog__primary { background: var(--mg-accent); color: var(--mg-on-accent); }
+.mg-save-dialog__actions .mg-save-dialog__secondary { background: var(--mg-fill-100); color: var(--mg-ink); }
+.mg-save-dialog__actions button:disabled { opacity: .55; cursor: default; }
+/* SaveTripDialog: a quiet third choice under the two buttons. */
+.mg-save-dialog__stay { display: block; width: 100%; height: 44px; margin: -6px 0 6px; border: 0; background: none; color: var(--mg-ink-muted); font: inherit; font-size: 14px; cursor: pointer; }
+.mg-save-dialog__stay:focus-visible { outline: 2px solid var(--mg-ink); outline-offset: -6px; border-radius: 12px; }
+@keyframes mg-alert-in { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes mg-alert-backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+:root[data-mg-reduced="true"] .mg-save-dialog::backdrop { animation: none; }
+@media (prefers-reduced-motion: reduce) { .mg-save-dialog[open], .mg-save-dialog::backdrop { animation: none; } .mg .mg-reply-option { transition: none; } }
+/* Quiet top line shown on the destination page if auto-saving a chat on exit failed; never blocks leaving. */
+.mg-exit-notice { position: fixed; top: calc(12px + env(safe-area-inset-top, 0px)); left: 50%; transform: translateX(-50%); z-index: 60;
+  max-width: calc(min(430px, 100vw) - 32px); padding: 8px 16px; border-radius: var(--mg-radius-pill);
+  background: var(--mg-surface); color: var(--mg-ink-muted); box-shadow: var(--mg-shadow-float);
+  font-size: 13px; line-height: 18px; white-space: nowrap; cursor: pointer; }
+
+/* Canvas: hand-drawn map (screens/Canvas.dc.html) */
+.mgs-canvas .map-water { fill: var(--mg-fill-200); }
+.mgs-canvas .map-road { fill: none; stroke: var(--mg-hairline); stroke-width: 6; stroke-linecap: round; }
+.mgs-canvas .map-route { fill: none; stroke: var(--mg-ink); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1 7; }
+.mgs-canvas .map-label { fill: var(--mg-ink-muted); font-size: 11px; }
+
+/* Page push (NavLink + View Transitions). Only transform and opacity: the receding page
+   fades over a dark backdrop, the same darkening as the Showcase's scrim overlay. */
+:root { --mg-push-dim: 0.84; }
+[data-theme="dark"], .dark { --mg-push-dim: 0.44; }
+html[data-mg-nav]::view-transition { background: black; }
+html[data-mg-nav]::view-transition-old(root),
+html[data-mg-nav]::view-transition-new(root) {
+  animation-duration: var(--mg-dur-sheet);
+  animation-timing-function: var(--mg-ease-sheet);
+  animation-fill-mode: both;
+  mix-blend-mode: normal;
+}
+html[data-mg-nav="forward"]::view-transition-new(root) { animation-name: mg-nav-in-right; }
+html[data-mg-nav="forward"]::view-transition-old(root) { animation-name: mg-nav-recede-left; }
+html[data-mg-nav="back"]::view-transition-old(root) { animation-name: mg-nav-out-right; z-index: 1; }
+html[data-mg-nav="back"]::view-transition-new(root) { animation-name: mg-nav-return-from-left; }
+html[data-mg-nav="left"]::view-transition-new(root) { animation-name: mg-nav-in-left; }
+html[data-mg-nav="left"]::view-transition-old(root) { animation-name: mg-nav-recede-right; }
+html[data-mg-nav="left-back"]::view-transition-old(root) { animation-name: mg-nav-out-left; z-index: 1; }
+html[data-mg-nav="left-back"]::view-transition-new(root) { animation-name: mg-nav-return-from-right; }
+@keyframes mg-nav-in-right { from { transform: translateX(100%); } }
+@keyframes mg-nav-in-left { from { transform: translateX(-100%); } }
+@keyframes mg-nav-out-right { to { transform: translateX(100%); } }
+@keyframes mg-nav-out-left { to { transform: translateX(-100%); } }
+@keyframes mg-nav-recede-left { to { transform: translateX(-30%); opacity: var(--mg-push-dim); } }
+@keyframes mg-nav-recede-right { to { transform: translateX(30%); opacity: var(--mg-push-dim); } }
+@keyframes mg-nav-return-from-left { from { transform: translateX(-30%); opacity: var(--mg-push-dim); } }
+@keyframes mg-nav-return-from-right { from { transform: translateX(30%); opacity: var(--mg-push-dim); } }
+@keyframes mg-nav-fade-in { from { opacity: 0; } }
+@keyframes mg-nav-fade-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  html[data-mg-nav]::view-transition-new(root) { animation-name: mg-nav-fade-in; }
+  html[data-mg-nav]::view-transition-old(root) { animation-name: mg-nav-fade-out; }
+}
+
+/* Handwritten face of the journey canvas; stamps and postmarks borrow it. Downloads only where used. */
+/* /trips, 我的行程: a plain list, newest first, a year heading over each group. A row opens its trip on the canvas. */
+.mgs-trips { background: var(--mg-bg-page); }
+.mg-trips__head { display: flex; align-items: baseline; justify-content: space-between; padding: 4px 24px 8px; }
+.mg-trips__head h1 { margin: 0; font-weight: 700; font-size: 28px; line-height: 34px; letter-spacing: -0.4px; }
+.mg-trips__head span { font-size: 13px; color: var(--mg-ink-muted); }
+.mg-trips__year { padding: 8px 16px 20px; }
+.mg-trips__year h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px 8px; font-size: 15px; line-height: 22px; font-weight: 600; color: var(--mg-ink-muted); }
+.mg-trips__year h2 small { font-size: 12px; font-weight: 400; color: var(--mg-ink-subtle); }
+.mg-trips__list { display: flex; flex-direction: column; gap: 10px; }
+.mg-trips__row { appearance: none; border: 0; width: 100%; display: flex; align-items: center; gap: 14px; padding: 10px 12px 10px 10px; border-radius: var(--mg-radius-card); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); color: var(--mg-ink); font: inherit; text-align: left; cursor: pointer; transition: transform var(--mg-dur-press) var(--mg-ease-out); }
+.mg-trips__row:active { transform: scale(0.98); }
+.mg-trips__row:disabled { opacity: .6; cursor: default; }
+.mg-trips__row:focus-visible { outline: 2px solid var(--mg-ink); outline-offset: 2px; }
+.mg-trips__photo { flex: none; width: 64px; height: 64px; border-radius: 14px; object-fit: cover; background: var(--mg-mango-cream); display: grid; place-items: center; color: color-mix(in srgb, var(--mg-mango-deep) 60%, transparent); }
+.mg-trips__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.mg-trips__text b { font-size: 16px; line-height: 22px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mg-trips__text span { font-size: 13px; line-height: 18px; color: var(--mg-ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.mg-trips__row > .mg-icon { flex: none; color: var(--mg-ink-subtle); }
+
+/* A trip card with a cover: the photo fills the card; a soft shade at the top keeps the date readable and a deeper
+   one at the bottom holds the white title. */
+.mg-trip.mg-trip--photo { color: #fff; background-color: #3a3128; background-position: center; background-size: cover; background-repeat: no-repeat; }
+.mg-trip.mg-trip--photo::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgb(0 0 0 / 26%) 0%, rgb(0 0 0 / 0%) 32%, rgb(0 0 0 / 0%) 42%, rgb(0 0 0 / 62%) 100%); }
+.mg-trip.mg-trip--photo > * { position: relative; }
+.mg-trip.mg-trip--photo .mg-trip__meta { align-self: flex-start; padding: 4px 10px; border-radius: var(--mg-radius-pill); background: rgb(0 0 0 / 28%); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); opacity: 1; }
+.mg-trip.mg-trip--photo .mg-trip__title { text-shadow: 0 1px 12px rgb(0 0 0 / 25%); }
+.mg-trip.mg-trip--photo .mg-trip__sub { opacity: .9; }
+
+/* 我的行程 on the profile (TripStack, after the design system's .mg-stack). Every card is the same square drawn at
+   full width and placed by transform alone: stacked, each one behind rises and shrinks; expanded, each flies to a
+   grid cell and is scaled by --s. Faces fade back in once a card lands, so the type change is never seen. */
+.mg-tripstack { position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.mg-tripstack > .mg-trip {
+  position: absolute; left: 0; top: 0; transform-origin: 0 0; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: transform var(--mg-dur-sheet) var(--mg-ease-sheet), opacity var(--mg-dur-base) var(--mg-ease-out);
+}
+.mg-tripstack.is-dragging > .mg-trip.is-front { transition: none; cursor: grabbing; }
+.mg-tripstack.is-flying > .mg-trip.is-front { transition: transform var(--mg-dur-base) var(--mg-ease-in); }
+.mg-tripstack:not(.is-grid) > .mg-trip:not(.is-front) > * { opacity: 0; transition: opacity var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-tripstack:not(.is-grid) > .mg-trip.is-front > * { animation: mg-face-stack var(--mg-dur-base) var(--mg-ease-out) 120ms backwards; }
+.mg-tripstack.is-grid > .mg-trip > * { animation: mg-face-grid var(--mg-dur-base) var(--mg-ease-out) calc(240ms + min(var(--i), 10) * 35ms) backwards; }
+@keyframes mg-face-stack { from { opacity: 0; } }
+@keyframes mg-face-grid { from { opacity: 0; } }
+.mg-tripstack.is-grid > .mg-trip { padding: calc(14px / var(--s)); }
+.mg-tripstack.is-grid .mg-trip__meta { font-size: calc(11px / var(--s)); line-height: 1.4; gap: calc(4px / var(--s)); }
+.mg-tripstack.is-grid .mg-trip__dot { width: calc(6px / var(--s)); height: calc(6px / var(--s)); }
+.mg-tripstack.is-grid .mg-trip__title {
+  font-size: calc(16px / var(--s)); line-height: 1.25; letter-spacing: 0;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.mg-tripstack.is-grid .mg-trip__sub { font-size: calc(11px / var(--s)); line-height: 1.4; margin-top: calc(2px / var(--s)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mg-tripstack.is-grid .mg-trip__foot { font-size: calc(11px / var(--s)); line-height: 1.4; margin-top: calc(8px / var(--s)); gap: calc(6px / var(--s)); }
+.mg-tripstack.is-grid .mg-trip__stops { gap: calc(2px / var(--s)); }
+.mg-tripstack.is-grid .mg-trip__stops i { height: calc(3px / var(--s)); }
+.mg-tripstack ~ .mg-stack__count { transition: opacity var(--mg-dur-fast) var(--mg-ease-out), transform var(--mg-dur-base) var(--mg-ease-sheet); }
+.mg-stack__count.is-away { opacity: 0; transform: translateY(8px); }
+.mg-stack__count span { font-size: 12px; line-height: 16px; color: var(--mg-ink-muted); font-variant-numeric: tabular-nums; }
+
+/* Tapping 全部 sends the rest of the profile out of the way: the header lifts off and the list sinks, while the
+   trips rise into the header's place (its height, measured on the tap). 收起 brings everything back. */
+.mg-profile__head { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-bottom: 8px; }
+.mg-profile__head, .mg-profile__trips, .mg-profile__rest { transition: transform var(--mg-dur-sheet) var(--mg-ease-sheet), opacity var(--mg-dur-base) var(--mg-ease-out); }
+.mgs-profile.is-expanded .mg-profile__head { opacity: 0; transform: translateY(-12px); pointer-events: none; }
+.mgs-profile.is-expanded .mg-profile__rest { opacity: 0; transform: translateY(24px); pointer-events: none; }
+/* With nothing to show, blank cards in TripStack's shape and place: its share of the row, its 40px of lift, its rise
+   and shrink per card. Under a finger or the mouse the front card stays put and the ones behind slide out to its
+   right, each a step further and turned a little more, so they fan like cards held in one hand; (2 - --n) is how deep
+   a card sits. A percentage in translateY is of the card's own height: it undoes the part of a shrink, taken from the
+   low pivot, that would pull the top edge down. */
+.mg-emptytrips { position: relative; margin-top: 20px; }
+.mg-emptystack { position: relative; width: min(80%, 292px); margin: 0 auto; padding-top: 40px; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
+.mg-emptystack > .mg-trip { transform-origin: 50% 130%; transform: translateY(0%) rotate(0deg) scale(1); transition: transform var(--mg-dur-morph) var(--mg-ease-sheet), opacity var(--mg-dur-fast) var(--mg-ease-out), transform-origin var(--mg-dur-morph) var(--mg-ease-sheet); }
+.mg-emptystack__front { position: relative; }
+/* An explicit width: iOS Safari sizes an absolute box from left/right insets wrongly when it also has an aspect ratio,
+   leaving the cards behind narrower than the front one and pushed to the left. */
+.mg-emptystack__back { position: absolute; left: 0; top: 40px; width: 100%; height: auto; }
+.mg .mg-emptystack__back--1 { background: color-mix(in srgb, var(--mg-accent) 80%, var(--mg-bg-page)); transform: translateY(calc(-16px - 6.5%)) rotate(0deg) scale(0.95); }
+.mg .mg-emptystack__back--2 { background: color-mix(in srgb, var(--mg-mango-deep) 55%, var(--mg-bg-page)); transform: translateY(calc(-30px - 13%)) rotate(0deg) scale(0.9); }
+/* Only in the hand: at rest they wait behind the third card, as the real stack's deeper cards do. Going back, they
+   fade only once they have tucked in behind it. */
+.mg .mg-emptystack__back--3 { background: var(--mg-accent); transform: translateY(calc(-30px - 13%)) rotate(0deg) scale(0.9); opacity: 0; }
+.mg .mg-emptystack__back--4 { background: color-mix(in srgb, var(--mg-mango-deep) 35%, var(--mg-bg-page)); transform: translateY(calc(-30px - 13%)) rotate(0deg) scale(0.9); opacity: 0; }
+.mgs-profile:not(.is-expanded) .mg-emptystack:is(:active, :focus-visible) > .mg-emptystack__back { transform-origin: 50% 50%; transform: translate(calc((2 - var(--n)) * 8px), 0px) rotate(calc((2 - var(--n)) * 1.5deg)) scale(1); opacity: 1; }
+@media (hover: hover) {
+  .mgs-profile:not(.is-expanded) .mg-emptystack:hover > .mg-emptystack__back { transform-origin: 50% 50%; transform: translate(calc((2 - var(--n)) * 8px), 0px) rotate(calc((2 - var(--n)) * 1.5deg)) scale(1); opacity: 1; transition-delay: 0ms; }
+}
+.mgs-profile .mg-emptystack__back--3, .mgs-profile .mg-emptystack__back--4 { transition-delay: 0ms, var(--mg-dur-base); }
+.mgs-profile:is(.is-expanded) .mg-emptystack > .mg-trip, .mgs-profile:not(.is-expanded) .mg-emptystack:is(:active, :focus-visible) > .mg-trip { transition-delay: 0ms; }
+.mgs-profile.is-expanded .mg-emptystack { cursor: default; }
+/* Opened, the front card stands straight so it reads, and the two behind it open to either side, each from its own centre. */
+.mgs-profile.is-expanded :is(.mg-emptystack__front, .mg-emptystack__back--1, .mg-emptystack__back--2) { transform-origin: 50% 50%; }
+.mgs-profile.is-expanded .mg-emptystack__front { transform: translateY(0%) rotate(0deg) scale(1); }
+.mgs-profile.is-expanded .mg-emptystack__back--1 { transform: translate(-28px, calc(-14px - 2.5%)) rotate(-8deg) scale(0.95); }
+.mgs-profile.is-expanded .mg-emptystack__back--2 { transform: translate(28px, calc(-24px - 5%)) rotate(8deg) scale(0.9); }
+.mg-emptytrips__prompt { position: absolute; left: 0; right: 0; top: 100%; margin-top: 32px; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity var(--mg-dur-fast) var(--mg-ease-out), transform var(--mg-dur-base) var(--mg-ease-sheet); }
+.mg-emptytrips__prompt p { margin: 0; font-size: 15px; line-height: 22px; color: var(--mg-ink-muted); }
+.mgs-profile.is-expanded .mg-emptytrips__prompt { opacity: 1; transform: none; pointer-events: auto; transition-delay: 160ms; }
+/* Coming back from a trip: everything is put back where it was in one frame, with no motion. */
+.mgs-profile.is-restoring, .mgs-profile.is-restoring * { transition: none !important; animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .mg-tripstack > .mg-trip, .mg-emptystack > .mg-trip, .mg-emptytrips__prompt, .mg-profile__head, .mg-profile__trips, .mg-profile__rest { transition-duration: 1ms !important; transition-delay: 0ms !important; }
+  .mg-tripstack > .mg-trip > * { animation: none !important; }
+}
+
+/* CloseBackIcon: the × and ‹ share two strokes that slide and shorten between the shapes. */
+.mg-closeback line { transform-box: view-box; transition: transform var(--mg-dur-base) var(--mg-ease-sheet); }
+@media (prefers-reduced-motion: reduce) { .mg-closeback line { transition-duration: 1ms; } }
+
+/* Profile panels (对话记录, 收藏, 设置): opened in place. While the view transition runs, the tapped row and the panel share
+   one name so the row grows into the page; the top-bar title simply fades in once the page has mostly opened (the
+   row's own label goes with the row), and the header and trips are named so they can lift off and sink. Closing
+   plays the same in reverse. */
+.mg-profile__panel { flex: 1; padding: 8px 16px 32px; }
+.mg-profile__panel-title { font-size: 16px; line-height: 22px; font-weight: 600; }
+:root[data-mg-panel="conversations"] .mg-profile__row--conversations,
+:root[data-mg-panel="favorites"] .mg-profile__row--favorites,
+:root[data-mg-panel="settings"] .mg-profile__row--settings,
+:root[data-mg-panel] .mg-profile__panel { view-transition-name: mg-panel; }
+:root[data-mg-panel] .mg-profile__panel-title { view-transition-name: mg-panel-title; }
+:root[data-mg-panel] .mg-profile__head { view-transition-name: mg-profile-head; }
+:root[data-mg-panel] .mg-profile__trips { view-transition-name: mg-profile-trips; }
+:root[data-mg-panel] .mg-profile__rest { view-transition-name: mg-profile-rest; }
+:root[data-mg-panel]::view-transition-group(*) { animation-duration: var(--mg-dur-morph); animation-timing-function: var(--mg-ease-sheet); }
+:root[data-mg-panel]::view-transition-old(root), :root[data-mg-panel]::view-transition-new(root) { animation: none; }
+:root[data-mg-panel]::view-transition-new(mg-panel-title) { animation: mg-title-in var(--mg-dur-base) var(--mg-ease-out) 120ms both; }
+:root[data-mg-panel]::view-transition-old(mg-panel-title) { animation: mg-fade-out var(--mg-dur-fast) var(--mg-ease-out) both; }
+:root[data-mg-panel]::view-transition-old(mg-profile-head) { animation: mg-lift-off var(--mg-dur-base) var(--mg-ease-out) both; }
+:root[data-mg-panel]::view-transition-new(mg-profile-head) { animation: mg-lift-off var(--mg-dur-base) var(--mg-ease-out) reverse both; }
+:root[data-mg-panel]::view-transition-old(mg-profile-trips), :root[data-mg-panel]::view-transition-old(mg-profile-rest) { animation: mg-sink var(--mg-dur-base) var(--mg-ease-out) both; }
+:root[data-mg-panel]::view-transition-new(mg-profile-trips), :root[data-mg-panel]::view-transition-new(mg-profile-rest) { animation: mg-sink var(--mg-dur-base) var(--mg-ease-out) reverse both; }
+/* The growing frame is a sheet of its own that clips what it holds, so the page appears only inside the row as it
+   grows; the row's picture fades as it stretches, and the page's keeps its own scale, pinned to the top. */
+:root[data-mg-panel]::view-transition-image-pair(mg-panel) { overflow: hidden; border-radius: var(--mg-radius); background: var(--mg-bg-sheet); box-shadow: var(--mg-shadow-soft); }
+:root[data-mg-panel]::view-transition-old(mg-panel) { height: 100%; object-fit: none; object-position: top left; animation: mg-fade-out 120ms linear both; }
+:root[data-mg-panel]::view-transition-new(mg-panel) { height: 100%; object-fit: none; object-position: top left; animation: mg-fade-in var(--mg-dur-base) var(--mg-ease-out) 60ms both; }
+@keyframes mg-lift-off { to { opacity: 0; transform: translateY(-12px); } }
+@keyframes mg-sink { to { opacity: 0; transform: translateY(24px); } }
+@keyframes mg-fade-out { to { opacity: 0; } }
+@keyframes mg-fade-in { from { opacity: 0; } }
+@keyframes mg-title-in { from { opacity: 0; transform: translateY(4px); } }
+
+.mg-profile__favorites { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+.mg-profile__favorite { display: flex; flex-direction: column; gap: 2px; color: var(--mg-ink); text-decoration: none; min-width: 0; }
+.mg-profile__favorite-photo {
+  aspect-ratio: 1 / 1; margin-bottom: 6px; border-radius: var(--mg-radius); overflow: hidden; display: grid; place-items: center;
+  background: var(--mg-emphasis); color: var(--mg-on-emphasis); box-shadow: var(--mg-shadow-soft);
+}
+.mg-profile__favorite-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mg-profile__favorite b { font-size: 15px; line-height: 20px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mg-profile__favorite > span:last-child { font-size: 12px; line-height: 16px; color: var(--mg-ink-muted); }
+.mg-profile__empty-panel { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 72px 24px; text-align: center; color: var(--mg-ink-muted); }
+.mg-profile__empty-panel b { color: var(--mg-ink); font-size: 17px; font-weight: 600; }
+.mg-profile__empty-panel span { font-size: 14px; line-height: 20px; margin-bottom: 8px; }
+
+/* Opening a trip from the grid: the tapped card grows into the canvas page. The card (named on tap) and the canvas
+   share a name; the profile behind fades away, the card's picture gives way early, and the canvas appears inside the
+   growing frame at its own scale. */
+:root[data-mg-open] .mg-live-canvas { view-transition-name: mg-trip-open; }
+:root[data-mg-open]::view-transition-group(*) { animation-duration: var(--mg-dur-morph); animation-timing-function: var(--mg-ease-sheet); }
+:root[data-mg-open]::view-transition-old(root) { animation: mg-fade-out var(--mg-dur-base) var(--mg-ease-out) both; }
+:root[data-mg-open]::view-transition-new(root) { animation: none; }
+:root[data-mg-open]::view-transition-image-pair(mg-trip-open) { overflow: hidden; border-radius: var(--mg-radius); }
+:root[data-mg-open]::view-transition-old(mg-trip-open) { height: 100%; object-fit: cover; object-position: top left; animation: mg-fade-out 140ms linear both; }
+:root[data-mg-open]::view-transition-new(mg-trip-open) { height: 100%; object-fit: none; object-position: top left; animation: mg-fade-in var(--mg-dur-base) var(--mg-ease-out) 80ms both; }
+
+/* Back from that canvas: the same morph reversed. The canvas shrinks into its card in the restored grid, the
+   profile fades in behind, and the card's picture takes over only as the frame lands. */
+:root[data-mg-close] .mg-live-canvas { view-transition-name: mg-trip-open; }
+:root[data-mg-close]::view-transition-group(*) { animation-duration: var(--mg-dur-morph); animation-timing-function: var(--mg-ease-sheet); }
+:root[data-mg-close]::view-transition-old(root) { animation: none; }
+:root[data-mg-close]::view-transition-new(root) { animation: mg-fade-in var(--mg-dur-base) var(--mg-ease-out) both; }
+:root[data-mg-close]::view-transition-image-pair(mg-trip-open) { overflow: hidden; border-radius: var(--mg-radius); }
+:root[data-mg-close]::view-transition-old(mg-trip-open) { height: 100%; object-fit: none; object-position: top left; animation: mg-fade-out var(--mg-dur-base) var(--mg-ease-out) both; }
+:root[data-mg-close]::view-transition-new(mg-trip-open) { height: 100%; object-fit: cover; object-position: top left; animation: mg-fade-in 140ms linear 200ms both; }
+
+/* Toggle, in the shape of ManGo's own mango. A touch smaller than the design-system switch (46 × 28). The knob is a
+   mango lying on its side: round all over but for one pointed corner, tucked into the track's one tighter corner.
+   Switched across, the mango turns to point the other way, the track's tight corner follows, and the knob keeps a
+   warm blush toward its tip like the mascot's skin. Motion settles without bounce. */
+.mg-toggle {
+  --knob-x: 0px;
+  width: 46px; height: 28px;
+  border-radius: var(--mg-radius-pill) var(--mg-radius-pill) var(--mg-radius-pill) 8px;
+  transition: background-color var(--mg-dur-base) var(--mg-ease-out), border-radius var(--mg-dur-base) var(--mg-ease-sheet);
+}
+.mg-toggle::after {
+  top: 4px; left: 4px; width: 20px; height: 20px;
+  border-radius: 50% 50% 50% 4px;
+  background: radial-gradient(circle at 62% 34%, var(--mg-knob) 48%, color-mix(in srgb, var(--mg-knob) 84%, var(--mg-mango-deep)) 100%);
+  transform: translateX(var(--knob-x)) scale(var(--knob-press, 1));
+  transition: transform var(--mg-dur-base) var(--mg-ease-sheet), border-radius var(--mg-dur-base) var(--mg-ease-sheet), background-position var(--mg-dur-base) var(--mg-ease-sheet);
+}
+.mg-toggle:active { --knob-press: 0.92; }
+.mg-toggle:active::after { width: 20px; }
+.mg-toggle[aria-checked="true"] { --knob-x: 18px; border-radius: var(--mg-radius-pill) var(--mg-radius-pill) 8px var(--mg-radius-pill); }
+.mg-toggle[aria-checked="true"]::after {
+  left: 4px; border-radius: 50% 50% 4px 50%;
+  background: radial-gradient(circle at 38% 34%, var(--mg-knob) 48%, color-mix(in srgb, var(--mg-knob) 84%, var(--mg-mango-deep)) 100%);
+}
+.mg-toggle[aria-checked="true"]:active::after { left: 4px; }
+
+/* Select: a soft rounded box with the current choice; its menu is the + menu's popover, the chosen line ticked. */
+.mg-select {
+  appearance: none; border: 0; font: inherit; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;
+  height: 32px; padding: 0 8px 0 12px; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100);
+  color: var(--mg-ink); font-size: 14px; line-height: 18px; white-space: nowrap;
+}
+.mg-select__chev { color: var(--mg-ink-muted); rotate: 90deg; }
+.mg-menu-item__tick { margin-left: auto; width: 18px; height: 18px; flex: none; color: var(--mg-ink); }
+
+/* Popover menus (+, ⋯, Select) at a compact size: shorter rows, a smaller label, and the inner corners kept
+   concentric with the popover's (its radius less the 4px padding). */
+.mg-popover { min-width: 0; padding: 4px; }
+.mg-popover .mg-menu-item { height: 40px; padding: 0 12px; gap: 10px; border-radius: calc(var(--mg-radius-popover) - 4px); font-size: 15px; line-height: 20px; }
+.mg-popover .mg-menu-item .mg-icon { width: 18px; height: 18px; }
+.mg-menu-item__tick, .mg-menu-item__tick .mg-icon { width: 16px !important; height: 16px !important; }
+
+/* 登录（方案 1）. White page, mango only where it matters: 团团 and the wordmark in the middle, the ways in at the foot.
+   Phone login slides to a second pane — title, one light-mango field with 团团 standing on it, one primary button —
+   and the code slots take the field's place. Both panes stay mounted and move by opacity and transform only. */
+.mgs-login { --login-move: var(--mg-dur-morph) var(--mg-ease-sheet); --login-fade: var(--mg-dur-fast) var(--mg-ease-out); --in-ink: #3a2306; --in-muted: #7a5e3c; --in-mango: #ffb21f; --in-soft: #ffe9b8; --in-cream: #fff3d6; background: #fffdf9; color: var(--in-ink); color-scheme: light; }
+/* The login page is always white, so it keeps its own light colours in dark mode too: the shared ink token would turn
+   near-white there and vanish against it. */
+/* Pinned to the visible area. When the keyboard opens, iOS both shrinks the visible area and scrolls the page; a page
+   that only shrank would be scrolled up (its back button out of sight) with bare background under it. Fixed to the
+   top of the visible area instead, it always fills exactly the part above the keyboard. */
+.mg-screen.mgs-login { position: fixed; top: 0; left: 0; right: 0; transform: translateY(var(--mg-viewport-top, 0px)); container-type: size; }
+.mg-in__pane { position: absolute; inset: 0; transition: opacity var(--login-fade), transform var(--login-move); }
+.mgs-login:not([data-step="welcome"]) .mg-in__welcome { opacity: 0; transform: translateX(-24px); pointer-events: none; }
+.mgs-login:is([data-step="welcome"], [data-step="password"]) .mg-in__form { opacity: 0; transform: translateX(24px); pointer-events: none; }
+/* 密码登录 is a third pane on the same stage, so it slides in and out like the phone pane instead of swapping the page. */
+.mg-in__pass { overflow-y: auto; }
+.mgs-login:not([data-step="password"]) .mg-in__pass { opacity: 0; transform: translateX(24px); pointer-events: none; }
+.mg-in__brand { position: absolute; left: 24px; right: 24px; top: 28%; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.mg-in__brand-bot { width: 70px; }
+.mg-in__word { display: block; width: 228px; height: auto; user-select: none; }
+.mg-in__bind-debug { display: flex; justify-content: center; padding: 0 24px; }
+.mg-in__actions { position: absolute; left: 24px; right: 24px; bottom: calc(40px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 12px; }
+.mg-in__btn { height: 56px; border: 0; border-radius: var(--mg-radius-pill); background: var(--in-mango); color: var(--in-ink); font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; }
+.mg-in__btn--soft { background: var(--in-soft); font-weight: 600; }
+.mg-in__btn--quiet { background: none; height: 44px; font-size: 15px; font-weight: 500; color: var(--in-muted); }
+.mg-in__btn:disabled { opacity: 0.45; cursor: default; }
+.mg-in__link { height: 40px; border: 0; background: none; color: var(--in-muted); font: inherit; font-size: 15px; cursor: pointer; }
+.mg-in__link:disabled { opacity: 0.5; cursor: default; }
+.mg-in__terms { margin: 4px 0 0; text-align: center; font-size: 12px; line-height: 16px; color: var(--in-muted); }
+.mg-in__terms a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.mg-in__status { margin: 0; min-height: 20px; text-align: center; font-size: 13px; line-height: 20px; color: var(--in-muted); }
+.mg-in__status:empty { min-height: 0; }
+.mg-in__back { position: absolute; left: 12px; top: 12px; z-index: 3; transition: opacity var(--login-fade); }
+.mgs-login[data-step="done"] .mg-in__back { opacity: 0; pointer-events: none; }
+/* No shadows on this page: a bare back arrow, and 团团 without his ground shadow. */
+.mgs-login .mg-in__back .mg-icon-btn { background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; color: var(--in-ink); }
+.mgs-login .mg-in__back .mg-icon-btn svg { width: 22px; height: 22px; stroke-width: 2.2; }
+.mgs-login .mg-tt { --mango-shadow: transparent; }
+.mg-in__head { position: absolute; left: 28px; right: 120px; top: 96px; }
+.mg-in__title { margin: 0; font-size: 28px; line-height: 34px; font-weight: 700; color: var(--in-ink); }
+.mg-in__sub { margin: 8px 0 0; font-size: 15px; line-height: 22px; color: var(--in-muted); font-variant-numeric: tabular-nums; }
+/* The field area: 团团 stands on its top edge at the right; the phone field and the code slots share its place. */
+.mg-in__field-area { position: absolute; left: 20px; right: 20px; top: 228px; height: 60px; }
+/* 团团 peeks from behind the phone field: drawn under it, head and eyes above its top edge, two hands over the edge. */
+.mg-in__peek { position: absolute; right: 28px; top: -60px; width: 80px; height: 96px; pointer-events: none; transition: transform var(--login-move), opacity var(--login-fade); }
+.mg-in__peek-eyes ellipse { transform-box: fill-box; transform-origin: center; animation: mg-tt-blink 4.4s linear infinite; }
+.mg-in__hand { position: absolute; z-index: 2; top: -6px; width: 12px; height: 12px; border-radius: var(--mg-radius-pill); background: var(--in-mango); pointer-events: none; transition: transform var(--login-move), opacity var(--login-fade); }
+.mg-in__hand--left { right: 79px; }
+.mg-in__hand--right { right: 43px; }
+.mgs-login:not([data-step="phone"]) :is(.mg-in__peek, .mg-in__hand) { opacity: 0; transform: translateY(24px); }
+.mg-in__layer { position: absolute; inset: 0; z-index: 1; transition: opacity var(--login-fade), transform var(--login-move); }
+.mgs-login:not([data-step="phone"]) .mg-in__phone { opacity: 0; transform: translateX(-14px); pointer-events: none; }
+.mgs-login:is([data-step="welcome"], [data-step="phone"]) .mg-in__code { opacity: 0; transform: translateX(14px); pointer-events: none; }
+.mg-in__phone { display: flex; align-items: center; gap: 12px; padding: 0 20px; border-radius: var(--mg-radius-pill); background: var(--in-soft); }
+.mg-in__prefix { flex: none; font-size: 18px; line-height: 24px; color: var(--in-muted); }
+.mg-in__field { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 20px; line-height: 26px; font-weight: 600; letter-spacing: 0.5px; color: var(--in-ink); font-variant-numeric: tabular-nums; }
+.mg-in__field::placeholder { color: #c4a678; font-weight: 400; }
+.mg .mg-in__field:focus-visible, .mg .mg-code__input:focus-visible { outline: none; }
+/* Code slots in the login's colours: cream while empty, light mango once a digit lands, a mango ring on the next one. */
+.mgs-login .mg-code { --gap: 10px; }
+.mgs-login .mg-code__slot { border-radius: 16px; background: var(--in-cream); box-shadow: none; }
+.mgs-login .mg-code__slot[data-active] { background: var(--in-cream); box-shadow: inset 0 0 0 2px var(--in-mango); }
+.mgs-login .mg-code__fill { background: var(--in-soft); }
+.mgs-login .mg-code__digit { color: var(--in-ink); font-size: 26px; font-weight: 700; }
+.mgs-login .mg-code__wash { background: var(--in-mango); color: var(--in-ink); }
+.mg-in__below { position: absolute; left: 28px; right: 28px; top: 304px; display: flex; flex-direction: column; gap: 6px; }
+.mg-in__below .mg-in__status { text-align: left; }
+.mg-in__hint { margin: 0; font-size: 14px; line-height: 20px; color: var(--in-muted); }
+.mg-in__resend { appearance: none; border: 0; padding: 0; background: none; font: inherit; color: var(--in-ink); font-weight: 600; cursor: pointer; }
+.mg-in__resend:disabled { color: inherit; font-weight: 400; cursor: default; }
+/* At the foot while the code goes in: 团团 covering his eyes; once in, he drops his hands and hops (MangoBot, happy). */
+.mg-in__foot { position: absolute; left: 50%; bottom: calc(40px + env(safe-area-inset-bottom, 0px)); width: 80px; height: 96px; margin-left: -40px; pointer-events: none; }
+.mg-in__cover, .mg-in__foot-bot { position: absolute; inset: 0; width: 100%; height: 100%; transition: opacity var(--login-fade), transform var(--login-move); }
+.mgs-login:not([data-step="code"]) .mg-in__cover { opacity: 0; transform: translateY(16px); }
+.mgs-login:not([data-step="done"]) .mg-in__foot-bot { opacity: 0; }
+.mg-in__submit { position: absolute; left: 20px; right: 20px; bottom: calc(40px + env(safe-area-inset-bottom, 0px)); transition: opacity var(--login-fade); }
+.mgs-login:not([data-step="phone"]) .mg-in__submit { opacity: 0; pointer-events: none; }
+/* Little room left above the keyboard: everything moves up and closes in, and the button sits just under the field. */
+@container (max-height: 560px) {
+  .mg-in__head { top: 60px; }
+  .mg-in__title { font-size: 24px; line-height: 30px; }
+  .mg-in__sub { margin-top: 4px; }
+  .mg-in__field-area { top: 158px; }
+  .mg-in__below { top: 226px; }
+  .mg-in__submit { bottom: auto; top: max(256px, calc(100% - 72px)); }
+  .mg-in__foot { display: none; }
+}
+/* The profile's guest label, under the avatar. */
+.mg-profile__guest { height: 32px; display: inline-flex; align-items: center; padding: 0 12px; font-size: 14px; line-height: 18px; color: var(--mg-ink-muted); }
+/* Into home: a plain cross-fade. */
+:root[data-mg-login]::view-transition-group(*) { animation-duration: var(--mg-dur-base); animation-timing-function: var(--mg-ease-sheet); }
+:root[data-mg-login]::view-transition-old(*), :root[data-mg-login]::view-transition-new(*) { animation-duration: var(--mg-dur-base); }
+@media (prefers-reduced-motion: reduce) {
+  .mgs-login *, .mgs-login *::before, .mgs-login *::after { transition-duration: 1ms !important; transition-delay: 0ms !important; }
+  .mg-in__peek-eyes ellipse { animation: none; }
+}
+:root[data-mg-reduced="true"] .mg-in__peek-eyes ellipse { animation: none; }
+
+/* Account avatar: one source for the home button and profile, saved after preview. */
+.mg-user-avatar { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; border-radius: 50%; overflow: hidden; line-height: 1; }
+.mg-user-avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mg-profile__avatar { position: relative; display: block; border: 0; padding: 0; background: none; cursor: pointer; color: var(--mg-ink); font: inherit; border-radius: var(--mg-radius-pill); }
+.mg-profile__avatar .mg-user-avatar { box-shadow: var(--mg-shadow-soft); }
+.mg-profile__avatar-badge { position: absolute; right: -2px; bottom: -2px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: var(--mg-radius-pill); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); }
+/* 修改头像: the avatar large, one row of choices, one quiet way to use a photo. */
+.mg-avatar-editor { display: flex; flex-direction: column; align-items: center; padding-top: 24px; }
+.mg-avatar-editor__preview { display: block; border-radius: var(--mg-radius-pill); box-shadow: var(--mg-shadow-float); margin-bottom: 36px; }
+.mg-avatar-editor__face { display: block; animation: mg-avatar-change var(--mg-dur-base) var(--mg-ease-out); }
+@keyframes mg-avatar-change { from { opacity: 0; transform: scale(0.96); } }
+.mg-avatar-editor__presets { display: flex; justify-content: center; gap: 10px; margin-bottom: 28px; }
+.mg-avatar-choice { position: relative; display: block; padding: 0; border: 0; border-radius: var(--mg-radius-pill); background: none; cursor: pointer; }
+.mg-avatar-choice::after { content: ""; position: absolute; inset: -3px; border-radius: var(--mg-radius-pill); border: 2px solid var(--mg-accent); opacity: 0; transform: scale(0.92); transition: opacity var(--mg-dur-fast) var(--mg-ease-out), transform var(--mg-dur-base) var(--mg-ease-sheet); }
+.mg-avatar-choice[aria-pressed="true"]::after { opacity: 1; transform: none; }
+.mg-avatar-editor__message { min-height: 20px; margin: 12px 0 0; color: var(--mg-ink-muted); font-size: 13px; line-height: 20px; text-align: center; }
+/* Opening it, the avatar itself travels from the profile header to the large preview. */
+:root[data-mg-panel="avatar"] .mg-profile__avatar .mg-user-avatar, :root[data-mg-panel="avatar"] .mg-avatar-editor__preview { view-transition-name: mg-avatar; }
+@media (prefers-reduced-motion: reduce) { .mg-avatar-editor__face { animation: none; } }
+
+/* A send that did not go through: one small line under the message, the reason and the retry together, no bubble. */
+.mg-send-note { appearance: none; align-self: flex-end; max-width: 80%; margin: 2px 0 0; padding: 0; border: 0; background: none; font: inherit; font-size: 12px; line-height: 18px; text-align: right; color: var(--mg-ink-muted); cursor: pointer; }
+p.mg-send-note { align-self: stretch; max-width: none; text-align: left; cursor: default; }
+.mg-send-note.is-failed { color: var(--mg-danger); }
+.mg-send-note:disabled { cursor: default; opacity: 0.6; }
+
+/* CodeSlots, after React Bits' Code Slots, in this system's colours. A digit's mango fill grows from the middle of its
+   slot and the digit rises into it; a wrong code drains last to first in red; a right one merges into one tick. */
+.mg-code { --gap: 8px; position: relative; display: grid; grid-template-columns: repeat(var(--length), minmax(0, 1fr)); gap: var(--gap); height: 100%; cursor: text; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.mg-code__input { position: absolute; inset: 0; z-index: 4; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: none; color: transparent; caret-color: transparent; font-size: 16px; opacity: 0; cursor: inherit; }
+.mg-code__slot { position: relative; overflow: hidden; border-radius: var(--mg-radius); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); -webkit-user-select: none; user-select: none; }
+.mg-code__slot[data-active] { background: color-mix(in srgb, var(--mg-accent) 22%, var(--mg-surface)); }
+.mg-code__fill { position: absolute; inset: 0; border-radius: inherit; background: var(--mg-accent); transform: scale(0); transition: transform var(--mg-dur-base) var(--mg-ease-out), background-color var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-code__digit { position: absolute; inset: 0; display: grid; place-items: center; color: var(--mg-on-accent); font-size: 22px; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; opacity: 0; transform: translateY(8px); transition: transform var(--mg-dur-base) var(--mg-ease-out), opacity var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-code__slot[data-filled] .mg-code__fill { transform: scale(1); transition-delay: var(--land); }
+.mg-code__slot[data-filled] .mg-code__digit { opacity: 1; transform: none; transition-delay: var(--land); }
+.mg-code[data-status="error"] .mg-code__slot { background: color-mix(in srgb, var(--mg-danger) 16%, var(--mg-surface)); }
+.mg-code[data-status="error"] .mg-code__fill { background: var(--mg-danger); transform: scale(0); transition-delay: calc(var(--from-end) * 20ms); }
+.mg-code[data-status="error"] .mg-code__digit { opacity: 0; transform: translateY(8px); transition-delay: calc(var(--from-end) * 20ms); }
+.mg-code[data-status="success"] .mg-code__digit { opacity: 0; transform: translateY(24px); transition-delay: calc(60ms + var(--i) * 30ms); }
+.mg-code__wash { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; border-radius: var(--mg-radius-pill); background: var(--mg-accent); color: var(--mg-on-accent); pointer-events: none; clip-path: inset(0 50% round var(--mg-radius-pill)); transition: clip-path var(--mg-dur-base) var(--mg-ease-out); }
+.mg-code[data-status="success"] .mg-code__wash { clip-path: inset(0 0 round var(--mg-radius-pill)); }
+.mg-code__check { display: grid; place-items: center; opacity: 0; transform: translateY(8px) scale(0.85); transition: opacity var(--mg-dur-fast) var(--mg-ease-out) 240ms, transform var(--mg-dur-base) var(--mg-ease-out) 240ms; }
+.mg-code[data-status="success"] .mg-code__check { opacity: 1; transform: none; }
+.mg-code__caret { position: absolute; z-index: 3; top: 0; bottom: 0; left: 0; width: calc((100% - (var(--length) - 1) * var(--gap)) / var(--length)); display: grid; place-items: center; opacity: 0; pointer-events: none; transform: translateX(calc(var(--at) * (100% + var(--gap)))); transition: transform var(--mg-dur-fast) var(--mg-ease-out), opacity var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-code__caret[data-show] { opacity: 1; }
+.mg-code__caret i { display: block; width: 1.5px; height: 44%; background: var(--mg-mango-deep); animation: mg-code-blink 1s linear infinite; }
+@keyframes mg-code-blink { 50%, 100% { opacity: 0; } }
+.mg-code__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  .mg-code *, .mg-code *::before { transition-duration: 1ms !important; transition-delay: 0ms !important; }
+  .mg-code__caret i { animation: none; }
+}
+
+/* 启动页: the coloured wordmark alone, centred on white. It fades in, holds, and then the whole sheet fades away,
+   uncovering the login (or home) page, whose parts rise in one after another as it goes. */
+.mg-splash { position: fixed; inset: 0; z-index: 900; display: grid; place-items: center; background: #fffdf9; }
+.mg-splash[data-phase="leave"] { pointer-events: none; animation: mg-splash-fade 450ms var(--mg-ease-out) both; }
+@keyframes mg-splash-fade { to { opacity: 0; } }
+.mg-splash__word { display: block; width: 240px; max-width: calc(100% - 64px); height: auto; opacity: 0; transform: translateY(6px); user-select: none; }
+.mg-splash:is([data-phase="show"], [data-phase="leave"]) .mg-splash__word { opacity: 1; transform: none; transition: opacity 420ms var(--mg-ease-out), transform 600ms var(--mg-ease-out); }
+
+/* The page beneath comes up as the splash fades: each part fades in while rising a little, one after another from
+   the mascot down. Only opacity and `translate`, and `backwards` alone, so each part returns to whatever its own step
+   styles say once it is done. --rise-from is when the first part starts; "hold" keeps them all waiting until then. */
+.mgs-login { --rise-from: 120ms; }
+:root[data-mg-splash] .mgs-login { --rise-from: 200ms; }
+.mg-in__brand-bot .mg-tt, .mg-in__word, .mg-in__actions > * { animation: mg-rise 800ms cubic-bezier(.22, .8, .3, 1) calc(var(--rise-from) + var(--rise-at, 0ms)) backwards; }
+.mg-in__brand-bot .mg-tt { --rise-y: 28px; --rise-at: 0ms; }
+.mg-in__word { --rise-at: 120ms; }
+.mg-in__tagline { animation: mg-rise 800ms cubic-bezier(.22, .8, .3, 1) calc(var(--rise-from) + 200ms) backwards; }
+.mg-in__actions > :nth-child(2) { --rise-at: 260ms; }
+.mg-in__actions > :nth-child(3) { --rise-at: 340ms; }
+.mg-in__actions > :nth-child(4) { --rise-at: 420ms; }
+.mg-in__actions > :nth-child(5) { --rise-at: 500ms; }
+:root[data-mg-splash="hold"] :is(.mg-in__brand-bot .mg-tt, .mg-in__word, .mg-in__actions > *) { animation-play-state: paused; }
+@keyframes mg-rise { from { opacity: 0; translate: 0 var(--rise-y, 16px); } }
+
+/* 团团 (MangoBot.tsx): one inline SVG in a 5:6 box. Body mango yellow, face in the warm dark ink. */
+.mg-avatar .mg-tt { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); --mango-shadow: transparent; }
+.mg-tt { position: relative; display: block; aspect-ratio: 5 / 6; --tt-body: var(--mg-mango, #ffb21f); --tt-ink: #3a2306; }
+.mg-tt__svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.mg-tt__svg * { transform-box: view-box; }
+.mg-tt__ground { fill: var(--mango-shadow, rgba(0, 0, 0, 0.1)); }
+.mg-tt__block, .mg-tt__legs rect { fill: var(--tt-body); }
+.mg-tt__arm { fill: none; stroke: var(--tt-body); stroke-width: 7.5; stroke-linecap: round; }
+.mg-tt__arm--left { transform-origin: 20px 62px; }
+.mg-tt__arm--right { transform-origin: 77px 58px; }
+.mg-tt__body { transform-origin: 48px 106px; }
+.mg-tt__eyes { fill: var(--tt-ink); }
+.mg-tt__eyes ellipse { transform-box: fill-box; transform-origin: center; }
+.mg-tt__joy, .mg-tt__mouth--smile, .mg-tt__mouth--flat { fill: none; stroke: var(--tt-ink); stroke-width: 2.6; stroke-linecap: round; }
+.mg-tt__mouth--open, .mg-tt__mouth--laugh { fill: var(--tt-ink); }
+/* The hand that comes up to his chin when thinking: a shade deeper than his body, so it reads in front of it. */
+.mg-tt__chin { opacity: 0; transition: opacity 200ms var(--mg-ease-out); }
+.mg-tt__chin path { fill: none; stroke: #f5a20f; stroke-width: 7; stroke-linecap: round; }
+.mg-tt__chin circle { fill: #f5a20f; }
+.mg-tt__look { transform: translate(var(--look-x, 0px), var(--look-y, 0px)); transition: transform 240ms var(--mg-ease-out); }
+.mg-tt__dots { fill: var(--tt-ink); opacity: 0; }
+/* Which face each state wears. */
+.mg-tt__joy, .mg-tt__mouth--flat, .mg-tt__mouth--open, .mg-tt__mouth--laugh { opacity: 0; }
+.mg-tt:is([data-state="happy"], [data-state="arrived"]) :is(.mg-tt__eyes, .mg-tt__mouth--smile) { opacity: 0; }
+.mg-tt:is([data-state="happy"], [data-state="arrived"]) :is(.mg-tt__joy, .mg-tt__mouth--laugh) { opacity: 1; }
+.mg-tt[data-state="surprised"] .mg-tt__mouth--smile { opacity: 0; }
+.mg-tt[data-state="surprised"] .mg-tt__mouth--open { opacity: 1; }
+.mg-tt[data-state="surprised"] .mg-tt__eyes ellipse { transform: scale(1.25); }
+.mg-tt[data-state="thinking"] .mg-tt__mouth--smile { opacity: 0; }
+.mg-tt[data-state="thinking"] .mg-tt__mouth--flat { opacity: 1; transform: translate(-2px, -1px); }
+.mg-tt[data-state="thinking"] .mg-tt__dots { opacity: 1; }
+/* Alive when not static: breathing, blinking, now and then a little wave. */
+.mg-tt:not([data-static])[data-state="idle"] .mg-tt__body { animation: mg-tt-breathe 3.6s ease-in-out infinite; }
+.mg-tt:not([data-static]) .mg-tt__eyes ellipse { animation: mg-tt-blink 4.4s linear infinite; }
+.mg-tt:not([data-static])[data-state="idle"] .mg-tt__arm--right { animation: mg-tt-wave 7s ease-in-out infinite; }
+/* Thinking: right hand up to the chin, left hand on the hip, eyes up and to the side, a slow sway, dots rising. */
+.mg-tt[data-state="thinking"] .mg-tt__arm--right { opacity: 0; }
+.mg-tt[data-state="thinking"] .mg-tt__chin { opacity: 1; }
+.mg-tt[data-state="thinking"] .mg-tt__arm--left { transform: rotate(-40deg); transition: transform 360ms var(--mg-ease-out); }
+.mg-tt[data-state="thinking"] .mg-tt__look { transform: translate(2.2px, -2.4px); }
+.mg-tt:not([data-static])[data-state="thinking"] .mg-tt__body { animation: mg-tt-ponder 2.4s ease-in-out infinite; }
+.mg-tt:not([data-static])[data-state="thinking"] .mg-tt__dots circle { animation: mg-tt-dot 1.2s ease-in-out infinite; }
+.mg-tt__dots circle:nth-child(2) { animation-delay: 160ms; }
+.mg-tt__dots circle:nth-child(3) { animation-delay: 320ms; }
+/* Pleased: a hop with both arms up. Arrived: two. Startled: a jolt. */
+.mg-tt:not([data-static])[data-state="happy"] .mg-tt__body { animation: mg-tt-hop 900ms linear both; }
+.mg-tt:not([data-static])[data-state="arrived"] .mg-tt__body { animation: mg-tt-hop 900ms linear 2 both; }
+.mg-tt:is([data-state="happy"], [data-state="arrived"]) .mg-tt__arm--right { transform: rotate(-30deg); transition: transform 200ms var(--mg-ease-out); }
+.mg-tt:is([data-state="happy"], [data-state="arrived"]) .mg-tt__arm--left { transform: rotate(70deg); transition: transform 200ms var(--mg-ease-out); }
+.mg-tt:not([data-static])[data-state="surprised"] .mg-tt__body { animation: mg-tt-startle 420ms cubic-bezier(.3, 1.4, .6, 1) both; }
+@keyframes mg-tt-breathe { 50% { transform: scale(1.015, 0.985); } }
+@keyframes mg-tt-blink { 0%, 93%, 100% { transform: none; } 95.5% { transform: scaleY(0.1); } 98% { transform: none; } }
+@keyframes mg-tt-wave { 0%, 78%, 100% { transform: none; } 82%, 90% { transform: rotate(-22deg); } 86%, 94% { transform: rotate(8deg); } }
+@keyframes mg-tt-ponder { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes mg-tt-dot { 0%, 100% { opacity: 0.3; transform: none; } 40% { opacity: 1; transform: translateY(-2px); } }
+@keyframes mg-tt-hop {
+  0% { transform: none; animation-timing-function: ease-out; }
+  14% { transform: scale(1.08, 0.9); animation-timing-function: cubic-bezier(.2, .8, .4, 1); }
+  36% { transform: translateY(-14px) scale(0.96, 1.06); animation-timing-function: cubic-bezier(.55, 0, .85, .45); }
+  56% { transform: scale(1.08, 0.9); animation-timing-function: cubic-bezier(.2, .8, .4, 1); }
+  72% { transform: translateY(-4px); animation-timing-function: ease-in; }
+  100% { transform: none; }
+}
+@keyframes mg-tt-startle { to { transform: translateY(-3px) scale(0.97, 1.05); } }
+/* ── 团团 more moves (2026-11-15, MangoBot.tsx) ───────────────────────────────────────────────────────────────────
+   New faces: squint (poked), shut (asleep / mid-stretch), meh (had enough), blush, a sweat drop and floating z's.
+   New states: wave, cheer, poke, meh, listening, sleepy. Idle fidgets via data-fidget: look, stretch, march, bob. */
+.mg-tt:not([data-static]) { cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.mg-tt__squint, .mg-tt__shut, .mg-tt__meh { fill: none; stroke: var(--tt-ink); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+.mg-tt__meh circle { fill: var(--tt-ink); stroke: none; }
+.mg-tt__gear { opacity: 0; transition: opacity 250ms var(--mg-ease-out), transform 550ms var(--mg-ease-spring); }
+.mg-tt__gear--pack { transform: translate(6px, 4px) scale(.7); transform-origin: 80px 56px; }
+.mg-tt__gear--case { transform: translateX(-24px) rotate(-12deg); transform-origin: 4px 104px; }
+.mg-tt__gear--towel { transform: translateY(-16px); }
+.mg-tt__gear--cup { transform: translateY(8px) scale(.4); transform-origin: 6px 105px; }
+.mg-tt[data-gear="explore"] .mg-tt__gear--explore, .mg-tt[data-gear="stay"] .mg-tt__gear--stay { opacity: 1; transform: none; }
+.mg-tt[data-gear="explore"] .mg-tt__gear--case, .mg-tt[data-gear="stay"] .mg-tt__gear--cup { transition-delay: 100ms; }
+.mg-tt__pack { fill: #c4622d; }
+.mg-tt__case { fill: #3f8f7f; }
+.mg-tt__pack-pocket { fill: #a94f22; }
+.mg-tt__pack-loop, .mg-tt__straps { fill: none; stroke: #a94f22; stroke-width: 3.5; stroke-linecap: round; }
+.mg-tt__straps { opacity: .85; }
+.mg-tt__case-handle { fill: none; stroke: #6e6558; stroke-width: 2.4; stroke-linejoin: round; }
+.mg-tt__case-line { fill: none; stroke: #2e6d60; stroke-width: 2.2; stroke-linecap: round; }
+.mg-tt__wheel { fill: var(--tt-ink); }
+.mg-tt__towel, .mg-tt__cup { fill: #fffaf0; stroke: #e6d9c2; stroke-width: 1.6; }
+.mg-tt__towel-fold, .mg-tt__cup-handle { fill: none; stroke: #e6d9c2; stroke-width: 1.6; }
+.mg-tt__cup-band { fill: #c4622d; opacity: .7; }
+.mg-tt__steam path { fill: none; stroke: color-mix(in srgb, var(--mg-ink-muted) 70%, transparent); stroke-width: 1.6; stroke-linecap: round; animation: mg-tt-steam 2.4s ease-in-out infinite; }
+.mg-tt__steam path:nth-child(2) { animation-delay: .8s; }
+@keyframes mg-tt-steam { 0% { opacity: 0; transform: translateY(3px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(-5px); } }
+.mg-tt[data-static] .mg-tt__steam path { animation: none; }
+.mg-tt__blush { fill: #ff8a5c; opacity: 0; transition: opacity 200ms var(--mg-ease-out); }
+.mg-tt__sweat { fill: #8fd3ff; opacity: 0; }
+.mg-tt__zzz { fill: none; stroke: var(--tt-ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+.mg-tt__legs rect { transform-box: fill-box; transform-origin: 50% 100%; }
+
+/* Faces per state. */
+.mg-tt:is([data-state="poke"], [data-state="meh"], [data-state="sleepy"], [data-fidget="stretch"]) .mg-tt__eyes { opacity: 0; }
+.mg-tt[data-state="poke"] :is(.mg-tt__squint, .mg-tt__mouth--laugh) { opacity: 1; }
+.mg-tt[data-state="poke"] .mg-tt__mouth--smile { opacity: 0; }
+.mg-tt:is([data-state="poke"], [data-state="cheer"], [data-state="happy"], [data-state="arrived"], [data-state="wave"]) .mg-tt__blush { opacity: .55; }
+.mg-tt[data-state="meh"] :is(.mg-tt__meh, .mg-tt__mouth--flat, .mg-tt__sweat) { opacity: 1; }
+.mg-tt[data-state="meh"] .mg-tt__mouth--smile { opacity: 0; }
+.mg-tt:is([data-state="sleepy"], [data-fidget="stretch"]) .mg-tt__shut { opacity: 1; }
+.mg-tt[data-state="sleepy"] .mg-tt__mouth--smile { opacity: 0; }
+.mg-tt[data-state="sleepy"] .mg-tt__mouth--open { opacity: 1; transform: translate(0, 1px) scale(.55); transform-box: fill-box; transform-origin: center; }
+.mg-tt[data-state="sleepy"] .mg-tt__zzz { opacity: 1; }
+.mg-tt[data-fidget="stretch"] .mg-tt__mouth--smile { opacity: 0; }
+.mg-tt[data-fidget="stretch"] .mg-tt__mouth--open { opacity: 1; }
+.mg-tt[data-state="cheer"] :is(.mg-tt__eyes, .mg-tt__mouth--smile) { opacity: 0; }
+.mg-tt[data-state="cheer"] :is(.mg-tt__joy, .mg-tt__mouth--laugh) { opacity: 1; }
+.mg-tt[data-state="listening"] .mg-tt__look { transform: translate(-2.2px, 1.8px); }
+
+/* Arms per state (they swing from the shoulder: left raises with +deg, right with −deg). */
+.mg-tt:is([data-state="cheer"]) .mg-tt__arm--left { transform: rotate(90deg); transition: transform 180ms var(--mg-ease-out); }
+.mg-tt:is([data-state="cheer"]) .mg-tt__arm--right { transform: rotate(-45deg); transition: transform 180ms var(--mg-ease-out); }
+.mg-tt[data-state="meh"] .mg-tt__arm--left { transform: rotate(-12deg); transition: transform 300ms var(--mg-ease-out); }
+.mg-tt[data-state="meh"] .mg-tt__arm--right { transform: rotate(62deg); transition: transform 300ms var(--mg-ease-out); }
+.mg-tt[data-state="sleepy"] .mg-tt__arm--right { transform: rotate(70deg); transition: transform 600ms var(--mg-ease-out); }
+.mg-tt[data-state="listening"] .mg-tt__arm--right { transform: rotate(40deg); transition: transform 300ms var(--mg-ease-out); }
+.mg-tt[data-state="poke"] .mg-tt__arm--left { transform: rotate(40deg); transition: transform 120ms var(--mg-ease-out); }
+.mg-tt[data-state="poke"] .mg-tt__arm--right { transform: rotate(-20deg); transition: transform 120ms var(--mg-ease-out); }
+
+/* Motion per state. */
+.mg-tt:not([data-static])[data-state="wave"] .mg-tt__arm--right { animation: mg-tt-hello 1.5s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="wave"] .mg-tt__body { animation: mg-tt-lean 1.5s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="cheer"] .mg-tt__body { animation: mg-tt-hop 760ms linear 2 both; }
+.mg-tt:not([data-static])[data-state="cheer"] :is(.mg-tt__arm--left, .mg-tt__arm--right) { animation: mg-tt-shake 380ms ease-in-out 4; }
+.mg-tt:not([data-static])[data-state="poke"] .mg-tt__body { animation: mg-tt-squish 700ms linear both; }
+.mg-tt:not([data-static])[data-state="meh"] .mg-tt__body { animation: mg-tt-sigh 2s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="meh"] .mg-tt__sweat { animation: mg-tt-sweat 2s ease-in both; }
+.mg-tt:not([data-static])[data-state="listening"] .mg-tt__body { animation: mg-tt-nod 1.3s ease-in-out infinite; }
+.mg-tt:not([data-static])[data-state="sleepy"] .mg-tt__body { animation: mg-tt-snooze 4.2s ease-in-out infinite; }
+.mg-tt:not([data-static])[data-state="sleepy"] .mg-tt__zzz path { transform-box: fill-box; transform-origin: center; animation: mg-tt-z 3s ease-out infinite; }
+.mg-tt:not([data-static])[data-state="sleepy"] .mg-tt__zzz path:nth-child(2) { animation-delay: 1.5s; }
+
+/* Idle fidgets: each replaces the breathing on the body for its length. */
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="look"] .mg-tt__look { animation: mg-tt-glance 2.6s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="look"] .mg-tt__body { animation: mg-tt-turn 2.6s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="stretch"] .mg-tt__body { animation: mg-tt-stretch 2.2s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="stretch"] .mg-tt__arm--left { animation: mg-tt-reach-l 2.2s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="stretch"] .mg-tt__arm--right { animation: mg-tt-reach-r 2.2s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="march"] .mg-tt__body { animation: mg-tt-sway 1.5s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="march"] .mg-tt__legs rect:first-child { animation: mg-tt-step 750ms ease-in-out 2; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="march"] .mg-tt__legs rect:last-child { animation: mg-tt-step 750ms ease-in-out 375ms 2 backwards; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="bob"] .mg-tt__body { animation: mg-tt-bob 1s linear both; }
+
+@keyframes mg-tt-hello { 0% { transform: none; } 15% { transform: rotate(-55deg); } 30% { transform: rotate(-20deg); } 45% { transform: rotate(-55deg); } 60% { transform: rotate(-20deg); } 75% { transform: rotate(-55deg); } 100% { transform: none; } }
+@keyframes mg-tt-lean { 0%, 100% { transform: none; } 20%, 80% { transform: rotate(3deg); } }
+@keyframes mg-tt-shake { 0%, 100% { translate: 0 0; } 50% { translate: 0 -2px; } }
+@keyframes mg-tt-squish {
+  0% { transform: none; }
+  18% { transform: scale(1.14, 0.84); }
+  42% { transform: scale(0.94, 1.08); }
+  62% { transform: scale(1.04, 0.97); }
+  80% { transform: rotate(-3deg); }
+  90% { transform: rotate(2deg); }
+  100% { transform: none; }
+}
+@keyframes mg-tt-sigh { 0% { transform: none; } 25% { transform: translateY(1.5px) scale(1.02, 0.97); } 45%, 100% { transform: translateY(2px) scale(1.03, 0.96); } }
+@keyframes mg-tt-sweat { 0% { opacity: 0; transform: translateY(-3px); } 20% { opacity: 1; transform: none; } 80% { opacity: 1; transform: translateY(5px); } 100% { opacity: 0; transform: translateY(7px); } }
+@keyframes mg-tt-nod { 0%, 100% { transform: rotate(-4deg); } 30% { transform: rotate(-4deg) translateY(1.6px); } 55% { transform: rotate(-4deg); } }
+@keyframes mg-tt-snooze { 0%, 100% { transform: rotate(3deg) scale(1, 1); } 50% { transform: rotate(3deg) scale(1.03, 0.97); } }
+@keyframes mg-tt-z { 0% { opacity: 0; transform: translate(-3px, 4px) scale(.6); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(4px, -8px) scale(1.1); } }
+@keyframes mg-tt-glance {
+  0%, 100% { transform: translate(var(--look-x, 0px), var(--look-y, 0px)); }
+  15%, 40% { transform: translate(-2.6px, -0.6px); }
+  55%, 82% { transform: translate(2.6px, -0.6px); }
+}
+@keyframes mg-tt-turn { 0%, 100% { transform: none; } 15%, 40% { transform: rotate(-2.5deg); } 55%, 82% { transform: rotate(2.5deg); } }
+@keyframes mg-tt-stretch {
+  0% { transform: none; }
+  20% { transform: scale(1.04, 0.95); }
+  45%, 65% { transform: translateY(-3px) scale(0.95, 1.08); }
+  85% { transform: scale(1.03, 0.97); }
+  100% { transform: none; }
+}
+@keyframes mg-tt-reach-l { 0%, 100% { transform: none; } 40%, 70% { transform: rotate(80deg); } }
+@keyframes mg-tt-reach-r { 0%, 100% { transform: none; } 40%, 70% { transform: rotate(-35deg); } }
+@keyframes mg-tt-sway { 0%, 100% { transform: none; } 25% { transform: rotate(-3deg); } 75% { transform: rotate(3deg); } }
+@keyframes mg-tt-step { 0%, 100% { transform: none; } 50% { transform: translateY(-4px) scaleY(0.88); } }
+@keyframes mg-tt-bob {
+  0% { transform: none; animation-timing-function: ease-out; }
+  20% { transform: scale(1.05, 0.94); animation-timing-function: cubic-bezier(.2, .8, .4, 1); }
+  45% { transform: translateY(-6px) scale(0.98, 1.03); animation-timing-function: cubic-bezier(.55, 0, .85, .45); }
+  65% { transform: scale(1.04, 0.95); }
+  100% { transform: none; }
+}
+/* ── Mouths (2026-11-15) ──────────────────────────────────────────────────────────────────────────────────────────
+   Smile: a slightly fuller curve with tiny upturned corners. Laugh: a rounded open D with a tongue instead of a hard
+   wedge. Mouths fade into each other, and the open ones pop in. Talking (reply showing), humming (an idle fidget),
+   yawning (stretch) and snoring (asleep) move the mouth itself. */
+.mg-tt__mouth { transform-box: fill-box; transform-origin: 50% 40%; transition: opacity 140ms var(--mg-ease-out); }
+.mg-tt__mouth--smile path { stroke-width: 2.7; }
+.mg-tt__mouth--smile .mg-tt__dimple { stroke-width: 1.7; }
+.mg-tt__laugh-shape { stroke: var(--tt-ink); stroke-width: 1.3; stroke-linejoin: round; }
+.mg-tt__tongue { fill: #ff7f6b; }
+.mg-tt[data-state="talking"] .mg-tt__mouth--smile { opacity: 0; }
+.mg-tt[data-state="talking"] .mg-tt__mouth--open { opacity: 1; }
+.mg-tt[data-fidget="hum"] :is(.mg-tt__eyes, .mg-tt__mouth--smile) { opacity: 0; }
+.mg-tt[data-fidget="hum"] :is(.mg-tt__joy, .mg-tt__mouth--open) { opacity: 1; }
+
+.mg-tt:not([data-static]):is([data-state="happy"], [data-state="arrived"], [data-state="cheer"], [data-state="poke"]) .mg-tt__mouth--laugh { animation: mg-tt-mouth-pop 300ms cubic-bezier(.3, 1.6, .5, 1) both; }
+.mg-tt:not([data-static])[data-state="surprised"] .mg-tt__mouth--open { animation: mg-tt-gasp 420ms cubic-bezier(.3, 1.6, .5, 1) both; }
+.mg-tt:not([data-static])[data-state="talking"] .mg-tt__mouth--open { animation: mg-tt-talk 1.1s linear infinite; }
+.mg-tt:not([data-static])[data-state="talking"] .mg-tt__body { animation: mg-tt-chatter 1.1s ease-in-out infinite; }
+.mg-tt:not([data-static])[data-state="sleepy"] .mg-tt__mouth--open { animation: mg-tt-snore 4.2s ease-in-out infinite; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="stretch"] .mg-tt__mouth--open { animation: mg-tt-yawn 2.2s ease-in-out both; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="hum"] .mg-tt__mouth--open { animation: mg-tt-hum 600ms ease-in-out 4 alternate; }
+.mg-tt:not([data-static])[data-state="idle"][data-fidget="hum"] .mg-tt__body { animation: mg-tt-sway 1.2s ease-in-out 2; }
+
+@keyframes mg-tt-mouth-pop { from { transform: scale(0.4, 0.2); } to { transform: none; } }
+@keyframes mg-tt-gasp { 0% { transform: scale(0.3); } 100% { transform: scale(1.1); } }
+/* Syllables: open, half, shut, wide, half… uneven on purpose so it reads as speech, not a metronome. */
+@keyframes mg-tt-talk {
+  0% { transform: scale(0.9, 0.35); } 12% { transform: scale(1, 0.95); } 22% { transform: scale(0.95, 0.5); }
+  32% { transform: scale(1.05, 0.25); } 44% { transform: scale(1, 0.85); } 52% { transform: scale(0.9, 0.4); }
+  64% { transform: scale(1.1, 1); } 76% { transform: scale(0.95, 0.3); } 88% { transform: scale(1, 0.7); } 100% { transform: scale(0.9, 0.35); }
+}
+@keyframes mg-tt-chatter { 0%, 100% { transform: none; } 30% { transform: translateY(-0.8px) rotate(-1deg); } 64% { transform: translateY(-1px) rotate(1deg); } }
+@keyframes mg-tt-snore { 0%, 100% { transform: translate(0, 1px) scale(0.4); } 50% { transform: translate(0, 1px) scale(0.7); } }
+@keyframes mg-tt-yawn { 0%, 100% { transform: scale(0.5, 0.4); } 20% { transform: scale(0.8, 0.9); } 45%, 65% { transform: scale(1.1, 1.45); } 85% { transform: scale(0.7, 0.5); } }
+@keyframes mg-tt-hum { from { transform: scale(0.55, 0.45); } to { transform: scale(0.7, 0.75); } }
+/* Reduced motion, from the system or the app's own setting: still, with the expression changes kept. */
+:root[data-mg-reduced="true"] .mg-tt, :root[data-mg-reduced="true"] .mg-tt * { animation: none !important; transition: none !important; }
+:root[data-mg-reduced="true"] :is(.mg-in__word, .mg-in__actions > *) { animation: none; }
+:root[data-mg-reduced="true"] .mg-splash[data-phase="leave"] { animation-duration: 200ms; }
+:root[data-mg-reduced="true"] .mg-splash * { transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .mg-tt, .mg-tt * { animation: none !important; transition: none !important; }
+  :is(.mg-in__word, .mg-in__actions > *) { animation: none; }
+  .mg-splash[data-phase="leave"] { animation-duration: 200ms; }
+  .mg-splash *, .mg-splash *::before { transition-duration: 1ms !important; transition-delay: 0ms !important; }
+}
+
+
+/* The splash's wordmark signs off the settings: the white artwork used as a mask and filled with the quiet ink of
+   secondary text, so it reads on the light and the dark sheet alike without competing with the rows above. */
+.mg-settings__wordmark { display: block; width: 104px; aspect-ratio: 984 / 234; background: var(--mg-ink-subtle);
+  -webkit-mask: url("/splash/wordmark-white-clean.png") center / contain no-repeat; mask: url("/splash/wordmark-white-clean.png") center / contain no-repeat; }
+
+/* 用我的位置: the one quick reply that does something first, so it carries a pin and the accent ink. */
+.mg .mg-reply-option--locate { justify-content: flex-start; gap: 6px; color: var(--mg-ink); background: color-mix(in srgb, var(--mg-accent) 26%, var(--mg-bg-page)); }
+.mg .mg-reply-option--locate:disabled { opacity: 0.6; }
+
+/* The version under the wordmark: the same quiet ink, smaller, in even-width figures. */
+.mg-settings__version { margin-top: 6px; font-size: 11px; line-height: 14px; color: var(--mg-ink-subtle); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+.mg-settings__close { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; padding: 16px; }
+.mg-settings__close-title { margin: 0; font-size: 16px; font-weight: 600; color: var(--mg-danger); }
+.mg-settings__close-actions { display: flex; gap: 8px; justify-content: flex-end; }
+.mg-settings__close-go:not(:disabled) { background: var(--mg-danger); color: #fff; }
+.mg-legal { max-width: 640px; margin: 0 auto; }
+.mg-legal h2 { margin: 24px 0 8px; font-size: 16px; line-height: 24px; font-weight: 600; color: var(--mg-ink); }
+.mg-legal p, .mg-legal li { margin: 0 0 8px; font-size: 14px; line-height: 22px; color: var(--mg-ink-muted); }
+.mg-legal ul { margin: 0 0 8px; padding-left: 20px; }
+.mg-legal a { color: var(--mg-ink); text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+
+/* 团团 sitting on the chat composer (ComposerPet.tsx): his feet just over the bar's top edge, at the right. */
+.mg-composer-dock { position: relative; }
+.mg-composer-dock > .mg-composer { position: relative; z-index: 1; }
+/* While 团团 works on a reply: a soft mango light sweeps along the composer's top edge. */
+.mg-composer.is-loading { position: relative; overflow: hidden; }
+.mg-composer.is-loading::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, var(--mg-mango), transparent) no-repeat; background-size: 45% 100%;
+  animation: mg-composer-load 1.4s ease-in-out infinite; }
+@keyframes mg-composer-load { from { background-position: -60% 0; } to { background-position: 160% 0; } }
+@media (prefers-reduced-motion: reduce) { .mg-composer.is-loading::before { animation: none; background-size: 100% 100%; opacity: .5; } }
+.mg-composer-pet { position: absolute; z-index: 2; right: 22px; bottom: calc(100% - 3px); width: 52px; pointer-events: none; }
+.mg-composer-pet .mg-tt { --mango-shadow: transparent; }
+/* He can be tapped where he stands, but not while he is away or ducked behind the bar. */
+.mg-composer-pet .mg-tt { pointer-events: auto; }
+.mg-composer-pet:is(.is-away, .is-tucked) .mg-tt { pointer-events: none; }
+/* Off at work in the thread while the reply is worked on (PlanningActivity), back when it starts to show. */
+.mg-composer-pet { transition: opacity .3s var(--mg-ease-out, ease-out), transform .3s var(--mg-ease-out, ease-out); }
+.mg-composer-pet.is-away { opacity: 0; transform: translateY(-10px) scale(.9); }
+/* Reading back up the thread: he ducks behind the composer (under it, so the bar hides his body) and peeks over the
+   edge. Going under happens at once; coming back up, he stays under the bar until he has risen clear of it. */
+.mg-composer-pet { transition: opacity .3s var(--mg-ease-out, ease-out), transform .3s var(--mg-ease-out, ease-out), z-index 0s linear .3s; }
+.mg-composer-pet.is-tucked { z-index: 0; transform: translateY(26px); transition: opacity .3s var(--mg-ease-out, ease-out), transform .3s var(--mg-ease-out, ease-out), z-index 0s; }
+.mg-composer-pet.is-away.is-tucked { transform: translateY(26px) scale(.9); }
+
+/* ── Page primitives (Screen.tsx) ─────────────────────────────────────────────────────────────────────────────
+   Every screen is one column on one of two grounds: warm white for conversation and content, mango cream for
+   grouped lists of white cards. Its top bar, scrolling body and dock are spaced here once, not screen by screen. */
+.mg-page { position: relative; display: flex; flex-direction: column; overflow: hidden; background: var(--mg-bg-page); color: var(--mg-ink); }
+.mg-page--sheet { background: var(--mg-bg-sheet); }
+.mg-page > .mg-topbar { flex: none; padding-top: 12px; }
+.mg-topbar__title { margin: 0; font-size: 16px; line-height: 20px; font-weight: 600; color: var(--mg-ink); }
+.mg-page__body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 8px 16px 32px; }
+.mg-page__dock { flex: none; padding: 10px 16px calc(24px + env(safe-area-inset-bottom, 0px)); }
+/* First-run onboarding (/welcome): a mango block on top holds the dots, 以后再说, the question and a moving 团团;
+   the sheet below lifts over it and its options share the leftover height, so no screen ends in blank space.
+   A new question slides in from the right, 上一题 from the left, and the options rise one after another. */
+.mg-welcome { background: var(--mg-accent); }
+.mg-welcome__hero { position: relative; flex: none; padding: calc(14px + env(safe-area-inset-top, 0px)) 22px 60px; color: var(--mg-on-accent); }
+.mg-welcome__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.mg-welcome__dots { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.mg-welcome__dots li { width: 8px; height: 8px; border-radius: 8px; background: color-mix(in srgb, var(--mg-on-accent) 22%, transparent); transition: width var(--mg-dur-sheet) var(--mg-ease-out), background-color var(--mg-dur-base); }
+.mg-welcome__dots li[data-on] { width: 22px; background: var(--mg-on-accent); }
+.mg-welcome__later { appearance: none; border: 0; padding: 8px 2px; background: none; font: inherit; font-size: 15px; color: color-mix(in srgb, var(--mg-on-accent) 72%, transparent); cursor: pointer; }
+.mg-welcome__ask { padding-right: 104px; }
+.mg-welcome__ask p { margin: 22px 0 4px; font-size: 15px; line-height: 22px; color: color-mix(in srgb, var(--mg-on-accent) 72%, transparent); }
+.mg-welcome__ask h1 { margin: 0; font-size: 28px; line-height: 38px; font-weight: 800; letter-spacing: -0.01em; text-wrap: balance; }
+.mg-welcome__bot { position: absolute; right: 18px; bottom: 30px; display: grid; place-items: center; width: 96px; height: 96px; border-radius: 28px; background: var(--mg-mango-cream); box-shadow: 0 10px 24px rgba(74, 50, 16, 0.18); transform: rotate(6deg); }
+.mg-welcome__panel { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 18px; margin-top: -36px; padding: 22px 20px 8px; overflow-y: auto; overscroll-behavior: contain; border-radius: 30px 30px 0 0; background: var(--mg-bg-page); }
+.mg-welcome__part { display: flex; flex-direction: column; flex: 1 1 0; min-height: 0; }
+.mg-welcome__prompt { flex: none; margin: 0 0 10px; font-size: 14px; line-height: 20px; font-weight: 600; color: var(--mg-ink-muted); }
+.mg-welcome__options { flex: 1 1 0; min-height: 0; display: grid; grid-auto-rows: minmax(76px, 1fr); gap: 10px; }
+.mg-welcome__option { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-width: 0; padding: 8px; border: 2px solid transparent; border-radius: 22px; background: var(--mg-fill-100); font: inherit; color: var(--mg-ink); cursor: pointer; transition: border-color var(--mg-dur-base) var(--mg-ease-out), background-color var(--mg-dur-base) var(--mg-ease-out); }
+.mg-welcome__option b { font-size: 16px; line-height: 22px; font-weight: 600; text-align: center; }
+.mg-welcome__option small { font-size: 13px; line-height: 18px; color: var(--mg-ink-muted); text-align: center; }
+.mg-welcome__icon { font-size: 36px; line-height: 1; transition: transform var(--mg-dur-release) var(--mg-ease-spring); }
+.mg-welcome__option.is-on { border-color: var(--mg-mango); background: color-mix(in srgb, var(--mg-accent) 26%, var(--mg-bg-page)); }
+.mg-welcome__option.is-on .mg-welcome__icon { transform: scale(1.18) rotate(-6deg); }
+.mg-welcome__note { flex: 1; min-height: 180px; width: 100%; padding: 16px 18px; border: 2px solid transparent; border-radius: 22px; outline: 0; resize: none; background: var(--mg-fill-100); font: inherit; font-size: 16px; line-height: 26px; color: var(--mg-ink); transition: border-color var(--mg-dur-base), background-color var(--mg-dur-base); }
+.mg-welcome__note::placeholder { color: var(--mg-ink-subtle); }
+.mg-welcome__note:focus { border-color: var(--mg-accent); background: var(--mg-bg-page); }
+.mg-welcome__error { flex: none; display: grid; gap: 8px; }
+.mg-welcome__foot { flex: none; display: flex; gap: 10px; padding: 12px 20px calc(24px + env(safe-area-inset-bottom, 0px)); background: var(--mg-bg-page); }
+.mg-welcome__back, .mg-welcome__next { appearance: none; height: 54px; border: 0; border-radius: 18px; font: inherit; font-size: 17px; font-weight: 600; cursor: pointer; }
+.mg-welcome__back { padding: 0 22px; background: var(--mg-fill-100); color: var(--mg-ink); }
+.mg-welcome__next { flex: 1; background: var(--mg-ink); color: var(--mg-bg-page); }
+.mg-welcome__foot button:disabled, .mg-welcome__later:disabled { opacity: 0.5; cursor: default; }
+@keyframes mg-welcome-from-right { from { opacity: 0; transform: translateX(36px); } }
+@keyframes mg-welcome-from-left { from { opacity: 0; transform: translateX(-36px); } }
+@keyframes mg-welcome-rise { from { opacity: 0; transform: translateY(14px) scale(0.98); } }
+.mg-welcome__ask[data-dir="next"], .mg-welcome__panel[data-dir="next"] { animation: mg-welcome-from-right 420ms var(--mg-ease-out) both; }
+.mg-welcome__ask[data-dir="back"], .mg-welcome__panel[data-dir="back"] { animation: mg-welcome-from-left 420ms var(--mg-ease-out) both; }
+.mg-welcome__option { animation: mg-welcome-rise 460ms var(--mg-ease-out) both; animation-delay: calc(var(--i, 0) * 35ms + 60ms); }
+@media (prefers-reduced-motion: reduce) { .mg-welcome__ask, .mg-welcome__panel, .mg-welcome__option { animation: none; } }
+@media (min-width: 768px) {
+  .mg-welcome__hero, .mg-welcome__panel, .mg-welcome__foot { width: 100%; max-width: 560px; margin-inline: auto; }
+}
+/* Chat: the thread fills the whole screen and scrolls under the head (title, tags, find) and the dock.
+   ChatScreen measures both into --chat-head / --chat-foot. Each frosts what passes behind it: nearly clear
+   on the side facing the messages, blurrier and more solid toward the screen edge, reaching --chat-fade
+   past its own box so the edge never reads as a cut. --chat-pet keeps the last message clear of 团团,
+   who perches above the composer. */
+.mg-chat-overlay { --chat-head: 64px; --chat-foot: 88px; --chat-fade: 24px; --chat-pet: 48px; --chat-head-bg: var(--mg-bg-page); }
+.mg-chat-overlay:is(.is-readonly, .is-welcome) { --chat-pet: 0px; }
+.mg-chat-overlay > .mg-thread { position: absolute; inset: 0; z-index: 1; overflow-y: auto; overscroll-behavior: contain;
+  padding-top: calc(var(--chat-head) + 16px); padding-bottom: calc(var(--chat-foot) + var(--chat-pet) + 12px);
+  scroll-padding-top: calc(var(--chat-head) + 8px); scroll-padding-bottom: calc(var(--chat-foot) + var(--chat-pet)); }
+.mg-chat-head { position: absolute; top: 0; left: 0; right: 0; z-index: 3; }
+.mg-chat-head > .mg-topbar { padding-top: 12px; }
+.mg-chat-overlay > .mg-page__dock { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; }
+.mg-chat-head > *, .mg-chat-overlay > .mg-page__dock > * { position: relative; z-index: 1; }
+.mg-chat-head::before, .mg-chat-overlay > .mg-page__dock::before {
+  content: ""; position: absolute; left: 0; right: 0; z-index: 0; pointer-events: none;
+  background: var(--mg-glass); background: color-mix(in srgb, var(--mg-bg-page) 82%, transparent);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+}
+.mg-chat-head::before { background: var(--mg-glass); background: color-mix(in srgb, var(--chat-head-bg) 82%, transparent); top: 0; bottom: calc(-1 * var(--chat-fade));
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - var(--chat-fade)), rgba(0,0,0,.45) calc(100% - var(--chat-fade) * .45), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - var(--chat-fade)), rgba(0,0,0,.45) calc(100% - var(--chat-fade) * .45), transparent 100%); }
+.mg-chat-overlay > .mg-page__dock::before { bottom: 0; top: calc(-1 * var(--chat-fade));
+  -webkit-mask-image: linear-gradient(to top, #000 0, #000 calc(100% - var(--chat-fade)), rgba(0,0,0,.45) calc(100% - var(--chat-fade) * .45), transparent 100%);
+  mask-image: linear-gradient(to top, #000 0, #000 calc(100% - var(--chat-fade)), rgba(0,0,0,.45) calc(100% - var(--chat-fade) * .45), transparent 100%); }
+@media (prefers-reduced-transparency: reduce) {
+  .mg-chat-head::before, .mg-chat-overlay > .mg-page__dock::before { top: 0; bottom: 0; background: var(--mg-bg-page);
+    -webkit-backdrop-filter: none; backdrop-filter: none; -webkit-mask-image: none; mask-image: none; }
+  .mg-chat-head::before { background: var(--chat-head-bg); }
+}
+:root[data-mg-opaque="true"] :is(.mg-chat-head, .mg-chat-overlay > .mg-page__dock)::before { top: 0; bottom: 0; background: var(--mg-bg-page);
+  -webkit-backdrop-filter: none; backdrop-filter: none; -webkit-mask-image: none; mask-image: none; }
+:root[data-mg-opaque="true"] .mg-chat-head::before { background: var(--chat-head-bg); }
+
+/* Type steps used on pages: one big title, a lede under it, small notes. */
+.mg-h1 { margin: 0; font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.5px; color: var(--mg-ink); }
+.mg-h2 { margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--mg-ink); }
+.mg-lede { margin: 0; font-size: 13px; line-height: 18px; color: var(--mg-ink-muted); }
+.mg-note { margin: 0; font-size: 13px; line-height: 20px; color: var(--mg-ink-muted); }
+.mg-note--danger { color: var(--mg-danger); }
+.mg-ellipsis { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* A quiet card on the page ground, and the warm one that carries what matters now. */
+.mg-card { border-radius: var(--mg-radius-card); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); padding: 16px; }
+.mg-card--warm { background: var(--mg-emphasis); color: var(--mg-on-emphasis); box-shadow: none; }
+.mg-card--quiet { background: var(--mg-fill-100); box-shadow: none; }
+
+/* A one-line text field in the composer's shape. */
+.mg-field { display: block; width: 100%; height: 48px; padding: 0 18px; border: 0; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); color: var(--mg-ink); font: inherit; font-size: 16px; outline: 0; transition: box-shadow var(--mg-dur-fast) var(--mg-ease-out), background-color var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-field::placeholder { color: var(--mg-ink-subtle); }
+.mg .mg-field:focus-visible { outline: 0; background: var(--mg-surface); box-shadow: 0 0 0 2px var(--mg-accent); }
+.mg-field--small { width: 76px; height: 40px; padding: 0 12px; text-align: center; font-variant-numeric: tabular-nums; }
+
+/* A glass pill link in the top bar (行程画布). */
+.mg-pill-link { height: var(--mg-size-control); padding: 0 16px; border-radius: var(--mg-radius-pill); display: inline-flex; align-items: center; gap: 8px; background: var(--mg-glass); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); box-shadow: var(--mg-shadow-float); font-size: 14px; font-weight: 600; color: var(--mg-ink); }
+
+/* A row of chips that scrolls sideways. */
+.mg-chip-row { flex: none; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 2px 16px 16px; margin: 0 -16px; }
+.mg-chip-row::-webkit-scrollbar { display: none; }
+/* Trip tags under the chat title: one line that scrolls sideways, never wraps. */
+.mg-trip-tags { flex: none; display: flex; gap: 6px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; margin: 0; padding: 6px 16px 2px; list-style: none; }
+.mg-trip-tags::-webkit-scrollbar { display: none; }
+.mg .mg-trip-tag { flex: none; max-width: none; padding: 0 12px; font-size: 13px; white-space: nowrap; }
+.mg .mg-trip-tag.is-static { display: inline-flex; align-items: center; cursor: default; }
+.mg .mg-trip-tag:disabled { opacity: .55; cursor: default; }
+
+/* Nothing here yet (EmptyState). */
+.mg-empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 72px 32px; }
+.mg-empty--fill { flex: 1; justify-content: center; padding-bottom: 96px; }
+.mg-empty .mg-tt { margin-bottom: 10px; --mango-shadow: transparent; }
+.mg-empty__title { margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; color: var(--mg-ink); }
+.mg-empty__hint { margin: 0; max-width: 280px; font-size: 14px; line-height: 21px; color: var(--mg-ink-muted); text-wrap: pretty; }
+.mg-empty__action { margin-top: 14px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+
+/* 今天 (TodayScreen): the next stop on a warm card, then the day as a checklist. */
+.mg-today__head { display: flex; align-items: flex-end; gap: 12px; padding: 12px 0 16px; }
+.mg-today__head > div { flex: 1; min-width: 0; }
+.mg-today__next { display: flex; flex-direction: column; gap: 14px; padding: 18px; }
+.mg-today__next-label { font-size: 12px; line-height: 16px; opacity: 0.72; }
+.mg-today__next-name { font-size: 24px; line-height: 30px; font-weight: 700; letter-spacing: -0.3px; }
+.mg-today__next-sub { font-size: 14px; line-height: 20px; opacity: 0.72; }
+.mg-today__row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.mg-today__weather { margin-top: 12px; display: flex; align-items: center; gap: 12px; padding: 12px 8px 12px 16px; font-size: 14px; line-height: 20px; }
+.mg-today__weather > div { flex: 1; min-width: 0; }
+.mg-today__weather b { display: block; font-weight: 600; }
+.mg-today__weather p { margin: 2px 0 0; color: var(--mg-ink-muted); }
+.mg-today__list { display: flex; flex-direction: column; }
+.mg-today__item { appearance: none; border: 0; background: none; font: inherit; color: inherit; text-align: left; display: flex; align-items: center; gap: 12px; padding: 10px 0; }
+.mg-today__item:disabled { cursor: default; }
+.mg-today__tick { flex: none; width: 26px; height: 26px; border-radius: var(--mg-radius-pill); display: grid; place-items: center; background: var(--mg-accent); color: var(--mg-on-accent); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; transition: background-color var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-today__item span:nth-child(2) { flex: 1; min-width: 0; font-size: 16px; line-height: 22px; }
+.mg-today__item time { font-size: 12px; color: var(--mg-ink-muted); font-variant-numeric: tabular-nums; }
+.mg-today__item[aria-pressed="true"] .mg-today__tick { background: var(--mg-fill-200); color: var(--mg-ink-muted); }
+.mg-today__item[aria-pressed="true"] span:nth-child(2) { color: var(--mg-ink-muted); text-decoration: line-through; }
+.mg-today__tools { display: flex; flex-direction: column; gap: 12px; padding-top: 20px; }
+.mg-today__delay { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; }
+
+/* 发现 (DiscoverScreen): a photograph, a name, and the two things to do with it. */
+.mg-discover__head { flex: none; padding: 8px 16px 14px; display: flex; flex-direction: column; gap: 14px; }
+.mg-discover__list { display: flex; flex-direction: column; gap: 14px; padding-top: 0; }
+.mg-place-card { padding: 0; overflow: hidden; }
+.mg-place-card__photo { display: block; width: 100%; height: 168px; object-fit: cover; }
+.mg-place-card__foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 14px 12px 14px 16px; }
+.mg-place-card__foot > a { min-width: 0; flex: 1; }
+.mg-place-card__actions { flex: none; display: flex; align-items: center; gap: 4px; }
+.mg-heart.is-on { color: var(--mg-danger); }
+.mg-heart.is-on svg { fill: currentColor; }
+
+/* 对话里的行程卡 (ChatScreen): one big card, the whole card opens the canvas; no buttons on it. */
+.mg-trip-preview { display: block; flex: none; width: 100%; border-radius: 22px; overflow: hidden; background: var(--mg-surface); color: var(--mg-ink); box-shadow: var(--mg-shadow-float); text-decoration: none; transition: box-shadow var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-trip-preview:hover { box-shadow: var(--mg-shadow-popover); }
+.mg-trip-preview:focus-visible { outline: 2px solid var(--mg-accent); outline-offset: 3px; }
+.mg-trip-preview__photos { position: relative; height: 112px; display: grid; place-items: center; overflow: hidden; background: var(--mg-mango-cream); color: color-mix(in srgb, var(--mg-mango-deep) 60%, transparent); }
+.mg-trip-preview__photos--0 { height: 64px; }
+.mg-trip-preview__photos img { position: absolute; top: 14px; width: 38%; height: 84px; object-fit: cover; border: 4px solid #fff; box-shadow: var(--mg-shadow-float); pointer-events: none; }
+.mg-trip-preview__photos img:nth-child(1) { left: 5%; rotate: -4deg; }
+.mg-trip-preview__photos img:nth-child(2) { left: 31%; top: 18px; rotate: 3deg; z-index: 1; }
+.mg-trip-preview__photos img:nth-child(3) { left: 57%; top: 10px; rotate: -1.5deg; }
+.mg-trip-preview__photos--2 img:nth-child(2) { left: 40%; }
+.mg-trip-preview__photos--1 img:nth-child(1) { left: 31%; }
+.mg-trip-preview__badge { position: absolute; right: 12px; top: 12px; z-index: 3; padding: 5px 11px; border-radius: 999px; background: var(--mg-ink); color: var(--mg-bg-page); font-size: 12px; line-height: 16px; font-weight: 500; }
+.mg-trip-preview__badge.is-saved { background: var(--mg-leaf); color: #fff; }
+.mg-trip-preview__body { padding: 12px 16px 4px; }
+.mg-trip-preview h2 { margin: 0; font-size: 18px; line-height: 25px; font-weight: 700; letter-spacing: -0.2px; }
+.mg-trip-preview__meta { margin: 1px 0 6px; font-size: 12px; color: var(--mg-ink-muted); }
+.mg-trip-preview__day { display: flex; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed var(--mg-hairline); }
+.mg-trip-preview__dayn { flex: none; width: 44px; white-space: nowrap; font-size: 13px; line-height: 20px; font-weight: 700; color: var(--mg-mango-deep); }
+.mg-trip-preview__dayn small { display: none; overflow: hidden; text-overflow: ellipsis; font-size: 11px; font-weight: 400; color: var(--mg-ink-subtle); }
+.mg-trip-preview__line { flex: 1; min-width: 0; display: flex; flex-wrap: nowrap; align-items: center; overflow: hidden; font-size: 13px; line-height: 20px; -webkit-mask: linear-gradient(90deg, #000 85%, transparent); mask: linear-gradient(90deg, #000 85%, transparent); }
+.mg-trip-preview__line span { display: inline-flex; align-items: center; white-space: nowrap; }
+.mg-trip-preview__line span + span::before { content: ""; width: 14px; margin: 0 5px; border-top: 1.4px dashed color-mix(in srgb, var(--mg-mango-deep) 55%, transparent); }
+.mg-trip-preview__line .is-more, .mg-trip-preview__line em { font-style: normal; color: var(--mg-ink-subtle); }
+.mg-trip-preview__count { flex: none; font-size: 12px; color: var(--mg-ink-subtle); font-variant-numeric: tabular-nums; }
+.mg-trip-preview__more { margin: 0 0 6px; font-size: 13px; color: var(--mg-ink-muted); }
+.mg-trip-preview__open { display: flex; justify-content: center; align-items: center; gap: 6px; margin: 0; padding: 9px 0; border-top: 1px solid var(--mg-hairline); font-size: 12px; color: var(--mg-ink-muted); }
+.mg-trip-preview__open span { font-size: 18px; line-height: 1; color: var(--mg-mango-deep); }
+/* The two replies under the card sit on the traveller's side of the chat. */
+.mg-trip-replies { align-self: stretch; justify-content: flex-end; }
+.mg .mg-reply-option--main { color: var(--mg-on-emphasis); background: var(--mg-emphasis); font-weight: 600; }
+.mg-trip-note { margin: 0; font-size: 13px; line-height: 20px; color: var(--mg-ink-muted); }
+.mg-discover__list > * { flex: none; }
+
+/* ── Sheet pages and panels (分享, 地点详情, 推荐卡) ────────────────────────────────────────────── */
+.mg-page--scrim { background: var(--mg-fill-100); }
+.mg-sheet__title { font-size: 16px; line-height: 20px; font-weight: 600; }
+.mg-sheet__foot { display: flex; gap: 8px; padding: 12px 16px calc(24px + env(safe-area-inset-bottom, 0px)); background: var(--mg-bg-sheet); }
+.mg-sheet__body > .mg-card { margin-top: 12px; }
+.mg-stack { display: flex; flex-direction: column; gap: 16px; }
+.mg-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mg-row--between { justify-content: space-between; }
+.mg-btn--small { height: 32px; padding: 0 14px; font-size: 13px; }
+.mg-prose { margin: 0; font-size: 15px; line-height: 24px; white-space: pre-wrap; text-wrap: pretty; }
+.mg-link { font-size: 13px; text-decoration: underline; text-underline-offset: 3px; color: var(--mg-ink-muted); }
+/* A select or a few lines of text, in the same quiet fill as the one-line field. */
+.mg-input { display: block; width: 100%; border: 0; border-radius: var(--mg-radius-item); background: var(--mg-fill-100); padding: 11px 14px; color: var(--mg-ink); font: inherit; font-size: 14px; line-height: 20px; outline: 0; transition: box-shadow var(--mg-dur-fast) var(--mg-ease-out); }
+textarea.mg-input { resize: vertical; min-height: 84px; }
+.mg .mg-input:focus-visible { outline: 0; box-shadow: 0 0 0 2px var(--mg-accent); }
+.mg-input--bare { width: auto; padding: 0; background: none; border-radius: 0; }
+/* The invitation link: a read-only address and its one button, in one pill. */
+.mg-linkbar { display: flex; align-items: center; gap: 8px; margin-top: 12px; padding: 6px 6px 6px 18px; border-radius: var(--mg-radius-pill); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); }
+.mg-linkbar input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; color: var(--mg-ink-muted); font: inherit; font-size: 14px; }
+.mg-linkbar .mg-btn { height: 36px; font-size: 14px; }
+
+/* 地点详情 */
+.mg-place__photo { margin: 0; }
+.mg-place__photo img { display: block; width: 100%; border-radius: var(--mg-radius-card); }
+.mg-place__photo figcaption { margin-top: 6px; font-size: 11px; line-height: 16px; color: var(--mg-ink-subtle); }
+.mg-place__photo figcaption a { text-decoration: underline; }
+
+/* 分享: a companion's note, and a finished poster. */
+.mg-comment__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; }
+.mg-comment__head time { color: var(--mg-ink-subtle); font-variant-numeric: tabular-nums; }
+.mg-comment .mg-prose { margin: 8px 0 10px; font-size: 14px; line-height: 22px; }
+.mg-poster img { display: block; width: 100%; border-radius: var(--mg-radius-item); }
+.mg-poster details { margin-top: 12px; font-size: 13px; line-height: 22px; color: var(--mg-ink-muted); }
+.mg-poster summary, .mg-evidence summary, .mg-feas summary { cursor: pointer; }
+.mg-poster .mg-row { margin-top: 12px; }
+
+/* 参考资料 (EvidenceView): folded away under a reply or a place. */
+.mg-evidence { max-width: 100%; font-size: 12px; line-height: 18px; color: var(--mg-ink-muted); }
+.mg-evidence p { margin: 8px 0; }
+.mg-evidence a { display: block; padding: 4px 0; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+/* 推荐地点卡 (RecommendationShelf): one place at a time, swiped sideways. */
+.mg-reco { width: 92%; max-width: 440px; padding: 0; overflow: hidden; }
+.mg-reco__face { padding: 14px 16px 12px; touch-action: pan-y; }
+.mg-reco__face h2 { margin: 0; font-size: 21px; line-height: 28px; font-weight: 700; letter-spacing: -0.2px; }
+.mg-reco__reasons { margin: 10px 0 0; padding-left: 18px; font-size: 13px; line-height: 20px; color: var(--mg-ink-muted); }
+.mg-reco__photo { display: block; width: 100%; height: 170px; object-fit: cover; border-radius: var(--mg-radius-item); margin-top: 12px; }
+.mg-reco__text { margin: 10px 0 0; font-size: 14px; line-height: 22px; }
+.mg-reco__face > .mg-row { margin-top: 12px; }
+.mg-reco__nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 12px 12px; }
+
+/* 同行的人保存了新版本 (ConflictPanel). */
+.mg-conflict { margin: 8px 16px; font-size: 14px; line-height: 22px; }
+.mg-conflict p { margin: 0 0 6px; }
+.mg-conflict ul { margin: 0 0 6px; padding-left: 18px; }
+.mg-conflict .mg-row { margin-top: 10px; }
+
+/* 个人主页: the page scrolls as a whole, unlike the other screens. */
+.mg-page.mgs-profile { overflow-x: hidden; overflow-y: auto; }
+.mg-profile__body { flex: 1; display: flex; flex-direction: column; padding: 0 16px 32px; }
+.mg-profile__name { margin-top: 8px; font-size: 20px; line-height: 26px; font-weight: 700; letter-spacing: -0.2px; }
+.mg-profile__count { min-height: 18px; }
+.mg-profile__trips > h2 { margin: 16px 4px 0; }
+.mg-profile__trips > .mg-note { margin: 8px 4px 0; }
+.mg-profile__stack { margin-top: 24px; } /* the same 24px as under the card, down to the list below */
+.mg-profile__rest > .mg-group { margin-top: 24px; }
+/* Native ticks and radios take the mango accent rather than the system blue. */
+.mg :is(input[type="checkbox"], input[type="radio"]) { accent-color: var(--mg-accent); }
+
+/* ── 首页欢迎态 (ChatScreen · HomeWelcome) ─────────────────────────────────────────────────────────────────────
+   Shown inside the chat thread while the conversation is empty: 团团 and the question as a masthead on the left,
+   then the trip to pick up again and real places to look at. Collapses in place as soon as the first message sends. */
+.mg-home__me { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--mg-radius-pill); background: var(--mg-mango-cream); box-shadow: var(--mg-shadow-float); }
+.mg-home__welcome { min-height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 24px; margin: -16px -16px 0; padding: 0 24px 64px; }
+/* The big question: two heavy lines; the second line's keyword turns mango, the colour sweeping in left to right. */
+.mg-home__poster { margin: 0; font-size: 56px; line-height: 66px; font-weight: 900; letter-spacing: -0.03em; color: var(--mg-ink); animation: mg-rise 600ms var(--mg-ease-out) backwards; }
+.mg-home__mark { background: linear-gradient(90deg, var(--mg-mango) 50%, var(--mg-ink) 50%) 100% 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: mg-home-paint 700ms var(--mg-ease-out) 380ms forwards; }
+@keyframes mg-home-paint { to { background-position: 0 0; } }
+/* Examples: one row of small pills that slides sideways. */
+.mg-home__examples { display: flex; gap: 8px; margin: 0 -24px; padding: 0 24px; overflow-x: auto; scrollbar-width: none; }
+.mg-home__examples::-webkit-scrollbar { display: none; }
+.mg-home__example { flex: none; height: 36px; padding: 0 14px; border: 0; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); font: inherit; font-size: 14px; font-weight: 500; white-space: nowrap; color: var(--mg-ink); cursor: pointer; animation: mg-rise 500ms var(--mg-ease-out) backwards; animation-delay: calc(var(--i, 0) * 45ms + 160ms); }
+.mg-home__example--go { background: var(--mg-ink); color: var(--mg-bg-page); }
+/* The top bar's mode switch: a small centred pill whose mango thumb springs across. */
+.mg-home-mode { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; width: 232px; padding: 3px; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); }
+.mg-home-mode__thumb { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: var(--mg-radius-pill); background: var(--mg-accent); box-shadow: 0 2px 8px rgba(255, 178, 31, 0.35); transition: transform 500ms var(--mg-ease-spring), background-color var(--mg-dur-base), box-shadow var(--mg-dur-base); }
+.mg-home-mode.is-auto .mg-home-mode__thumb { background: color-mix(in srgb, var(--mg-accent) 45%, var(--mg-bg-page)); box-shadow: inset 0 0 0 1.5px var(--mg-accent); }
+.mg-home-mode[data-mode="stay"] .mg-home-mode__thumb { transform: translateX(100%); }
+.mg-home-mode button { position: relative; z-index: 1; height: 34px; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: var(--mg-ink-muted); cursor: pointer; transition: color var(--mg-dur-base); }
+.mg-home-mode button[aria-checked="true"] { color: var(--mg-on-accent); }
+/* On the home page 团团 sits bigger on the composer, dressed for the mode. */
+.is-welcome .mg-composer-pet { width: 92px; right: 24px; bottom: calc(100% - 6px); }
+.mg-home__label-row { display: flex; align-items: baseline; justify-content: space-between; padding-right: 20px; }
+.mg-home__label { margin: 0; padding: 0 24px 10px; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--mg-ink-muted); }
+.mg-home__more { font-size: 13px; line-height: 18px; color: var(--mg-ink-muted); padding: 0 4px; }
+
+/* A row of things pushed sideways (the hotel finder's other hotels). */
+.mg-home__shelf { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding: 0 16px 6px; scroll-snap-type: x proximity; scroll-padding-left: 16px; }
+.mg-home__shelf::-webkit-scrollbar { display: none; }
+/* 「帮我挑几家好酒店」面板：城市、预算、入住 → 飞猪挑出的酒店 → 交给团团排。 */
+.mg-stay__form { margin: 0 16px; padding: 14px; border-radius: var(--mg-radius-card); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); display: flex; flex-direction: column; gap: 10px; }
+.mg-stay__city { position: relative; }
+.mg-stay__city .mg-field { padding-right: 52px; }
+.mg-stay__locate { position: absolute; top: 4px; right: 4px; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: var(--mg-radius-pill); background: transparent; color: var(--mg-ink-muted); cursor: pointer; }
+.mg-stay__locate:disabled { opacity: 0.5; }
+.mg-stay__row { display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -14px; padding: 0 14px; }
+.mg-stay__row::-webkit-scrollbar { display: none; }
+.mg-stay__row > span { flex: none; width: 32px; font-size: 13px; color: var(--mg-ink-muted); }
+.mg .mg-stay__chip { height: 32px; padding: 0 12px; font-size: 13px; }
+.mg .mg-stay__chip[aria-pressed="true"] { background: var(--mg-ink); color: var(--mg-bg-page); }
+.mg-stay__go { width: 100%; margin-top: 2px; }
+.mg-stay__note { margin: 0; font-size: 13px; line-height: 18px; color: var(--mg-ink-muted); }
+.mg-stay__shelf { margin-top: 14px; }
+.mg-stay__hotel { appearance: none; border: 0; font: inherit; white-space: normal; color: var(--mg-ink); text-align: left; cursor: pointer; flex: none; width: 196px; display: flex; flex-direction: column; border-radius: var(--mg-radius-card); overflow: hidden; background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); scroll-snap-align: start; outline: 2px solid transparent; outline-offset: -2px; transition: outline-color var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-stay__hotel.is-picked { outline-color: var(--mg-mango-deep); }
+.mg-stay__hotel img, .mg-stay__photo-plain { display: block; width: 100%; height: 120px; object-fit: cover; background: var(--mg-fill-100); }
+.mg-stay__photo-plain { display: grid; place-items: center; color: var(--mg-ink-subtle); }
+.mg-stay__hotel-body { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px 12px; min-width: 0; }
+.mg-stay__hotel-name { font-size: 15px; line-height: 20px; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 40px; }
+.mg-stay__hotel-body > span { font-size: 12px; line-height: 16px; color: var(--mg-ink-muted); }
+.mg-stay__hotel-body > .mg-stay__price { margin-top: 4px; font-size: 16px; line-height: 22px; font-weight: 700; color: var(--mg-ink); }
+.mg-stay__price small { font-size: 12px; font-weight: 400; color: var(--mg-ink-muted); }
+.mg-stay__credit { margin: 4px 24px 0; font-size: 12px; line-height: 16px; color: var(--mg-ink-subtle); }
+.mg-stay__actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 16px 0; }
+.mg-stay__actions .mg-btn { flex: 1 1 auto; }
+.mg-stay__sep { flex: none; width: 1px; height: 16px; margin: 0 4px; background: var(--mg-fill-200); }
+.mg-stay__results { margin-top: 20px; }
+.mg-stay__more { appearance: none; border: 0; background: none; font: inherit; cursor: pointer; }
+.mg-stay__picks { display: flex; flex-direction: column; gap: 10px; margin: 0 16px; }
+.mg-stay__pick { appearance: none; border: 0; font: inherit; overflow: hidden; width: 100%; color: var(--mg-ink); text-align: left; white-space: normal; cursor: pointer; display: flex; gap: 12px; padding: 10px; border-radius: var(--mg-radius-card); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); }
+.mg-stay__pick > img, .mg-stay__pick > .mg-stay__photo-plain { flex: none; width: 96px; height: 112px; border-radius: var(--mg-radius-item); object-fit: cover; }
+.mg-stay__pick-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; white-space: normal; }
+.mg-stay__pick .mg-stay__hotel-name { min-height: 0; }
+.mg-stay__hotel-name em { font-style: normal; font-size: 11px; font-weight: 600; padding: 1px 7px; margin-right: 6px; border-radius: var(--mg-radius-pill); background: var(--mg-mango-cream); color: var(--mg-mango-deep); vertical-align: 2px; }
+.mg-stay__meta { font-size: 12px; line-height: 16px; color: var(--mg-ink-muted); }
+.mg-stay__reason { font-size: 13px; line-height: 19px; color: var(--mg-ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mg-stay__price-row { margin-top: auto; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.mg-stay__price-row .mg-stay__price { margin-left: auto; font-size: 16px; line-height: 22px; font-weight: 700; }
+.mg-stay__pkg { font-size: 11.5px; padding: 2px 8px; border-radius: var(--mg-radius-pill); background: var(--mg-mango-cream); color: var(--mg-mango-deep); }
+.mg-stay__let { display: flex; width: calc(100% - 32px); margin: 12px 16px 0; }
+.mg-staysheet { display: flex; flex-direction: column; gap: 12px; padding-bottom: 12px; }
+.mg-staysheet__photo { width: 100%; height: 188px; object-fit: cover; border-radius: var(--mg-radius-card); }
+.mg-staysheet__meta { margin: 0; font-size: 13px; color: var(--mg-ink-muted); }
+.mg-staysheet__reason { margin: 0; font-size: 15px; line-height: 22px; color: var(--mg-ink); }
+.mg-staysheet__xray { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0; }
+.mg-staysheet__xray div { padding: 10px 12px; border-radius: var(--mg-radius-item); background: var(--mg-fill-100); }
+.mg-staysheet__xray dt { font-size: 12px; font-weight: 600; color: var(--mg-mango-deep); margin-bottom: 4px; }
+.mg-staysheet__xray dd { margin: 0; font-size: 13px; line-height: 19px; color: var(--mg-ink); }
+.mg-staysheet__deal { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: var(--mg-radius-item); background: var(--mg-mango-cream); color: var(--mg-ink); text-decoration: none; font-size: 13px; line-height: 19px; }
+.mg-staysheet__deal b { font-size: 14px; }
+.mg-staysheet__deal-note { color: var(--mg-ink-muted); }
+.mg-staysheet__sources { margin: 0; font-size: 12px; line-height: 18px; color: var(--mg-ink-subtle); }
+.mg-staysheet__sources a { color: inherit; margin-right: 8px; }
+
+:root[data-mg-splash="hold"] :is(.mg-home__poster, .mg-home__mark, .mg-home__example) { animation-play-state: paused; }
+:root[data-mg-reduced="true"] :is(.mg-home__poster, .mg-home__example) { animation: none; }
+:root[data-mg-reduced="true"] .mg-home__mark { animation: none; background-position: 0 0; }
+@media (prefers-reduced-motion: reduce) { .mg-home__poster, .mg-home__example { animation: none; } .mg-home__mark { animation: none; background-position: 0 0; } }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-home__poster { font-size: 46px; line-height: 54px; }
+
+/* 发现 · 高德地点墙：城市切换，两列照片卡（宽屏自动多列），照片左右滑，右上角「+」排进行程。 */
+.mg-explore__city { display: flex; }
+.mg-explore__citybtn { appearance: none; border: 0; background: none; padding: 0; display: inline-flex; align-items: center; gap: 4px; font: inherit; font-size: 26px; font-weight: 700; color: var(--mg-ink); cursor: pointer; }
+.mg-explore__citybtn svg { transform: rotate(90deg); opacity: .6; }
+.mg-explore__cityform { flex: 1; display: flex; gap: 8px; align-items: center; }
+.mg-explore__cityform .mg-field { flex: 1; min-width: 0; }
+.mg-explore__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 18px 12px; }
+.mg-explore__tile { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.mg-explore__photos { position: relative; aspect-ratio: 1 / 1; border-radius: 18px; overflow: hidden; background: var(--mg-fill-100); display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.mg-explore__photos::-webkit-scrollbar { display: none; }
+.mg-explore__photos img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start; }
+.mg-explore__nophoto { flex: 1; display: grid; place-items: center; color: var(--mg-ink-muted); }
+.mg-explore__add { position: sticky; margin-left: auto; right: 8px; top: 8px; align-self: flex-start; flex: none; width: 32px; height: 32px; margin-right: 8px; margin-top: 8px; border: 0; border-radius: var(--mg-radius-pill); display: grid; place-items: center; color: var(--mg-ink); background: var(--mg-glass); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: var(--mg-shadow-float); cursor: pointer; }
+.mg-explore__photos:has(img) .mg-explore__add { position: absolute; margin: 0; }
+.mg-explore__count { position: absolute; left: 8px; bottom: 8px; padding: 2px 8px; border-radius: var(--mg-radius-pill); font-size: 11px; color: #fff; background: rgba(0,0,0,.38); pointer-events: none; }
+.mg-explore__info { min-width: 0; padding: 0 2px; }
+.mg-explore__info h3 { margin: 0; display: flex; justify-content: space-between; gap: 6px; font-size: 15px; font-weight: 600; color: var(--mg-ink); }
+.mg-explore__info h3 b { flex: none; font-weight: 600; font-size: 13px; }
+.mg-explore__info p { margin: 2px 0 0; font-size: 12px; color: var(--mg-ink-muted); }
+.mg-explore__meta { display: flex; justify-content: space-between; gap: 8px; }
+.mg-explore__meta a { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; color: var(--mg-ink-muted); text-decoration: none; }
+.mg-explore__credit { margin: 4px 0 0; text-align: center; font-size: 11px; color: var(--mg-ink-muted); }
+
+/* Page enter without view transitions (iPhone, and every router.push): the new screen slides a little and fades in.
+   Only the outermost screen moves, and only while data-mg-enter is set, so nothing keeps a transform afterwards. */
+html[data-mg-enter] .mg-screen:not(.mg-screen .mg-screen) { animation: mg-enter-fade 320ms var(--mg-ease-out); }
+html[data-mg-enter="forward"] .mg-screen:not(.mg-screen .mg-screen),
+html[data-mg-enter="left-back"] .mg-screen:not(.mg-screen .mg-screen) { animation-name: mg-enter-from-right; }
+html[data-mg-enter="back"] .mg-screen:not(.mg-screen .mg-screen),
+html[data-mg-enter="left"] .mg-screen:not(.mg-screen .mg-screen) { animation-name: mg-enter-from-left; }
+@keyframes mg-enter-fade { from { opacity: 0; transform: translateY(10px); } }
+@keyframes mg-enter-from-right { from { opacity: 0; transform: translateX(40px); } }
+@keyframes mg-enter-from-left { from { opacity: 0; transform: translateX(-40px); } }
+@media (prefers-reduced-motion: reduce) { html[data-mg-enter] .mg-screen { animation: none !important; } }

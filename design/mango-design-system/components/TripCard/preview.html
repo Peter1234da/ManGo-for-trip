@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>TripCard</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  body { background: var(--mg-bg-sheet); padding: var(--mg-space-4) var(--mg-space-6) var(--mg-space-6); }
+  .wrap { max-width: 340px; margin: 0 auto; }
+</style>
+</head>
+<body class="mg" style="background: var(--mg-bg-sheet);">
+<div class="wrap">
+  <div class="mg-stack">
+    <a class="mg-trip mg-trip--live" href="#">
+      <div class="mg-trip__meta"><span class="mg-trip__dot"></span>进行中 · 第 2 天</div>
+      <div><h3 class="mg-trip__title">大理 · 两人周末</h3><div class="mg-trip__sub">10/31 – 11/1 · 2 人 · 约 ¥2,760</div>
+      <div class="mg-trip__foot"><span class="mg-trip__stops"><i class="done"></i><i class="done"></i><i class="done"></i><i></i><i></i></span><span>下一站 周城 14:00</span></div></div>
+    </a>
+    <a class="mg-trip" href="#">
+      <div class="mg-trip__meta">计划中 · 还有 23 天</div>
+      <div><h3 class="mg-trip__title">成都 3 天 · 美食线</h3><div class="mg-trip__sub">11/22 – 11/24 · 2 人 · 约 ¥2,400</div>
+      <div class="mg-trip__foot"><span class="mg-trip__stops"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>9 个地点</span></div></div>
+    </a>
+    <a class="mg-trip" href="#">
+      <div class="mg-trip__meta">想去 · 还没定日期</div>
+      <div><h3 class="mg-trip__title">沙溪古镇</h3><div class="mg-trip__sub">从“人少的地方”里收藏</div>
+      <div class="mg-trip__foot"><span style="flex: 1"></span><span>让 ManGo 排一下</span></div></div>
+    </a>
+    <a class="mg-trip" href="#">
+      <div class="mg-trip__meta">已结束 · 9 月</div>
+      <div><h3 class="mg-trip__title">厦门 · 鼓浪屿</h3><div class="mg-trip__sub">9/14 – 9/16 · 3 人</div>
+      <div class="mg-trip__foot"><span class="mg-trip__stops"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i></span><span>看回忆</span></div></div>
+    </a>
+  </div>
+  <div class="mg-stack__count" aria-hidden="true"></div>
+</div>
+</body>
+</html>

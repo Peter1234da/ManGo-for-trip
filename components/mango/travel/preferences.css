@@ -1,0 +1,200 @@
+/* Default scale 1 retains the Claude design. Text scales independently from icons. */
+:root { --mg-text-scale: 1; }
+:root[data-mg-font="serif"] { --mg-font-sans: "Songti SC", "STSong", "Noto Serif CJK SC", Georgia, serif; }
+.mg-composer--multiline { height: auto; min-height: var(--mg-size-bar); align-items: flex-end; padding-top: 6px; padding-bottom: 6px; border-radius: 26px; }
+.mg-composer--multiline .mg-icon-btn { flex: none; }
+/* Rows sit on the bottom edge so the buttons stay put as text grows; the 32px + lifts by half the 8px it is
+   smaller than the 40px send button, so on one line both share a centre. */
+.mg-composer--multiline .mg-icon-btn--sm { margin-bottom: 4px; }
+.mg-composer--multiline textarea.mg-composer__input { resize: none; min-height: 22px; height: auto; max-height: calc(110px * var(--mg-text-scale)); line-height: calc(22px * var(--mg-text-scale)); padding: 0 4px; margin: auto 0; overflow-y: auto; }
+.mg-composer--multiline .mg-send:disabled { opacity: .4; cursor: default; }
+/* Grid areas let the same three parts sit as a bar or as a card without changing the markup. */
+.mg-composer--multiline { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-areas: "plus input mic send"; column-gap: 4px; }
+.mg-composer--multiline > [aria-label="更多功能"] { grid-area: plus; }
+.mg-composer--multiline > .mg-composer__input { grid-area: input; }
+.mg-composer--multiline > .mg-send { grid-area: send; }
+.mg-composer--multiline > .mg-composer__mic { grid-area: mic; }
+/* Open while writing: the text takes the full width over two lines at least, and + and send sit on a row of
+   their own under it, the send button on the right where the thumb is. */
+.mg-composer--multiline.is-open {
+  grid-template-areas: "input input input input" "plus . mic send"; row-gap: 10px; align-items: end;
+  padding: 14px 8px 8px; border-radius: var(--mg-radius-sheet);
+}
+.mg-composer--multiline.is-open textarea.mg-composer__input { min-height: calc(44px * var(--mg-text-scale)); max-height: calc(176px * var(--mg-text-scale)); padding: 0 8px; margin: 0; }
+.mg-composer--multiline.is-open .mg-icon-btn--sm { margin-bottom: 4px; }
+/* The open card itself says where typing goes; a ring around the bar or the text field would only box it in. */
+.mg-composer--multiline.is-open:focus-within { box-shadow: var(--mg-shadow-float); }
+.mg .mg-composer__input:focus-visible { outline: none; }
+/* The morph: named only while it runs; the card's frame and each part glide to their new places. */
+:root[data-mg-morph] .mg-composer { view-transition-name: mg-composer; }
+:root[data-mg-morph] .mg-composer > [aria-label="更多功能"] { view-transition-name: mg-composer-plus; }
+:root[data-mg-morph] .mg-composer > .mg-composer__input { view-transition-name: mg-composer-input; }
+:root[data-mg-morph] .mg-composer > .mg-send { view-transition-name: mg-composer-send; }
+:root[data-mg-morph] .mg-composer > .mg-composer__mic { view-transition-name: mg-composer-mic; }
+:root[data-mg-morph]::view-transition-group(*) { animation-duration: var(--mg-dur-base); animation-timing-function: var(--mg-ease-spring); }
+:root[data-mg-morph]::view-transition-group(root) { animation: none; }
+:root[data-mg-morph]::view-transition-old(mg-composer-input), :root[data-mg-morph]::view-transition-new(mg-composer-input) { height: 100%; object-fit: none; object-position: left top; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen { font-size: calc(16px * var(--mg-text-scale)); }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-bubble { font-size: calc(16px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-notice { font-size: calc(12px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-composer__input { font-size: calc(16px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-menu-item { font-size: calc(16px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-section-label { font-size: calc(12px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-cell__title { font-size: calc(16px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-cell__sub { font-size: calc(12px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-cell__value { font-size: calc(15px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-btn { font-size: calc(15px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-hero__greet { font-size: calc(26px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-hero__sub { font-size: calc(15px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-trip__title { font-size: calc(30px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-trip__sub { font-size: calc(14px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-trip__meta { font-size: calc(13px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-trip__foot { font-size: calc(13px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-chip { font-size: calc(14px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-canvas-status { font-size: calc(12px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-canvas-node-header b { font-size: calc(15px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-canvas-tools button { font-size: calc(13px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-canvas-tabs button { font-size: calc(13px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-canvas-mini { font-size: calc(13px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 10px"] { font-size: calc(10px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 11px"] { font-size: calc(11px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 12px"] { font-size: calc(12px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 13px"] { font-size: calc(13px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 14px"] { font-size: calc(14px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 15px"] { font-size: calc(15px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 16px"] { font-size: calc(16px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 18px"] { font-size: calc(18px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 20px"] { font-size: calc(20px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 22px"] { font-size: calc(22px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 24px"] { font-size: calc(24px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 26px"] { font-size: calc(26px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 28px"] { font-size: calc(28px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 30px"] { font-size: calc(30px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(div,p,span,a,h1,h2,h3,strong,b,label,small,button,input,textarea,select)[style*="font-size: 32px"] { font-size: calc(32px * var(--mg-text-scale)) !important; line-height: 1.4 !important; }
+
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen :is(.mg-btn,.mg-menu-item,.mg-chip) { height: auto !important; min-height: 44px; padding-top: 9px; padding-bottom: 9px; white-space: nowrap; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-cell { flex-wrap: wrap; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-cell__main { min-width: 45%; }
+:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-screen .mg-cell__value { white-space: normal; }
+:root[data-mg-opaque="true"] { --mg-glass: var(--mg-surface); }
+:root[data-mg-opaque="true"] .mg :is(.mg-glass,.mg-composer,.mg-popover) { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background: var(--mg-surface) !important; }
+:root[data-mg-reduced="true"] { --mg-dur-press: 1ms; --mg-dur-release: 1ms; --mg-dur-fast: 1ms; --mg-dur-base: 1ms; --mg-dur-morph: 1ms; --mg-dur-morph-out: 1ms; --mg-dur-sheet: 1ms; }
+:root[data-mg-reduced="true"] .mg *, :root[data-mg-reduced="true"] .mg *::before, :root[data-mg-reduced="true"] .mg *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
+:root[data-mg-reduced="true"][data-mg-nav]::view-transition-old(root), :root[data-mg-reduced="true"][data-mg-nav]::view-transition-new(root) { animation-duration: 1ms !important; }
+
+/* Image attachments stay above the existing composer controls. */
+.mg-composer--multiline.is-open.has-images { grid-template-areas: "attachments attachments attachments attachments" "input input input input" "plus . mic send"; }
+/* 录音时话筒变成一个会呼吸的芒果色停止方块，点它就是说完了。 */
+.mg-composer__mic.is-recording { color: var(--mg-mango-deep); background: color-mix(in srgb, var(--mg-accent) 22%, transparent); }
+.mg-composer__mic-stop { width: 12px; height: 12px; border-radius: 3px; background: currentColor; animation: mg-mic-breathe 1.2s ease-in-out infinite; }
+@keyframes mg-mic-breathe { 50% { transform: scale(.72); opacity: .7; } }
+@media (prefers-reduced-motion: reduce) { .mg-composer__mic-stop { animation: none; } }
+.mg-composer__attachments { grid-area: attachments; min-width: 0; display: grid; gap: 8px; padding: 0 8px; }
+.mg-composer__attachments > span { font-size: 12px; line-height: 18px; color: var(--mg-ink-muted); }
+.mg-composer__attachments > [role="alert"] { color: var(--mg-danger); }
+.mg-chat-images { display: flex; flex-wrap: wrap; gap: 8px; max-width: 100%; }
+.mg-chat-image { position: relative; width: 120px; max-width: 28vw; }
+.mg-chat-image__open { display: grid; place-items: center; width: 100%; aspect-ratio: 1; padding: 0; border: 0; border-radius: 14px; overflow: hidden; background: var(--mg-fill-100); color: var(--mg-ink-muted); cursor: zoom-in; }
+.mg-chat-image__open img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mg-chat-image__open span { font: inherit; font-size: 12px; padding: 8px; }
+.mg-chat-image__remove { position: absolute; top: 4px; right: 4px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; border: 0; background: var(--mg-bg-sheet); color: var(--mg-ink); box-shadow: var(--mg-shadow-soft); cursor: pointer; }
+.mg-composer__attachments .mg-chat-image { width: 72px; }
+.mg-chat-image__dialog { margin: auto; padding: 16px; border: 0; border-radius: var(--mg-radius-sheet); background: var(--mg-bg-sheet); color: var(--mg-ink); max-width: 94vw; max-height: 92dvh; }
+.mg-chat-image__dialog::backdrop { background: rgba(0, 0, 0, .65); }
+.mg-chat-image__dialog > button { margin-left: auto; margin-bottom: 8px; }
+.mg-chat-image__dialog > img { display: block; max-width: 86vw; max-height: 76dvh; object-fit: contain; }
+
+/* The + panel (WeChat's 更多功能): opens under the bar, four tiles a row; + turns into × while it is open. */
+.mg-composer-stack { display: flex; flex-direction: column; min-width: 0; }
+.mg-composer__plus .mg-icon { transition: transform var(--mg-dur-base) var(--mg-ease-spring); }
+.mg-composer__plus.is-on .mg-icon { transform: rotate(45deg); }
+.mg-composer-panel { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows var(--mg-dur-sheet) var(--mg-ease-sheet), opacity var(--mg-dur-base) var(--mg-ease-out); }
+.mg-composer-panel.is-open { grid-template-rows: 1fr; opacity: 1; }
+.mg-composer-panel__clip { min-height: 0; overflow: hidden; }
+.mg-composer-panel__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 8px; padding: 18px 4px 4px; }
+.mg-composer-panel__item { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; padding: 0; border: 0; background: none; color: var(--mg-ink-muted); font: inherit; font-size: 12px; line-height: 16px; cursor: pointer; }
+.mg-composer-panel__icon { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 18px; background: var(--mg-surface); color: var(--mg-ink); box-shadow: var(--mg-shadow-soft); transition: transform var(--mg-dur-press) var(--mg-ease-out); }
+.mg-composer-panel.is-open .mg-composer-panel__item { animation: mg-panel-tile var(--mg-dur-sheet) var(--mg-ease-spring) both; }
+.mg-composer-panel.is-open .mg-composer-panel__item:nth-child(2) { animation-delay: 30ms; }
+.mg-composer-panel.is-open .mg-composer-panel__item:nth-child(3) { animation-delay: 60ms; }
+.mg-composer-panel.is-open .mg-composer-panel__item:nth-child(4) { animation-delay: 90ms; }
+.mg-composer-panel.is-open .mg-composer-panel__item:nth-child(n+5) { animation-delay: 120ms; }
+@keyframes mg-panel-tile { from { opacity: 0; transform: translateY(10px) scale(.92); } }
+
+/* Places brought in from 发现: a small photo, the name, and × to take it off again. */
+.mg-composer__chips { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 2px; }
+.mg-composer-chip { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-width: 0; height: 32px; padding: 0 4px 0 4px; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); color: var(--mg-ink); font-size: 13px; animation: mg-chip-in var(--mg-dur-base) var(--mg-ease-spring) both; }
+.mg-composer-chip > img, .mg-composer-chip > .mg-icon { flex: none; width: 24px; height: 24px; border-radius: 50%; object-fit: cover; }
+.mg-composer-chip > .mg-icon { padding: 5px; background: var(--mg-surface); }
+.mg-composer-chip > b { min-width: 0; font-weight: 500; }
+.mg-composer-chip > button { flex: none; display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--mg-ink-muted); cursor: pointer; }
+@keyframes mg-chip-in { from { opacity: 0; transform: scale(.6); } }
+@media (prefers-reduced-motion: reduce) {
+  .mg-composer-panel, .mg-composer__plus .mg-icon { transition: none; }
+  .mg-composer-panel.is-open .mg-composer-panel__item, .mg-composer-chip { animation: none; }
+}
+
+/* 发现页「+」：照片飞进输入栏时的替身。 */
+.mg-fly-ghost { position: fixed; z-index: 1000; pointer-events: none; object-fit: cover; background: var(--mg-fill-200); box-shadow: var(--mg-shadow-float); transform-origin: center; will-change: transform; }
+.mg-explore__add.is-on { background: var(--mg-ink); color: var(--mg-surface); }
+
+/* 住宿筛选：飞猪的排行方式和类型，一行小字按钮，可以横向滑。 */
+.mg-explore__filters { display: flex; align-items: center; gap: 4px; padding: 0 16px 8px; overflow-x: auto; scrollbar-width: none; }
+.mg-explore__filters::-webkit-scrollbar { display: none; }
+.mg-explore__filter { flex: none; height: 28px; padding: 0 10px; border: 0; border-radius: var(--mg-radius-pill); background: transparent; color: var(--mg-ink-muted); font: inherit; font-size: 13px; cursor: pointer; transition: background var(--mg-dur-fast) var(--mg-ease-out), color var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-explore__filter.is-on { background: var(--mg-fill-100); color: var(--mg-ink); font-weight: 600; }
+.mg-explore__divider { flex: none; width: 1px; height: 14px; margin: 0 4px; background: var(--mg-fill-200); }
+.mg-explore__price { color: var(--mg-ink); font-weight: 600; }
+
+/* 个人主页头像：点一下就去相册；换的时候头像变淡一点。 */
+.mg-profile__avatar.is-busy .mg-user-avatar { opacity: .5; transition: opacity var(--mg-dur-base) var(--mg-ease-out); }
+.mg-profile__avatar-note { font-size: 12px; color: var(--mg-ink-muted); }
+.mg-profile__avatar-note[role="alert"] { color: var(--mg-danger); }
+
+/* 发现页地点详情（底部弹窗）：照片横滑、评分与价格、简述、营业时间/地址/电话，再是团团介绍和评价入口。 */
+.mg-explore__tile { cursor: pointer; }
+.mg-explore__name { min-width: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.mg-poi { display: flex; flex-direction: column; gap: 16px; padding-bottom: 8px; }
+.mg-poi__photos { display: flex; gap: 8px; margin: 0 -16px; padding: 0 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+.mg-poi__photos::-webkit-scrollbar { display: none; }
+.mg-poi__photos img { flex: none; width: 78%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--mg-radius-card); background: var(--mg-fill-100); scroll-snap-align: start; }
+.mg-poi__photos img:only-child { width: 100%; }
+.mg-poi__head { display: flex; flex-direction: column; gap: 6px; }
+.mg-poi__head h2 { margin: 0; }
+.mg-poi__score { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0; font-size: 14px; color: var(--mg-ink-muted); }
+.mg-poi__score b { color: var(--mg-ink); font-weight: 600; }
+.mg-poi__blurb { margin: 0; font-size: 14px; line-height: 1.6; color: var(--mg-ink); }
+.mg-poi__quote { margin: 0; padding: 10px 12px; border-radius: var(--mg-radius-item); background: var(--mg-fill-100); font-size: 14px; line-height: 1.6; color: var(--mg-ink); }
+.mg-poi__quote cite { display: block; margin-top: 4px; font-size: 12px; font-style: normal; color: var(--mg-ink-muted); }
+.mg-poi__facts { display: flex; flex-direction: column; margin: 0; border-radius: var(--mg-radius-card); background: var(--mg-surface); }
+.mg-poi__facts > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px; padding: 12px 14px; }
+.mg-poi__facts > div + div { border-top: 1px solid var(--mg-fill-100); }
+.mg-poi__facts dt { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--mg-ink-muted); }
+.mg-poi__facts dd { display: flex; flex-direction: column; gap: 4px; margin: 0; font-size: 14px; line-height: 1.5; color: var(--mg-ink); overflow-wrap: anywhere; }
+.mg-poi__facts dd a { color: var(--mg-ink); text-decoration: underline; text-underline-offset: 3px; }
+.mg-poi__links { display: flex; flex-direction: column; gap: 8px; }
+.mg-poi__link { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 12px 14px; border-radius: var(--mg-radius-card); background: var(--mg-surface); color: var(--mg-ink); text-decoration: none; }
+.mg-poi__link span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.mg-poi__link b { font-size: 14px; font-weight: 600; }
+.mg-poi__link small { font-size: 12px; color: var(--mg-ink-muted); }
+.mg-poi__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); }
+.mg-poi__actions .mg-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; }
+
+/* 发现页：搜索收成右上角的放大镜，点开时顶栏标题处变成一条搜索框。 */
+.mg-discover__search { display: flex; align-items: center; gap: 6px; flex: 1; min-width: 0; height: 40px; margin: 0 0 0 8px; padding: 0 6px 0 12px; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); color: var(--mg-ink-muted); animation: mg-search-open var(--mg-dur-base) var(--mg-ease-out) both; }
+.mg-discover__search input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; background: transparent; color: var(--mg-ink); font: inherit; font-size: 15px; outline: none; -webkit-appearance: none; appearance: none; }
+.mg-discover__search input::-webkit-search-cancel-button { display: none; }
+.mg-discover__search button { flex: none; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: var(--mg-surface); color: var(--mg-ink-muted); cursor: pointer; }
+@keyframes mg-search-open { from { opacity: 0; transform: scaleX(.85); transform-origin: left center; } }
+@media (prefers-reduced-motion: reduce) { .mg-discover__search { animation: none; } }
+
+.mg .mg-discover__search input:focus-visible { outline: none; }
+.mg-discover__search:focus-within { box-shadow: 0 0 0 2px var(--mg-accent); background: var(--mg-surface); }
+
+/* 发现页选城市：上面一排省份（可横向滑），下面是这个省收录的城市。 */
+.mg-explore__regions { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.mg-explore__provinces { display: flex; gap: 4px; margin: 0 -16px; padding: 0 16px; overflow-x: auto; scrollbar-width: none; }
+.mg-explore__provinces::-webkit-scrollbar { display: none; }
+.mg-explore__province { flex: none; height: 30px; padding: 0 12px; border: 0; border-radius: var(--mg-radius-pill); background: transparent; color: var(--mg-ink-muted); font: inherit; font-size: 14px; cursor: pointer; transition: background var(--mg-dur-fast) var(--mg-ease-out), color var(--mg-dur-fast) var(--mg-ease-out); }
+.mg-explore__province.is-on { background: var(--mg-ink); color: var(--mg-surface); font-weight: 600; }
+.mg-explore__cities .mg-chip.is-on { background: var(--mg-fill-200); font-weight: 600; }

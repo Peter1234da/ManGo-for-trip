@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Toggle</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  body { background: var(--mg-bg-sheet); padding: var(--mg-space-5) var(--mg-space-4); }
+  .wrap { max-width: 430px; margin: 0 auto; }
+</style>
+</head>
+<body class="mg">
+<div class="wrap">
+  <div class="mg-group">
+    <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">通知</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="通知"></button></div>
+    <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">触感反馈</span><span class="mg-cell__sub">按钮按下时轻微震动</span></span><button class="mg-toggle" type="button" aria-checked="false" aria-label="触感反馈"></button></div>
+  </div>
+</div>
+</body>
+</html>

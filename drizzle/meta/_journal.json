@@ -1,0 +1,111 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1792229279333,
+      "tag": "0000_spicy_gorilla_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1792905025718,
+      "tag": "0001_trip_discussion",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1792908238843,
+      "tag": "0002_travel_profile",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1793001600000,
+      "tag": "0003_travel_knowledge",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1793365574435,
+      "tag": "0004_knowledge_execution",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1793577600000,
+      "tag": "0005_local_knowledge_chunks",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1793721600000,
+      "tag": "0006_dynamic_catalog_search_index",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1793863815680,
+      "tag": "0007_account_auth",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1794146400000,
+      "tag": "0008_knowledge_fact_subject",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1794318287946,
+      "tag": "0009_scenic_static_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1794499200000,
+      "tag": "0010_accounts_and_agent_jobs",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1794561580814,
+      "tag": "0011_phone_challenge_purpose",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1794750000000,
+      "tag": "0012_scenic_experience",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1794883515000,
+      "tag": "0013_user_login_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1794931200000,
+      "tag": "0014_place_geo_planning",
+      "breakpoints": true
+    }
+  ]
+}

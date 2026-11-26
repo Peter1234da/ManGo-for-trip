@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>个人主页</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-sheet); color: var(--ink); font-family: var(--font-sans);">
+
+  <div class="mg-topbar" style="padding-top: 12px;">
+    <div class="mg-topbar__lead"><a href="Main.dc.html" class="mg-icon-btn mg-press" aria-label="回到首页"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></a></div>
+    <span></span>
+    <div class="mg-topbar__trail"><button class="mg-icon-btn mg-press" type="button" aria-label="编辑资料"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 19.5h4l10-10a2.8 2.8 0 0 0-4-4l-10 10z"/><path d="M13 7l4 4"/></svg></button></div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0 16px 16px;">
+    <div style="width: 84px; height: 84px; border-radius: 999px; background: var(--mango-cream); color: var(--on-emphasis); display: grid; place-items: center; font-size: 32px; font-weight: 600;">S</div>
+    <div style="font-size: 22px; line-height: 28px; font-weight: 600; margin-top: 10px;">Sanbollz</div>
+    <div style="font-size: 13px; line-height: 18px; color: var(--ink-muted);">去过 6 个城市 · 2 个行程在路上</div>
+  </div>
+
+  <div style="padding: 28px 0 0; display: flex; justify-content: center;">
+    <a href="TripShelf.dc.html" class="mg-press" aria-label="我的行程，共 6 个，打开浏览" style="position: relative; display: block; width: 250px; height: 290px;">
+      <div class="mg-trip" style="position: absolute; left: 0; top: 0; width: 250px; transform-origin: 50% 135%; transform: rotate(10deg) translateX(6px);"></div>
+      <div class="mg-trip" style="position: absolute; left: 0; top: 0; width: 250px; transform-origin: 50% 135%; transform: rotate(3deg) translateX(3px);"></div>
+      <div class="mg-trip mg-trip--live" style="position: absolute; left: 0; top: 0; width: 250px; transform-origin: 50% 135%; transform: rotate(-6deg);">
+        <div style="display: flex; justify-content: flex-end;"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 24px; height: 24px; opacity: 0.7;"><path d="M8 16L16 8M9.5 8H16v6.5"/></svg></div>
+        <div>
+          <h2 class="mg-trip__title" style="font-size: 32px; line-height: 38px;">我的行程</h2>
+          <div class="mg-trip__sub">6 个行程 · 1 个在路上</div>
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <div style="padding: 28px 16px 0;">
+    <div class="mg-group">
+      <a class="mg-cell" href="Memory.dc.html"><span class="mg-cell__main"><span class="mg-cell__title">偏好记忆</span></span><span class="mg-cell__value">7 条</span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></a>
+      <a class="mg-cell" href="Settings.dc.html"><span class="mg-cell__main"><span class="mg-cell__title">设置</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

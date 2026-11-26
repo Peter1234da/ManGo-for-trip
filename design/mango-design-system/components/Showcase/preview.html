@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Showcase</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  body { padding: var(--mg-space-4) 0; background: var(--mg-bg-sheet); }
+  .phone { position: relative; width: 390px; max-width: 100%; height: 760px; margin: 0 auto; border-radius: var(--mg-radius-sheet); overflow: hidden; background: var(--mg-bg-page); box-shadow: 0 0 0 1px var(--mg-hairline); }
+  .screen { position: absolute; inset: 0; display: flex; flex-direction: column; background: var(--mg-bg-page); }
+  .me { appearance: none; border: 0; padding: 0; width: var(--mg-size-control); height: var(--mg-size-control); border-radius: var(--mg-radius-pill); background: var(--mg-mango-cream); box-shadow: var(--mg-shadow-float); color: var(--mg-on-emphasis); font-size: 15px; font-weight: 600; }
+  .home .top { padding: var(--mg-space-3) var(--mg-space-4); }
+  .home .mid { flex: 1; display: grid; place-items: center; padding-bottom: var(--mg-space-8); }
+  .bottom { padding: var(--mg-space-2) var(--mg-space-4) var(--mg-space-5); position: relative; z-index: 2; }
+  .chat, .profile { visibility: hidden; }
+  .chat .mg-topbar { position: absolute; top: 0; left: 0; right: 0; z-index: 2; padding-top: var(--mg-space-3); }
+  .chat .scroll { flex: 1; overflow-y: auto; padding-top: 64px; scrollbar-width: none; display: flex; flex-direction: column; justify-content: flex-end; }
+  .profile { background: var(--mg-bg-sheet); }
+  .profile .scroll { flex: 1; overflow-y: auto; padding: 0 var(--mg-space-4) var(--mg-space-8); scrollbar-width: none; }
+  .scroll::-webkit-scrollbar { display: none; }
+  .who { display: flex; flex-direction: column; align-items: center; gap: var(--mg-space-1); padding: 0 0 var(--mg-space-4); }
+  .who .big { width: 64px; height: 64px; border-radius: var(--mg-radius-pill); background: var(--mg-mango-cream); color: var(--mg-on-emphasis); display: grid; place-items: center; font-size: 26px; font-weight: 600; }
+  .who b { font-size: 20px; line-height: 26px; font-weight: 600; margin-top: var(--mg-space-2); }
+  .who span { font-size: 13px; color: var(--mg-ink-muted); }
+  .h2 { font-size: 20px; line-height: 26px; font-weight: 600; margin: 0 4px var(--mg-space-3); }
+  .trips { display: flex; flex-direction: column; gap: var(--mg-space-3); }
+  .shade { position: absolute; inset: 0; background: var(--mg-scrim); opacity: 0; pointer-events: none; }
+</style>
+</head>
+<body class="mg">
+<div class="phone" data-mg-stage id="phone">
+  <section class="screen home" id="home">
+    <div class="top"><button class="me mg-press" type="button" aria-label="个人主页" id="toProfile">S</button></div>
+    <div class="mid">
+      <div class="mg-hero">
+        <mango-bot id="heroBot"></mango-bot>
+        <h1 class="mg-hero__greet">Sanbollz，这回想去哪？</h1>
+        <p class="mg-hero__sub">说一个地方、一段假期，或者只是一种心情。</p>
+      </div>
+    </div>
+    <div class="bottom">
+      <div class="mg-composer" id="homeComposer">
+        <button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="更多功能" data-mg-icon="plus"
+          data-mg-menu='[{"icon":"spark","label":"发现目的地"},{"icon":"map","label":"新建行程"},{"icon":"camera","label":"拍照识别景点"},{"icon":"photo","label":"上传截图或文件"},{"icon":"clock","label":"定时提醒"}]'></button>
+        <input class="mg-composer__input" placeholder="想去哪儿，直接说" aria-label="消息" value="下周末去大理，两个人">
+        <button class="mg-icon-btn mg-icon-btn--solid mg-send mg-press" type="button" aria-label="发送">
+          <svg class="mg-icon mg-send__voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 10.5v3M8.25 7.5v9M12 4.5v15M15.75 7.5v9M19.5 10.5v3"/></svg>
+          <svg class="mg-icon mg-send__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="shade" id="shade"></div>
+  </section>
+
+  <section class="screen chat" id="chat" aria-label="与 ManGo 的对话">
+    <div class="mg-topbar">
+      <div class="mg-topbar__lead"><button class="mg-icon-btn mg-press" type="button" aria-label="返回" data-mg-icon="back" id="chatBack"></button></div>
+      <button class="mg-title-pill mg-press" type="button"><span class="mg-avatar" style="--mg-avatar: 28px"><mango-bot static id="pillBot"></mango-bot></span>ManGo</button>
+      <div class="mg-topbar__trail"><button class="mg-icon-btn mg-press" type="button" aria-label="更多" data-mg-icon="more"
+        data-mg-menu='[{"icon":"map","label":"打开行程画布"},{"icon":"search","label":"在聊天中查找"},{"icon":"share","label":"分享与协作"}]'></button></div>
+    </div>
+    <div class="scroll"><div class="mg-thread" id="thread"></div></div>
+    <div class="bottom">
+      <div class="mg-composer" id="chatComposer">
+        <button class="mg-icon-btn mg-icon-btn--plain mg-icon-btn--sm mg-press" type="button" aria-label="更多功能" data-mg-icon="plus"
+          data-mg-menu='[{"icon":"map","label":"打开行程画布"},{"icon":"camera","label":"拍照识别景点"},{"icon":"photo","label":"上传截图或文件"}]'></button>
+        <input class="mg-composer__input" placeholder="向 ManGo 提问" aria-label="消息">
+        <button class="mg-icon-btn mg-icon-btn--solid mg-send mg-press" type="button" aria-label="发送">
+          <svg class="mg-icon mg-send__voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4.5 10.5v3M8.25 7.5v9M12 4.5v15M15.75 7.5v9M19.5 10.5v3"/></svg>
+          <svg class="mg-icon mg-send__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5.5M6 11l6-6 6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen profile" id="profile" aria-label="个人主页">
+    <div class="mg-topbar" style="padding-top: var(--mg-space-3);">
+      <div class="mg-topbar__lead"><button class="mg-icon-btn mg-press" type="button" aria-label="回到首页" data-mg-icon="close" id="profileBack"></button></div>
+      <span></span><span></span>
+    </div>
+    <div class="scroll">
+      <div class="who"><span class="big">S</span><b>Sanbollz</b><span>去过 6 个城市 · 2 个行程在路上</span></div>
+      <h2 class="h2">我的行程</h2>
+      <div style="padding: 0 8px;">
+        <div class="mg-stack" id="stack">
+          <a class="mg-trip mg-trip--live" href="#">
+            <div class="mg-trip__meta"><span class="mg-trip__dot"></span>进行中 · 第 2 天</div>
+            <div><h3 class="mg-trip__title">大理 · 两人周末</h3><div class="mg-trip__sub">10/31 – 11/1 · 2 人 · 约 ¥2,760</div>
+            <div class="mg-trip__foot"><span class="mg-trip__stops"><i class="done"></i><i class="done"></i><i class="done"></i><i></i><i></i></span><span>下一站 周城</span></div></div>
+          </a>
+          <a class="mg-trip" href="#">
+            <div class="mg-trip__meta">计划中 · 还有 23 天</div>
+            <div><h3 class="mg-trip__title">成都 3 天 · 美食线</h3><div class="mg-trip__sub">11/22 – 11/24 · 2 人</div>
+            <div class="mg-trip__foot"><span class="mg-trip__stops"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>9 个地点</span></div></div>
+          </a>
+          <a class="mg-trip" href="#">
+            <div class="mg-trip__meta">已结束 · 9 月</div>
+            <div><h3 class="mg-trip__title">厦门 · 鼓浪屿</h3><div class="mg-trip__sub">9/14 – 9/16 · 3 人</div>
+            <div class="mg-trip__foot"><span class="mg-trip__stops"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i></span><span>看回忆</span></div></div>
+          </a>
+        </div>
+        <div class="mg-stack__count" aria-hidden="true"></div>
+      </div>
+      <div class="mg-group" style="margin-top: var(--mg-space-5)">
+        <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">偏好记忆</span></span><span class="mg-cell__value">7 条</span><span class="mg-cell__chev" data-mg-icon="chevron"></span></button>
+        <button class="mg-cell" type="button" id="toSettings"><span class="mg-cell__main"><span class="mg-cell__title">设置</span></span><span class="mg-cell__chev" data-mg-icon="chevron"></span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen settings" id="settings" aria-label="设置" style="visibility: hidden; background: var(--mg-bg-sheet);">
+    <div class="mg-topbar" style="padding-top: var(--mg-space-3);">
+      <div class="mg-topbar__lead"><button class="mg-icon-btn mg-press" type="button" aria-label="返回个人主页" data-mg-icon="back" id="settingsBack"></button></div>
+      <span style="font-size: 16px; font-weight: 600;">设置</span><span></span>
+    </div>
+    <div class="scroll" style="padding: var(--mg-space-2) var(--mg-space-4) var(--mg-space-8);">
+      <div class="mg-group">
+        <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">账号</span></span><span class="mg-cell__chev" data-mg-icon="chevron"></span></button>
+        <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">本月用量</span></span><span class="mg-cell__value">51%</span><span class="mg-cell__chev" data-mg-icon="chevron"></span></button>
+      </div>
+      <div class="mg-section-label">助手</div>
+      <div class="mg-group" style="margin-top: 0">
+        <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">推荐时附上来源</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="推荐时附上来源"></button></div>
+        <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">出发提醒</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="出发提醒"></button></div>
+      </div>
+      <div class="mg-section-label">通用</div>
+      <div class="mg-group" style="margin-top: 0">
+        <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">外观</span></span><span class="mg-cell__value">跟随系统</span><span class="mg-cell__chev" data-mg-icon="chevron"></span></button>
+        <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">触感反馈</span></span><button class="mg-toggle" type="button" aria-checked="false" aria-label="触感反馈"></button></div>
+      </div>
+      <div class="mg-group"><button class="mg-cell mg-cell--mg-danger" type="button"><span class="mg-cell__main"><span class="mg-cell__title">退出登录</span></span></button></div>
+    </div>
+  </section>
+</div>
+<script>
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue('--' + n).trim();
+  const dur = n => parseFloat(css(n)) || 480;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const home = document.getElementById('home'), shade = document.getElementById('shade');
+
+  // dir 1: from the right (going deeper). dir -1: from the left (the profile, behind the top-left button).
+  function push(screen, dir) {
+    screen.style.visibility = 'visible';
+    const o = { duration: dur('dur-sheet'), easing: css('ease-sheet'), fill: 'forwards' };
+    screen.animate([{ transform: reduce ? 'none' : `translateX(${dir * 100}%)`, opacity: reduce ? 0 : 1 }, { transform: 'none', opacity: 1 }], o);
+    home.animate([{ transform: 'none' }, { transform: reduce ? 'none' : `translateX(${dir * -30}%)` }], o);
+    shade.animate([{ opacity: 0 }, { opacity: 1 }], o);
+  }
+  function pop(screen, dir) {
+    const o = { duration: dur('dur-base') * 1.3, easing: css('ease-sheet'), fill: 'forwards' };
+    screen.animate([{ transform: 'none', opacity: 1 }, { transform: reduce ? 'none' : `translateX(${dir * 100}%)`, opacity: reduce ? 0 : 1 }], o)
+      .finished.then(() => { screen.style.visibility = 'hidden'; });
+    home.animate([{ transform: reduce ? 'none' : `translateX(${dir * -30}%)` }, { transform: 'none' }], o);
+    shade.animate([{ opacity: 1 }, { opacity: 0 }], o);
+  }
+  const chat = document.getElementById('chat'), profile = document.getElementById('profile');
+  document.getElementById('toProfile').addEventListener('click', () => push(profile, -1));
+  document.getElementById('profileBack').addEventListener('click', () => pop(profile, -1));
+  document.getElementById('chatBack').addEventListener('click', () => pop(chat, 1));
+  // settings slides over the profile from the right
+  const settings = document.getElementById('settings');
+  const o2 = () => ({ duration: dur('dur-sheet'), easing: css('ease-sheet'), fill: 'forwards' });
+  document.getElementById('toSettings').addEventListener('click', () => {
+    settings.style.visibility = 'visible';
+    settings.animate([{ transform: reduce ? 'none' : 'translateX(100%)', opacity: reduce ? 0 : 1 }, { transform: 'none', opacity: 1 }], o2());
+    profile.animate([{ transform: 'none' }, { transform: reduce ? 'none' : 'translateX(-30%)' }], o2());
+  });
+  document.getElementById('settingsBack').addEventListener('click', () => {
+    settings.animate([{ transform: 'none', opacity: 1 }, { transform: reduce ? 'none' : 'translateX(100%)', opacity: reduce ? 0 : 1 }], o2()).finished.then(() => { settings.style.visibility = 'hidden'; });
+    profile.animate([{ transform: reduce ? 'none' : 'translateX(-30%)' }, { transform: 'none' }], o2());
+  });
+
+  const thread = document.getElementById('thread'), heroBot = document.getElementById('heroBot'), pillBot = document.getElementById('pillBot');
+  const reply = '大理两天一夜够玩洱海和古城。周六早上 8:40 有直飞，两人往返 ¥1,240。要我排进行程吗？';
+  ManGo.composer(document.getElementById('homeComposer'), text => {
+    heroBot.set('surprised');
+    setTimeout(() => { push(chat, 1); ManGo.converse({ thread, bot: pillBot, text, reply, wait: 1300 }); }, 420);
+  });
+  ManGo.composer(document.getElementById('chatComposer'), text => {
+    ManGo.converse({ thread, bot: pillBot, text, reply: '好，行程排好了，在画布里可以拖动调整。', arrived: true, wait: 1100 });
+  });
+</script>
+</body>
+</html>

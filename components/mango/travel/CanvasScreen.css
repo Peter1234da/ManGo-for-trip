@@ -1,0 +1,149 @@
+/* Journey canvas: normal type everywhere; the hand-drawn feel comes from the dashed route, the drawn underline,
+   taped photos and the activity sketches. One paper colour from the top bar to the composer. */
+.mg-live-canvas{--mg-route:var(--mg-mango-deep);height:var(--mg-viewport-height,100dvh);display:flex;flex-direction:column;overflow:hidden;background:var(--mg-fill-100);color:var(--mg-ink);font-family:var(--mg-font-sans)}
+.mg-live-canvas .mg-topbar{flex:none;padding-top:12px}
+.mg-canvas-title{min-width:0;max-width:min(60vw,420px);padding:0 4px;font-size:17px;font-weight:600;line-height:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.mg-canvas-tabs{display:flex;align-items:center;gap:8px;padding:8px 16px;overflow-x:auto;flex:none;scrollbar-width:none}
+.mg-canvas-tabs::-webkit-scrollbar{display:none}
+.mg-canvas-tabs button,.mg-canvas-mini{border:0;white-space:nowrap;padding:8px 12px;border-radius:999px;background:var(--mg-surface);color:var(--mg-ink);font:inherit;font-size:13px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;box-shadow:var(--mg-shadow-soft)}
+.mg-canvas-tabs button[aria-pressed=true]{background:var(--mg-emphasis);color:var(--mg-on-emphasis);font-weight:500}
+.mg-canvas-tabs button{flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.25;border-radius:14px;padding:6px 12px;min-height:36px}
+.mg-canvas-tabs button b{font-weight:600}
+.mg-canvas-tabs button small{font-size:11px;color:var(--mg-ink-muted)}
+.mg-canvas-tabs button[aria-pressed=true] small{color:inherit;opacity:.7}
+.mg-live-canvas button:disabled{opacity:.4;cursor:default}
+.mg-canvas-status{margin:0;padding:5px 16px;font-size:12px;color:var(--mg-ink-muted);flex:none}
+.mg-canvas-error{color:var(--mg-danger)}
+.mg-canvas-workspace{position:relative;flex:1;min-height:180px;overflow:hidden}
+.mg-canvas-scroll{touch-action:none;cursor:grab;width:100%;height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-width:none}
+.mg-canvas-scroll::-webkit-scrollbar{display:none}
+.mg-canvas-plane{position:relative;transform-origin:0 0}
+
+.mg-journey-route{position:absolute;inset:0;overflow:visible;pointer-events:none}
+.mg-journey-route path{fill:none;stroke:var(--mg-route);stroke-width:1.7;stroke-linecap:round;stroke-dasharray:4 7}
+.mg-journey-day{position:absolute;display:flex;align-items:baseline;gap:10px;padding:0 6px;color:var(--mg-ink);white-space:nowrap}
+.mg-journey-day strong{font-weight:700;font-size:calc(24px * var(--mg-text-scale,1));line-height:1.2;letter-spacing:-.4px}
+.mg-journey-day span{min-width:0;font-size:calc(15px * var(--mg-text-scale,1));font-weight:500;line-height:1.4;overflow:hidden;text-overflow:ellipsis;color:var(--mg-ink-muted)}
+.mg-journey-day svg{position:absolute;left:6px;top:calc(33px * var(--mg-text-scale,1));width:150px;height:10px;fill:none;stroke:var(--mg-route);stroke-width:1.4;stroke-linecap:round}
+.mg-journey-stop{position:absolute;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-auto-rows:min-content;column-gap:10px;align-content:start;padding:0 6px 0 44px;color:var(--mg-ink);cursor:pointer;outline:none;border-radius:var(--mg-radius);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:opacity var(--mg-dur-fast) var(--mg-ease-out)}
+/* Stops are role=button; the shared .mg button rule would keep long names on one clipped line. */
+.mg-live-canvas .mg-journey-stop{white-space:normal}
+.mg-journey-stop:focus-visible{box-shadow:0 0 0 2px var(--mg-accent)}
+/* Holding a stop: it shrinks a little and lifts as a card under the finger; the others ease aside to make room,
+   and ease back if it is let go somewhere it cannot land. */
+.mg-journey-stop{transition:transform 260ms cubic-bezier(.2,.8,.2,1),scale 260ms cubic-bezier(.2,.8,.2,1),opacity var(--mg-dur-fast) var(--mg-ease-out),box-shadow 200ms ease,background-color 200ms ease}
+.mg-canvas-plane.is-holding .mg-journey-stop:not(.is-dragging){scale:.97;transform-origin:0 50%}
+.mg-journey-stop.is-dragging{z-index:20;transition:scale 200ms ease,box-shadow 200ms ease,background-color 200ms ease;background:var(--mg-bg-sheet);box-shadow:var(--mg-shadow-popover);cursor:grabbing;transform-origin:30% 50%}
+.mg-canvas-plane.is-settling .mg-journey-stop{transition:none}
+/* Tags, part-of-day labels and the route belong to the old order; they step back until the stop is put down. */
+.mg-journey-leg,.mg-journey-period,.mg-journey-route{transition:opacity 200ms ease}
+.mg-canvas-plane.is-holding :is(.mg-journey-leg,.mg-journey-period){opacity:0;pointer-events:none}
+.mg-canvas-plane.is-holding .mg-journey-route{opacity:.25}
+.mg-journey-number{position:absolute;left:4px;top:0;width:26px;height:26px;border:1.3px solid var(--mg-route);border-radius:50%;background:var(--mg-fill-100);color:var(--mg-mango-deep);display:grid;place-items:center;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+.mg-journey-stop small{grid-column:1;display:flex;flex-wrap:wrap;align-items:center;column-gap:6px;font-size:calc(12px * var(--mg-text-scale,1));line-height:1.6;color:var(--mg-ink-muted);font-variant-numeric:tabular-nums}
+.mg-journey-stop small i{font-style:normal;white-space:nowrap}
+.mg-journey-pin{display:inline-flex;align-items:center;gap:2px;white-space:nowrap;color:var(--mg-mango-deep);font-weight:600}
+.mg-journey-stop b{grid-column:1;max-width:100%;font-weight:600;font-size:calc(16px * var(--mg-text-scale,1));line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mg-journey-art{grid-column:2;grid-row:1 / span 3;display:block;width:84px;height:84px;background-repeat:no-repeat;object-fit:contain;pointer-events:none}
+.mg-journey-photo{grid-column:2;grid-row:1 / span 3;display:block;position:relative;width:92px;height:76px;margin:4px 4px 0 0;padding:4px;background:var(--mg-surface);border-radius:var(--mg-radius);box-shadow:var(--mg-shadow-float);transform:rotate(-2deg)}
+.mg-journey-stop:nth-of-type(even) .mg-journey-photo{transform:rotate(1.5deg)}
+.mg-journey-photo::before{content:"";position:absolute;z-index:1;right:16px;top:-6px;width:32px;height:13px;background:color-mix(in srgb,var(--mg-mango) 38%,transparent);transform:rotate(17deg)}
+.mg-journey-photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:10px;pointer-events:none}
+.mg-journey-place.is-unsure{color:var(--mg-ink-subtle);font-style:normal}
+.mg-journey-place.is-unsure::before{content:"";display:inline-block;width:7px;height:7px;margin-right:4px;border:1px dashed currentColor;border-radius:50%;vertical-align:1px}
+/* A time conflict on the stop itself: a coral wavy line under the name and one short note. */
+.mg-journey-stop.is-late b{text-decoration:underline wavy color-mix(in srgb,var(--mg-danger) 70%,transparent);text-decoration-thickness:1px;text-underline-offset:4px}
+.mg-journey-warn{grid-column:1;display:inline-flex;align-items:center;gap:3px;margin-top:2px;font-size:calc(12px * var(--mg-text-scale,1));line-height:1.4;color:var(--mg-danger);white-space:nowrap}
+/* 上午 / 下午 / 傍晚: a small label at the right of the gap above the first stop of each part of the day. */
+.mg-journey-period{position:absolute;transform:translateY(-50%);display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:11px;font-weight:600;letter-spacing:.5px;color:var(--mg-mango-deep);pointer-events:none}
+.mg-journey-period::before{content:"";width:48px;border-top:1px dashed color-mix(in srgb,var(--mg-mango-deep) 40%,transparent)}
+.mg-journey-place{grid-column:1;max-width:100%;font-size:calc(12px * var(--mg-text-scale,1));line-height:1.35;color:var(--mg-ink-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* A leg tag on the route: icon, way of travelling and time; 约 marks an estimate until AMap gives the real one. */
+.mg-journey-leg{position:absolute;transform:translateY(-50%);display:inline-flex;align-items:center;gap:5px;padding:4px 10px 4px 8px;border:0;border-radius:999px;background:var(--mg-surface);box-shadow:var(--mg-shadow-soft);font:inherit;font-size:calc(12px * var(--mg-text-scale,1));line-height:1.4;color:var(--mg-ink-muted);white-space:nowrap;cursor:pointer}
+.mg-journey-leg b{font-weight:600;color:var(--mg-ink)}
+.mg-journey-leg span::before{content:"· "}
+.mg-journey-leg.is-unknown{background:transparent;box-shadow:none;border:1px dashed color-mix(in srgb,var(--mg-mango-deep) 55%,transparent);color:var(--mg-mango-deep)}
+.mg-journey-leg.is-unknown b{color:inherit}
+.mg-live-canvas .mg-journey-leg:disabled{opacity:1;cursor:default}
+.mg-mode-icon{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mg-journey-leg .mg-mode-icon{color:var(--mg-mango-deep)}
+.mg-leg-scrim{position:fixed;inset:0;z-index:30}
+/* Same size and look as the canvas lab's 怎么去 menu. */
+.mg-leg-menu{position:fixed;z-index:31;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:8px;border-radius:18px;background:var(--mg-bg-sheet);box-shadow:var(--mg-shadow-popover);transform-origin:20% 0;animation:mg-leg-pop var(--mg-dur-base) var(--mg-ease-spring)}
+.mg-leg-menu.is-up{transform:translateY(-100%);transform-origin:20% 100%}
+.mg-leg-menu button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 10px;border:0;border-radius:12px;background:none;color:var(--mg-ink);font:inherit;font-size:12px;cursor:pointer}
+.mg-leg-menu button:hover,.mg-leg-menu button[aria-checked=true]{background:var(--mg-emphasis);color:var(--mg-on-emphasis)}
+.mg-leg-menu .mg-mode-icon{width:20px;height:20px;stroke-width:1.8;color:currentColor}
+@keyframes mg-leg-pop{from{opacity:0;scale:.96}}
+.mg-journey-rest{position:absolute;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding-left:44px;font-size:15px;color:var(--mg-ink-muted)}
+.mg-journey-rest .mg-journey-art{width:86px;height:86px;margin:0;opacity:.6}
+
+.mg-canvas-zoom{position:absolute;z-index:3;left:16px;bottom:16px;display:flex;align-items:center;border-radius:999px;background:var(--mg-glass);box-shadow:var(--mg-shadow-float);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.mg-canvas-zoom button{border:0;background:transparent;color:var(--mg-ink);font:inherit;cursor:pointer;height:40px;min-width:40px;padding:0 10px;font-size:18px}
+.mg-canvas-zoom button:nth-child(2){font-size:13px;min-width:52px;font-variant-numeric:tabular-nums}
+.mg-canvas-view-toggle{position:absolute;z-index:3;right:16px;bottom:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:56px;height:56px;border:0;border-radius:var(--mg-radius);background:var(--mg-glass);box-shadow:var(--mg-shadow-float);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:var(--mg-ink);font:inherit;font-size:11px;cursor:pointer}
+.mg-canvas-view-toggle.is-map{top:12px;left:16px;right:auto;bottom:auto}
+.mg-canvas-stash-drop{position:absolute;z-index:4;left:50%;bottom:16px;transform:translateX(-50%);padding:12px 20px;border-radius:999px;border:1px dashed var(--mg-ink-subtle);background:var(--mg-glass);box-shadow:var(--mg-shadow-float);font-size:13px;color:var(--mg-ink);white-space:nowrap;pointer-events:none}
+.mg-canvas-stash-drop.is-target{background:var(--mg-emphasis);color:var(--mg-on-emphasis);border-style:solid}
+.mg-canvas-drop{position:fixed;pointer-events:none;z-index:40;border-radius:999px;background:var(--mg-emphasis);color:var(--mg-on-emphasis);padding:8px 12px;font-size:12px;max-width:240px;box-shadow:var(--mg-shadow-float)}
+.mg-canvas-handle{touch-action:none;cursor:grab;border:0;border-radius:999px;background:var(--mg-fill-100);color:var(--mg-ink-muted);width:30px;height:30px;flex:none;font-size:18px}
+
+.mg-canvas-footer{background:var(--mg-bg-sheet);border-radius:var(--mg-radius-sheet) var(--mg-radius-sheet) 0 0;flex:none;padding:12px 16px 16px;box-shadow:0 -4px 20px #00000004}
+.mg-canvas-save{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.mg-canvas-save span{flex:1;font-size:13px;color:var(--mg-ink-muted)}
+.mg-canvas-save .mg-btn{height:36px;font-size:13px;padding:0 14px}
+.mg-canvas-panel{position:absolute;z-index:5;top:0;right:0;bottom:0;width:min(340px,94%);padding:16px;background:var(--mg-bg-sheet);box-shadow:-6px 0 30px #0000000a;overflow:auto;border-radius:var(--mg-radius-sheet) 0 0 var(--mg-radius-sheet)}
+.mg-canvas-panel header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.mg-canvas-panel h2{margin:0;font-size:18px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mg-canvas-panel-actions{display:flex;gap:8px;margin-bottom:4px}
+.mg-canvas-panel-actions .mg-canvas-mini{background:var(--mg-fill-100)}
+.mg-canvas-panel input,.mg-canvas-panel select{border:1px solid var(--mg-hairline);border-radius:var(--mg-radius);background:var(--mg-surface);color:var(--mg-ink);padding:10px;width:100%;font:inherit;font-size:14px}
+.mg-canvas-panel label{display:block;margin:12px 0;font-size:12px;color:var(--mg-ink-muted)}
+.mg-canvas-panel label>input,.mg-canvas-panel label>select{display:block;margin-top:6px}
+.mg-canvas-library-card{display:flex;gap:10px;align-items:center;margin:10px 0;padding:10px;background:var(--mg-surface);border-radius:var(--mg-radius-card);box-shadow:var(--mg-shadow-soft)}
+.mg-canvas-library-card img{height:48px;width:48px;border-radius:var(--mg-radius);object-fit:cover}
+.mg-canvas-library-card b{display:block;font-size:14px;font-weight:500}
+.mg-canvas-library-card small{display:block;font-size:11px;color:var(--mg-ink-muted);margin-top:4px}
+.mg-canvas-library-card>div{flex:1}
+.mg-canvas-warnings{flex:none;font-size:12px;line-height:18px;padding:5px 16px;color:var(--mg-danger)}
+.mg-canvas-warnings summary{cursor:pointer}
+.mg-canvas-map{width:100%;height:100%;position:relative;container-type:size}
+.mg-canvas-map-surface{position:absolute;inset:0}
+.mg-canvas-map-marker{display:grid;place-items:center;width:30px;height:30px;padding:0;border:0;border-radius:50%;background:var(--mg-accent);color:var(--mg-on-accent);font:600 13px/1 var(--mg-font-sans);box-shadow:var(--mg-shadow-float);cursor:pointer}
+.mg-canvas-map-marker:focus-visible{outline:2px solid var(--mg-ink);outline-offset:3px}
+.mg-canvas-map-status{position:absolute;top:84px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 40px);display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:18px;background:var(--mg-bg-sheet);color:var(--mg-ink-muted);font-size:12px;line-height:18px;box-shadow:var(--mg-shadow-soft)}
+.mg-canvas-map-popup{position:relative;width:min(280px,calc(100cqw - 40px));border-radius:20px;background:var(--mg-bg-sheet);color:var(--mg-ink);font:13px/1.5 var(--mg-font-sans);box-shadow:var(--mg-shadow-float);text-align:left;transform-origin:50% 100%}
+.mg-canvas-map-popup::after{content:"";position:absolute;left:calc(50% - 5px);bottom:-5px;width:10px;height:10px;transform:rotate(45deg);background:var(--mg-bg-sheet);border-radius:0 0 3px 0;pointer-events:none}
+.mg-canvas-map-popup__body{padding:16px;max-height:max(52px,min(320px,calc(100cqh - 132px)));overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;border-radius:inherit}
+.mg-canvas-map-popup header{display:flex;align-items:flex-start;gap:12px;margin-bottom:10px}
+.mg-canvas-map-popup header>div{flex:1;min-width:0}
+.mg-canvas-map-popup h2{margin:0;font-size:16px;line-height:22px;font-weight:600}
+.mg-canvas-map-popup p{margin:0 0 8px}
+.mg-canvas-map-popup .mg-canvas-map-popup__meta{font-size:11px;line-height:17px;color:var(--mg-ink-muted);margin:4px 0 0}
+.mg-canvas-map-popup__close{display:grid;place-items:center;flex:none;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:var(--mg-fill-100);color:var(--mg-ink-muted);cursor:pointer}
+.mg-canvas-map-popup__description{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mg-canvas-map-popup__note{font-size:12px;line-height:18px;color:var(--mg-ink-muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mg-canvas-map-popup__address{display:flex;align-items:flex-start;gap:5px;font-size:12px;line-height:18px;color:var(--mg-ink-muted)}
+.mg-canvas-map-popup__address .mg-icon{flex:none;margin-top:2px}
+.mg-canvas-map-popup__details{display:inline-flex;align-items:center;gap:3px;margin-top:10px;color:var(--mg-ink);font-size:12px;font-weight:500;white-space:nowrap;text-decoration:none}
+.mg-canvas-place-result{display:block;width:100%;text-align:left;padding:12px;border:0;border-radius:var(--mg-radius);background:var(--mg-surface);color:var(--mg-ink);margin:8px 0}
+@media(min-width:800px){.mg-live-canvas{max-width:none!important}.mg-canvas-footer{padding-left:max(24px,calc((100% - 760px)/2));padding-right:max(24px,calc((100% - 760px)/2))}}
+
+.mg-canvas-scroll:active{cursor:grabbing}
+.mg-canvas-scroll:focus-visible:not([data-pointer-focus]){outline:2px solid var(--mg-accent);outline-offset:-2px}
+@media (prefers-reduced-motion: reduce){.mg-journey-stop,.mg-journey-stop.is-dragging{transition:none}}
+@media (forced-colors: active){.mg-live-canvas{--mg-route:CanvasText}.mg-journey-number{color:CanvasText;background:Canvas;border-color:CanvasText}}
+
+/* Stops as cards you can pick up: a paper card under each stop (the route line and its number stay on the page),
+   a little thicker at the bottom edge, lifting a touch under the finger; a six-dot grip says it can be moved. */
+.mg-journey-stop{isolation:isolate;padding:10px 10px 10px 50px}
+.mg-journey-stop::before{content:"";position:absolute;inset:0 0 0 38px;z-index:-1;border-radius:16px;background:var(--mg-surface);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 1px 2px rgba(70,45,10,.07),0 3px 0 -1px color-mix(in srgb,var(--mg-fill-200) 80%,transparent),0 10px 18px -12px rgba(70,45,10,.32);transition:transform 220ms cubic-bezier(.2,.8,.2,1),box-shadow 220ms ease}
+.mg-journey-number{top:10px}
+.mg-journey-stop.is-movable::after{content:"";position:absolute;top:9px;right:9px;width:8px;height:12px;opacity:.3;pointer-events:none;background-image:radial-gradient(circle,var(--mg-ink) 1.1px,transparent 1.4px);background-size:4px 4px}
+@media (hover:hover){.mg-journey-stop.is-movable:hover::before{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 2px 4px rgba(70,45,10,.08),0 4px 0 -1px color-mix(in srgb,var(--mg-fill-200) 80%,transparent),0 16px 24px -14px rgba(70,45,10,.38)}}
+.mg-journey-stop.is-movable:active::before{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 1px 1px rgba(70,45,10,.08),0 1px 0 0 color-mix(in srgb,var(--mg-fill-200) 80%,transparent)}
+.mg-journey-stop.is-dragging::before{transform:rotate(-1.2deg) translateY(-2px);box-shadow:0 22px 36px -14px rgba(70,45,10,.45)}
+.mg-journey-stop.is-movable.is-dragging::after{opacity:.55}
+.mg-journey-note{grid-column:1;margin-top:3px;font-size:calc(12.5px * var(--mg-text-scale,1));line-height:1.45;color:var(--mg-ink-muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mg-journey-art{grid-row:1 / span 4}
+@media (prefers-reduced-motion: reduce){.mg-journey-stop::before{transition:none}}

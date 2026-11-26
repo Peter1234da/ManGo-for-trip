@@ -1,0 +1,1710 @@
+{
+  "places": [
+    {
+      "id": "cn-local-beijing-7b26452b6027fce7",
+      "name": "慕田峪长城景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "怀柔区",
+      "aliases": [
+        "慕田峪长城"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-472990ea0536d018",
+      "name": "八达岭长城景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "延庆区",
+      "aliases": [
+        "八达岭长城"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-382236aef9ddbd5b",
+      "name": "北京市东城区地坛公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "东城区",
+      "aliases": [
+        "地坛公园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-26d98375af651f9b",
+      "name": "孔庙和国子监博物馆景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "东城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-71bc1be1391c1bbd",
+      "name": "北京市中山公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "东城区",
+      "aliases": [
+        "北京中山公园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-d8a86d9e55c92b82",
+      "name": "明城墙遗址公园",
+      "city": "北京",
+      "province": "北京",
+      "district": "东城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-33f84c4788e396b2",
+      "name": "东城区龙潭公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "东城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-6feac2076c1f3de9",
+      "name": "北京海洋馆",
+      "city": "北京",
+      "province": "北京",
+      "district": "西城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-9c75b87b2f288b40",
+      "name": "首都博物馆",
+      "city": "北京",
+      "province": "北京",
+      "district": "西城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-f6f61c84eb0e600e",
+      "name": "北京市陶然亭公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "西城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-c092358f23db9ccf",
+      "name": "北京市北海公园旅游区",
+      "city": "北京",
+      "province": "北京",
+      "district": "西城区",
+      "aliases": [
+        "北海公园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-e569d58f3ff54514",
+      "name": "北京天文馆景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "西城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-0015b832aca23376",
+      "name": "北京市景山公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "西城区",
+      "aliases": [
+        "景山公园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-cfa3545f6403b615",
+      "name": "北京动物园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "西城区",
+      "aliases": [
+        "北京动物园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-e5630f122f822dc4",
+      "name": "中国紫檀博物馆",
+      "city": "北京",
+      "province": "北京",
+      "district": "朝阳区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-924c50d40649d90b",
+      "name": "朝阳公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "朝阳区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-07886fa60ac4d8c0",
+      "name": "北京市欢乐谷景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "朝阳区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-3f18d932f157b48a",
+      "name": "中国人民抗日战争纪念馆景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "丰台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-6143e4feb6a57151",
+      "name": "北京园博园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "丰台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-0e50a83610cf0aab",
+      "name": "北京汽车博物馆景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "丰台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-7da95689526238ed",
+      "name": "丰台区北宫森林公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "丰台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-7ea2b1356a4e013a",
+      "name": "北京世界公园",
+      "city": "北京",
+      "province": "北京",
+      "district": "丰台区",
+      "aliases": [
+        "世界公园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-ce07c307b112d88f",
+      "name": "世界花卉大观园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "丰台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-7dccbbb967704a3e",
+      "name": "南宫旅游景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "丰台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-2be5119d4c04125d",
+      "name": "丰台区中国园林博物馆景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "丰台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-e221b8aab0618df1",
+      "name": "八大处公园",
+      "city": "北京",
+      "province": "北京",
+      "district": "石景山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-d6b01534b596f495",
+      "name": "北京石景山游乐园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "石景山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-1b2d68f6bcb652e7",
+      "name": "北京市玉渊潭公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "海淀区",
+      "aliases": [
+        "玉渊潭公园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-b0792b243873bf76",
+      "name": "国家植物园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "海淀区",
+      "aliases": [
+        "国家植物园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-24ac7339a7692f7c",
+      "name": "北京凤凰岭景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "海淀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-4fd6dc16244454ea",
+      "name": "北京市香山公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "海淀区",
+      "aliases": [
+        "香山公园"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-8ae1901068dbd706",
+      "name": "紫竹院公园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "海淀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-14f46c88b93bc97e",
+      "name": "中央电视塔景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "海淀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-f20747094fa33a3d",
+      "name": "北京市门头沟区戒台寺景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "门头沟区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-cc80296c05b52627",
+      "name": "潭柘寺景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "门头沟区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-a46c4e0e1b973ef3",
+      "name": "八奇洞景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "门头沟区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-c136b55676b3db91",
+      "name": "谷山村景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "门头沟区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-6d5d4dcc8f280cf1",
+      "name": "北京十渡风景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "房山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-f5df3526b3df1b38",
+      "name": "北京市房山区云居寺景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "房山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-22e913df358d752b",
+      "name": "北京市房山区石花洞景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "房山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-3bdb923b8171afdf",
+      "name": "北京市房山区周口店遗址景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "房山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-d845c6ad65b59256",
+      "name": "北京圣莲山旅游风景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "房山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-9567d5c970ebeca5",
+      "name": "北京韩美林艺术馆文化景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "通州区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-e9173d9f62b7fee9",
+      "name": "顺义奥林匹克水上公园",
+      "city": "北京",
+      "province": "北京",
+      "district": "顺义区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-824b7d993d256749",
+      "name": "北京国际鲜花港景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "顺义区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-1d8881835fbc667f",
+      "name": "北京龙脉温泉景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "昌平区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-6c6edfc0d3ec191a",
+      "name": "居庸关长城景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "昌平区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-2909625d590cd382",
+      "name": "银山塔林风景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "昌平区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-653ae7b0db8e9671",
+      "name": "中国航空博物馆旅游区",
+      "city": "北京",
+      "province": "北京",
+      "district": "昌平区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-11833928d4218067",
+      "name": "小汤山现代农业科技示范园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "昌平区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-8d6ada2ebb2771b9",
+      "name": "乐多港假日广场景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "昌平区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-0fd40abd4085950a",
+      "name": "北京野生动物园景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "大兴区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-a917e6bb60def15d",
+      "name": "怀柔青龙峡旅游区",
+      "city": "北京",
+      "province": "北京",
+      "district": "怀柔区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-b32b182f6b561b8c",
+      "name": "北京黄花城水长城旅游区",
+      "city": "北京",
+      "province": "北京",
+      "district": "怀柔区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-b9222e0fe7d59178",
+      "name": "北京雁栖湖景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "怀柔区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-df91b7011dd92eb2",
+      "name": "北京市怀柔区红螺寺景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "怀柔区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-c8eac0af21a751e2",
+      "name": "金海湖风景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "平谷区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-db18bae71bc164c3",
+      "name": "平谷京东大峡谷旅游区",
+      "city": "北京",
+      "province": "北京",
+      "district": "平谷区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-b8ce36dfceeb2ba8",
+      "name": "平谷区京东石林峡风景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "平谷区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-cf9d03f41048940d",
+      "name": "北京市平谷区丫髻山景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "平谷区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-ee5cea405729dc10",
+      "name": "仙居谷风景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "密云区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-5f5358ea8e2bfdee",
+      "name": "北京密云司马台长城景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "密云区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-104f7d37ef13be88",
+      "name": "北京张裕爱斐堡国际酒庄旅游景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "密云区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-d2f701177c45c367",
+      "name": "黑龙潭旅游区",
+      "city": "北京",
+      "province": "北京",
+      "district": "密云区",
+      "aliases": [
+        "北京黑龙潭"
+      ]
+    },
+    {
+      "id": "cn-local-beijing-3597535c8e662e1d",
+      "name": "野鸭湖景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "延庆区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-52de713e98fe04a5",
+      "name": "延庆区龙庆峡旅游区",
+      "city": "北京",
+      "province": "北京",
+      "district": "延庆区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-31b5ab5f18c47711",
+      "name": "北京延庆百里山水画廊景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "延庆区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-4e194427b48a6d6b",
+      "name": "八达岭水关长城景区",
+      "city": "北京",
+      "province": "北京",
+      "district": "延庆区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-beijing-a3ad490685882d6d",
+      "name": "北京世园公园",
+      "city": "北京",
+      "province": "北京",
+      "district": "延庆区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-71b981892830be50",
+      "name": "上海博物馆（人民广场馆）",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "aliases": [
+        "上海博物馆人民广场馆"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-4ae3eb44d67e3dd2",
+      "name": "上海佘山国家森林公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-cf2e6a508c59b75b",
+      "name": "上海豫园",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "aliases": [
+        "豫园"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-56eb5cfda0bf1fb9",
+      "name": "金茂大厦88层观光厅",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-47edbe1fe4d01265",
+      "name": "上海城市规划展示馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-64425a93be522f36",
+      "name": "东平国家森林公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-30470845a3f3c9d4",
+      "name": "上海动物园",
+      "city": "上海",
+      "province": "上海",
+      "district": "长宁区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2e5660ecf8dfcc54",
+      "name": "上海世纪公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-ea76fe3f42e24b74",
+      "name": "上海大观园",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-50ba6cad53bb95c2",
+      "name": "上海共青森林公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "杨浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-40b5feeea423619d",
+      "name": "朱家角古镇旅游区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "aliases": [
+        "朱家角古镇"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-15beacfedf703f90",
+      "name": "上海古猗园",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-76778d4e158c6f01",
+      "name": "上海方塔园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-a183350a6a23f44b",
+      "name": "上海市青少年校外活动营地-东方绿舟",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3e200a4384b6eb06",
+      "name": "枫泾古镇",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-cc66f916b01c3b6f",
+      "name": "锦江乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4d478c2d34f0d212",
+      "name": "金山城市沙滩景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-635ba301605dc4df",
+      "name": "碧海金沙景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "奉贤区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-933fe8fe63c9a617",
+      "name": "上海海洋水族馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-dada594d4a54b919",
+      "name": "上海鲜花港",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-5b4ca8c25bae3d7b",
+      "name": "上海月湖雕塑公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-c442143792843365",
+      "name": "上海嘉定州桥",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-005788d242a6ff74",
+      "name": "上海都市菜园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "奉贤区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-31fc9a5a7f194c73",
+      "name": "上海长风公园·长风海洋世界景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "普陀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-92c1b8cbf90d3c01",
+      "name": "上海海上花岛前卫村景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-18543d3e86436a28",
+      "name": "上海海湾国家森林公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "奉贤区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-48c0f61ad6a79aee",
+      "name": "中国航海博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-31993bdd82ef5df8",
+      "name": "上海欢乐谷",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-0b1fb5766e78c56a",
+      "name": "上海植物园",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-27f36e730110e3e4",
+      "name": "上海南翔景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-51e78adf7f54e004",
+      "name": "上海宋庆龄故居纪念馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-e1f99ae204dcd6ca",
+      "name": "上海顾村公园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-13582c8b08ea38ec",
+      "name": "上海徐家汇源景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3bf4001b72ea321d",
+      "name": "上海辰山植物园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-74dc9945b31af1c8",
+      "name": "上海炮台湾景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-63cd297f4a8622b4",
+      "name": "上海宝山国际民间艺术博览馆景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2d4d3d59b65fecf0",
+      "name": "上海汽车博览公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-8356aade03e6173e",
+      "name": "上海闻道园",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-1445ca62c62be42a",
+      "name": "上海江南三民文化村景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-00a7268788e05664",
+      "name": "上海国际时尚中心",
+      "city": "上海",
+      "province": "上海",
+      "district": "杨浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-6312652067013a84",
+      "name": "上海召稼楼景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2b9512150dead6b6",
+      "name": "上海玻璃博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-f562ac645257279c",
+      "name": "上海国际赛车场旅游景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-055ecb5004ca2792",
+      "name": "上海杜莎夫人蜡像馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-8fa5e02ee654ae75",
+      "name": "陈云故里·练塘古镇景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-97996423a76cf61e",
+      "name": "上海市龙华烈士陵园",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-cc2298719bc0f3d1",
+      "name": "上海影视乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-d601cd5f2b8b51ae",
+      "name": "上海薰衣草公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-6fc3e97c3277763b",
+      "name": "上海联怡枇杷乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-adbfb6575780d4ae",
+      "name": "上海金山嘴渔村",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-b60c42d753379b17",
+      "name": "上海北外滩国客中心景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "虹口区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-de1e5d07fc7c7223",
+      "name": "上海东滩湿地公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-22cf37e04fc68fde",
+      "name": "上海之巅观光厅",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-d1c8c7bf372d593b",
+      "name": "上海长兴岛郊野公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-800dc3d6c63d7309",
+      "name": "比斯特上海购物村景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-9079203d9a861d07",
+      "name": "上海浦江郊野公园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-9448559be9fd00ae",
+      "name": "上海张马景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3a6c5f50b0b02289",
+      "name": "上海海昌海洋公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-8788ac5a27cad774",
+      "name": "上海闵行文化公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-ae87200c777da9b9",
+      "name": "上海七宝古镇",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "aliases": [
+        "七宝古镇"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-d39c107da1cdfe1c",
+      "name": "上海广富林文化公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2dc9e3621c1495b8",
+      "name": "上海醉白池公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-e74574ddc4affb24",
+      "name": "上海高家庄生态园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-0efee09553c30098",
+      "name": "上海廊下郊野公园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2b4543d3d8f8b57e",
+      "name": "上海蓝精灵乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3e01fc4a7f7f56ec",
+      "name": "上海犹太难民纪念馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "虹口区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-ea5a38003935e750",
+      "name": "上海笔墨宫坊景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "杨浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4484a5d8147cbea3",
+      "name": "上海花开海上生态园",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-62307291244cb84c",
+      "name": "上海云堡未来市艺术文创景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-5dd592307371ce1a",
+      "name": "上海金泽古镇景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-572fc844f93d8b8e",
+      "name": "上海市金山区漕泾水窠景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-bba25e0d07f362fb",
+      "name": "中山纪念堂",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-2984f95c18031abd",
+      "name": "莲花山旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-e0c88e2efd82db77",
+      "name": "宝墨园",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-ae065e522ecc8d90",
+      "name": "南越王博物院（王墓展区）景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-ce998ec3a40f21c6",
+      "name": "黄花岗公园",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-6d616231b4d3f37e",
+      "name": "越秀公园",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-c5140ea6a3e18c6f",
+      "name": "碧水湾温泉度假村",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-c8929fb1d4cdfb24",
+      "name": "广州动物园",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-f5c35a1cfbcc8976",
+      "name": "华南植物园",
+      "city": "广州",
+      "province": "广东",
+      "district": "天河区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-683547c107c8e70d",
+      "name": "广州烈士陵园",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-e6a185242b7148f2",
+      "name": "陈家祠",
+      "city": "广州",
+      "province": "广东",
+      "district": "荔湾区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-466e9b6c691fc026",
+      "name": "广东科学中心",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-de2e22013668c27d",
+      "name": "九龙湖旅游度假区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-a23c5badc1bd4ba6",
+      "name": "南海神庙",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-492d01a852a5e8fb",
+      "name": "石头记矿物园",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-6fba08a17be5a152",
+      "name": "正佳广场商贸旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "天河区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-6c495e871ad91a7d",
+      "name": "广州白水寨旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-b9d46eb95eefaae1",
+      "name": "岭南印象园",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-21d00075e7e4bb44",
+      "name": "南沙滨海湿地景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-7c9627f2c14ee106",
+      "name": "广州塔旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "aliases": [
+        "广州塔"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-4c38f90f4ee5b2ad",
+      "name": "北京路文化旅游区（含南越王宫博物馆）",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-9dda36843e651546",
+      "name": "南沙天后宫",
+      "city": "广州",
+      "province": "广东",
+      "district": "南沙区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-abd5a6fcc3e31ebf",
+      "name": "沙湾古镇",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-b1f46f2a67439f05",
+      "name": "广州神农草堂中医药博物馆",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-a3c7e17e89a581f7",
+      "name": "广州市西关永庆坊旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "荔湾区",
+      "aliases": [
+        "西关永庆坊"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-8f37466ec25e8a00",
+      "name": "广州市石门国家森林公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-1e049073e523d8ea",
+      "name": "广州市中国共产党第三次全国代表大会会址纪念馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-6a02b254cdac56b5",
+      "name": "广州市毛泽东同志主办农民运动讲习所旧址纪念馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-44d99576107988b2",
+      "name": "广州市广州起义纪念馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "越秀区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-79833096d3f484dc",
+      "name": "广州市黄埔军校旧址纪念馆旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "黄埔区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-26477540a5068fff",
+      "name": "广州市融创文旅城旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "花都区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-94767f9a1c6e23f7",
+      "name": "广州市城市规划展览中心旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-0edff9ed07cd6a6a",
+      "name": "广州市余荫山房景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "番禺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-84716456d7cf79be",
+      "name": "广州市海珠湿地公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "海珠区",
+      "aliases": [
+        "海珠湿地公园"
+      ]
+    },
+    {
+      "id": "cn-local-guangzhou-f6589183c609c49c",
+      "name": "广州市七彩澳游世界旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "增城区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-699dc873f145b45e",
+      "name": "广州市天人山水旅游区",
+      "city": "广州",
+      "province": "广东",
+      "district": "从化区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-guangzhou-0e24a82a0a29ebe9",
+      "name": "广州市帽峰山森林公园景区",
+      "city": "广州",
+      "province": "广东",
+      "district": "白云区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-2266acdc4a8b1aea",
+      "name": "雨花台风景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "雨花台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-e954ebd637ee552b",
+      "name": "南京中国近代史遗址博物馆（总统府景区）",
+      "city": "南京",
+      "province": "江苏",
+      "district": "玄武区",
+      "aliases": [
+        "南京总统府",
+        "总统府景区"
+      ]
+    },
+    {
+      "id": "cn-local-nanjing-b06a89949125e996",
+      "name": "阅江楼景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "鼓楼区",
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-3c39b9df71d87fbd",
+      "name": "玄武湖景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "玄武区",
+      "aliases": [
+        "玄武湖"
+      ]
+    },
+    {
+      "id": "cn-local-nanjing-b1c3a0526ef7aade",
+      "name": "南京市博物馆（朝天宫景区）",
+      "city": "南京",
+      "province": "江苏",
+      "district": "秦淮区",
+      "aliases": [
+        "南京市博物馆",
+        "朝天宫景区"
+      ]
+    },
+    {
+      "id": "cn-local-nanjing-53f2bb9df55f40a2",
+      "name": "南京市明文化村（阳山碑材）景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "江宁区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-385dfe8b44516689",
+      "name": "梅园新村纪念馆",
+      "city": "南京",
+      "province": "江苏",
+      "district": "玄武区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-a8149918e4f67227",
+      "name": "栖霞山风景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "栖霞区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-dfd5ff15638ee74d",
+      "name": "侵华日军南京大屠杀遇难同胞纪念馆",
+      "city": "南京",
+      "province": "江苏",
+      "district": "建邺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-44e7c47cec958ce4",
+      "name": "南京科技馆",
+      "city": "南京",
+      "province": "江苏",
+      "district": "雨花台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-eeef152bebdab64f",
+      "name": "红山森林动物园",
+      "city": "南京",
+      "province": "江苏",
+      "district": "玄武区",
+      "aliases": [
+        "南京红山森林动物园"
+      ]
+    },
+    {
+      "id": "cn-local-nanjing-d018581c81572944",
+      "name": "高淳老街历史文化景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "高淳区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-2f3f8aa07f8a8554",
+      "name": "珍珠泉风景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "浦口区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-bebc7c3eba0a9d5e",
+      "name": "南京博物院",
+      "city": "南京",
+      "province": "江苏",
+      "district": "玄武区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-4282d9a03ba5ccd4",
+      "name": "高淳国际慢城",
+      "city": "南京",
+      "province": "江苏",
+      "district": "高淳区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-9f0f360475de6f1c",
+      "name": "游子山休闲旅游区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "高淳区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-c0946ac467ba83ba",
+      "name": "金牛湖景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "六合区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-eb857ba8079ba3a1",
+      "name": "汤山紫清湖旅游区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "江宁区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-52c944973b0d92cd",
+      "name": "牛首山文化旅游区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "江宁区",
+      "aliases": [
+        "南京牛首山"
+      ]
+    },
+    {
+      "id": "cn-local-nanjing-aa445fa12fbd4807",
+      "name": "大报恩寺遗址公园景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "秦淮区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-1ceb6f6e5ddeb926",
+      "name": "云幽谷旅游区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "浦口区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-3b4c756ac7efc511",
+      "name": "天生桥景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "溧水区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-23505fbac7b73bac",
+      "name": "莫愁湖公园景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "建邺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-249eda6997900ee9",
+      "name": "平山森林公园",
+      "city": "南京",
+      "province": "江苏",
+      "district": "六合区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-f9ae1573e8e14138",
+      "name": "渡江胜利纪念馆",
+      "city": "南京",
+      "province": "江苏",
+      "district": "鼓楼区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-8d9d9cfe3bd79b0b",
+      "name": "南京欢乐谷景区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "栖霞区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-257f442a133bc2a8",
+      "name": "梅钢工业文化旅游区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "雨花台区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-1d425d1764d3089f",
+      "name": "金牛湖野生动物王国",
+      "city": "南京",
+      "province": "江苏",
+      "district": "六合区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-d51fd88c07e1d221",
+      "name": "南京河西南京眼旅游区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "建邺区",
+      "aliases": []
+    },
+    {
+      "id": "cn-local-nanjing-c254058723f8dacc",
+      "name": "水墨大埝旅游区",
+      "city": "南京",
+      "province": "江苏",
+      "district": "浦口区",
+      "aliases": []
+    }
+  ]
+}

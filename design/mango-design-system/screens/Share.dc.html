@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>分享与协作</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 844px; position: relative; overflow: hidden; background: var(--fill-100); color: var(--ink); font-family: var(--font-sans);">
+  <div class="mg-scrim" data-in=""></div>
+
+  <div class="mg-sheet" data-in="" role="dialog" aria-label="分享与协作" style="top: 48px;">
+    <div class="mg-sheet__grabber"></div>
+    <div class="mg-sheet__head" style="gap: 12px;">
+      <a href="Canvas.dc.html" class="mg-icon-btn mg-press" aria-label="关闭"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></a>
+      <span style="font-size: 16px; line-height: 20px; font-weight: 600;">分享“大理 · 两人周末”</span>
+    </div>
+    <div class="mg-sheet__body" style="overflow: hidden;">
+
+      <div class="mg-section-label" style="padding-top: 8px;">一起编辑</div>
+      <div class="mg-group">
+        <div class="mg-cell"><span class="mg-initial">S</span><span class="mg-cell__main"><span class="mg-cell__title">你</span><span class="mg-cell__sub">拥有者</span></span></div>
+        <button class="mg-cell" type="button"><span class="mg-initial" style="background: var(--mango-cream); color: var(--ink);">林</span><span class="mg-cell__main"><span class="mg-cell__title">小林</span><span class="mg-cell__sub">10 分钟前改了第 2 天晚饭</span></span><span class="mg-cell__value">可编辑</span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+        <button class="mg-cell" type="button"><span class="mg-initial"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 18px; height: 18px;"><path d="M12 5v14M5 12h14"/></svg></span><span class="mg-cell__main"><span class="mg-cell__title">邀请同行的人</span></span></button>
+      </div>
+
+      <div class="mg-section-label">链接</div>
+      <div class="mg-group" style="margin-top: 0;">
+        <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">拿到链接的人</span></span><span class="mg-cell__value">只能查看</span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+        <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">允许复制为自己的行程</span><span class="mg-cell__sub">对方可以基于它再让 ManGo 改</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="允许复制为自己的行程"></button></div>
+        <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">隐藏花费</span></span><button class="mg-toggle" type="button" aria-checked="false" aria-label="隐藏花费"></button></div>
+      </div>
+
+      <div style="display: flex; gap: 8px; align-items: center; margin-top: 12px; padding: 6px 6px 6px 16px; border-radius: 999px; background: var(--surface);">
+        <span style="flex: 1; min-width: 0; font-size: 14px; color: var(--ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">[分享链接]</span>
+        <button class="mg-press" type="button" style="height: 36px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 14px; font-weight: 500;">复制链接</button>
+      </div>
+
+      <div class="mg-section-label">带走</div>
+      <div class="mg-group" style="margin-top: 0;">
+        <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">保存为长图</span><span class="mg-cell__sub">适合发微信、小红书</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+        <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">导出 PDF</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+        <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">同步到日历</span><span class="mg-cell__sub">每一站都带地址和出发提醒</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

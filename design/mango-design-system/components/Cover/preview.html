@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>ManGo!</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--mg-bg-page); color: var(--mg-ink); font-family: var(--mg-font-sans); overflow: hidden; }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; }
+  .mango { fill: var(--mg-mango); }
+  .deep { fill: var(--mg-mango-deep); }
+  .slab { fill: var(--mg-fill-200); }
+  .tint { fill: var(--mg-mango-cream); }
+  .leaf { fill: var(--mg-leaf); }
+  .bub { fill: var(--mg-ink-subtle); }
+  .bub-u { fill: var(--mg-mango); }
+  .bub-t { fill: var(--mg-mango-deep); }
+  .words { position: absolute; left: var(--mg-space-8); bottom: var(--mg-space-8); max-width: 440px; }
+  .name { margin: 0; font-size: 112px; line-height: .92; font-weight: 600; letter-spacing: -0.03em; color: var(--mg-ink); }
+  .tag { margin: var(--mg-space-3) 0 0 4px; font-size: 14px; line-height: 20px; color: var(--mg-ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 480 288" width="480" height="288">
+      <!--
+        blocks      mango 160×264 slab bled off the top (the one hue, largest) · fill-200 192×208 bleeding off the right (the quiet neutral ground of the UI) · mango-cream 112×120 tint · mango-deep 80px disc · leaf 40×16 pill once — ≈40% of 960×288
+        arrangement one tall mango slab with satellites; the fill-200 block reads as a phone's chat, the cream tint as the warm emphasis
+        pattern     pills, from "能做成胶囊的都做成胶囊": space-4-tall pills (rx = half = space-2) stacked like a chat thread, left = bot in ink-subtle, right = user in mango
+        scales      sides in space-2 multiples, gutters space-4; slab and chat-block corners radius-sheet 32, tint radius-card 18, pills radius-pill (half the short side)
+      -->
+      <rect class="mango" x="16" y="-32" width="160" height="264" rx="32"/>
+      <circle class="deep" cx="168" cy="224" r="40"/>
+      <rect class="tint" x="192" y="24" width="112" height="120" rx="18"/>
+      <rect class="leaf" x="216" y="248" width="40" height="16" rx="8"/>
+      <rect class="slab" x="320" y="56" width="192" height="208" rx="32"/>
+      <rect class="bub" x="336" y="80" width="88" height="16" rx="8"/>
+      <rect class="bub" x="336" y="104" width="56" height="16" rx="8"/>
+      <rect class="bub-u" x="400" y="136" width="64" height="16" rx="8"/>
+      <rect class="bub" x="336" y="168" width="104" height="16" rx="8"/>
+      <rect class="bub-u" x="416" y="200" width="48" height="16" rx="8"/>
+      <rect class="bub-t" x="208" y="40" width="72" height="16" rx="8"/>
+      <rect class="bub-t" x="208" y="64" width="48" height="16" rx="8"/>
+    </svg>
+  </div>
+  <div class="words">
+    <h1 class="name">ManGo!</h1>
+    <p class="tag">安静的暖白界面，一颗会动的芒果。</p>
+  </div>
+</div>
+</body>
+</html>

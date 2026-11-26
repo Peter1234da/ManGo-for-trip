@@ -1,0 +1,4448 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-901",
+      "name": "嘉峪关市嘉峪关文物景区",
+      "city": "嘉峪关",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "嘉峪关文物景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-875",
+      "name": "天水市麦积山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "麦积山景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-837",
+      "name": "张掖市七彩丹霞景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "七彩丹霞景区",
+        "张掖七彩丹霞旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-887",
+      "name": "平凉市崆峒山风景名胜区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "崆峒山风景名胜区",
+        "国家重点风景名胜区崆峒山"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-854",
+      "name": "酒泉市鸣沙山月牙泉景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "鸣沙山月牙泉景区",
+        "鸣沙山月牙泉",
+        "鸣沙山·月牙泉",
+        "敦煌鸣沙山·月牙泉景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26327",
+      "name": "陇南市官鹅沟景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "官鹅沟景区",
+        "陇南市官鹅沟旅游景区"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-812",
+      "name": "临夏州炳灵寺世界文化遗产旅游区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "炳灵寺世界文化遗产旅游区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-be4843eabb2a9c4d",
+      "name": "兰州水车博览园景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9187bfa60dea5823",
+      "name": "兰州金城关黄河古渡旅游区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-70ade6966dd4dd1e",
+      "name": "兰州市七里河区石佛沟景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d30681005174ac8f",
+      "name": "兰州市安宁区仁寿山生态文化旅游景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9f2e2332496d60e6",
+      "name": "兰州市皋兰县什川世界第一古梨园景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3fae599643976635",
+      "name": "兰州兴隆山景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-31ba9bc4fce5ec56",
+      "name": "兰州青城古镇景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ebb1b6d15c5cc156",
+      "name": "兰州吐鲁沟公园景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ffed1d658eabdc99",
+      "name": "兰州水墨丹霞旅游景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3af7d484c240f788",
+      "name": "兰州西部恐龙水乐园景区",
+      "city": "兰州新区",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2370f3c0c01eb4b3",
+      "name": "东湖生态旅游景区",
+      "city": "嘉峪关",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a3238427ea87aa09",
+      "name": "嘉峪关方特欢乐世界景区",
+      "city": "嘉峪关",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-95c68e39e0ffdb2d",
+      "name": "紫轩葡萄酒庄园景区",
+      "city": "嘉峪关",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ba235dd4a2352398",
+      "name": "金昌市紫金花城景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f774709a9b986911",
+      "name": "金昌市金水湖景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4510b81752739741",
+      "name": "白银区水川黄河湿地景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9b4ebf8aa630b441",
+      "name": "白银区大坪凤园花海旅游景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f4bc494424a7c52a",
+      "name": "景泰黄河石林大景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ad9ee6f6266abb37",
+      "name": "会宁县红军会宁会师旧址",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d161a852e3e8e55e",
+      "name": "靖远县水岸三合旅游景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-dc5abe13459dd0b2",
+      "name": "秦州区伏羲庙景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-99607d983492b752",
+      "name": "天水市秦州区南山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7f941a907e733412",
+      "name": "秦州区玉泉景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-44764cc4c0da5712",
+      "name": "天水市秦州区青鹃山旅游景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1092ce8c929e5d9a",
+      "name": "武山水帘洞景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e1567654779c84bb",
+      "name": "甘谷大像山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fbf4e20b911cd83e",
+      "name": "秦安县凤山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1a385933e8db0b16",
+      "name": "武威市雷台景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8a099f71f9b1f647",
+      "name": "武威文庙",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f4fe377fb1aa3cdc",
+      "name": "武威市凉州区神州荒漠野生动物园景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fb96cd1335cd744a",
+      "name": "天梯山石窟景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1412b71be2d5e460",
+      "name": "武威市沙漠公园景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2d0e741cbc5815e1",
+      "name": "凉州白塔寺景区(凉州会盟纪念馆)",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c8ea6cef428b47f3",
+      "name": "古浪战役纪念馆",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2f89404d25670043",
+      "name": "冰沟河生态文化旅游景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-41b5aa1208196982",
+      "name": "民勤苏武沙漠景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c86794d2eb27d0f3",
+      "name": "民勤县沙井文化民俗旅游景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0334e7efbf5fa71b",
+      "name": "张掖大佛寺景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-131a140e6cc679ca",
+      "name": "张掖湿地公园",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f6a92776c9dcffa2",
+      "name": "高台县大湖湾文化旅游风景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-33fbb3e83904e6a1",
+      "name": "高台县中国工农红军西路军纪念馆",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-41797168d4df65be",
+      "name": "高台县月牙湖景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bb80d64b973b36d5",
+      "name": "山丹县焉支山景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e77a235b452ad625",
+      "name": "肃南裕固族自治县裕固族民俗度假区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-be5a4395b50e9fba",
+      "name": "马蹄生态文化旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ab8ca6277182a6f2",
+      "name": "中华裕固风情走廊",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d7329f50c9fc39a8",
+      "name": "肃南裕固族自治县文殊寺石窟群旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-02d6cce2e9c8f19d",
+      "name": "肃南裕固族自治县康乐镇冰沟丹霞景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-da91b03b8491476a",
+      "name": "民乐县扁都口生态休闲旅游区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3958cc1cafffc89f",
+      "name": "张掖市甘州区平山湖景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a34be846b3181457",
+      "name": "临泽县流沙河景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0db3a7c1a6efff60",
+      "name": "滨河九粮液文化旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-50aa12a16b1edc65",
+      "name": "民乐现代丝路田园综合体旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3064497c6d9371f4",
+      "name": "甘州区张掖芦水湾生态景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-840e162abda08895",
+      "name": "张掖市甘州区甘泉红色历史文化旅游区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-416d1f128f4eb564",
+      "name": "张掖国家沙漠体育公园景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0ee948030caa6d31",
+      "name": "张掖市屋兰古镇景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0006c9d3eb2df8a1",
+      "name": "丹霞口文旅小镇景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-61a5bbb0d0bf76c2",
+      "name": "崇信县龙泉寺景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d1bb6d6948c60abc",
+      "name": "泾川县西王母文化大景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8705fb19de6ff4d7",
+      "name": "庄浪县云崖寺景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-84907fd5c6ad0680",
+      "name": "灵台县古灵台荆山森林公园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2ef27988c85295f6",
+      "name": "泾川县田家沟景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-95b46b6dcbe882ab",
+      "name": "平凉市静宁县红军长征毛泽东旧居纪念馆景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-996d72a03bb569e0",
+      "name": "敦煌世界地质公园-雅丹景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c1c30e19bec796e5",
+      "name": "敦煌市阳关镇阳关景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d409b97738b09a34",
+      "name": "西汉酒泉胜迹",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0281d4305c5297ff",
+      "name": "酒泉生态文化博览园景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-702a9a6ffe5250ee",
+      "name": "酒泉祁连苇海景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-456e07c06cd62beb",
+      "name": "酒泉酒文化博览园景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4c929fb7733a9099",
+      "name": "酒泉市玉门赤金峡风景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d343871d1922ad7e",
+      "name": "瓜州锁阳城遗址景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4c78dbfa9a05722b",
+      "name": "瓜州草圣故里文化产业园",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cd1f65e899c3503d",
+      "name": "金塔县沙漠胡杨林景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4fe2d60bc6412f42",
+      "name": "玉泽湖生态旅游景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-22d8e029e964e85f",
+      "name": "酒泉卫星发射中心景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-97b600ddf0d1d61e",
+      "name": "酒泉天宝景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-81d2c9a269890902",
+      "name": "玉门油田红色旅游景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-479ef319bd52e249",
+      "name": "雪域紫亭文化生态景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5b6cff183c92c119",
+      "name": "阿克塞博罗转井影视基地",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f738ef5f2cc00506",
+      "name": "庆阳市龙栖谷旅游景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1b3bf053198fcdc0",
+      "name": "庆阳市周祖陵景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-87f2d6afb114e76f",
+      "name": "华池南梁红色旅游景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9b3e30f2d33c77ed",
+      "name": "庆城药王洞养生小镇",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-55050b9d8de92908",
+      "name": "环县环州故城旅游景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8e6cd517c9c0fc13",
+      "name": "庆阳市环县东老爷山景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-16a189bdde267fef",
+      "name": "甘肃省庆阳市合水县花溪谷景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bbb344f78f7c1b37",
+      "name": "定西市通渭县榜罗镇革命遗址景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2f830dab560aad2d",
+      "name": "定西市通渭县悦心国际书画村景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-530c81a4c9207031",
+      "name": "定西市渭源县渭河源景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-159b9015bce7f3f8",
+      "name": "定西市渭源县首阳山景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e967516f39bb95ac",
+      "name": "定西市渭源县元古堆景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fe8638653b08e21f",
+      "name": "贵清山/遮阳山国家旅游景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-34f303b8c16aa81d",
+      "name": "定西市陇西县李家龙宫景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8d7ef3b07a6046d4",
+      "name": "定西市临洮县岳麓山景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b68b60bba461e491",
+      "name": "定西市临洮县南屏山生态旅游景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-db2bae16c20e5934",
+      "name": "定西市岷县狼渡滩草原景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d4af1e2be0c85d45",
+      "name": "岷县岷州会议旧址红色旅游景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-00007ee8046b57bc",
+      "name": "武都区万象洞旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a46c91b66949ecf7",
+      "name": "成县西狭颂旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-28c1003fdff6a574",
+      "name": "成县陈院生态园旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-354c75530cb86d9d",
+      "name": "康县阳坝旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bec6fcadf07daef7",
+      "name": "西和县晚霞湖旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0fff2be212b5eb95",
+      "name": "徽县金徽酒文化生态旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8fc8b1c5a3f664c9",
+      "name": "两当县云屏三峡旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5283139aa9fe549b",
+      "name": "两当兵变红色旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fa5c9427fce3d030",
+      "name": "康县花桥村旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0c8fc858c20e6608",
+      "name": "文县天池旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d53a62fdd9ef078b",
+      "name": "文县白马河民俗风情旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-25f7365f3d3cf6bc",
+      "name": "文县碧口古镇旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-56d4a7531deea754",
+      "name": "宕昌县哈达铺红色旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-be18f42245863153",
+      "name": "宕昌县山湾梦谷古羌民俗旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3aba2e567acd6d6d",
+      "name": "徽县金徽矿业旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b08759c6fd8dbd07",
+      "name": "花映三泉生态旅游区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cdaadeefc3a5763d",
+      "name": "康县王坝生态民俗旅游区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d3b9697c99fb301c",
+      "name": "康县岸门口镇古村康养旅游区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ea31c8070c721e97",
+      "name": "礼县秦文化博物馆旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8dee61b742169583",
+      "name": "临夏八坊十三巷景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9bc3ae5166111b1a",
+      "name": "刘家峡国际滑翔营地景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c8124ab6d22cb915",
+      "name": "永靖县刘家峡恐龙国家地质公园景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7d9ca0351e28645d",
+      "name": "和政县松鸣岩景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-723e4430724e20ac",
+      "name": "和政县古动物化石博物馆",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e90240d1da403cb0",
+      "name": "大墩峡保安族民俗文化生态旅游园景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8ed0ed540ff52aa7",
+      "name": "和政县法台山景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-752b1c960efa2fa3",
+      "name": "和政县桦林万兽谷景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-85b39e155afbc727",
+      "name": "康乐县胭脂湖景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4441b0a915bbf1e4",
+      "name": "康乐县草长沟景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bef3542ca5c42a9a",
+      "name": "盛世滨湖旅游区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-eef2c9d900da20d5",
+      "name": "夏河县拉卜楞寺景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26562",
+      "name": "甘南州冶力关旅游区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "冶力关旅游区",
+        "临潭县冶力关景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-5e70f416344b4287",
+      "name": "卓尼县大峪沟景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d0442e769ab18f0e",
+      "name": "合作市当周草原景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-35047b29a770b7bc",
+      "name": "碌曲县则岔石林景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-066e9c39db14e8cb",
+      "name": "舟曲县拉尕山景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4f20c97605214d87",
+      "name": "碌曲县郎木寺景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9d1f301b5204629b",
+      "name": "碌曲县尕秀藏寨文化生态旅游景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e1165db3f861d704",
+      "name": "迭部县扎尕那景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8a0547385166724d",
+      "name": "迭部县腊子口景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b8fa1cf02ffff702",
+      "name": "迭部县俄界会议遗址景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d2a9ec05c565774f",
+      "name": "玛曲县阿万仓湿地景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c25bd8ca14673f5a",
+      "name": "兰州市城关区兰山三台阁旅游风景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-eb58379463daa4d1",
+      "name": "兰州市城关区兰州创意文化产业园工业遗存旅游景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a00a1d16709640e0",
+      "name": "兰州徐家山森林公园景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ebca4cf049ad42be",
+      "name": "甘肃天庆博物馆旅游景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f3cf0adfdc415f09",
+      "name": "兰州黄河楼景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4816c22a6d6dd620",
+      "name": "兰州老街景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0bd1233d43ee1d19",
+      "name": "海德堡(兰州)极地海洋世界",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3b37e65eb9a32b91",
+      "name": "兰州战役沈家岭战斗遗址景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2b7ad0076ccc3020",
+      "name": "兰州植物园景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1c5a8304764d5f71",
+      "name": "甘肃省兰州市安宁区兰州野生动物园",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1088361b12e6c610",
+      "name": "甘肃省兰州市西固区河口古镇景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "兰州西固区河口古镇旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-31b2b360147535cf",
+      "name": "兰州金城公园",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-382114eee3e8a1f5",
+      "name": "金城鼎源生态旅游景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0726658b4b21ced3",
+      "name": "皋兰县石洞寺景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3eba1489c74ccd1b",
+      "name": "兰州石源景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d469b736ca726447",
+      "name": "玉泉山庄景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-583b87caffbf1e56",
+      "name": "龙泉山庄",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-38a230aa66058db5",
+      "name": "榆中县老家•浪街景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3d9fee7bc2ffeb57",
+      "name": "榆中县云上清谷景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-67680da59d9a0a71",
+      "name": "李家庄田园综合体景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3c90f7fa7c22c846",
+      "name": "永登猪驮山景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-27773faa8a98bc54",
+      "name": "兰州市永登县越国开心农场旅游景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fa489cb9e9c67f0e",
+      "name": "兰州市永登县龙王池欢乐谷景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-66ee1eba7e0a23c1",
+      "name": "树屏小镇旅游度假村",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-189ca9ce497dd2d4",
+      "name": "兰州新区晴望川民俗文化村景区",
+      "city": "兰州新区",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8ec420cd77d081f6",
+      "name": "嘉峪关城市博物馆",
+      "city": "嘉峪关",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d04be5f06cc54516",
+      "name": "讨赖河生态文化景区",
+      "city": "嘉峪关",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bfb4c1970de42828",
+      "name": "甘肃省嘉峪关市市辖区嘉峪关·关城里景区",
+      "city": "嘉峪关",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b94f0eb4196f99f9",
+      "name": "金川公园",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-85aba750d01bc870",
+      "name": "火星1号基地旅游景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9034b706babd5512",
+      "name": "金昌市永昌北武当山景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9ac0270fb82a5566",
+      "name": "大沽政治部旧址红色旅游景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2e9105e40c93dee4",
+      "name": "永昌县御山峡汉明历史文化景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5140d244962790e6",
+      "name": "白银国家矿山公园主题公园景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bf6c3aabd40c53c7",
+      "name": "白银区水川花村•顾家善景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ed11e2a7c843cac9",
+      "name": "白银黄河大峡谷景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d0e5e7b97f4ef32d",
+      "name": "平川区陶都花苑景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-10fa83960d87e31b",
+      "name": "平川区陶瓷小镇景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bcea0924fbd8b8b8",
+      "name": "白银市会宁县状元红新农庄旅游景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-75df9ac297cc51b1",
+      "name": "会宁县南川·红军村旅游景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d94d1427f2125ef5",
+      "name": "甘肃农垦条山农场旅游区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-972725f6ccd91b67",
+      "name": "景泰县柏林山庄文化旅游生态观光园",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e3b4c55480d7455c",
+      "name": "景泰县大水䃎“石头部落”景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9aae76cad0749be2",
+      "name": "靖远县法泉寺景区",
+      "city": "白银",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1a70d9bea66c2afb",
+      "name": "天水佳•水岸小镇旅游度假区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f2bb65c3410357d0",
+      "name": "齐寿山文化旅游风景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f65501ecec818bad",
+      "name": "秦州区炳灵寺",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3baad5b49a47db61",
+      "name": "秦州区李广墓景区服务中心",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e0af397a37aa1fb1",
+      "name": "天水胡氏古民居",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b875ae2b25351d8d",
+      "name": "天水市秦州区天水古城景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a7c660169f051f96",
+      "name": "天水市工业博物馆景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5e97c7b25ff1a9c0",
+      "name": "麦积区崇福寺景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cd3344fd64f14ca4",
+      "name": "麦积区卦台山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bc21f60f0fb9f6c4",
+      "name": "大地湾遗址景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8545e1ada1147756",
+      "name": "秦安县中国美丽田园—秦安桃花源景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-841719f16aec60b4",
+      "name": "武山县木梯寺景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e6f8024cf0af3934",
+      "name": "武山县卧牛山森林公园",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f81dc5d1b718a748",
+      "name": "武山县蔬菜产业科技示范园区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ac5f8900c58c0ed8",
+      "name": "天水市武山县鲁班山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-adf7afdf2cba9c20",
+      "name": "武山县南坪景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-70aba3597a2035ed",
+      "name": "武山县董庄景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a22e3751204fb4d3",
+      "name": "武山县马年景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e04377ffb332f6f1",
+      "name": "甘谷县姜维文化园景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-eb7b0e02fb92ba1f",
+      "name": "甘谷县古坡草原景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "天水甘谷县古坡草原景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-d689adbf32f0a5ca",
+      "name": "清水县温泉休闲养生旅游景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-dba873bed220963c",
+      "name": "清水县三皇谷景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cf26a423d49829bf",
+      "name": "清水县花石崖景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fbcd94138c7116a3",
+      "name": "甘肃省天水市清水县北山生态景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8c82771d29fbce5f",
+      "name": "清水县非子牧场景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5dffb66adbb3546f",
+      "name": "清水县赵充国陵园景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0ab4a6bbacabfccf",
+      "name": "张家川宣化冈拱北景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b318bbc01b6193a3",
+      "name": "平安草原风景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "天水张家川县平安草原景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-366992286b6f84a0",
+      "name": "塔儿湾景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-09ede368071f33f4",
+      "name": "鸠摩罗什寺景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-48b304f99ae6c20b",
+      "name": "武威温泉度假村景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-02e4939684fa2294",
+      "name": "普康田园综合体景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4b11b5a432f9b3da",
+      "name": "天乙生态园景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-085302f59a4f9a27",
+      "name": "武威市民勤县沙生药材科技文化博览园",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f6bc6b08ebf52245",
+      "name": "武威市民勤县朗福生态文化旅游景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e78bf0ad4a54b44d",
+      "name": "民勤石羊河大景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-49b0b58aa210141b",
+      "name": "金水源丝路驿站",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-980c22bdc9340242",
+      "name": "八步沙“两山”实践创新基地景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-adfc4670c71459bf",
+      "name": "武威市古浪县黑松驿特色旅游小镇景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-200b40edb286484b",
+      "name": "武威市天祝藏族自治县大红沟景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-63615528cc0a2724",
+      "name": "甘州区二坝湖旅游风景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e3856abecfa8382b",
+      "name": "中共甘州中心县委旧址旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e7a126b2ba39d5ee",
+      "name": "张掖市甘州区西大湖湿地旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c5871c4f2f625d6a",
+      "name": "临泽县香古寺旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-811c390250fe50a3",
+      "name": "梨园口战役纪念馆",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e87bf206f394b955",
+      "name": "祁连葡萄庄园风景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-99fd4bcd47de4fd0",
+      "name": "圣天寺文化旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bbd348c7da98fa60",
+      "name": "南湖生态植物示范园",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8cf8df0c9b55630f",
+      "name": "公航旅•张掖国际露营基地",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e17bab4ba3383d3d",
+      "name": "张掖黑河生态景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-dcf46332b52a5c6b",
+      "name": "张掖市甘州区水云乡生态景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a51f15a9a393ebc2",
+      "name": "张掖市博物馆景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-aa45cb42c906ab55",
+      "name": "张掖市七彩田园生态文化旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-57f3e52b4027c446",
+      "name": "临泽县红桥庄园景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a8b24ce77de35466",
+      "name": "临泽县德源农庄景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4b8d3ead23cb4f43",
+      "name": "高台县博物馆",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-219fec1978261a3f",
+      "name": "民乐县金阳光生态农业观光园",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4dbd1c0d4e7fa5f5",
+      "name": "方舟温泉水世界",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a91b2dd2f6d61fa6",
+      "name": "民乐县民乐古城旅游区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-67c55a181ea2bead",
+      "name": "高台县科技馆",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d3a5e7def5964e41",
+      "name": "赐儿山民俗生态文化旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-86b6c5bad48ec402",
+      "name": "山丹汉明长城景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ae71e4c7c5534aa6",
+      "name": "青龙山旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0af9db8b1943ef91",
+      "name": "肃南裕固族自治县巴尔斯生态旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e29e92582a3982de",
+      "name": "肃南裕固族自治县外星谷景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cc6ddd109c58dd5f",
+      "name": "肃南裕固族自治县神鹿公园旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d1839d4cdd0f0277",
+      "name": "张掖海升智慧农业旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-6df51cf9b0d9d673",
+      "name": "华亭县关山莲花台景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "平凉华亭市关山莲花台景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-a0c2093ae1b922a8",
+      "name": "米家沟生态园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4d03732664769776",
+      "name": "策底镇大南峪3a级旅游景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-97793489bbc2f3b9",
+      "name": "东沟小渔村",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8ebfa61a9b0a10e2",
+      "name": "柳湖公园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8787050dd49be0cd",
+      "name": "南山生态公园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1b1bd2395bc79538",
+      "name": "华亭县莲花湖公园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e2a1974d04e76a57",
+      "name": "静宁成纪文化城景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d7f0bb15ff735dce",
+      "name": "平凉市静宁县三十五度苹果谷旅游景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4070730c989831f7",
+      "name": "崇信县武康王文化园景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f451931a8043e7a1",
+      "name": "绿源美生态苑",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-856c4e825354facb",
+      "name": "华亭双凤山公园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8ff18f189b97db78",
+      "name": "庄浪紫荆山公园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-17a448cba31c26be",
+      "name": "泾川县锦绣凤凰旅游景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fd3ddd95e3a619ec",
+      "name": "泾川县白家民俗文化景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-33d66396751cb551",
+      "name": "泾川县郑家沟景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7a05cab8e435348a",
+      "name": "泾川县完颜民俗文化景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b31777c256b0da8a",
+      "name": "泾川县吴焕先烈士纪念馆",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0b8826fc46da461d",
+      "name": "泾川县王村镇知青记忆园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8a9cec9f359a4b3c",
+      "name": "崇信县华夏古槐王景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d1e566640cc43d2b",
+      "name": "崇信县梁坡水街",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f14c824890a02d35",
+      "name": "崇信县后河沟景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a8ef1d0a32c5fd88",
+      "name": "崇信县黄花塬景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9c30a5f297d8613e",
+      "name": "灵台县干槐树旅游景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-db4f5e3165ebc866",
+      "name": "灵台县皇甫谧文化园",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c43c984180077484",
+      "name": "灵台县王家庄旅游景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-013f3caaad8692c2",
+      "name": "灵台县古城旅游景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-28ff650e4b3de7c5",
+      "name": "灵台县张鳌坡针灸小镇景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8a6444433c3155b9",
+      "name": "灵台县康家沟旅游区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cdcd398459e37675",
+      "name": "庄浪县朝那湫景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1addce687ac0eb43",
+      "name": "酒泉市肃州区花城湖生态旅游景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c59e4cd25807afaa",
+      "name": "甘肃省酒泉市肃州区龙德盛生态农业博览园",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-af31b9ab0911fa48",
+      "name": "肃州区黄泥堡裕固族风情小镇",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c7e65553aec0ad4b",
+      "name": "酒泉1969文化艺术博览园",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-db3403ba137c973d",
+      "name": "肃州区丝路花旅景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1c846785de513437",
+      "name": "酒泉市肃州区天马湖景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0676f1ea88105025",
+      "name": "酒泉市肃州区玉湖景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cb5733a2614bb13e",
+      "name": "酒泉市肃州区常青苑景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-15dfaa5631126ad4",
+      "name": "酒泉大法幢寺景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8c2675516a168687",
+      "name": "酒泉民俗博物馆",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f363a14927ba224b",
+      "name": "酒泉市肃州区中以生态农业旅游景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a919f0df9b7e6f39",
+      "name": "金塔县鸳鸯湖景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0b9b3f706575d539",
+      "name": "金塔弱水环流景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7c9c7ad8d9d5c130",
+      "name": "敦煌市三危山景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-30f836d894d23db8",
+      "name": "玉门关遗址景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-25ee99f4b976d79b",
+      "name": "玉门之光工业体验馆",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-dfe7884d36c9b396",
+      "name": "瓜州县红西路军最后一战纪念景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7629baede7bde960",
+      "name": "酒泉市瓜州县三道沟镇福禄花田景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4c17d961f3aec523",
+      "name": "瓜州县国际戈壁雕塑艺术长廊",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d6b6aa1e90280b12",
+      "name": "敦煌古城",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3d4c9ed8ca948c70",
+      "name": "敦煌(沙洲)夜市景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ab3008dd7f5d4ef3",
+      "name": "敦煌市党河生态公园",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b8f755d3067e28b9",
+      "name": "敦煌市雷音寺景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7997f83d8c6b856a",
+      "name": "敦煌农场同舟岛观光农业休闲旅游区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-6e407729aae441dd",
+      "name": "敦煌市光电博览园",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8e72103536836336",
+      "name": "敦煌市月牙泉小镇",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9fc3cf8e820b7f43",
+      "name": "玉门市黄闸湾镇泽湖村果巷花苑景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-226b94c1d307cccd",
+      "name": "玉门市赤金镇铁人故里景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b4f2c710199da402",
+      "name": "玉门市火烧沟原始人部落景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0cf2c8e10a28b440",
+      "name": "玉门市天境昌马旅游景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cc91f0613be405a9",
+      "name": "玉门市柳河镇红田园旅游景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a13c5012fc25845a",
+      "name": "肃北县党河峡谷民族文化风情园景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-47decfb17850850c",
+      "name": "阿克塞哈萨克民族风情城",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c9a4da844cdf80d7",
+      "name": "阿克塞金山湖景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f98f3f6e351400e4",
+      "name": "多坝沟胡杨峡景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2c577a82474b9ff3",
+      "name": "西峰区太一农庄旅游景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-94e71a0e053703ba",
+      "name": "西峰区陇东风情园旅游景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0e6023bf970f9990",
+      "name": "庆城县庆州古城旅游景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3b70e658bd12d088",
+      "name": "庆阳黄土地缝峡谷景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0872a85dcd99e115",
+      "name": "合水县陇东古石刻艺术博物馆",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b6b899946de19c3a",
+      "name": "合水县陕甘红军纪念园",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-47da68d2196d362c",
+      "name": "宁县古豳文化旅游区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4d1083e07e20f3d3",
+      "name": "宁县印象义渠莲花池景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c827483e80aab456",
+      "name": "环县山城堡战役纪念园",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d0134c6c27e74263",
+      "name": "镇原县潜夫山景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ed8d20d48eefea86",
+      "name": "镇原县北石窟驿景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1bdac46cc3d9ba18",
+      "name": "镇原县聚德康养小镇旅游景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-92f602535007723a",
+      "name": "定西市通渭县温泉度假区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4be6dac9e696383b",
+      "name": "通渭常家河山楂小镇田园综合体旅游景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5bd89268a955898e",
+      "name": "定西市陇西县仁寿山森林公园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a7d920e28f27c291",
+      "name": "陇西中医药博览园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-aa7c65ba46735705",
+      "name": "定西市临洮县甘肃洮河石文化博览园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "定西临洮县洮河石文化博览园景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-6f349d856f180185",
+      "name": "定西市临洮县平长人家景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ff5c9d15cd95a409",
+      "name": "临洮县爱上山.后地湾景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8f9765ef0ee0f66c",
+      "name": "定西市临洮县卧龙湾洮砚水镇景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-642733c50905f1b2",
+      "name": "定西市渭源县鹿鸣谷景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-41b8fa3db3615fb8",
+      "name": "武都区朝阳洞旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5a25440d025dad3e",
+      "name": "武都革命历史文化旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-6cc5f2744db18070",
+      "name": "陇南市武都区祥宇油橄榄工业旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-669245cb55d2a3dc",
+      "name": "武都区坪垭藏乡风情景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0948b531ddd45681",
+      "name": "宕昌县牛头寺旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-22b834dd8585c7cf",
+      "name": "礼县祁山武侯祠旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-6b36fb9c68e4e4ca",
+      "name": "文县冉家山乡村旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0f059ce71ac7123d",
+      "name": "文县尚德在水一方农业观光休闲旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-39acb0fa5be932bc",
+      "name": "康县凤凰谷旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5fbdd2ac817cf727",
+      "name": "徽县稻坪古村生态旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cbec566b66804be3",
+      "name": "徽县凤山文化生态旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fa25a33f3fdbe4e3",
+      "name": "成县杜公祠旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "陇南成县杜公祠旅游景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-db28d4925baac0bd",
+      "name": "成县锦绣云轩生态休闲康养旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5d171422c652add7",
+      "name": "礼县西汉水风情线景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4a5f50c59fe5c70a",
+      "name": "礼县秦皇湖旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8eb251b7a7b9a5f1",
+      "name": "两当县乔河旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ae0a12c184256a87",
+      "name": "两当县陈沟旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e8f45dee08cb925d",
+      "name": "两当县火神庙旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5babc81ea50ff164",
+      "name": "徽县泰湖风情园旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b528943ba41a3fd6",
+      "name": "陇南市徽县江南商旅小镇旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7677a3477d39678c",
+      "name": "康县珍爱茶山旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-bb8426dea86f28ee",
+      "name": "西和县云华山旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-41cec49a89080273",
+      "name": "陇南市西和县长道镇宁家村历史文化旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c2846393fdb7f7b1",
+      "name": "临夏市枹罕山庄",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d6a6bfebafafbf2f",
+      "name": "临夏市东郊景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b53e7527f8d3fb88",
+      "name": "临夏市东公馆",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5b7c1ef9f7538c9c",
+      "name": "临夏市临夏红园景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7fa9508f6f39e903",
+      "name": "康乐县莲花山景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0125520a705030d9",
+      "name": "临夏县关滩沟景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-870081ed3dee1289",
+      "name": "临夏州博物馆景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2e0ded3248426061",
+      "name": "永靖县小茨村景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f9a8d1b44fd50cfc",
+      "name": "永靖县抱龙山景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-988b1a1c626e44d0",
+      "name": "永靖县太极岛景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-59cfebdd9ea7b8dd",
+      "name": "临夏县龙首山景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a6d7099e144ae8f1",
+      "name": "临夏县河州苑景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e6820f1474cab135",
+      "name": "临夏县北塬鲜花港景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-e20ff37b792672e8",
+      "name": "广河县齐家文化博物馆",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a89839057a88c5a4",
+      "name": "康乐县白桦林景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8716aa59821ab707",
+      "name": "康乐县竹子沟景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "临夏康乐县竹子沟景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-9356e32e3bacccc2",
+      "name": "康乐县河口景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-195eb36f02207a4b",
+      "name": "康乐县足古川景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5d3590f7aca03c8b",
+      "name": "东乡县唐汪杏花村景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-af0699ad654afc76",
+      "name": "东乡县布楞沟景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-addc8ef73f347210",
+      "name": "和政县乡语乡村景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0150a5e271811681",
+      "name": "东乡县林家彩陶文化旅游景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8a3b8dccbcd09946",
+      "name": "和政县三岔沟自然风景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-873125fd5917022c",
+      "name": "和政县宁河古城景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1a36fd9cb7854e2e",
+      "name": "和政县龙泉湖景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cd03e47de29de4e6",
+      "name": "和政县多彩华丰旅游景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3a344d8a0ffa280f",
+      "name": "临夏市折桥湾景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-70bbe8b3dd8bf03d",
+      "name": "积石山县花儿谷景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3f4d1c8f81dbad91",
+      "name": "合作安多米拉日巴佛阁景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-51591e5c47d92251",
+      "name": "合作市卡加曼景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f1adaf2d6f6c5140",
+      "name": "夏河县土门关景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-da954ecc4a852a8b",
+      "name": "夏河县达尔宗湖景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0800ab1c87652b76",
+      "name": "夏河县桑科草原景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-19665468b76ee08a",
+      "name": "阿米贡洪景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cf57362597bfef93",
+      "name": "甘加秘境景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "甘南夏河县甘加秘境景区"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-0ce5f19503259f3c",
+      "name": "夏河县雪顿产业园",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3ab61db77a6876aa",
+      "name": "迭部县茨日那毛主席旧居景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-023050dc85689471",
+      "name": "迭部县白云景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4edf0c21b90e831a",
+      "name": "牦牛乳产业园",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-afa61b072b074a52",
+      "name": "临潭县八角景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-917ade942eaed8fe",
+      "name": "临潭县古战景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9d9bfec3edfc4a2c",
+      "name": "卓尼县水墨扎古录景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-15c005d381a6e99c",
+      "name": "卓尼县红色博峪康养体验旅游区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3fbd1154d31a51fc",
+      "name": "舟曲县特大山洪泥石流灾害纪念园景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a4b5e067dfeb8d8e",
+      "name": "舟曲县巴寨沟景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cbe94c702a42cd51",
+      "name": "舟曲县各皂坝景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3eaf1261dacb1ffc",
+      "name": "舟曲县土桥子景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-06d7e25027fe578d",
+      "name": "兰州水车园景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-009878e190ab9c1a",
+      "name": "兰州市西固区达川三江台旅游景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2237802bb0e82be8",
+      "name": "兰州市皋兰县生态农业观光园景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1294bf66c45a2cee",
+      "name": "榆中万和丽景景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d9438c5961f5ce11",
+      "name": "青龙山公园景区",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-22fb7aecb958b02f",
+      "name": "兰州市榆中县凤凰民俗小镇",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7c7c74795e7216c6",
+      "name": "永昌县新城子镇花田小镇景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-6dcb184ca62c72a7",
+      "name": "宁远堡镇野狐湾景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c1f623bcae978e4c",
+      "name": "双湾镇文昌园景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9976e321eaa065fb",
+      "name": "大漠营盘景区",
+      "city": "金昌",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-efe5f72e413f5dfd",
+      "name": "秦州区诸葛军垒",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7981bb3e41c23b64",
+      "name": "麦积区双玉兰堂景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a955b70309b59ab4",
+      "name": "秦安县文庙景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-075d7fcf36240a63",
+      "name": "秦安县上关明清街",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-36539f2b2f6fd87d",
+      "name": "秦安县可泉寺景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ee885de010b82401",
+      "name": "麦积区龙园景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-39880c6916b25acd",
+      "name": "麦积区凤凰山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-05e413091ecb07f7",
+      "name": "麦积区马跑泉公园景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-72d1cbce414ca163",
+      "name": "麦积区导流山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2c1ee6434ba909c2",
+      "name": "甘谷县新兴蔡家寺村景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-43e828d1e2db5686",
+      "name": "甘谷县尖山寺景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7a4207030b630607",
+      "name": "甘谷县海潭寺景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f0233c1da9bcc735",
+      "name": "甘谷县天门山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8f2c5fbcfdff9962",
+      "name": "清水县小华山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4a90f38e92aed5f7",
+      "name": "张家川县卧龙山老庵寺景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-09e84ac8e95d2df1",
+      "name": "张家川县街亭遗址森林公园",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-daabe85de5cf87cb",
+      "name": "张家川县关山云凤山景区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-81def81348dbc1a2",
+      "name": "磨嘴子神泉山庄景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7f89e1cbbe5038cf",
+      "name": "武威市民勤县红崖山水库景区",
+      "city": "武威",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-49ddac1beddcf852",
+      "name": "临泽县双泉湖垂钓园旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7cdd3f1b36cda347",
+      "name": "山丹县博物馆",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-71d636cc3aa35338",
+      "name": "庄浪县陈家洞景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-baa375b35587e389",
+      "name": "庄浪县赵墩梯田生态景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-ef93e2110d47b3cb",
+      "name": "阿克塞县国家沙漠公园景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-6050e29d7e55725c",
+      "name": "华池县双塔森林公园",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9152c853d37cd634",
+      "name": "西峰区东湖公园景区",
+      "city": "庆阳",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c3d90cd381cedc57",
+      "name": "通渭县秦嘉徐淑公园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fe12a4b1c4b87a87",
+      "name": "渭源县灞陵桥公园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2dd8df472d4e0830",
+      "name": "定西市渭源县马铃薯科技示范园区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-b7b7bbf7f22c2b41",
+      "name": "定西市临洮县佛归寺生态旅游园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5b2999b780197b81",
+      "name": "定西市临洮县洮阳镇西湖公园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-3437dd13add1f36e",
+      "name": "定西市临洮县三易花卉园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-dfb6949e296e9e8c",
+      "name": "定西市渭源县南谷新村景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-aaea4abaad6204d9",
+      "name": "定西市漳县泰山公园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-452aea8727fd1057",
+      "name": "定西市漳县石崖寺景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-980758cbc9f856c2",
+      "name": "二郎山森林公园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-2a96ced38b2a4a66",
+      "name": "定西市安定区西岩山公园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-fe5d10af7024f638",
+      "name": "定西市安定区玉湖公园景区",
+      "city": "定西",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9e6a749444f0f1e7",
+      "name": "武都区水濂洞旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-80460fcaec617640",
+      "name": "武都区五凤山旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c14d573958cd81aa",
+      "name": "武都米仓山红石崖生态休闲旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-03ccc3cb3e77705a",
+      "name": "康县庄科村旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-5f56f39c14305fc0",
+      "name": "两当县寿源棉老乡村旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-4da09ca0cfc4746a",
+      "name": "徽县榆树古镇旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-17704bc75021efdc",
+      "name": "徽县耿寺生态旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-cac4c1832ed3783f",
+      "name": "积石民俗村风景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-d7950473e398a11b",
+      "name": "永靖县吧咪山景区",
+      "city": "临夏",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-f778aa4e33021e7c",
+      "name": "临潭县新城景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a0c301c4f917fdac",
+      "name": "临潭县流顺景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0e50a85c33d23365",
+      "name": "临潭县洮州生态旅游景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-c5fc705bd0fc619a",
+      "name": "舟曲县翠峰山景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-0b77f708e651d876",
+      "name": "舟曲县亚哈藏民俗旅游文化生态园",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7fb4a607af81dc2a",
+      "name": "玛曲县天下黄河第一弯景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-9f2ce16081813250",
+      "name": "玛曲县欧拉克琼湖景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7526133584dafcc4",
+      "name": "玛曲县河曲马场景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-8f16a131e556a07b",
+      "name": "敦煌白马塔景区",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-1e18d555a1ee2a38",
+      "name": "陇南礼县六出祁山旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7d7bdc3d2df6f1dc",
+      "name": "陇南徽县嘉陵江峡谷群旅游景区",
+      "city": "陇南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-a3b65be252681e69",
+      "name": "甘南迭部县茨日那景区",
+      "city": "甘南",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-15c1215b3e993f3e",
+      "name": "平凉崆峒区海寨沟景区",
+      "city": "平凉",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-7a0b735668c6df98",
+      "name": "张掖肃南县祁连山鹿文化生态旅游景区",
+      "city": "张掖",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-aca52017c7d65ce8",
+      "name": "天水秦州区苏湾文化旅游区",
+      "city": "天水",
+      "province": "甘肃",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-gansu-mogao",
+      "name": "莫高窟",
+      "city": "酒泉",
+      "province": "甘肃",
+      "district": "敦煌市",
+      "adcode": null,
+      "aliases": [
+        "敦煌莫高窟"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-museum",
+      "name": "甘肃省博物馆",
+      "city": "兰州",
+      "province": "甘肃",
+      "district": "七里河区",
+      "adcode": null,
+      "aliases": [
+        "甘博"
+      ]
+    },
+    {
+      "id": "cn-local-gansu-maiji-grottoes",
+      "name": "麦积山石窟",
+      "city": "天水",
+      "province": "甘肃",
+      "district": "麦积区",
+      "adcode": null,
+      "aliases": []
+    }
+  ]
+}

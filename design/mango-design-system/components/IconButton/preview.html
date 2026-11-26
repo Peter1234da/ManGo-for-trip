@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>IconButton</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  body { padding: var(--mg-space-6) var(--mg-space-4); display: flex; align-items: center; justify-content: center; gap: var(--mg-space-3); flex-wrap: wrap; }
+  .gap { width: var(--mg-space-4); }
+</style>
+</head>
+<body class="mg">
+  <button class="mg-icon-btn mg-press" type="button" aria-label="返回" data-mg-icon="back"></button>
+  <button class="mg-icon-btn mg-press" type="button" aria-label="新建" data-mg-icon="plus"></button>
+  <button class="mg-icon-btn mg-press" type="button" aria-label="更多" data-mg-icon="more"></button>
+  <button class="mg-icon-btn mg-press" type="button" aria-label="关闭" data-mg-icon="close"></button>
+  <button class="mg-icon-btn mg-press" type="button" aria-label="全部功能" data-mg-icon="grid"></button>
+  <span class="gap"></span>
+  <button class="mg-icon-btn mg-icon-btn--solid mg-press" type="button" aria-label="语音对话" data-mg-icon="voice"></button>
+  <button class="mg-icon-btn mg-icon-btn--plain mg-press" type="button" aria-label="语音输入" data-mg-icon="mic"></button>
+  <button class="mg-icon-btn mg-icon-btn--sm mg-press" type="button" aria-label="添加" data-mg-icon="plus"></button>
+</body>
+</html>

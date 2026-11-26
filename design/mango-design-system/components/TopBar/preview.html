@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>TopBar</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  .stage { position: relative; height: 240px; overflow: hidden; max-width: 430px; margin: 0 auto; }
+</style>
+</head>
+<body class="mg">
+  <div class="stage" data-mg-stage>
+    <div class="mg-topbar">
+      <div class="mg-topbar__lead"><button class="mg-icon-btn mg-press" type="button" aria-label="返回" data-mg-icon="back"></button></div>
+      <button class="mg-title-pill mg-press" type="button"><span class="mg-avatar mg-avatar--disc"><img src="../../mascot/avatar/mango-avatar-bg-128.png" alt=""></span>ManGo</button>
+      <div class="mg-topbar__trail">
+        <button class="mg-icon-btn mg-press" type="button" aria-label="更多" data-mg-icon="more"
+          data-mg-menu='[{"icon":"profile","label":"查看资料"},{"icon":"search","label":"在聊天中查找"},{"icon":"share","label":"分享为模板"}]'></button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

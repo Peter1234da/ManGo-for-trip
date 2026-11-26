@@ -1,0 +1,11 @@
+{
+  "mergedAt": "2026-11-15T13:57:35.968440+00:00",
+  "sourceFile": "artifacts/scenic-experience-20261114/yunnan/experience.json",
+  "sha256": "2d0f9e62602315b29b8f1a0422fde1038ed7e4bbdee4072764fc4a85e75590f7",
+  "databaseBackup": ".wrangler/local-migrations/backups/before-experience-merge-2026-11-15T13-57-35.sqlite",
+  "targetCount": 32,
+  "acceptedCount": 32,
+  "experienceProfileCount": 32,
+  "totalProfileCount": 500,
+  "issues": []
+}

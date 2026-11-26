@@ -1,0 +1,40 @@
+{
+  "places": [
+    {
+      "id": "cn-yn-kunming-haigeng-park",
+      "city": "昆明",
+      "name": "海埂公园",
+      "aliases": [
+        "滇池海埂公园",
+        "昆明海埂公园"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-kunming-railway-museum",
+      "city": "昆明",
+      "name": "云南铁路博物馆",
+      "aliases": [],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-dali-three-pagodas",
+      "city": "大理",
+      "name": "崇圣寺三塔文化旅游区",
+      "aliases": [
+        "崇圣寺三塔",
+        "大理崇圣寺三塔"
+      ],
+      "province": "云南"
+    },
+    {
+      "id": "cn-yn-dali-erhai-corridor",
+      "city": "大理",
+      "name": "洱海生态廊道",
+      "aliases": [
+        "大理洱海生态廊道"
+      ],
+      "province": "云南"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-10-28T09:49:32Z"
+  },
+  "title": "ManGo! 前端示意图",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "首页（点发送：芒果缩小飞进对话）",
+      "is_interactive": true
+    },
+    "MainMenu.dc.html": {
+      "x": 470,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "首页 · + 功能菜单"
+    },
+    "Chat.dc.html": {
+      "x": 940,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "对话规划 · 来源引用"
+    },
+    "ChatEdit.dc.html": {
+      "x": 1410,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "对话修改行程"
+    },
+    "Discover.dc.html": {
+      "x": 1880,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "小众目的地"
+    },
+    "Canvas.dc.html": {
+      "x": 0,
+      "y": 1244,
+      "w": 390,
+      "h": 844,
+      "title": "行程画布"
+    },
+    "Place.dc.html": {
+      "x": 470,
+      "y": 1244,
+      "w": 390,
+      "h": 844,
+      "title": "地点详情 · 来源"
+    },
+    "Today.dc.html": {
+      "x": 940,
+      "y": 1244,
+      "w": 390,
+      "h": 844,
+      "title": "旅途中 · 今天"
+    },
+    "Share.dc.html": {
+      "x": 1410,
+      "y": 1244,
+      "w": 390,
+      "h": 844,
+      "title": "分享与协作"
+    },
+    "Profile.dc.html": {
+      "x": 0,
+      "y": 2488,
+      "w": 390,
+      "h": 844,
+      "title": "个人主页 · 我的行程入口"
+    },
+    "Memory.dc.html": {
+      "x": 1410,
+      "y": 2488,
+      "w": 390,
+      "h": 844,
+      "title": "偏好记忆"
+    },
+    "Settings.dc.html": {
+      "x": 940,
+      "y": 2488,
+      "w": 390,
+      "h": 1300,
+      "title": "设置（整页展开）"
+    },
+    "TripShelf.dc.html": {
+      "x": 470,
+      "y": 2488,
+      "w": 390,
+      "h": 844,
+      "title": "我的行程 · 唱片架浏览（左右滑动）",
+      "is_interactive": true
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "MainMenu.dc.html",
+    "Chat.dc.html",
+    "ChatEdit.dc.html",
+    "Discover.dc.html",
+    "Canvas.dc.html",
+    "Place.dc.html",
+    "Today.dc.html",
+    "Share.dc.html",
+    "Profile.dc.html",
+    "TripShelf.dc.html",
+    "Settings.dc.html",
+    "Memory.dc.html"
+  ],
+  "notes": {
+    "row1": {
+      "x": 0,
+      "y": -300,
+      "text": "规划：首页 → + 菜单 → 对话 → 修改 → 找灵感",
+      "kind": "title1",
+      "maxW": 2270
+    },
+    "row2": {
+      "x": 0,
+      "y": 944,
+      "text": "行程：画布 → 地点 → 旅途中 → 协作",
+      "kind": "title1",
+      "maxW": 1800
+    },
+    "row3": {
+      "x": 0,
+      "y": 2188,
+      "text": "个人主页 → 我的行程 → 设置 → 记忆",
+      "kind": "title1",
+      "maxW": 1800
+    }
+  },
+  "designSystems": [
+    {
+      "title": "ManGo!",
+      "namespace": "mango",
+      "artifact": "https://claude.ai/artifact/9FyuVk9y61Q5TBFi6N2CEH",
+      "version": "1793248936-f3d5",
+      "copiedAt": "2026-10-29T04:30:00Z"
+    }
+  ]
+}

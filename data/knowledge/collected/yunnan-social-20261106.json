@@ -1,0 +1,44 @@
+{
+  "run": "2026-11-06-social",
+  "sources": [
+    {
+      "url": "https://you.ctrip.com/sight/dalicity1445616/69415787.html",
+      "canonicalUrl": "https://you.ctrip.com/sight/dalicity1445616/69415787.html",
+      "title": "龙龛码头拍照占位体验（携程2025-08-11用户点评节选）",
+      "sourceType": "experience",
+      "author": "一锅2000碗",
+      "publishedAt": "2025-08-11",
+      "collectedAt": "2026-11-06T16:09:02.204849+08:00",
+      "validFrom": null,
+      "validUntil": null,
+      "visitedAt": null,
+      "city": "大理",
+      "locations": [
+        "云南省大理市洱海西岸龙龛码头观景台附近"
+      ],
+      "placeIds": [
+        "cn-yn-dali-longkan"
+      ],
+      "facts": [],
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "content": "原文必要摘录：想占位拍个照有点难\n整理摘要（非逐字原文）：携程用户“一锅2000碗”在2025-08-11发布的龙龛码头点评中，提到婚纱拍摄者较多，自己遇到取景位置不易占用的情况，并对码头附近水杉景观给出正面评价。属于一次个人观景与拍照体验，具体到访日期未标，不代表2026年或所有时段的人流；不从此帖推导最佳时刻、门票、开放、交通规则或保证可拍到的景色。",
+      "contentFingerprint": "sha256:dec8b72c48f12e0fc30f27ddc0f9743af7ea67243f8f10df9c0097e567ca889b",
+      "acquisition": {
+        "method": "web.run open",
+        "scope": "景点页内指定作者、日期的公开点评；未读照片、不采集个人IP属地、用户ID或其他评论。",
+        "sourceLocator": {
+          "section": "用户点评",
+          "author": "一锅2000碗",
+          "publishedAt": "2025-08-11"
+        }
+      },
+      "applicability": "历史个人体验，具体到访日期未知；采集日期不是发生日期。",
+      "catalogMatchBasis": "本轮本地places接口核对龙龛码头与准确编号；不新增编号。",
+      "collectionStatus": "local_ready_verified",
+      "sourceId": "ks-1f03a7b6c40b31579ebab69e2b331ed3bfc4628c",
+      "version": 1
+    }
+  ],
+  "importStatus": "local_ready_verified"
+}

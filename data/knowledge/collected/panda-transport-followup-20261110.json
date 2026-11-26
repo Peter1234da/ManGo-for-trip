@@ -1,0 +1,43 @@
+{
+  "sources": [
+    {
+      "url": "https://m.panda.org.cn/en/service/sightseeingbus/",
+      "title": "熊猫基地观光车英文页：退票与儿童边界差异参考",
+      "content": "熊猫基地观光车：英文页面规则差异参考\n原文摘录：before 17:30 on the day of visit\n整理说明：熊猫基地英文观光车页仍列未使用车票在参观日17:30前原渠道申请退款；与中文页明确2026年8月27日起、参观日17:00起30天内的新规不同。英文页未给更新日期，作为版本差异参考，不覆盖中文已入库规则，具体订单仍核对应渠道。\n原文摘录：Children aged 6 and below or under 1.3 meters in height ride for free\n整理说明：熊猫基地英文观光车页写6岁及以下或身高不足1.3米儿童免票且不占座、一名成人只抱一名；中文写6周岁或1.3米以下，并另称1.3米以上需票，边界表述不完全相同。不可单凭翻译保证恰满6岁或恰1.3米的资格，须向官方确认。",
+      "sourceType": "official",
+      "author": "成都大熊猫繁育研究基地",
+      "publishedAt": null,
+      "collectedAt": "2026-11-10T12:01:31.949567+00:00",
+      "queriedAt": "2026-11-10T12:01:31.949567+00:00",
+      "provenance": "curated_public_source",
+      "contentFetched": true,
+      "placeIds": [
+        "cn-mct-proposed-dedfbb83d20b1ade"
+      ],
+      "facts": [
+        {
+          "placeId": "cn-mct-proposed-dedfbb83d20b1ade",
+          "kind": "pitfall",
+          "text": "熊猫基地英文观光车页仍列未使用车票在参观日17:30前原渠道申请退款；与中文页明确2026年8月27日起、参观日17:00起30天内的新规不同。英文页未给更新日期，作为版本差异参考，不覆盖中文已入库规则，具体订单仍核对应渠道。",
+          "quote": "before 17:30 on the day of visit",
+          "subject": {
+            "type": "part",
+            "name": "熊猫基地观光车"
+          },
+          "status": "unverified"
+        },
+        {
+          "placeId": "cn-mct-proposed-dedfbb83d20b1ade",
+          "kind": "pitfall",
+          "text": "熊猫基地英文观光车页写6岁及以下或身高不足1.3米儿童免票且不占座、一名成人只抱一名；中文写6周岁或1.3米以下，并另称1.3米以上需票，边界表述不完全相同。不可单凭翻译保证恰满6岁或恰1.3米的资格，须向官方确认。",
+          "quote": "Children aged 6 and below or under 1.3 meters in height ride for free",
+          "subject": {
+            "type": "part",
+            "name": "熊猫基地观光车"
+          },
+          "status": "unverified"
+        }
+      ]
+    }
+  ]
+}

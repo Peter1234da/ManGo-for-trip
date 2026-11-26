@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>设置</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/mango/tokens.css">
+<link rel="stylesheet" href="ds/mango/components/bundle.css">
+<script src="ds/mango/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div class="mg" data-theme="{{theme}}" style="width: 390px; height: 1300px; position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-sheet); color: var(--ink); font-family: var(--font-sans);">
+
+  <div class="mg-topbar" style="padding-top: 12px;">
+    <div class="mg-topbar__lead"><a href="Profile.dc.html" class="mg-icon-btn mg-press" aria-label="返回个人主页"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></div>
+    <div style="font-size: 16px; line-height: 20px; font-weight: 600;">设置</div>
+    <div class="mg-topbar__trail"></div>
+  </div>
+
+  <div style="padding: 8px 16px 32px;">
+    <div class="mg-group">
+      <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">账号</span><span class="mg-cell__sub">[邮箱或手机号]</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+      <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">本月用量</span></span><span class="mg-cell__value">51%</span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+      <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">ManGo 会员</span></span><span class="mg-cell__value">[会员状态]</span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+      <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">旅行证件夹</span><span class="mg-cell__sub">常用出行人、证件和联系方式，订票时由你确认后再用</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+      <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">连接应用</span><span class="mg-cell__sub">日历、地图、打车</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+    </div>
+
+    <div class="mg-section-label">助手</div>
+    <div class="mg-group" style="margin-top: 0;">
+      <a class="mg-cell" href="Memory.dc.html"><span class="mg-cell__main"><span class="mg-cell__title">偏好记忆</span><span class="mg-cell__sub">ManGo 记住了 7 条你的出行习惯</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></a>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">推荐时附上来源</span><span class="mg-cell__sub">每条建议都标出处，方便你核对</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="推荐时附上来源"></button></div>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">出发提醒</span><span class="mg-cell__sub">旅途中按路况提前提醒你出发</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="出发提醒"></button></div>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">自动设置时区</span><span class="mg-cell__sub">到达目的地后，行程时间跟随当地时区</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="自动设置时区"></button></div>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">时区</span></span><span class="mg-cell__value">Asia/Shanghai</span></div>
+    </div>
+
+    <div class="mg-section-label">通用</div>
+    <div class="mg-group" style="margin-top: 0;">
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">通知</span></span><button class="mg-toggle" type="button" aria-checked="true" aria-label="通知"></button></div>
+      <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">外观</span></span><span class="mg-cell__value">跟随系统</span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+      <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">语言</span></span><span class="mg-cell__value">简体中文</span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+      <div class="mg-cell"><span class="mg-cell__main"><span class="mg-cell__title">触感反馈</span></span><button class="mg-toggle" type="button" aria-checked="false" aria-label="触感反馈"></button></div>
+    </div>
+
+    <div class="mg-group">
+      <a class="mg-cell" href="#"><span class="mg-cell__main"><span class="mg-cell__title">帮助中心</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M8 16L16 8M9.5 8H16v6.5"/></svg></span></a>
+      <a class="mg-cell" href="#"><span class="mg-cell__main"><span class="mg-cell__title">隐私政策</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M8 16L16 8M9.5 8H16v6.5"/></svg></span></a>
+      <a class="mg-cell" href="#"><span class="mg-cell__main"><span class="mg-cell__title">服务条款</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M8 16L16 8M9.5 8H16v6.5"/></svg></span></a>
+      <button class="mg-cell" type="button"><span class="mg-cell__main"><span class="mg-cell__title">发送反馈</span></span><span class="mg-cell__chev"><svg class="mg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width: 16px; height: 16px;"><path d="M9.5 5.5l6.5 6.5-6.5 6.5"/></svg></span></button>
+    </div>
+
+    <div class="mg-group">
+      <button class="mg-cell mg-cell--danger" type="button"><span class="mg-cell__main"><span class="mg-cell__title">退出登录</span></span></button>
+    </div>
+
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 32px 0 8px;">
+      <mango-bot static="" style="width: 52px;"></mango-bot>
+      <span style="font-size: 14px; line-height: 18px; font-weight: 500;">ManGo! 走你</span>
+      <span style="font-size: 12px; line-height: 16px; color: var(--ink-muted);">[版本号]</span>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":390,"height":1300}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'light' };
+}
+}
+</script>
+</body>
+</html>

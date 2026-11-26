@@ -1,0 +1,40 @@
+{
+  "run": "2026-11-06-mediacrawler",
+  "importEligible": false,
+  "sources": [
+    {
+      "url": "https://www.xiaohongshu.com/explore/6aed94aa000000002a01bfbd",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6aed94aa000000002a01bfbd",
+      "title": "束河住宿和行李步行体验（待原页核实）",
+      "sourceType": "experience",
+      "publishedAt": "2026-11-06T16:49:46+08:00",
+      "collectedAt": "2026-11-06T17:07:47.643239+08:00",
+      "visitedAt": null,
+      "city": "丽江",
+      "locations": [
+        "云南省丽江市束河古镇北门周边"
+      ],
+      "placeIds": [],
+      "possibleCatalogMatch": {
+        "name": "束河古镇",
+        "id": "cn-yn-lijiang-shuhe",
+        "basis": "2026-11-06本地目录快照，实际关联待原页核查；具体住宿不是古镇本身"
+      },
+      "quote": "石板路拖行李箱会崩溃",
+      "summary": "作者自述曾遇到古镇石板路拖行李困难，并选择束河北门附近住宿；正文包含详细民宿宣传，商业关系不明。仅作待核对的个人叙述，不推导普遍路况或酒店承诺。",
+      "acquisition": {
+        "method": "MediaCrawler帖子详情接口",
+        "sourcePageOpened": false,
+        "mediaRead": false,
+        "originalPath": "artifacts/knowledge-collection/2026-11-06-mediacrawler/20261106-165045-5e46f0/posts.jsonl",
+        "webOpen": "not accessible",
+        "browserSession": "closed"
+      },
+      "contentFingerprint": "sha256:347247ef9acb76bd0b38fc36f0077c9be775ba76af70d940fc2182450938e93b",
+      "fingerprintScope": "完整返回正文desc，不含图片视频",
+      "importEligible": false,
+      "collectionStatus": "held_original_page_unverified",
+      "applicability": "发布日期不等于游览时间，访问日期未知。"
+    }
+  ]
+}

@@ -1,0 +1,5441 @@
+{
+  "places": [
+    {
+      "id": "cn-local-liaoning-f604ef7a885c182f",
+      "name": "老北市景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "和平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1e124fbd4784ca63",
+      "name": "中共满洲省委旧址纪念馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "和平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e861b06ecbfe3a8f",
+      "name": "宋雨桂艺术馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "和平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fc04268008fdf74d",
+      "name": "沈阳故宫",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈河区",
+      "adcode": null,
+      "aliases": [
+        "沈阳故宫博物院"
+      ]
+    },
+    {
+      "id": "cn-local-liaoning-0292ae21c0c0bfa9",
+      "name": "沈阳科学宫",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7784440dfdfeb5ad",
+      "name": "张学良旧居陈列馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b19a58058c925662",
+      "name": "辽宁农业博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1fd13564a1db58e8",
+      "name": "沈阳市城市规划展示馆景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dda79fc533e28694",
+      "name": "沈阳劳动模范纪念馆景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6208198baf7143c7",
+      "name": "沈阳“11号院”艺术区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4def444922b3d07c",
+      "name": "沈阳“九·一八“历史博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-be4bc4d6bd2e645e",
+      "name": "沈阳EX元宇宙未来城",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-054a63b1550db609",
+      "name": "喜园产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f2af24a8b0b07883",
+      "name": "时代文仓城市公园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c77385c11bd67128",
+      "name": "华晨宝马大东工厂",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bb5c882d4d43d62b",
+      "name": "沈阳老龙口酒博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c3dce56e7b9823dc",
+      "name": "东北陆军讲武堂旧址陈列馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f8a96527572ee139",
+      "name": "龙之梦休闲旅游中心",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4e2a72802d5062da",
+      "name": "周恩来少年读书旧址纪念馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-87fcf86b37c7e587",
+      "name": "沈阳造币博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-49c969acb09715f6",
+      "name": "沈阳八王寺饮料工业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "大东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fe580feeb0b41286",
+      "name": "沈阳抗美援朝烈士陵园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "皇姑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-40eee88316223bc3",
+      "name": "沈飞航空博览园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "皇姑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6ed0c15578973505",
+      "name": "北陵公园(清昭陵)",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "皇姑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-547f6c2dd9f7577d",
+      "name": "沈阳审判日本战犯法庭旧址陈列馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "皇姑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-12880a84e2f58fcf",
+      "name": "皇姑屯事件博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "皇姑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2bba18cc4d2aaf0f",
+      "name": "盛京碑林陈列馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "皇姑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8a291f040779fb5e",
+      "name": "沈阳新乐遗址博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "皇姑区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d95d89119e9f35e6",
+      "name": "华晨宝马铁西工厂",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ceea941f3d3bba87",
+      "name": "沈阳工业博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-471ab3ae0884a5b0",
+      "name": "红梅文创园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5de6f11d4da7c0e8",
+      "name": "沈阳可口可乐世界",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e1000d3aeab1909b",
+      "name": "奉天记忆文化创意产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0c517c6b3e753ef7",
+      "name": "云慧小镇",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d30dd85eb71d9510",
+      "name": "工人村生活馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-eba6fd3e74be4a78",
+      "name": "盛京驿站",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3ffc7ba9ee69f0ab",
+      "name": "拾壹·烟花小镇",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c114661f9eecfbdb",
+      "name": "大德农博乐园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "于洪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-395b5959381c05d8",
+      "name": "丁香湖公园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "于洪区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f91bea59d499db32",
+      "name": "沈阳铁路陈列馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "苏家屯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f87b31a8efcfe8bc",
+      "name": "老虎冲循环经济产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "苏家屯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6e687542f56d16c7",
+      "name": "沈阳华彩儿童乐园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "苏家屯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a81fbf7fdf44a1c0",
+      "name": "沈阳体育学院白清寨滑雪场",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "苏家屯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ebd04e9fbbb155c3",
+      "name": "马耳山景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "苏家屯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c5e8d8af0f577891",
+      "name": "杨城寨生态旅游区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "苏家屯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5c14452df28b83ca",
+      "name": "沈阳金三角森林公园(水洞景区)",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "苏家屯区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-990",
+      "name": "沈阳市沈阳植物园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": [
+        "沈阳植物园",
+        "沈阳世博园",
+        "沈阳市植物园(沈阳世博园)"
+      ]
+    },
+    {
+      "id": "cn-local-liaoning-6ddb6f0ec8f8e67c",
+      "name": "科学技术馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-04e7507d3f2b2533",
+      "name": "沈阳棋盘山风景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a79318b9e902d79f",
+      "name": "沈阳市东陵公园(清福陵)",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-477f428e38c5fca1",
+      "name": "沈阳森林动物园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4bcc478b00c3f33b",
+      "name": "沈阳粮仓文化创意产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f42d505c87b9c0dd",
+      "name": "博物馆景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-54ceaea750a4ac59",
+      "name": "沈阳东北亚旅游景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8e1a51649e6ee0d0",
+      "name": "富龙生态庄园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6dc91f223dd7741b",
+      "name": "沈阳华夏饮食文化博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c56ab704226ab944",
+      "name": "沈阳朝阳山风景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b478d691d331d207",
+      "name": "龙呈文化创意产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-302a091e542e8fb6",
+      "name": "沈阳鸟岛公园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-58440e71af61af1b",
+      "name": "沈阳森林公园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7cb8b4cf733392e3",
+      "name": "沈阳花果山神秘谷景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f5f9d652d0192509",
+      "name": "爱琴之海度假庄园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ab5b2f5014d3e63d",
+      "name": "关东影视城",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7c792881c0205566",
+      "name": "稻梦空间",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9f620a7195f1240b",
+      "name": "沈阳方特欢乐世界",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-76599fb28f5eb298",
+      "name": "沈阳怪坡风景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2cb60e137d2983c5",
+      "name": "辽河七星湖景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-11eb11def8c1ad90",
+      "name": "沈阳市光大环保静脉产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b905e803da073ef1",
+      "name": "海蓝星梦幻城",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8bf263d939c2651a",
+      "name": "克拉古斯品牌工艺展示中心",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b9ac16364425d2c0",
+      "name": "蒙牛乳业景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9ffbd5485cd1396e",
+      "name": "辽宁伊利乳业工业旅游景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e9340c783df0b1f1",
+      "name": "康福食品产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1d672887dcded2c8",
+      "name": "北汤温泉",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7966b797a6de3301",
+      "name": "辉山牛·奶世界",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bf167fc976c39871",
+      "name": "沈阳菜果集盒产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d4961a7d7f476882",
+      "name": "沈北新区七星山风景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "沈北新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-496180413dee55b6",
+      "name": "汉夏中药文化产业园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "辽中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-143c0cdfde8e12fb",
+      "name": "沈阳珍珠湖景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "辽中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-322eccff93ae16ee",
+      "name": "辽中蒲河湿地公园景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "辽中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-718614836a625bd6",
+      "name": "花溪地温泉生态乐园景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "辽中区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a2f9123f5c8350f7",
+      "name": "雲合文旅小镇",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ac21bc775310216f",
+      "name": "北巴尔虎山风景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e6e2f28329715e52",
+      "name": "大辽圣市商业街",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f2f4977066efbca4",
+      "name": "来福山庄景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8680bf86e4ab19fb",
+      "name": "辽宁北方金沙滩国家沙漠公园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-00173d226b28d65b",
+      "name": "卧龙湖省级旅游度假区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fb8ff45a8d748a96",
+      "name": "展望庄园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7053933ef734443f",
+      "name": "为雅都市庄园景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2ace3d12f8e933dc",
+      "name": "万亩松景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "康平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-26b383b07d4b63bb",
+      "name": "沈阳爱新觉罗皇家博物院",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a92f76f1312af12f",
+      "name": "乡遇时光景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-122f9fddec67d99f",
+      "name": "辽河神龙湾景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a5c66f732f6fe5e4",
+      "name": "秀水河子烈士陵园景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-57e63b393b171569",
+      "name": "沈阳老北味酒文化旅游景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-383fa96c338d03c6",
+      "name": "巴尔虎山景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ab000bd94bd9a986",
+      "name": "五龙山景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c0a41d405f8b040d",
+      "name": "白鹤楼景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0902945dae08f188",
+      "name": "财湖旅游度假区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b89301fa698e1fd7",
+      "name": "法库陶瓷文化创意中心",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "法库县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0218221ff463122a",
+      "name": "沈阳三农博览园",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "新民市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-af73647f9651943b",
+      "name": "沈阳溪溪湖湿地公园景区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "新民市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-72fe0a4ef9cd0b0e",
+      "name": "沈阳仙子湖风景旅游度假区",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "新民市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dd23b21c17bba01e",
+      "name": "欧亚菲温泉水世界",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "新民市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-977",
+      "name": "大连市老虎滩海洋公园—老虎滩极地馆",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "中山区",
+      "adcode": null,
+      "aliases": [
+        "老虎滩海洋公园—老虎滩极地馆",
+        "老虎滩海洋公园",
+        "大连老虎滩海洋公园"
+      ]
+    },
+    {
+      "id": "cn-local-liaoning-86eb2a9a241764f1",
+      "name": "大连棒棰岛宾馆景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "中山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9418d6b3b92991b8",
+      "name": "大连老码头景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "中山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a96bce664ef39a3e",
+      "name": "大连武术文化博物馆景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "西岗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-45733c2a7bb87a8a",
+      "name": "大连森林动物园",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "西岗区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9c23d60c92bf1ec8",
+      "name": "大连博物馆",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "沙河口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bae90ef7efdf1f21",
+      "name": "大连自然博物馆",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "沙河口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ca3a9cc17be1d660",
+      "name": "大连圣亚海洋世界",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "沙河口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-13f7ab5864aeed68",
+      "name": "西郊森林公园景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "甘井子区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-66ede0fcd3c4eb33",
+      "name": "夏家河海滨浴场景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "甘井子区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-18bf2b78c11bc22b",
+      "name": "大连金龙寺森林公园",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "甘井子区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-98a638914a830f41",
+      "name": "大连七彩南山景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fb139c47130a92db",
+      "name": "东鸡冠山景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6ee7055a7aecb218",
+      "name": "白玉山景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2354817bd6485344",
+      "name": "大连横山北普陀主题文化公园景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-25b9ddd48cc7796c",
+      "name": "大连旅顺潜艇博物馆景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4a891594a467acbe",
+      "name": "大连英歌石植物园",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b093d6a234f958e4",
+      "name": "旅顺日俄监狱旧址博物馆",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5e2576ee8cc64904",
+      "name": "黄渤海分界线景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7e7da1bd5fb120ad",
+      "name": "开世航海时代",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7ff4964f2e9fe9ef",
+      "name": "清风小镇景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "旅顺口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-924",
+      "name": "大连市金石滩景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": [
+        "金石滩景区",
+        "金石滩"
+      ]
+    },
+    {
+      "id": "cn-local-liaoning-d19aab82437e6c35",
+      "name": "大连大黑山景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a6705480b5841541",
+      "name": "大连铭湖度假景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bdb35533badf092c",
+      "name": "关向应纪念馆景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-095808ad066df55e",
+      "name": "紫云花汐薰衣草庄园景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a35820a83acefff2",
+      "name": "大艺凤凰谷旅游景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dd216d6a60ec6e92",
+      "name": "拾贝湾梦幻水上游乐园旅游景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-caa72729ed23de06",
+      "name": "蚂蚁岛景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f0a88eeca0a8f87f",
+      "name": "大连大学博物馆景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-484b844470b97f94",
+      "name": "大连金石滩生命奥秘博物馆",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ff5a80d6e3f2898e",
+      "name": "童牛岭风景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "金州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2dabd3e127c0567f",
+      "name": "小水口森林公园景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "长海县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c3f30d24cf022e62",
+      "name": "老铁山景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "长海县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-93e3c853b730365b",
+      "name": "大长山岛镇风景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "长海县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a2a9732f2cde51bd",
+      "name": "獐子岛镇鹰嘴石风景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "长海县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5601a4a84c4bacc0",
+      "name": "平岛辽参小镇生态旅游景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "普兰店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ec7a3a9e10059af6",
+      "name": "普兰店区世外俭汤旅游景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "普兰店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0ca98b1c7024b81d",
+      "name": "大连市安波旅游景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "普兰店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-04b6d70627aa8656",
+      "name": "宝盈龙酒庄景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "普兰店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-31f7f2315c6cbf16",
+      "name": "杨树房清水河村龙德李生态园景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "普兰店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0dc9fc607e5cce52",
+      "name": "仙浴湾旅游度假区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-03743fad9fbf4f8d",
+      "name": "将军石旅游景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0de10a7019fb1095",
+      "name": "长兴岛经济技术开发区长琴公园",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0eccbe1b1eee27b5",
+      "name": "瓦房店市复州古城景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-271f9714436343be",
+      "name": "万家岭老帽山旅游风景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6a7b0b650c1df2cc",
+      "name": "大连伊甸旅游度假区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2e07f64f6a28a76f",
+      "name": "龙门旅游度假区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-67a3455f2d6070ab",
+      "name": "龙潭山旅游风景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-da3fb4353cee42cb",
+      "name": "大连骆驼山海滨森林公园景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "瓦房店市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4c9ffdcca5ab046f",
+      "name": "海王九岛旅游度假区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "庄河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-71818ec28b326a98",
+      "name": "大连冰峪省级旅游度假区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "庄河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-724647abf631fc82",
+      "name": "天门山景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "庄河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2dff6832340e5ffd",
+      "name": "大连蛤蜊岛旅游度假区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "庄河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bc1776084e338400",
+      "name": "香泷温泉旅游度假景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "庄河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3cdf7d01af2a64df",
+      "name": "石城岛景区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "庄河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ddc7b15cb8af72b6",
+      "name": "城山古城旅游区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "庄河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ebd75b2639e044c6",
+      "name": "黑岛旅游度假区",
+      "city": "大连",
+      "province": "辽宁",
+      "district": "庄河市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-234a15809de9c0ff",
+      "name": "玉佛苑景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c5eb3217d77c25c0",
+      "name": "柒号潮玩",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-956beaeb8282f785",
+      "name": "鞍山动物园",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fcef6b3d4a2b6c71",
+      "name": "鞍山盛文新生活",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5d7985d825e2b6f3",
+      "name": "鞍山市博物馆景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "铁东区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0702791e1bb2e5b1",
+      "name": "鞍钢博物馆景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-919985d43efa91ea",
+      "name": "汉唐水世界景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6fd763b3fdbacc34",
+      "name": "荷塘月色生态园",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "铁西区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dc906bc567f78149",
+      "name": "鞍山佳宁欢乐谷景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9081accc81dd83c7",
+      "name": "祥和度假庄园景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0ddd5c959190ff0b",
+      "name": "御汤泉旅游度假区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9038a538d4d4fc42",
+      "name": "汤岗子温泉旅游度假区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-21461a21fe4b54b9",
+      "name": "鞍山万达广场景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b4d4d391ca76d5e2",
+      "name": "鞍山贝隆运动健康小镇旅游区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0b203f7c071f9fb9",
+      "name": "上石桥休闲度假景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e3ff9fb447bf7bdd",
+      "name": "晋昇园景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ed10430021d7bcac",
+      "name": "摩力香格里拉度假营地景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d7fc29fd8b5aa06e",
+      "name": "禾道花卉景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e16921d96bcf4771",
+      "name": "对桩石景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "立山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-75fb435e534cad31",
+      "name": "西平森林公园",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "台安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0292c6088d5e2c29",
+      "name": "台安辽河文化旅游区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "台安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d43090cb2de57490",
+      "name": "台安县龙湖温泉度假村",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "台安县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5e60df7f8f1e7244",
+      "name": "龙泉湖旅游度假风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c8216f05806c365d",
+      "name": "龙潭湾风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bc33df4a0a8694fe",
+      "name": "清凉山风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f3c82866e17fbc08",
+      "name": "辽宁避暑城堡景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9a8357630ae72168",
+      "name": "花熙文旅小镇旅游景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-214d6432763b0bab",
+      "name": "中国万客来玉博园旅游区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-cdd34b1e76a2c39e",
+      "name": "岫岩陨石坑地质公园",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4a87e6a4c22d90ab",
+      "name": "唐帅艺术馆",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-20932092a6af8c49",
+      "name": "仙人谷温泉度假区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-27781cc27beb9b42",
+      "name": "岫岩水巷风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ce1401946534cd1c",
+      "name": "雨桐玉文化博物馆景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-cb7261bf9b43dfec",
+      "name": "玉皇山文化旅游度假景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-23322d5660cf412c",
+      "name": "药山风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2c122915b92e3deb",
+      "name": "中国玉雕会展中心",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bd760c6bd9de49bd",
+      "name": "玉龙山温泉旅游度假区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "岫岩满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bccaf394d48aa872",
+      "name": "天源农业景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-886dd47d13de7107",
+      "name": "九龙湖风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-51751ccd36dd18ed",
+      "name": "九龙川生态旅游风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e9db131180b154c0",
+      "name": "南台箱包市场景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1fd870d1aa5f9e65",
+      "name": "岔沟镇海龙川生态旅游风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a93d11240e37fdea",
+      "name": "孤山镇白云山风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-089044082c227968",
+      "name": "耿庄温泉景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-503b46ca410ea30e",
+      "name": "牛庄旅游风景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-956280fcf5159d7a",
+      "name": "腾鳌温泉管理区东四方台温泉景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c947add171ab5b5a",
+      "name": "西柳服装市场旅游购物景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c7ec1206935fe112",
+      "name": "下林大果园景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": "海城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-eb2551761cfa2221",
+      "name": "石头记千山大观园景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e88040b195618d39",
+      "name": "山水庄园度假旅游景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-24d01ced83d00978",
+      "name": "鞍山青籽世家玉石博物馆景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e92f127b87864dd5",
+      "name": "辽宁港泰红木艺术馆景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-870",
+      "name": "鞍山市千山景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "千山景区",
+        "千山",
+        "辽宁千山景区"
+      ]
+    },
+    {
+      "id": "cn-local-liaoning-0bbc6b63c6bacf72",
+      "name": "千山老院子景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2e697dcb0015e239",
+      "name": "鞍山市二一九公园景区",
+      "city": "鞍山",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0b080d54b2b93686",
+      "name": "抚顺市劳动公园",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新抚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-89cdf7f49bd16380",
+      "name": "抚顺浙商国际商贸城景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新抚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-32943bd5bc8f91f2",
+      "name": "月牙岛生态公园",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新抚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dad44f7641366ece",
+      "name": "抚顺平顶山惨案纪念馆",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新抚区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c6fa6ff07fb73ccb",
+      "name": "元帅林景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "东洲区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-57a8dc28a170945d",
+      "name": "抚顺市萨尔浒风景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "东洲区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-eb90116861455ac5",
+      "name": "紫花岭生态风景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "东洲区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-82822f9f30218e6f",
+      "name": "雷锋纪念馆景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "望花区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4052c72d84a6e9cd",
+      "name": "抚顺煤矿博物馆景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "望花区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-be4b653d6e885637",
+      "name": "抚顺战犯管理所旧址",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "顺城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ff7756cd44cd0b87",
+      "name": "高尔山风景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "顺城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-437a03b98680b473",
+      "name": "抚顺三块石公园",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "抚顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1d6337d9b0704fec",
+      "name": "辽宁天女山森林公园",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "抚顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-db9565d0e3f8f53b",
+      "name": "沈抚县委旧址纪念馆景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "抚顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3e2f96a54b927d7d",
+      "name": "梨花谷景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "抚顺县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b0c35cfc4dcccf2d",
+      "name": "南天门文化旅游风景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "清原满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-65851da01ae56129",
+      "name": "枸乃甸乡筐子沟村筐子沟景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "清原满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-58ad70fdccba3f50",
+      "name": "红河峡谷漂流景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "清原满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5dd616a35cdbc5bc",
+      "name": "玉龙溪大峡谷风景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "清原满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4302b221c6600231",
+      "name": "参仙谷景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新宾满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d71d17ae7436274c",
+      "name": "和睦森林公园",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新宾满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-26180576099016d1",
+      "name": "赫图阿拉城旅游景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新宾满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1b3e70e22045e671",
+      "name": "清永陵景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新宾满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-71d592a1c2f8071a",
+      "name": "猴石森林公园",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新宾满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2064d814eccd634a",
+      "name": "青松岭景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新宾满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-24d7177a4cc564d1",
+      "name": "岗山森林公园景区",
+      "city": "抚顺",
+      "province": "辽宁",
+      "district": "新宾满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-532f9d828c1add3c",
+      "name": "北营花园式工厂景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "平山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e003f9c3b8fbc016",
+      "name": "本钢花园式工厂景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "平山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1363e27f7f290d28",
+      "name": "本溪市动植物园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "平山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-eb2e7a4c48935bde",
+      "name": "中国(本溪)剪纸文化创意产业园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "平山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-22e997d11142106b",
+      "name": "东风湖旅游度假村",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "溪湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-18f87f9e3defdca8",
+      "name": "本溪冠生园生态采摘基地",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "溪湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2c8842d3e611c4c6",
+      "name": "牛得草生态研学教育基地",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "溪湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1fb61db4e6e4f260",
+      "name": "本溪湖公园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "溪湖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0141f4e78e667f19",
+      "name": "青云山景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "明山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5a42fc6de07f4a77",
+      "name": "紫霞堂景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "明山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5073ad69aa5839c2",
+      "name": "本溪市博物馆",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "明山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d8853b056066b7b8",
+      "name": "平顶山森林公园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "明山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-df1802a1c85ade92",
+      "name": "溪水南山",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "明山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c9e2124f67a97cf2",
+      "name": "大冰沟森林公园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "南芬区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d7a0dadbe456774c",
+      "name": "本溪大峡谷景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "南芬区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-85b0d8c6e26450c9",
+      "name": "本钢矿业南芬露天铁矿",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "南芬区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c9b97ebe41206618",
+      "name": "本溪城外鱼庄旅游景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "南芬区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9669976aa632c8e6",
+      "name": "辽砚产业园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "南芬区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-913",
+      "name": "本溪市本溪水洞景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": [
+        "本溪水洞景区",
+        "本溪水洞"
+      ]
+    },
+    {
+      "id": "cn-local-liaoning-e8709ae59eee375f",
+      "name": "本溪关山湖风景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b0e911db6a328d4b",
+      "name": "小市一庄景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-833f41f25635a25c",
+      "name": "汤池沟绿石谷森林公园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4f4f83944e5dc6f6",
+      "name": "关门山森林公园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c69c1b8c3d4013f8",
+      "name": "大石湖风景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-01ae1099e7ae9deb",
+      "name": "铁刹山风景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b2ef3ddbc5c8c66a",
+      "name": "薛礼城风景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3b2cb0d145e98788",
+      "name": "龙道沟旅游景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-10901fa2df660d76",
+      "name": "关门山大峡谷景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-933f6ee91f9d4388",
+      "name": "青山一宿温泉旅游度假区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d2cfb7ea31dca3fd",
+      "name": "东营坊湖里风景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dd83b7139b4bd750",
+      "name": "万岁山飞行小镇",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b782ae7608f3be92",
+      "name": "龙宝健康产业园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-aa89a457c2b582f5",
+      "name": "天龙古洞景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "本溪满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-26430",
+      "name": "本溪市五女山景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": [
+        "五女山景区",
+        "五女山"
+      ]
+    },
+    {
+      "id": "cn-local-liaoning-7bbaed7bb97e154e",
+      "name": "枫林·谷里房车露营小镇",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2225e6529fb848c0",
+      "name": "虎谷峡景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9e943700d9bd251b",
+      "name": "枫林谷森林公园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d04082c284398f63",
+      "name": "望天洞景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a570d3e30636f966",
+      "name": "大雅河漂流景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3533d884d9bb2258",
+      "name": "桓仁江南水镇景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-13fc3f22259e915b",
+      "name": "参中堂景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2af3205b5f1bbf8c",
+      "name": "龙麟酒庄景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-18378ef518672ca2",
+      "name": "上药好护士中医药健康养生园",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-25ac147146e7e89c",
+      "name": "东北参茸城景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6c4afa10f8e99d4f",
+      "name": "漫谷度假小镇景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ea7025a34cd3f51f",
+      "name": "清泉山景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-187a4812ac3e0b46",
+      "name": "辽宁东北抗日义勇军纪念馆",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3e4dff3473df7bdb",
+      "name": "辽宁益仁堂本草文化产业园有限公司",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": "桓仁满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-cb9b94d56a55b8b0",
+      "name": "康溪理疗温泉度假区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-cbcc85baac89b143",
+      "name": "辽宁本溪大黑贝三生景区",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a5fe9fb1975d39cc",
+      "name": "龙宝·芳华国医温泉生态度假小镇",
+      "city": "本溪",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7f065f2395c94a14",
+      "name": "鸭绿江景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "市辖区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bf89ac7043cc82dd",
+      "name": "丹东宗裕温泉度假区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "元宝区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a6eb7731bb269b05",
+      "name": "抗美援朝纪念馆",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "振安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7580ab08ce49d150",
+      "name": "丹东太阳岛景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "振安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-51465759a77af438",
+      "name": "高新技术产业开发区满药园景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "振安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7803bd693cfbd511",
+      "name": "中朝文化展览馆",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "振安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1d44329433a38f86",
+      "name": "天桥沟景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "宽甸满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b60e284e618dedd9",
+      "name": "天华山森林公园",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "宽甸满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-901641bd5e2bd8e0",
+      "name": "花脖山森林公园",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "宽甸满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e564dce056f4792f",
+      "name": "黄椅山森林公园",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "宽甸满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3e7e926a32cbe2a8",
+      "name": "三道湾乡村生态旅游区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "宽甸满族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6c7062a0aa3d09b3",
+      "name": "大鹿岛甲午海战古战场景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1d459907927f998b",
+      "name": "东港市獐岛风景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a341c8664bfa8e51",
+      "name": "小甸子镇老石山旅游景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7394c800ef2e1334",
+      "name": "金沙谷景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bc7fd4e91f93742c",
+      "name": "大城山谷休闲旅游度假村",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-76e395b5ed8e2961",
+      "name": "辽宁卧虎山庄景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1bf9d0668434fc5c",
+      "name": "北黄海温泉度假村",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-95c853310733b70b",
+      "name": "丹东馨艺度假山庄景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5cd3a2b3eb30191d",
+      "name": "大孤山景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "东港市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-61ae4f2988dff65b",
+      "name": "凤城市大梨树生态农业观光旅游区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c9f76965d895439c",
+      "name": "凤城市凤凰山风景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-701766047bf77092",
+      "name": "蒲石河森林公园景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dad259f7d786eb8b",
+      "name": "凤城市赛马镇三浓新村休闲度假旅游景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-56777208b1f72110",
+      "name": "辽宁赛马天锅古洞景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3fbc15f8e65b61ea",
+      "name": "凤城市凤城老窖景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d52e230fc8fa6310",
+      "name": "凤城市天沐君澜景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1478fb21e33d5969",
+      "name": "凤城市爱河风景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8e521b1d18625c7c",
+      "name": "鸿运谷景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d44e423a5b816cdd",
+      "name": "凤城市奇石峡漂流景区",
+      "city": "丹东",
+      "province": "辽宁",
+      "district": "凤城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3c61436d653bb2c2",
+      "name": "北普陀山景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "古塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b0f9b594b1b411be",
+      "name": "锦州市博物馆",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "古塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-00e7ff2d709a9fda",
+      "name": "辽沈战役纪念馆",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f0c5d5391fc42c56",
+      "name": "锦州东湖公园",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ffc99506e1c11db0",
+      "name": "锦州古玩城",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f15b097e7d1681e3",
+      "name": "黑山阻击战101高地景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "黑山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4a8ab9b97b923704",
+      "name": "义县奉国寺景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-87047356f6561765",
+      "name": "奇观山景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f396c725fbc6243b",
+      "name": "义县大凌河公园旅游区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-972a343b915f7688",
+      "name": "义县宜州化石馆景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f0de86d760bc769f",
+      "name": "义县万佛堂石窟风景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-79bb9c64896c4c7f",
+      "name": "义县中德古生物博物馆景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-27c25b4c0f25ae7b",
+      "name": "义县花溪森林公园",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "义县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d4a54af077e40e2e",
+      "name": "岩井寺旅游景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌海市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2daa1c66e5bccd4a",
+      "name": "辽西九华山风景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌海市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-84f5b49f0b35a6db",
+      "name": "东方华地湿地温泉旅游区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌海市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-645f6e36ddeefe1c",
+      "name": "龙王山水庄园景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌海市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4b8f6b4659c539e6",
+      "name": "吴楚庄园景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌海市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-493ca9d3db2157a5",
+      "name": "萧军纪念馆",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "凌海市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-43beafd07ab40612",
+      "name": "北镇大朝阳温泉山城旅游区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5dc0084650cb44f9",
+      "name": "北镇医巫闾山大芦花风景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8b5c82f368dc3593",
+      "name": "北镇市医巫闾山风景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e196ed5423adba32",
+      "name": "锦州市北镇青岩寺景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7f02e52cf4774a86",
+      "name": "北镇市东一生态园景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-17bf0ec79fee884b",
+      "name": "北镇铁丰汽车博览园景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8ef2cf2bdf8ea684",
+      "name": "北镇市天门山古村落景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b63fc26cbb2664fa",
+      "name": "北镇市北镇二力生态园风景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d430c527925f2731",
+      "name": "北镇龙门山庄景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1938b5df0a96aec0",
+      "name": "北镇医巫闾山森林公园景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": "北镇市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-48e21225fb71052b",
+      "name": "锦州东方欢乐王国水世界",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-31d23a1d5c049b12",
+      "name": "锦州世博园",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3e6a4396fe278f9c",
+      "name": "锦州市笔架山风景区",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-03617e55bebe2af3",
+      "name": "锦州南山公园",
+      "city": "锦州",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-96a4428f467cecf1",
+      "name": "辽河盛宴文商旅综合体",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "站前区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d4845a53342dda54",
+      "name": "光明休闲农业景观区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "站前区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f86b9c70ec924f40",
+      "name": "营口市西炮台遗址陈列馆",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "西市区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fd1a27096fbee82b",
+      "name": "营口辽河老街",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "西市区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-eba31bf413431d77",
+      "name": "月亮湖公园",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-afe7f00d751586e7",
+      "name": "望儿山景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5ba4514b01f5139e",
+      "name": "望海寨龟石滩风景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8cb7039693506196",
+      "name": "无限极(营口)生产基地景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1ccf771bf0d364c7",
+      "name": "“旖旎辽农”文化风情体验园景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-37b0c294bc6f054f",
+      "name": "碧霞山公园",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-65445634f8d20747",
+      "name": "忆江南农业主题公园",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-01a36a334598e77d",
+      "name": "河海龙湾国家温泉生命健康公园景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c9f24dfe3f934fff",
+      "name": "芦屯镇小望海回龙山生态旅游度假区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-afd2aeb66f288c38",
+      "name": "营口熊岳天沐温泉景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-90dfe36f374742b1",
+      "name": "营口何家沟风景旅游区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-05398e8d0676f9ee",
+      "name": "墩台山公园",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a4fdf0ad0d85dfa3",
+      "name": "望儿山酒业·酒文化博物馆",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-95150cf213b5de66",
+      "name": "金泰城海滨温泉旅游景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-462587ab18b64e78",
+      "name": "鲅鱼湾滨海旅游度假区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "鲅鱼圈区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8ba7a1768a9f0d39",
+      "name": "江南烟雨别苑风景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "老边区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8424711fc10d8af4",
+      "name": "仙人岛白沙湾黄金海岸景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5eb521140094ad2a",
+      "name": "辽宁团山国家级海洋公园景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bbf290e3c6a98d48",
+      "name": "营口虹溪谷旅游度假区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-752d17b749c098a6",
+      "name": "万福赤山旅游景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3aa98ceb839e8b0e",
+      "name": "沃特庄园",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-be3654b20438bf52",
+      "name": "金溪谷乡村旅游风景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-72bd6d7a6995bbd5",
+      "name": "芙蓉山风景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4a2ecef5be002d05",
+      "name": "奕丰北方温泉城",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e0afcb781d022257",
+      "name": "冰泉山庄旅游景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3fdcfd0441b85113",
+      "name": "盖州双龙山旅游景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-10023aea4a0c4d81",
+      "name": "辽宁昌宇生态观光",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3aaaf6c67e73a745",
+      "name": "雪帽山风景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9d12600d6d8eb86c",
+      "name": "青龙山风景旅游区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-678372ee8b0d9d94",
+      "name": "盖州市鸿雁山风景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "盖州市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f51f560d71e98311",
+      "name": "营口中天田园康养小镇",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "大石桥市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1753506843093387",
+      "name": "蟠龙山",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "大石桥市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d13e524ce4e658f0",
+      "name": "建一镇黄丫口生态旅游景区",
+      "city": "营口",
+      "province": "辽宁",
+      "district": "大石桥市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fdd2a91f3f254b9b",
+      "name": "关山沟风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "海州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ae82834e1bc6c7e0",
+      "name": "阜新百年国际赛道城",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "新邱区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5b9c3e5a1816cdf8",
+      "name": "阜新万人坑死难矿工纪念馆",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "太平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a8f95cd89c58f7e3",
+      "name": "福宇博物馆",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "太平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-cb663128f1cab719",
+      "name": "阜新永灵珍奇博物馆",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "太平区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9afe5ed82bc21cbb",
+      "name": "阜新黄家沟旅游度假区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "细河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dfb90d40a200cf1b",
+      "name": "乌兰木图山风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f845dd728b2f13f7",
+      "name": "阜新海棠山风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8ea6fb471d70ef2a",
+      "name": "阜新宝地斯帕温泉度假区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d9a653fcd75f815e",
+      "name": "阜新瑞应寺风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ebae8d61c70a1148",
+      "name": "三沟酒文化旅游景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-16a770eed5562ff4",
+      "name": "玛瑙特色小镇景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ce1e85c09fc37f6b",
+      "name": "阜新阿尔善温泉度假区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a2eefaf6538316b6",
+      "name": "阜新伊利乳业园景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6f29eb2e830d57c7",
+      "name": "蒙古贞庄园景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2a52b75cb7213053",
+      "name": "宝力根寺",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-eda4f10d3f6f116b",
+      "name": "毛岭沟风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "阜新蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-051fea3f14c698e3",
+      "name": "辽宁德力格尔草原风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "彰武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-50ef6464b0d3c800",
+      "name": "巨龙湖风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "彰武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4c1b61aa5e0adea2",
+      "name": "大清沟风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "彰武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6b5a852ce7d0cb28",
+      "name": "千佛山风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "彰武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ac3398390c30e51a",
+      "name": "盛京屏城景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "彰武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ba87d381e6c410a1",
+      "name": "绿维农业产业园景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "彰武县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c1015b905aaa0774",
+      "name": "御龙湾休闲度假风景区",
+      "city": "阜新",
+      "province": "辽宁",
+      "district": "高新技术产业园区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-baf96318bcb4d5c8",
+      "name": "辽阳市广佑寺景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "白塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9997f4e71cb873d4",
+      "name": "辽阳博物馆景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "白塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5f86d99171e5c366",
+      "name": "辽阳市太子河历史文化风光带景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "文圣区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3ba6fcb7d682aedb",
+      "name": "辽阳十里画廊景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "文圣区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1f6009998993ecb9",
+      "name": "辽阳东京城景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "文圣区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2173b3b8bdd3e701",
+      "name": "辽阳龙石风景旅游区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "宏伟区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-98fcff2a266063b3",
+      "name": "人参谷森林公园",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "弓长岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fe2f05bb73ee46b7",
+      "name": "辽阳市雷锋纪念馆",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "弓长岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-eab47e588297b65e",
+      "name": "辽宁汤河国际温泉旅游度假区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "弓长岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-18b004baa25dd39b",
+      "name": "冷热地公园风景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "弓长岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fc600bad2d658b8f",
+      "name": "辽阳弓长岭温泉滑雪场风景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "弓长岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2490d391a8a65953",
+      "name": "瓦子沟自然生态旅游区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "弓长岭区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f59142932af489e8",
+      "name": "辽宁千山酒文化工业旅游景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "太子河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e5686b733dfdbd54",
+      "name": "龙盛百草园景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-14a3345dbc9ded13",
+      "name": "五层砬子风景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8c709fc22f82e6ed",
+      "name": "前杜草莓小镇景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-42dd5e29b56ea72c",
+      "name": "柳壕湿地农业生态园景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-eb4ed87cc0d3fe16",
+      "name": "龙峰山风景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-758b3d80db6881f6",
+      "name": "核伙沟森林公园",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-afaf05b384acd225",
+      "name": "通明山风景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d3ca309a6dabbf17",
+      "name": "状元村风景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a14a3febb6c56b68",
+      "name": "祥水源风景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "辽阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-beae61fd1e9587ea",
+      "name": "辽阳佟二堡国际皮草购物旅游区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "灯塔市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1c35d36ae931a09b",
+      "name": "太阳谷庄园景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "灯塔市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-cf5e716e511503a4",
+      "name": "辽峰小镇休闲农业旅游区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "灯塔市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-17acf7dc35b38fab",
+      "name": "葛西河生态走廊景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "灯塔市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ede2c42642357e1b",
+      "name": "新光朝鲜民族村景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "灯塔市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-cc38398368322fea",
+      "name": "罕王湖生态园景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "灯塔市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-52eb8a395a14740b",
+      "name": "燕州玫瑰园景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "灯塔市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8851664f821fdc30",
+      "name": "漫花谷生态园景区",
+      "city": "辽阳",
+      "province": "辽宁",
+      "district": "灯塔市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e9edb101abef7275",
+      "name": "七里乡韵景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "银州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ff953f8f99485b4e",
+      "name": "龙山高尔夫.辽宁职业学院景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "银州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a744e59cd5295ba2",
+      "name": "铁岭市周恩来同志少年读书旧址纪念馆景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "银州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-642097fab3a06d81",
+      "name": "铁岭市博物馆",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "银州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fe3cb4075596465b",
+      "name": "龙山风景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "银州区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7cca776b10c0f8bb",
+      "name": "清河生态湿地公园旅游区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "清河区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b75257cf16e8ec50",
+      "name": "铁岭市铁岭莲花湿地景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "铁岭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-07b2585b6d84ee36",
+      "name": "铁岭噶山小镇",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "铁岭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c39ea12e5d267cbe",
+      "name": "观陵山艺术园林景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "铁岭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d2de921bfa79a50d",
+      "name": "当铺屯辽北水镇景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "铁岭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-07a3681d60e9be6f",
+      "name": "太平寨青云山风景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "铁岭县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-afa6833bb5d1c934",
+      "name": "西丰县城子山风景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "西丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-749852b1333d0f83",
+      "name": "冰砬山森林公园",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "西丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-cd4c6afa67ec7882",
+      "name": "西丰东北红豆养生谷生态旅游度假区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "西丰县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b13e820d60859e1f",
+      "name": "昌图太阳山风景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "昌图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-face94fcc6508bc1",
+      "name": "昌图大架子山景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "昌图县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-61bf150996d0294a",
+      "name": "铁岭市铁煤蒸汽机车博物馆",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "调兵山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6866d551c6d42775",
+      "name": "调兵山风景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "调兵山市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-68c65bcca1b148ff",
+      "name": "白鹭洲旅游度假区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "开原市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ecee0efc1815dcac",
+      "name": "龙泉山城风景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "开原市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-49826a339bf14496",
+      "name": "开原象牙山风景区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "开原市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-372267318e395ac9",
+      "name": "开原大清河生态旅游度假区",
+      "city": "铁岭",
+      "province": "辽宁",
+      "district": "开原市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f62a5c1d0cb111ee",
+      "name": "朝阳市凤凰山景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "双塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e7b5d43344e0582b",
+      "name": "朝阳古城景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "双塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5bc4ada0153cc348",
+      "name": "海里生态园景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "双塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-42922286804fc41d",
+      "name": "双塔区骆驼山子旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "双塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-65f5a08a2352cb77",
+      "name": "龙腾温泉度假村",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "双塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-54e10e8b76f34f2f",
+      "name": "中山大街2段赵尚志纪念馆",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "双塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-2994c8943b488554",
+      "name": "朝阳市桃花山庄景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "双塔区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6af620ffb3f75e35",
+      "name": "辽宁朝阳鸟化石国家地质公园景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "龙城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a95fc3157bd6a842",
+      "name": "朝阳化石谷景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "龙城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ffc59f76f37ef68e",
+      "name": "朝阳水泵厂省级历史文化街区-1958科学乐园",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "龙城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-11bd248186089a7e",
+      "name": "御路山庄景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "龙城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b97c151e138c101e",
+      "name": "龙城区燕山湖金土地农业观光园旅游区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "龙城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-679377bc747a3ed5",
+      "name": "桃源山庄景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "龙城区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-10614927ea9711e5",
+      "name": "朝阳县千佛洞风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3031eea360dd0847",
+      "name": "石窑沟古村落景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-83258471884660d9",
+      "name": "朝阳县凌龙山庄景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-08228ee004d9199e",
+      "name": "朝阳县贾家店生态旅游度假区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f11c9bcbff47a6c9",
+      "name": "朝阳市天门山旅游度假中心",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a2a6d3b61d60b02a",
+      "name": "朝阳县盘龙山风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e23e7e57b95d1feb",
+      "name": "朝阳县槐树洞风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-363d7379998ce1b4",
+      "name": "朝阳县清风岭风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-64712f09a98b9275",
+      "name": "牛河梁国家考古遗址公园",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "朝阳县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-37a66c02c93e2e36",
+      "name": "小平房景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fa75e7f5df0ab71e",
+      "name": "海棠河景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6a3745c5c48b3f4f",
+      "name": "鸿博轩旅游区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9e422177f1e0f3d9",
+      "name": "花田林海景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f353efb8370511b2",
+      "name": "建平喇嘛山风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-590581ffb6680855",
+      "name": "建平天秀山旅游风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d4dd970488e95c39",
+      "name": "青松岭文冠谷",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9c129a6bf8c42c74",
+      "name": "白山水库景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-dda892ddfc90414c",
+      "name": "深井镇绿源景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3cf8d5305e9f461c",
+      "name": "建平马架子景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5331cd246e829f02",
+      "name": "喀喇沁丛林驿站湿地露营旅游区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1c4eb4b6ec97cdd5",
+      "name": "辽惠州城旅游风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0da135416fcc4140",
+      "name": "建平县双凤山旅游风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d24de2838db105cb",
+      "name": "建平喀喇沁王陵风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-676a311858955fef",
+      "name": "八盘沟古村落景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "建平县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a712ebf03bd883ed",
+      "name": "喀左龙凤山风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f3218361db10aaa0",
+      "name": "喀左龙源旅游区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-6a7c8b21885cca86",
+      "name": "喀左凌河第一湾景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-53f3cb2183ea9e7b",
+      "name": "喀左浴龙谷温泉度假区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7acce76860a55b8a",
+      "name": "喀左芳草地景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e71a202cc2b23c9e",
+      "name": "双凤山旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3e8bdf0111e31e66",
+      "name": "风皇山庄",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-813ade0ee8bca420",
+      "name": "白塔子景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c21bff42a6997f47",
+      "name": "喀左润泽旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c89aa2c29b5289fa",
+      "name": "喀左官大海民族村寨",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fb7abfaa672dc223",
+      "name": "喀左县东山嘴祭坛景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7d59798d20c1937d",
+      "name": "喀左东蒙博物馆景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b1f0507eb409d3eb",
+      "name": "喀左云水山庄度假村",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f90063b4cb3c2278",
+      "name": "紫陶博物馆",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0c82e03b86a3178f",
+      "name": "喀左县卧虎岭景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "喀喇沁左翼蒙古族自治县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0aee434170a50cd4",
+      "name": "北票市大黑山景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0e9e8fbd6d88b943",
+      "name": "北票市红村天鹅湾景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b64a455dbfa6e010",
+      "name": "天鹅湖公园景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7b8167a9f2142c34",
+      "name": "三燕文化教育实践拓展培训基地景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-856fc54dc5084bc0",
+      "name": "凌河湾旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-712faf1536a7801b",
+      "name": "北票市永椿酒业旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4a459be6126600fd",
+      "name": "村井坊旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-351d55cf5b768bdd",
+      "name": "北票市泉涌山风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-91c60aa9d8c3ab83",
+      "name": "北票市山体公园",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-616d2b2710488254",
+      "name": "北票市人民公园",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9e1ca9e2797908fa",
+      "name": "慕容湖风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "北票市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e1352efc7ae53e6e",
+      "name": "老虎沟生态旅游区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7544699745980d13",
+      "name": "万源滑雪度假小镇景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-5297ca7a1665be30",
+      "name": "凌钢博物馆景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-38e2cfa1b55996cf",
+      "name": "河坎子景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fdbbf71189bb43ea",
+      "name": "三家子龙轩谷旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b44adc454e63cf51",
+      "name": "樱琦山庄旅游度假村",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b9ab477b1fe29ee3",
+      "name": "青龙源湿地景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0af8f080bfa491c5",
+      "name": "天凌野旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-158bf47f2d8c7b34",
+      "name": "月华山景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-737fa99a161a7361",
+      "name": "凌源红石山生态旅游区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-82bbf0b62d786d5d",
+      "name": "凌源热水汤温泉旅游度假区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-daf0fb1372829bd4",
+      "name": "天呈葡萄山庄旅游度假区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-8f183fe1612db81e",
+      "name": "青龙山旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c419ac879dae53a5",
+      "name": "大裂山生态旅游景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e7fd909b06b3d925",
+      "name": "鸡冠山风景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-9a606c8a33054c2b",
+      "name": "九头山景区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a4d4fe2c784e5f9b",
+      "name": "窝铺人家生态旅游度假区",
+      "city": "朝阳",
+      "province": "辽宁",
+      "district": "凌源市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-162548f713b782e2",
+      "name": "盘锦辽河碑林景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "双台子区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a5b519f475c93844",
+      "name": "盘锦鑫安源度假村",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "双台子区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1d8fb8adbabe07da",
+      "name": "广厦艺术街",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "兴隆台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fc1f5de69ed03020",
+      "name": "盘锦苇海●鼎翔生态旅游度假区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "兴隆台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-db23223aa39ccb6c",
+      "name": "盘锦百年福街",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "兴隆台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c84936e3e434a40a",
+      "name": "盘锦辽河民俗博物馆",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "兴隆台区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-5a-858",
+      "name": "盘锦市红海滩风景廊道景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": [
+        "红海滩风景廊道景区",
+        "盘锦红海滩国家风景廊道景区"
+      ]
+    },
+    {
+      "id": "cn-local-liaoning-4df90ed21fe0560e",
+      "name": "辽东湾新区金帛海滩景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-74f654d41ae76514",
+      "name": "盘锦中尧七彩庄园",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-80028f4350be31a9",
+      "name": "北旅田园大唐文化旅游区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-bedeac5d1b97c85c",
+      "name": "红海温泉乐园景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-faf4d351e51701c7",
+      "name": "赵圈河镇知青总部",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1ccf72f1de91d871",
+      "name": "鼎信百草园",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-64746cda0f29e3d8",
+      "name": "金球1948生态旅游景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1fdaadd8d1b46fea",
+      "name": "红海滩湿地科学馆景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e8d41ee81bc7d7c9",
+      "name": "辽东湾新区含章湖水上休闲度假区景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c71562f3a96eceb8",
+      "name": "盘锦江南风情园景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ef96ce9849be2d21",
+      "name": "辽河绿水湾景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3c5bc324f03da3fc",
+      "name": "荣兴稻作人家民俗村",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "大洼县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-f3029756c1b3e859",
+      "name": "盘锦特产博物园景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "盘山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-44b1ad430b28b95e",
+      "name": "盘锦绕阳湾旅游区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "盘山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e0ed8fc30af5d827",
+      "name": "绕阳湖水利风景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "盘山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a235254b346083c2",
+      "name": "盘锦森林公园景区",
+      "city": "盘锦",
+      "province": "辽宁",
+      "district": "盘山县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-a55f11a35982d227",
+      "name": "灵山景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "连山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-da0ddd1e7504eb27",
+      "name": "塔山阻击战纪念馆",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "连山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-163e2c9993d65087",
+      "name": "龙湾海滨风景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "龙港区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-82e1784a0d08f9a7",
+      "name": "葫芦古镇",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "龙港区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-caabcd33b571cce7",
+      "name": "缸窑岭明性寺景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "南票区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fa3d428b822d42fb",
+      "name": "辽宁东戴河新区银泰水星海洋乐园景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "绥中县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1bd64bd794743713",
+      "name": "九门口长城景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "绥中县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b126125addbbf1c7",
+      "name": "紫竹林文化旅游区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "绥中县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-1fd5c42e4f8ef42d",
+      "name": "亚洲第一大果园景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "绥中县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-92997a1a977c7f89",
+      "name": "台西湖旅游风景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "绥中县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-b4bc4a1333464334",
+      "name": "永安大峡谷景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "绥中县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-7f7ce58dd6473ee4",
+      "name": "九门口酒庄旅游区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "绥中县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-99ecd755eafa5c6f",
+      "name": "龙潭大峡谷自然风景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "建昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-3103984f39cb147e",
+      "name": "梨花源景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "建昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-c44dd356abaf4187",
+      "name": "辽西湖风景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "建昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-d36c870aa4788aa8",
+      "name": "六股河风景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "建昌县",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e8cfc0e6f8d9313e",
+      "name": "欢乐龙湾景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-493e512c8e406ff4",
+      "name": "觉华岛旅游度假区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-36132f9a0420a275",
+      "name": "兴城海滨风景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-ce39242b7089d419",
+      "name": "兴城市古城景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-0e3a8a337ced15e5",
+      "name": "红海栈道景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-936d0fd8495e6e5b",
+      "name": "首山景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-963ad7046b0b81e1",
+      "name": "龙薮湾旅游度假景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-4cbe1afaa535e127",
+      "name": "首山湖公园",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-97f55b9c311abde6",
+      "name": "兴城市张学良温泉别墅景区",
+      "city": "葫芦岛",
+      "province": "辽宁",
+      "district": "兴城市",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-e3eef88059ea67a9",
+      "name": "沈抚示范区皇家海洋乐园",
+      "city": "沈抚改革创新示范区",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-74a7f30c40b9aae5",
+      "name": "沈抚改革创新示范区丰远热高乐园景区",
+      "city": "沈抚改革创新示范区",
+      "province": "辽宁",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-liaoning-fe6d42368dd8d874",
+      "name": "辽宁省博物馆",
+      "city": "沈阳",
+      "province": "辽宁",
+      "district": "浑南区",
+      "adcode": null,
+      "aliases": [
+        "辽博"
+      ]
+    }
+  ]
+}

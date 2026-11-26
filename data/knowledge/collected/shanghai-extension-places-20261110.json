@@ -1,0 +1,1333 @@
+{
+  "places": [
+    {
+      "id": "cn-mct-5a-1446",
+      "name": "东方明珠广播电视塔",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": [
+        "东方明珠",
+        "上海东方明珠"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1447",
+      "name": "上海野生动物园",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": [
+        "上野",
+        "上海野生动物园"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1445",
+      "name": "上海科技馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": [
+        "上海科技馆"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-1443",
+      "name": "中国共产党一大•二大•四大纪念馆景区",
+      "city": "上海",
+      "province": "上海",
+      "district": null,
+      "adcode": null,
+      "aliases": [
+        "中国共产党一大·二大·四大纪念馆"
+      ]
+    },
+    {
+      "id": "cn-mct-5a-26432",
+      "name": "西沙明珠湖景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": [
+        "上海市崇明区西沙明珠湖景区"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-71b981892830be50",
+      "name": "上海博物馆(人民广场馆)",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "adcode": null,
+      "aliases": [
+        "上博人民广场馆",
+        "上海博物馆人民广场馆",
+        "上海博物馆"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-4ae3eb44d67e3dd2",
+      "name": "上海佘山国家森林公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-cf2e6a508c59b75b",
+      "name": "上海豫园",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "adcode": null,
+      "aliases": [
+        "豫园"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-56eb5cfda0bf1fb9",
+      "name": "金茂大厦88层观光厅",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-47edbe1fe4d01265",
+      "name": "上海城市规划展示馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-64425a93be522f36",
+      "name": "东平国家森林公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-30470845a3f3c9d4",
+      "name": "上海动物园",
+      "city": "上海",
+      "province": "上海",
+      "district": "长宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2e5660ecf8dfcc54",
+      "name": "上海世纪公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-ea76fe3f42e24b74",
+      "name": "上海大观园",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-50ba6cad53bb95c2",
+      "name": "上海共青森林公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "杨浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-mct-proposed-40b5feeea423619d",
+      "name": "朱家角古镇旅游区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": [
+        "朱家角古镇"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-15beacfedf703f90",
+      "name": "上海古猗园",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-76778d4e158c6f01",
+      "name": "上海方塔园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-a183350a6a23f44b",
+      "name": "上海市青少年校外活动营地-东方绿舟",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3e200a4384b6eb06",
+      "name": "枫泾古镇",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-cc66f916b01c3b6f",
+      "name": "锦江乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4d478c2d34f0d212",
+      "name": "金山城市沙滩景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-635ba301605dc4df",
+      "name": "碧海金沙景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "奉贤区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-933fe8fe63c9a617",
+      "name": "上海海洋水族馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-dada594d4a54b919",
+      "name": "上海鲜花港",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-5b4ca8c25bae3d7b",
+      "name": "上海月湖雕塑公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-c442143792843365",
+      "name": "上海嘉定州桥",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-005788d242a6ff74",
+      "name": "上海都市菜园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "奉贤区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-31fc9a5a7f194c73",
+      "name": "上海长风公园·长风海洋世界景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "普陀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-92c1b8cbf90d3c01",
+      "name": "上海海上花岛前卫村景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-18543d3e86436a28",
+      "name": "上海海湾国家森林公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "奉贤区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-48c0f61ad6a79aee",
+      "name": "中国航海博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-31993bdd82ef5df8",
+      "name": "上海欢乐谷",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-0b1fb5766e78c56a",
+      "name": "上海植物园",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-27f36e730110e3e4",
+      "name": "上海南翔景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-51e78adf7f54e004",
+      "name": "上海宋庆龄故居纪念馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-e1f99ae204dcd6ca",
+      "name": "上海顾村公园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-13582c8b08ea38ec",
+      "name": "上海徐家汇源景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3bf4001b72ea321d",
+      "name": "上海辰山植物园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": [
+        "辰山植物园"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-74dc9945b31af1c8",
+      "name": "上海炮台湾景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-63cd297f4a8622b4",
+      "name": "上海宝山国际民间艺术博览馆景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2d4d3d59b65fecf0",
+      "name": "上海汽车博览公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-8356aade03e6173e",
+      "name": "上海闻道园",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-1445ca62c62be42a",
+      "name": "上海江南三民文化村景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-00a7268788e05664",
+      "name": "上海国际时尚中心",
+      "city": "上海",
+      "province": "上海",
+      "district": "杨浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-6312652067013a84",
+      "name": "上海召稼楼景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2b9512150dead6b6",
+      "name": "上海玻璃博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-f562ac645257279c",
+      "name": "上海国际赛车场旅游景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-055ecb5004ca2792",
+      "name": "上海杜莎夫人蜡像馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-8fa5e02ee654ae75",
+      "name": "陈云故里·练塘古镇景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-97996423a76cf61e",
+      "name": "上海市龙华烈士陵园",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-cc2298719bc0f3d1",
+      "name": "上海影视乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-d601cd5f2b8b51ae",
+      "name": "上海薰衣草公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-6fc3e97c3277763b",
+      "name": "上海联怡枇杷乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-adbfb6575780d4ae",
+      "name": "上海金山嘴渔村",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-b60c42d753379b17",
+      "name": "上海北外滩国客中心景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "虹口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-de1e5d07fc7c7223",
+      "name": "上海东滩湿地公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-22cf37e04fc68fde",
+      "name": "上海之巅观光厅",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-d1c8c7bf372d593b",
+      "name": "上海长兴岛郊野公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-800dc3d6c63d7309",
+      "name": "比斯特上海购物村景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-9079203d9a861d07",
+      "name": "上海浦江郊野公园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-9448559be9fd00ae",
+      "name": "上海张马景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3a6c5f50b0b02289",
+      "name": "上海海昌海洋公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-8788ac5a27cad774",
+      "name": "上海闵行文化公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-ae87200c777da9b9",
+      "name": "上海七宝古镇",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": [
+        "七宝古镇"
+      ]
+    },
+    {
+      "id": "cn-local-shanghai-d39c107da1cdfe1c",
+      "name": "上海广富林文化公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2dc9e3621c1495b8",
+      "name": "上海醉白池公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-e74574ddc4affb24",
+      "name": "上海高家庄生态园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-0efee09553c30098",
+      "name": "上海廊下郊野公园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2b4543d3d8f8b57e",
+      "name": "上海蓝精灵乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3e01fc4a7f7f56ec",
+      "name": "上海犹太难民纪念馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "虹口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-ea5a38003935e750",
+      "name": "上海笔墨宫坊景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "杨浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4484a5d8147cbea3",
+      "name": "上海花开海上生态园",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-62307291244cb84c",
+      "name": "上海云堡未来市艺术文创景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-5dd592307371ce1a",
+      "name": "上海金泽古镇景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-572fc844f93d8b8e",
+      "name": "上海市金山区漕泾水窠景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-16e0ada2221ae325",
+      "name": "上海南汇桃花村",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2e6506f6214ac4c1",
+      "name": "上海大宁公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "静安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-0aa9e00d9a862652",
+      "name": "东方假日田园",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-42724dadda307aad",
+      "name": "中国农民画村",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-cc0c9a93ff7ba9a8",
+      "name": "黄兴公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "杨浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-e38fa2e629d39a0d",
+      "name": "华亭人家·毛桥村",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2fd0f785c0b19435",
+      "name": "上海中医药博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-088853dba7735c08",
+      "name": "上海地质科普馆",
+      "city": "上海",
+      "province": "上海",
+      "district": null,
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-ee946646846a96ac",
+      "name": "新场古镇",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-f9ff6ce25ac41b44",
+      "name": "瀛东生态村",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-df63a2693fde6e12",
+      "name": "上海田子坊景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4586bccf674aa1fe",
+      "name": "上海M50创意园",
+      "city": "上海",
+      "province": "上海",
+      "district": "普陀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-f1e0407c33b777a8",
+      "name": "上海鲁迅公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "虹口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-7eb3d0f95ca5c521",
+      "name": "上海和平公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "虹口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-888cd62a7f8dc31a",
+      "name": "花米庄行景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "奉贤区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4688ec431baa10e5",
+      "name": "上海南社纪念馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-d0b7e033f18fc256",
+      "name": "上海福泉山遗址景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4ee4d3537b3544e8",
+      "name": "上海瑞华果园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-52ac185307742791",
+      "name": "上海老外街景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-807044268c99cb3c",
+      "name": "上海宏泰园",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-954c0dd127bd3c1d",
+      "name": "上海闵行体育公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-ee8f7d27920cdeb0",
+      "name": "上海韩湘水博园",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-30e96d2da2572f9f",
+      "name": "上海紫海鹭缘景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-46cbff9bf5f0f7c2",
+      "name": "上海音乐谷景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "虹口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-9471e2b1b20b47f9",
+      "name": "上海游龙石文化科普馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-bd3a15953307d38c",
+      "name": "上海周浦花海景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-fc46e85eb1aa14d1",
+      "name": "上海崧泽遗址博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "青浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-b2fc616f1afdf993",
+      "name": "上海佛罗伦萨小镇景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-e844df819f097a95",
+      "name": "上海四行仓库抗战纪念馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "静安区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-e1b5ca07e6132d49",
+      "name": "上海仙桥生态村景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-39c1a7edfab61cac",
+      "name": "上海震旦博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-648470af467fcde3",
+      "name": "上海半岛1919文创园",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-865de7781b091b9f",
+      "name": "上海木文化博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "宝山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-e4dd63ca218b21f3",
+      "name": "上海麦可将文创园",
+      "city": "上海",
+      "province": "上海",
+      "district": "闵行区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-879843248847828f",
+      "name": "上海长泰广场",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4d86628dd01670e2",
+      "name": "上海吕巷水果公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-7ebccb43be1608f9",
+      "name": "上海稻1968景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-837dd8f09b434bd4",
+      "name": "上海喜时尚工业旅游景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-7fae12e14e34ef01",
+      "name": "上海光明田原景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-c07450ae67918bc0",
+      "name": "上海崇明荷花博览园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-a0827c04de17e036",
+      "name": "上海绿港风情景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-588a00cb84f83bf3",
+      "name": "上海西岸氧吧景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-092c3bc0c4489bc6",
+      "name": "上海永丰艺术田园景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3b318b11a07fa91c",
+      "name": "上海玉海棠景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-b759139b84f84c74",
+      "name": "上海川沙古镇",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-0687c1d99d62f115",
+      "name": "上海世茂精灵之城主题乐园—深坑秘境",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-aafa5afdc37f014e",
+      "name": "上海浦江之首旅游景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-5a92dbe520f3a662",
+      "name": "上海崇明虹桥花乡风景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-8d62089f09cdb782",
+      "name": "上海亭林遗址公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "金山区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-3f553931a1746a9f",
+      "name": "上海东禾九谷开心农场旅游区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-4c491dd41c668300",
+      "name": "上海崇明学宫景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-0c7be73efc0747bc",
+      "name": "上海北外滩国航中心景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "虹口区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-053c62a48a178e8d",
+      "name": "上海工业初心文化景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "普陀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-b618a0c946687b23",
+      "name": "上海黄道婆纪念公园",
+      "city": "上海",
+      "province": "上海",
+      "district": "徐汇区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-bffb4466a36ea9f5",
+      "name": "上海云间粮仓文创园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-f305450d03f59152",
+      "name": "上海广富林奇石馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-f843943b34447d94",
+      "name": "上海香朵开心农场景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-54ff5efea989adb9",
+      "name": "上海市黄浦区复兴公园INS乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "黄浦区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-678ef8eec89eedd1",
+      "name": "上海市嘉定区安亭老街",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2d58f8f4bd4eb3d8",
+      "name": "上海市嘉定区菊园百果园",
+      "city": "上海",
+      "province": "上海",
+      "district": "嘉定区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-2b7ac7da0565d58d",
+      "name": "上海市浦东新区海沈村旅游景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-324354c4c400fb8d",
+      "name": "上海市崇明区自然回响",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-7449d36d0a50dfbe",
+      "name": "上海市崇明区源怡花园",
+      "city": "上海",
+      "province": "上海",
+      "district": "崇明区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-b97d37cd59782fd0",
+      "name": "泗泾古镇景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-8eb1ace9fd690556",
+      "name": "江南水稻艺术观光园",
+      "city": "上海",
+      "province": "上海",
+      "district": "松江区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-493abd2f5c1ee18e",
+      "name": "环球观光台景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "普陀区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-9967457ba596f91f",
+      "name": "连民村旅游景区",
+      "city": "上海",
+      "province": "上海",
+      "district": "浦东新区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-eec3220e0ec6e52c",
+      "name": "龙之梦IP潮玩乐园",
+      "city": "上海",
+      "province": "上海",
+      "district": "长宁区",
+      "adcode": null,
+      "aliases": []
+    },
+    {
+      "id": "cn-local-shanghai-c7d5be71f1ae53c1",
+      "name": "中国近现代新闻出版博物馆",
+      "city": "上海",
+      "province": "上海",
+      "district": "杨浦区",
+      "adcode": null,
+      "aliases": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>PopoverMenu</title>
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../../components/mango-ui.css">
+<script src="../../components/mango-ui.js"></script>
+
+<style>
+  html, body { margin: 0; }
+  .stage { position: relative; height: 360px; overflow: hidden; max-width: 430px; margin: 0 auto; }
+  .tr { position: absolute; top: var(--mg-space-4); right: var(--mg-space-4); }
+  .bl { position: absolute; bottom: var(--mg-space-4); left: var(--mg-space-4); }
+</style>
+</head>
+<body class="mg">
+  <div class="stage" data-mg-stage>
+    <button class="mg-icon-btn mg-press tr" type="button" aria-label="更多" data-mg-icon="more"
+      data-mg-menu='[{"icon":"profile","label":"查看资料"},{"icon":"search","label":"在聊天中查找"},{"icon":"share","label":"分享为模板"},{"icon":"trash","label":"清空对话","danger":true}]'></button>
+    <button class="mg-icon-btn mg-press bl" type="button" aria-label="更多功能" data-mg-icon="plus"
+      data-mg-menu='[{"icon":"spark","label":"发现目的地"},{"icon":"map","label":"新建行程"},{"icon":"camera","label":"拍照识别景点"},{"icon":"photo","label":"上传截图或文件"},{"icon":"clock","label":"定时提醒"}]'></button>
+  </div>
+<script>
+  // open the top one once so the card shows the menu at rest
+  setTimeout(() => document.querySelector('.tr').click(), 500);
+</script>
+</body>
+</html>
