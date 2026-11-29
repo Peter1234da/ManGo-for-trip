@@ -113,3 +113,10 @@ test('bailian: when one model\'s free quota runs out, the same call goes to anot
   globalThis.fetch = async () => new Response(JSON.stringify({ error: { code: 'AllocationQuota.FreeTierOnly' } }), { status: 403 });
   await assert.rejects(createModelSession(resolved, 'sk-b').complete([{ role: 'user', content: '你好' }], []), error => error.code === 'AGENT_PROVIDER_403');
 });
+
+test('百炼没写 BAILIAN_FAST_MODEL 时默认 qwen3.8-flash；写成空就不用快模型', async () => {
+  const { modelConfigFromEnv } = await import('../lib/mango/model-provider.mjs');
+  assert.equal(modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'k' }).fastModel, 'qwen3.8-flash');
+  assert.equal(modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'k', BAILIAN_FAST_MODEL: '' }).fastModel, '');
+  assert.equal(modelConfigFromEnv({ AGENT_PROVIDER: 'deepseek', DEEPSEEK_API_KEY: 'k' }).fastModel, undefined);
+});

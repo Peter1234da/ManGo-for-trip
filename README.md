@@ -4,6 +4,46 @@
 
 技术上是 Next.js 写法的 React 页面，由 vinext（基于 Vite）打包，跑在本机的 Cloudflare Workers 运行环境里，数据存在本机 SQLite（D1）。团团用阿里云百炼上的通义千问（`AGENT_PROVIDER=bailian`，Token 套餐地址）：排行程这类要深度思考的一步用 qwen4-max 并联网搜索，读需求、写话、挑酒店用 qwen3.8-flash；主模型额度用完时自动换百炼上的 deepseek-v4.1-flash；联网搜索、语音转文字和行程海报（qwen-image-3.0-pro）也走百炼，只有读网页原文用 DeepSeek（实测比百炼快、给的是原文）；酒店、车次和航班来自飞猪 flyai。对外分享靠 cpolar 内网穿透把本机 8787 端口开出去。
 
+## 评委本地体验（约 10 分钟）
+
+只需要一个**阿里云百炼 API Key**，其余（飞猪、高德、DeepSeek）都不用填。
+
+1. 准备 Node.js 22.13 或更新版本，下载代码并安装：
+
+   ```bash
+   git clone https://github.com/Peter1234da/ManGo-for-trip.git
+   cd ManGo-for-trip
+   npm install
+   ```
+
+2. 在项目根目录新建 `.dev.vars` 文件，写入下面四行（`.dev.vars` 不会被提交）：
+
+   ```
+   AGENT_PROVIDER=bailian
+   BAILIAN_API_KEY=你的百炼 Key
+   AUTH_SECRET=随便一串 32 位以上的字母数字
+   AUTH_SMS_MODE=development
+   ```
+
+   用的是百炼 **Token 套餐**（`sk-sp-` 开头）的 Key，再加一行 `BAILIAN_BASE_URL=https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1`；按量付费的 Key 不用加。
+
+3. 准备本机数据库，再启动：
+
+   ```bash
+   npm run db:local
+   npm run dev
+   ```
+
+4. 浏览器打开 http://localhost:5173 ，点登录页底部的「本地调试 · 无需手机号」进入。建议用手机尺寸查看（浏览器开发者工具里切到手机模式）。
+
+5. 试一试：
+   - 首页顶部切到 **Staycation**，说「杭州，每晚 1500 以内，12 月 5 日入住，住 1 晚，想住一晚好酒店」。约半分钟后出三家酒店卡片，左右滑动切换，点卡片看详情。
+   - 点「就住这家，帮我排」，团团围绕这家酒店排两天。
+   - 想看会员权益：说「就住「上海浦东丽思卡尔顿酒店」，12 月 12 日入住，住 1 晚，我是万豪白金」。
+   - 切到 **探索旅行**，说「云南 5 天不赶路路线」，看多城市长途行程。
+
+选填：`AMAP_SERVICE_KEY`、`AMAP_JS_KEY`、`AMAP_SECURITY_CODE`（高德，用于地图、定位和更多酒店照片），`DEEPSEEK_API_KEY`（读网页原文，让酒店详情更全），`FLYAI_API_KEY`（飞猪，不填也能查）。完整配置项见 `.dev.vars.example`。
+
 ## 目录
 
 | 目录 | 放什么 |

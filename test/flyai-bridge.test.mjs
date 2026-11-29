@@ -158,3 +158,10 @@ test('a transient connection error gets one delayed retry; permanent errors and 
   assert.equal(diagnostics[before].category, 'quota_or_rate_limit');
   assert.equal(flyaiFailureCategory(null, '', { message: '配额用完' }), 'quota_or_rate_limit');
 });
+
+test('没填 FLYAI_API_KEY 也照常查（飞猪 CLI 允许匿名），子进程拿不到空的密钥变量', async t => {
+  const { request } = await fixture(t, { settings: { AUTH_SECRET: settings.AUTH_SECRET } });
+  const result = await request({ command: 'search-train', args: { origin: 'echo-key', destination: '大理', 'dep-date': '2026-11-24' } });
+  assert.equal(result.status, 200);
+  assert.equal(result.body.ok, true);
+});

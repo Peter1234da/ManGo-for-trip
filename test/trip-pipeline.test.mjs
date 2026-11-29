@@ -376,6 +376,13 @@ test('Staycation 第二轮：说了结婚纪念日，讲述拿到行前备忘和
   assert.match(sheet, /可以直接发给酒店的话（原样放在回复末尾，单独一段）：您好，我预订了12月12日入住杭州西子湖四季酒店，住1晚。这次是结婚纪念日/);
 });
 
+test('Staycation 第一轮飞猪没连上：回一句过会儿再试，不报错', async t => {
+  mockModel(t, {});
+  const res = await runAgent({ input: '杭州，12月5日入住，住1晚，每晚1500以内', messages: [], context: { tripMode: { mode: 'stay', manual: true } } }, config);
+  assert.match(res.reply, /飞猪这会儿没查到杭州的酒店/);
+  assert.equal(res.stayPicks, undefined);
+});
+
 test('Staycation 第二轮：没说过会员、选的四季，不提会员', async t => {
   const calls = mockModel(t, {
     schedule: () => toolCall('submit_itinerary', hotelPlan('杭州', 2)),
