@@ -47,3 +47,8 @@ test('酒廊只给官网列出的品牌：丽思卡尔顿没有，威斯汀有�
   const westin = stayBenefits({ name: '上海威斯汀大饭店' }, member)[0];
   assert.ok(westin.perks.some(perk => /可用指定品牌开放的酒廊/.test(perk.text)));
 });
+
+test('飞猪把丽思卡尔顿的品牌写成「万豪」时，酒廊照样不算', () => {
+  const [ritz] = stayBenefits({ name: '上海浦东丽思卡尔顿酒店', brand: '万豪' }, [{ group: '万豪', tier: '尊贵白金卡会员' }]);
+  assert.ok(!ritz.perks.some(perk => /可用指定品牌开放的酒廊/.test(perk.text)));
+});
