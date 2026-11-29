@@ -7,7 +7,6 @@ import { Icon } from './Icon';
 import { composerMenu } from './menus';
 import type { MenuItem } from './PopoverMenu';
 import { useTravel } from './travel/TravelProvider';
-import './travel/preferences.css';
 import type { ChatIntent, ChatImage } from './travel/types';
 import { ChatImages } from './ChatImages';
 import { IMAGE_ONLY_PROMPT } from '@/lib/mango/chat-images.mjs';

@@ -8,7 +8,6 @@ import { useTravelCatalog, copyLegacyCatalogToAccount, saveLibraryCard, saveLibr
 import { CatalogSources } from '../travel/CatalogSources';
 import { assetPresentation } from '../travel/CanvasKit';
 import type { TripItem } from '../travel/types';
-import '../travel/LibraryScreen.css';
 const categories={place:'景点图片',food:'地域美食',transport:'交通',activity:'活动',decoration:'装饰'};
 const modes={walk:'步行',bicycle:'骑行',car:'驾车',taxi:'打车',bus:'公交',metro:'地铁',train:'列车',flight:'飞机',ferry:'轮渡'};
 type Editor={kind:'card';value?:LibraryCard}|{kind:'asset';value?:TravelAsset}|{kind:'region'}|null;

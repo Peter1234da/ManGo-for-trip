@@ -5,6 +5,10 @@
 /* ManGo component styles (the design package's reference CSS) and screen rules. */
 @import "../design/mango-design-system/components/mango-ui.css";
 @import "../components/mango/mango.css";
+/* 组件自己的样式也在这里按固定顺序引入，放在设计系统和 mango.css 之后：在组件文件里 import 时，打包后的加载顺序和开发版不同，同级规则会被设计系统盖掉（输入框展开就这样失效过）。test/css-order.test.mjs 守着。 */
+@import "../components/mango/travel/preferences.css";
+@import "../components/mango/travel/CanvasScreen.css";
+@import "../components/mango/travel/LibraryScreen.css";
 
 @theme inline {
   --font-sans: var(--mg-font-sans);

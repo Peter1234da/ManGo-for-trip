@@ -18,7 +18,6 @@ import { ConflictPanel } from '../travel/ConflictPanel';
 import { buildFeasibilityReview } from "../travel/feasibility";
 import { downloadOfflineTrip } from "../travel/offline";
 import { CanvasMap } from "../travel/CanvasMap";
-import "../travel/CanvasScreen.css";
 
 const modes: Record<TransportMode, string> = { unknown: "怎么去？", walk: "步行", bicycle: "骑行", car: "驾车", taxi: "打车", bus: "公交", metro: "地铁", train: "列车", flight: "飞机", ferry: "轮渡" };
 /** Line icons for each way of travelling, drawn like the canvas lab's tags. */

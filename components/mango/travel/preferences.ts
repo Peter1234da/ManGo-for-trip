@@ -1,4 +1,3 @@
-import './preferences.css';
 import { storedSettings } from './recovery';
 import type { TravelSettings } from './types';
 
