@@ -23,6 +23,11 @@ export function viewTransitions() {
   return !appleTouch;
 }
 
+/** 输入框在横条和卡片之间的「拉起」：只给输入框自己的几块起名字，整页不动，iPhone 上也放开（上面的空白问题只出在换整屏）。 */
+export function composerMorphs() {
+  return typeof document !== "undefined" && "startViewTransition" in document;
+}
+
 export function reducedMotion() {
   return (typeof document !== "undefined" && document.documentElement.dataset.mgReduced === "true") || (typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches);
 }

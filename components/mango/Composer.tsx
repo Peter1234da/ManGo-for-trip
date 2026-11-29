@@ -13,7 +13,7 @@ import { ChatImages } from './ChatImages';
 import { IMAGE_ONLY_PROMPT } from '@/lib/mango/chat-images.mjs';
 import { ComposerPet } from './ComposerPet';
 import type { MangoGear } from './MangoBot';
-import { viewTransitions } from './motion';
+import { composerMorphs } from './motion';
 import { useVoiceInput } from './useVoiceInput';
 
 type ComposerProps = {
@@ -90,7 +90,7 @@ export function Composer({ placeholder, onSend, onNewConversation, value, onValu
     if (next === cardOpen) return;
     const root = document.documentElement;
     const reduce = settings.reduced || matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce || !viewTransitions() || root.dataset.mgNav !== undefined) { setCardOpen(next); return; }
+    if (reduce || !composerMorphs() || root.dataset.mgNav !== undefined) { setCardOpen(next); return; }
     root.dataset.mgMorph = '';
     const transition = document.startViewTransition(() => flushSync(() => setCardOpen(next)));
     transition.ready.catch(() => {});

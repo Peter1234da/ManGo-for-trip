@@ -1,27 +1,31 @@
 "use client";
-import { useState, type PointerEvent } from 'react';
-import { Button,IconButton,NavLink } from '../index';
+import { useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { Button,IconButton } from '../index';
+import { CardDeck } from '../CardDeck';
 import { useTravel } from './TravelProvider';
 import { cardPhoto,useTravelCatalog,currentLibraryCard } from './catalog';
-import { EvidenceView } from './EvidenceView';
 import type { PlaceCard } from './types';
+
+/** 团团推荐的几个地方：照片当封面叠放，左右滑动换一张，点卡片看详情；收藏、围绕这里规划放在卡片下面。 */
 export function RecommendationShelf({cards}:{cards:PlaceCard[]}){
  useTravelCatalog();
- const travel=useTravel(),[index,setIndex]=useState(0),[flipped,setFlipped]=useState(false),[start,setStart]=useState<number|null>(null);
- const position=Math.min(index,cards.length-1),card=cards[position]?currentLibraryCard(cards[position]):undefined;if(!card)return null;
- const photo=cardPhoto(card.id)||cardPhoto(card.imageKey||'');
- const move=(offset:number)=>{setIndex(Math.max(0,Math.min(cards.length-1,position+offset)));setFlipped(false);};
- const swipe=(event:PointerEvent)=>{if(start!==null&&Math.abs(event.clientX-start)>40)move(event.clientX<start?1:-1);setStart(null);};
+ const travel=useTravel(),router=useRouter(),[index,setIndex]=useState(0);
+ const shown=cards.map(card=>currentLibraryCard(card)).filter((card):card is PlaceCard=>!!card);
+ if(!shown.length)return null;
+ const position=Math.min(index,shown.length-1),card=shown[position];
  const favorite=travel.state.favorites.some(c=>c.id===card.id);
- return <section role="region" aria-label="推荐地点卡片" className="mg-card mg-reco" tabIndex={0} onKeyDown={e=>{if(e.target!==e.currentTarget)return;if(e.key==='ArrowLeft'){e.preventDefault();move(-1);}if(e.key==='ArrowRight'){e.preventDefault();move(1);}}}>
-  <div className="mg-reco__face" onPointerDown={e=>setStart(e.clientX)} onPointerUp={swipe} onPointerCancel={()=>setStart(null)}>
-   <div className="mg-row mg-row--between"><p className="mg-lede">推荐地点 {position+1} / {cards.length}</p><IconButton label={favorite?'取消收藏':'收藏'} variant="plain" icon="heart" className={favorite?'mg-heart is-on':'mg-heart'} aria-pressed={favorite} onClick={()=>travel.toggleFavorite(card)}/></div>
-   <h2 aria-live="polite">{card.title}</h2><p className="mg-lede">{[card.cityName,card.subtitle].filter(Boolean).join(' · ')}</p>
-   {!!card.fit?.reasons?.length&&<ul className="mg-reco__reasons" aria-label="推荐理由">{card.fit.reasons.map((reason,i)=><li key={i}>{reason}</li>)}</ul>}
-   {!flipped&&photo?.src&&<img className="mg-reco__photo" src={photo.src} alt={card.title} loading="lazy"/>}
-   {flipped?<div className="mg-reco__text"><p className="mg-prose" style={{fontSize:14,lineHeight:'22px',marginBottom:8}}>{card.description||'问问团团，了解更多。'}</p><EvidenceView evidence={card.evidence}/></div>:<p className="mg-reco__text">{card.description?.slice(0,110)}</p>}
-   <div className="mg-row"><button type="button" className="mg-chip mg-press" onClick={()=>setFlipped(!flipped)} aria-expanded={flipped}>{flipped?'回到正面':'翻面看资料'}</button><NavLink href={`/place?card=${encodeURIComponent(card.id)}`} className="mg-link">打开详情</NavLink></div>
+ const open=(i:number)=>router.push(`/place?card=${encodeURIComponent(shown[i].id)}`);
+ const items=shown.map(item=>({key:item.id,cover:(cardPhoto(item.id)||cardPhoto(item.imageKey||''))?.src||undefined,title:item.title,
+  body:<>
+   <span className="mg-stay__meta mg-ellipsis">{[item.cityName,item.subtitle].filter(Boolean).join(' · ')}</span>
+   {item.description&&<span className="mg-deck__text">{item.description}</span>}
+  </>}));
+ return <section className="mg-reco-deck" aria-label="推荐地点">
+  <CardDeck items={items} index={position} onIndex={setIndex} onOpen={open} label="推荐地点"/>
+  <div className="mg-deck__actions">
+   <IconButton label={favorite?'取消收藏':'收藏'} variant="solid" icon="heart" className={favorite?'mg-heart is-on':'mg-heart'} aria-pressed={favorite} onClick={()=>travel.toggleFavorite(card)}/>
+   <Button variant="soft" disabled={travel.state.busy||travel.state.role==='viewer'} onClick={()=>void travel.send(`想去${card.cityName}，请围绕${card.title}帮我规划行程。`).catch(()=>{})}>围绕这里规划</Button>
   </div>
-  <div className="mg-reco__nav"><Button disabled={position===0} onClick={()=>move(-1)}>上一张</Button><Button variant="soft" disabled={travel.state.busy||travel.state.role==='viewer'} onClick={()=>void travel.send(`想去${card.cityName}，请围绕${card.title}帮我规划行程。`).catch(()=>{})}>围绕这里规划</Button><Button disabled={position===cards.length-1} onClick={()=>move(1)}>下一张</Button></div>
  </section>;
 }

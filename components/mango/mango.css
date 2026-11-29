@@ -1228,3 +1228,35 @@ html[data-mg-enter="left"] .mg-screen:not(.mg-screen .mg-screen) { animation-nam
 @keyframes mg-enter-from-right { from { opacity: 0; transform: translateX(40px); } }
 @keyframes mg-enter-from-left { from { opacity: 0; transform: translateX(-40px); } }
 @media (prefers-reduced-motion: reduce) { html[data-mg-enter] .mg-screen { animation: none !important; } }
+
+/* 叠放卡片：最上面一张露全，后面两张往下错开、缩小一点；左右滑动换一张。按钮在卡片外面。 */
+.mg-deck { width: 100%; max-width: 420px; }
+.mg-deck__stack { position: relative; height: 372px; margin-bottom: 34px; touch-action: pan-y; }
+.mg-deck__card { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; border-radius: var(--mg-radius-card); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); color: var(--mg-ink); text-align: left;
+  transition: transform var(--mg-dur-base) var(--mg-ease-out), opacity var(--mg-dur-base) var(--mg-ease-out); -webkit-user-select: none; user-select: none; cursor: pointer; }
+.mg-deck__card[data-depth="1"] { transform: translateY(22px) scale(.94); opacity: .85; pointer-events: none; }
+.mg-deck__card[data-depth="2"] { transform: translateY(40px) scale(.88); opacity: .6; pointer-events: none; }
+.mg-deck__card[data-depth="3"] { transform: translateY(40px) scale(.88); opacity: 0; pointer-events: none; }
+.mg-deck__card[data-depth="gone"] { transform: translateX(-115%) rotate(-6deg); opacity: 0; pointer-events: none; }
+.mg-deck__cover { position: relative; flex: none; height: 190px; background: var(--mg-mango-cream); }
+.mg-deck__cover img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.mg-deck__plain { display: grid; place-items: center; height: 100%; font-size: 40px; font-weight: 800; color: var(--mg-mango-deep); }
+.mg-deck__badge { position: absolute; left: 12px; top: 12px; font-style: normal; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: var(--mg-radius-pill); background: color-mix(in srgb, var(--mg-surface) 88%, transparent); color: var(--mg-mango-deep); }
+.mg-deck__body { flex: 1; min-height: 0; white-space: normal; overflow-wrap: anywhere; display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 14px; overflow: hidden; }
+.mg-deck__title { font-size: 17px; line-height: 23px; font-weight: 700; }
+.mg-deck__body .mg-stay__price-row { margin-top: auto; }
+.mg-deck__text { font-size: 13.5px; line-height: 20px; color: var(--mg-ink); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.mg-deck__dots { display: flex; justify-content: center; gap: 6px; }
+.mg-deck__dots button { appearance: none; border: 0; padding: 0; width: 7px; height: 7px; border-radius: 50%; background: var(--mg-fill-200); cursor: pointer; transition: width var(--mg-dur-fast) var(--mg-ease-out), background var(--mg-dur-fast); }
+.mg-deck__dots button[data-on] { width: 18px; border-radius: var(--mg-radius-pill); background: var(--mg-accent); }
+.mg-deck__actions { display: flex; gap: 8px; margin-top: 12px; }
+.mg-deck__actions > * { flex: 1 1 0; }
+@media (prefers-reduced-motion: reduce) { .mg-deck__card { transition: none; } }
+.mg-reco-deck { width: 100%; max-width: 420px; }
+.mg-reco-deck .mg-deck__actions > .mg-icon-btn { flex: none; }
+.mg-staysheet__gallery { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.mg-staysheet__gallery::-webkit-scrollbar { display: none; }
+.mg-staysheet__gallery .mg-staysheet__photo { flex: none; width: 100%; scroll-snap-align: center; }
+.mg-staysheet__gallery:has(img + img) .mg-staysheet__photo { width: 86%; }
+.mg-staysheet__summary { padding: 12px 14px; border-radius: var(--mg-radius-item); background: var(--mg-mango-cream); }
+.mg-staysheet__summary b { display: block; font-size: 12px; color: var(--mg-mango-deep); margin-bottom: 4px; }

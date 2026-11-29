@@ -1,5 +1,7 @@
 "use client";
 import { useEffect, useState } from 'react';
+import { CardDeck, type DeckItem } from './CardDeck';
+import { Button } from './Button';
 import { createPortal } from 'react-dom';
 import { Icon } from './Icon';
 import { Sheet, SheetAction, SheetClose } from './Sheet';
@@ -10,7 +12,7 @@ type Package = { title: string; price: number | null; link: string };
 type Hotel = { id: string; name: string; category: string; district: string; priceLabel: string; rating: number | null; review: string; photos: string[]; link: string; reason?: string; package?: Package | null };
 /** 第一轮挑出的一家：定位、理由、真实短处、两条提醒（装修年份、周六溢价）。点「就住这家」时整张带回给团团。 */
 export type StayHotel = Hotel & { slot?: string; downside?: string; warnings?: { kind: string; text: string }[]; cost?: number | null; lng?: number; lat?: number; brand?: string; renovated?: string; city?: string; address?: string };
-type Profile = { stay: string; play: string; eat: string; avoid: string; deal: string; sources: { title: string; url: string }[] };
+type Profile = { stay: string; play: string; eat: string; avoid: string; deal: string; services?: string; accepts?: string; sources: { title: string; url: string }[] };
 
 const CITY_KEY = 'mango-explore-city-v1';
 const MOODS = ['泡汤放空', '看山看水', '下午茶美食', '带娃玩水', '纪念日'];
@@ -100,26 +102,30 @@ export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string, choice?:
 
 /** 团团挑的几家：卡片上写定位、理由、要注意的地方和提醒；点开是详情，「就住这家」交给 onPlan。首页面板和对话里共用。 */
 export function StayPicks({ picks, city, onPlan, disabled = false }: { picks: StayHotel[]; city: string; onPlan: (hotel: StayHotel) => void; disabled?: boolean }) {
-  const [open, setOpen] = useState<StayHotel | null>(null);
+  const [open, setOpen] = useState<StayHotel | null>(null), [index, setIndex] = useState(0);
+  const current = picks[Math.min(index, picks.length - 1)];
+  const items: DeckItem[] = picks.map((hotel, i) => ({ key: hotel.id, cover: hotel.photos[0], title: hotel.name, badge: hotel.slot || (i === 0 ? '最合这次' : ''),
+    body: <>
+      <span className="mg-stay__meta mg-ellipsis">{[hotel.category, hotel.district].filter(Boolean).join(' · ')}</span>
+      {hotel.reason && <span className="mg-stay__reason">{hotel.reason}</span>}
+      {hotel.warnings?.map(warning => <span key={warning.kind} className="mg-stay__warn">{warning.text}</span>)}
+      <span className="mg-stay__price-row">{hotel.package && <span className="mg-stay__pkg mg-ellipsis">有套餐</span>}{hotel.priceLabel && <span className="mg-stay__price">{hotel.priceLabel}<small> / 晚</small></span>}</span>
+    </> }));
   return <>
-    <div className="mg-stay__picks">{picks.map((hotel, i) => <button type="button" key={hotel.id} className="mg-stay__pick mg-press" onClick={() => setOpen(hotel)}>
-      {hotel.photos[0] ? <img src={hotel.photos[0]} alt="" loading="lazy" /> : <span className="mg-stay__photo-plain" aria-hidden="true"><Icon name="map" size={22} /></span>}
-      <span className="mg-stay__pick-body">
-        <b className="mg-stay__hotel-name">{(hotel.slot || i === 0) && <em>{hotel.slot || '最合这次'}</em>}{hotel.name}</b>
-        <span className="mg-stay__meta mg-ellipsis">{[hotel.category, hotel.district].filter(Boolean).join(' · ')}</span>
-        {hotel.reason && <span className="mg-stay__reason">{hotel.reason}</span>}
-        {hotel.downside && <span className="mg-stay__downside">要注意：{hotel.downside}</span>}
-        {hotel.warnings?.map(warning => <span key={warning.kind} className="mg-stay__warn">{warning.text}</span>)}
-        <span className="mg-stay__price-row">{hotel.package && <span className="mg-stay__pkg mg-ellipsis">有套餐</span>}{hotel.priceLabel && <span className="mg-stay__price">{hotel.priceLabel}<small> / 晚</small></span>}</span>
-      </span>
-    </button>)}</div>
+    <div className="mg-stay__picks">
+      <CardDeck items={items} index={index} onIndex={setIndex} onOpen={i => setOpen(picks[i])} label="挑出的酒店" />
+      <div className="mg-deck__actions">
+        <Button variant="soft" onClick={() => setOpen(current)}>看详情</Button>
+        <Button variant="primary" disabled={disabled} onClick={() => onPlan(current)}>就住这家，帮我排</Button>
+      </div>
+    </div>
     {/* 详情抽屉挂到屏幕层，才能盖住整页（外面可能还有一层面板）。 */}
     {open && typeof document !== 'undefined' && createPortal(<HotelSheet hotel={open} city={city} disabled={disabled} onClose={() => setOpen(null)} onPlan={() => { setOpen(null); onPlan(open); }} />, document.querySelector('.mg-screen') || document.body)}
   </>;
 }
 
 /** 酒店详情：住、玩、吃、避坑（来自网页原文，团团整理），套餐值不值，去飞猪或交给团团排。 */
-function HotelSheet({ hotel, city, onClose, onPlan, disabled = false }: { hotel: Hotel; city: string; onClose: () => void; onPlan: () => void; disabled?: boolean }) {
+function HotelSheet({ hotel, city, onClose, onPlan, disabled = false }: { hotel: StayHotel; city: string; onClose: () => void; onPlan: () => void; disabled?: boolean }) {
   const travel = useTravel();
   const [profile, setProfile] = useState<Profile | null>(null), [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -129,13 +135,13 @@ function HotelSheet({ hotel, city, onClose, onPlan, disabled = false }: { hotel:
     return () => controller.abort();
     // eslint-disable-next-line react-hooks/exhaustive-deps -- travel.request 每次渲染都是新函数，不能作为依赖。
   }, [hotel.name, city]);
-  const rows: [string, string][] = profile ? ([['住', profile.stay], ['玩', profile.play], ['吃', profile.eat], ['避坑', profile.avoid]] as [string, string][]).filter(([, text]) => text) : [];
+  const rows: [string, string][] = profile ? ([['住', profile.stay], ['玩', profile.play], ['吃', profile.eat], ['能提供', profile.services || ''], ['能接受', profile.accepts || ''], ['避坑', profile.avoid]] as [string, string][]).filter(([, text]) => text) : [];
   return <Sheet label={hotel.name} top={56} onClose={onClose} head={<><SheetClose /><span className="mg-sheet__title mg-ellipsis">{hotel.name}</span></>}
     footer={<div className="mg-sheet__foot">{hotel.link && <a className="mg-btn mg-btn--soft mg-press" href={hotel.link} target="_blank" rel="noreferrer"><Icon name="external" size={16} />去飞猪看</a>}<SheetAction variant="primary" disabled={disabled} onAction={onPlan}>就住这家，帮我排</SheetAction></div>}>
     <div className="mg-staysheet">
-      {hotel.photos[0] && <img className="mg-staysheet__photo" src={hotel.photos[0]} alt="" />}
+      {hotel.photos.length > 0 && <div className="mg-staysheet__gallery" aria-label="酒店照片">{hotel.photos.map(src => <img key={src} className="mg-staysheet__photo" src={src} alt="" loading="lazy" />)}</div>}
       <p className="mg-staysheet__meta">{[hotel.category, hotel.district, hotel.priceLabel && `飞猪查询时 ${hotel.priceLabel}/晚`].filter(Boolean).join(' · ')}</p>
-      {hotel.reason && <p className="mg-staysheet__reason">{hotel.reason}</p>}
+      {hotel.reason && <div className="mg-staysheet__summary"><b>团团说</b><p className="mg-staysheet__reason">{hotel.reason}{hotel.downside ? ` 要注意：${hotel.downside}` : ''}</p></div>}
       {!profile && !failed && <p className="mg-stay__note" role="status">团团在看这家酒店的资料…</p>}
       {failed && <p className="mg-stay__note" role="status">这家的资料暂时没查到，去飞猪看看住客评价也行。</p>}
       {profile && !rows.length && <p className="mg-stay__note">网上没找到这家酒店里能玩什么的明确说法，入住时问问前台最准。</p>}
