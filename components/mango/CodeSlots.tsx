@@ -52,8 +52,8 @@ export function CodeSlots({ length = 6, value, onChange, status = "idle", onDrai
   const clear = (i: number) => { const next = [...slots]; next[i] = ""; commit(next); };
   const onKeyDown = (event: KeyboardEvent<HTMLInputElement>) => {
     if (locked || event.metaKey || event.ctrlKey || event.altKey) return;
-    if (/^[0-9]$/.test(event.key)) { event.preventDefault(); insert(event.key); }
-    else if (event.key === "Backspace") {
+    // 数字只从输入框的 onChange 收：iPhone Safari 在 keydown 里 preventDefault 拦不住随后的输入，两边都收就会一次点出两位。
+    if (event.key === "Backspace") {
       event.preventDefault();
       if (slots[active]) clear(active);
       else if (active > 0) { setActive(active - 1); clear(active - 1); }

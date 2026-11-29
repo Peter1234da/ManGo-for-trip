@@ -408,8 +408,8 @@ html[data-mg-nav="left-back"]::view-transition-new(root) { animation-name: mg-na
 .mg-in__field::placeholder { color: #c4a678; font-weight: 400; }
 .mg .mg-in__field:focus-visible, .mg .mg-code__input:focus-visible { outline: none; }
 /* Code slots in the login's colours: cream while empty, light mango once a digit lands, a mango ring on the next one. */
-.mgs-login .mg-code { --gap: 10px; }
-.mgs-login .mg-code__slot { border-radius: 16px; background: var(--in-cream); box-shadow: none; }
+.mgs-login .mg-code { --gap: 10px; --code-radius: 16px; }
+.mgs-login .mg-code__slot { background: var(--in-cream); box-shadow: none; }
 .mgs-login .mg-code__slot[data-active] { background: var(--in-cream); box-shadow: inset 0 0 0 2px var(--in-mango); }
 .mgs-login .mg-code__fill { background: var(--in-soft); }
 .mgs-login .mg-code__digit { color: var(--in-ink); font-size: 26px; font-weight: 700; }
@@ -475,9 +475,9 @@ p.mg-send-note { align-self: stretch; max-width: none; text-align: left; cursor:
 
 /* CodeSlots, after React Bits' Code Slots, in this system's colours. A digit's mango fill grows from the middle of its
    slot and the digit rises into it; a wrong code drains last to first in red; a right one merges into one tick. */
-.mg-code { --gap: 8px; position: relative; display: grid; grid-template-columns: repeat(var(--length), minmax(0, 1fr)); gap: var(--gap); height: 100%; cursor: text; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.mg-code { --gap: 8px; --code-radius: var(--mg-radius); position: relative; display: grid; grid-template-columns: repeat(var(--length), minmax(0, 1fr)); gap: var(--gap); height: 100%; cursor: text; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .mg-code__input { position: absolute; inset: 0; z-index: 4; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: none; color: transparent; caret-color: transparent; font-size: 16px; opacity: 0; cursor: inherit; }
-.mg-code__slot { position: relative; overflow: hidden; border-radius: var(--mg-radius); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); -webkit-user-select: none; user-select: none; }
+.mg-code__slot { position: relative; overflow: hidden; border-radius: var(--code-radius); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); -webkit-user-select: none; user-select: none; }
 .mg-code__slot[data-active] { background: color-mix(in srgb, var(--mg-accent) 22%, var(--mg-surface)); }
 .mg-code__fill { position: absolute; inset: 0; border-radius: inherit; background: var(--mg-accent); transform: scale(0); transition: transform var(--mg-dur-base) var(--mg-ease-out), background-color var(--mg-dur-fast) var(--mg-ease-out); }
 .mg-code__digit { position: absolute; inset: 0; display: grid; place-items: center; color: var(--mg-on-accent); font-size: 22px; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; opacity: 0; transform: translateY(8px); transition: transform var(--mg-dur-base) var(--mg-ease-out), opacity var(--mg-dur-fast) var(--mg-ease-out); }
@@ -487,8 +487,8 @@ p.mg-send-note { align-self: stretch; max-width: none; text-align: left; cursor:
 .mg-code[data-status="error"] .mg-code__fill { background: var(--mg-danger); transform: scale(0); transition-delay: calc(var(--from-end) * 20ms); }
 .mg-code[data-status="error"] .mg-code__digit { opacity: 0; transform: translateY(8px); transition-delay: calc(var(--from-end) * 20ms); }
 .mg-code[data-status="success"] .mg-code__digit { opacity: 0; transform: translateY(24px); transition-delay: calc(60ms + var(--i) * 30ms); }
-.mg-code__wash { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; border-radius: var(--mg-radius-pill); background: var(--mg-accent); color: var(--mg-on-accent); pointer-events: none; clip-path: inset(0 50% round var(--mg-radius-pill)); transition: clip-path var(--mg-dur-base) var(--mg-ease-out); }
-.mg-code[data-status="success"] .mg-code__wash { clip-path: inset(0 0 round var(--mg-radius-pill)); }
+.mg-code__wash { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; border-radius: var(--code-radius); background: var(--mg-accent); color: var(--mg-on-accent); pointer-events: none; clip-path: inset(0 50% round var(--code-radius)); transition: clip-path var(--mg-dur-base) var(--mg-ease-out); }
+.mg-code[data-status="success"] .mg-code__wash { clip-path: inset(0 0 round var(--code-radius)); }
 .mg-code__check { display: grid; place-items: center; opacity: 0; transform: translateY(8px) scale(0.85); transition: opacity var(--mg-dur-fast) var(--mg-ease-out) 240ms, transform var(--mg-dur-base) var(--mg-ease-out) 240ms; }
 .mg-code[data-status="success"] .mg-code__check { opacity: 1; transform: none; }
 .mg-code__caret { position: absolute; z-index: 3; top: 0; bottom: 0; left: 0; width: calc((100% - (var(--length) - 1) * var(--gap)) / var(--length)); display: grid; place-items: center; opacity: 0; pointer-events: none; transform: translateX(calc(var(--at) * (100% + var(--gap)))); transition: transform var(--mg-dur-fast) var(--mg-ease-out), opacity var(--mg-dur-fast) var(--mg-ease-out); }
