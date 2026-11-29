@@ -20,9 +20,11 @@ test('a typed staycation request goes to the planner even without 排 or 天', (
   assert.equal(isStaycation('大理三天怎么玩'), false);
 });
 
-test('hotel search asks 飞猪 for 4–5 star 度假 hotels under the budget, or the named hotel at any price', () => {
+test('hotel search asks 飞猪 for five-star hotels under the budget first (a mood adds its keyword), or the named hotel at any price', () => {
   assert.deepEqual(staycationHotelArgs({ city: '杭州', budget: 1500, checkIn: '2026-12-05', checkOut: '2026-12-06' }),
-    { 'dest-name': '杭州', sort: 'price_desc', 'key-words': '度假', 'hotel-stars': '4,5', 'max-price': '1500', 'check-in-date': '2026-12-05', 'check-out-date': '2026-12-06' });
+    { 'dest-name': '杭州', sort: 'price_desc', 'hotel-stars': '5', 'max-price': '1500', 'check-in-date': '2026-12-05', 'check-out-date': '2026-12-06' });
+  assert.equal(staycationHotelArgs({ city: '杭州', keyword: '温泉' })['key-words'], '温泉');
+  assert.equal(staycationHotelArgs({ city: '杭州' }, true)['hotel-stars'], '4,5', 'too few five-stars: widen to four');
   assert.deepEqual(staycationHotelArgs({ city: '杭州', budget: 1500, hotel: '安缦法云' }), { 'dest-name': '杭州', 'key-words': '安缦法云' });
   assert.equal(staycationHotelArgs({ city: '杭州' }, true)['key-words'], undefined);
 });
@@ -42,4 +44,44 @@ test('a 飞猪 package only attaches to the hotel it names, never to a neighbour
   assert.equal(packageFor(hotels[0], packages, hotels, '杭州')?.title, packages[0].title);
   assert.equal(packageFor(hotels[1], packages, hotels, '杭州'), null);
   assert.equal(packageFor(hotels[2], packages, hotels, '杭州')?.title, packages[1].title);
+});
+
+test('city-centre luxury first: top brands, then international, then the rest; far from the centre drops', async () => {
+  const { rankStayCandidates, brandTier } = await import('../lib/mango/staycation.mjs');
+  const near = [120.16, 30.27], far = [119.6, 30.1];
+  const places = [
+    { id: 'a', name: '杭州郊区温泉度假村', lng: far[0], lat: far[1] },
+    { id: 'b', name: '杭州钱江新城万豪酒店', brand: '万豪', lng: near[0], lat: near[1] },
+    { id: 'c', name: '杭州柏悦酒店', brand: '柏悦', lng: near[0], lat: near[1] },
+  ];
+  assert.deepEqual(rankStayCandidates(places, '杭州').map(p => p.id), ['c', 'b', 'a']);
+  assert.equal(brandTier({ name: '杭州西子湖四季酒店' }), 2);
+  assert.equal(rankStayCandidates(places, '杭州', '泡汤放空').at(-1).id, 'a', 'a resort mood ignores distance but brands still lead');
+});
+
+test('the two reminders use only real numbers: renovated over ten years ago, Saturday 40% dearer than Friday', async () => {
+  const { stayWarnings, weekendNights } = await import('../lib/mango/stay-picks.mjs');
+  assert.deepEqual(stayWarnings({ renovated: '2012' }, null, 2026).map(w => w.kind), ['old']);
+  assert.deepEqual(stayWarnings({ renovated: '2020' }, { fri: 1000, sat: 1500 }, 2026).map(w => w.kind), ['weekend']);
+  assert.match(stayWarnings({}, { fri: 1000, sat: 1500 }, 2026)[0].text, /50%/);
+  assert.deepEqual(stayWarnings({}, { fri: 1000, sat: 1300 }, 2026), [], 'under 40% says nothing');
+  assert.deepEqual(stayWarnings({}, { fri: null, sat: 1500 }, 2026), [], 'a missing price says nothing');
+  assert.deepEqual(weekendNights('2026-12-05', '2026-11-29'), { friday: '2026-12-04', saturday: '2026-12-05' });
+  assert.deepEqual(weekendNights('2026-12-06', '2026-11-29'), { friday: '2026-12-04', saturday: '2026-12-05' }, 'a Sunday check-in looks at the two days before');
+});
+
+test('「这周六」「下周五」「周六入住」按今天换成日期，这周已过的顺延；「周六比周五贵」不算日期', () => {
+  const sunday = '2026-11-29';
+  assert.equal(extractSpokenBrief('这周六入住，住一晚', sunday).startDate, '2026-12-05');
+  assert.equal(extractSpokenBrief('下周五出发', sunday).startDate, '2026-12-04');
+  assert.equal(extractSpokenBrief('周六入住', '2026-12-02').startDate, '2026-12-05');
+  assert.equal(extractSpokenBrief('这周末想歇着', sunday).startDate, '2026-12-05');
+  assert.equal(extractSpokenBrief('周六比周五贵', sunday).startDate, null);
+  assert.equal(extractSpokenBrief('这周六入住，算了还是12月12日入住', sunday).startDate, '2026-12-12');
+});
+
+test('点名酒店：书名号里的、「住在杭州新新饭店」都认；「住一晚好酒店」「住个温泉酒店」「住五星酒店」不算', () => {
+  assert.equal(readStayRequest('去杭州玩两天，住在杭州新新饭店').hotel, '杭州新新饭店');
+  assert.equal(readStayRequest('入住上海浦东丽思卡尔顿酒店').hotel, '上海浦东丽思卡尔顿酒店');
+  for (const text of ['杭州，预算1500，想住一晚好酒店', '想住个温泉酒店', '住五星酒店', '住进西湖边的酒店', '酒店我自己订']) assert.equal(readStayRequest(text).hotel, '', text);
 });

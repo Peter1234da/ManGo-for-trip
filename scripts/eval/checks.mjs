@@ -33,7 +33,7 @@ export function cityDays(items) {
   return Object.fromEntries(days);
 }
 
-export function checkCase(testCase, last) {
+export function checkCase(testCase, last, turns = []) {
   const reply = String(last?.reply || '');
   const proposal = last?.proposal || null;
   const items = Array.isArray(proposal?.items) ? proposal.items : [];
@@ -49,6 +49,16 @@ export function checkCase(testCase, last) {
     add('switched', '本轮纠偏状态符合预期', last?.tripMode?.switched === testCase.expect.switched);
   }
 
+  // Staycation 两轮：用例里有「@pick」时，第一轮要先出 1–3 家各有定位的卡片，30 秒内。
+  if (testCase.expect?.staycation && testCase.turns?.includes('@pick')) {
+    const round = turns.find(t => t.result?.stayPicks?.length), picks = round?.result.stayPicks || [];
+    add('picks', '第一轮先挑 1–3 家，各有定位', picks.length >= 1 && picks.length <= 3 && picks.every(pick => pick.slot), picks.map(pick => `${pick.slot}:${pick.name}`).join('；'));
+    add('picksfast', '第一轮 30 秒内出卡片', !!round && round.ms <= 30000, round ? `${Math.round(round.ms / 1000)} 秒` : '');
+  }
+
+  if (testCase.expect?.replyMatches) add('replyMatches', `回复讲到了「${testCase.expect.replyMatches}」`, new RegExp(testCase.expect.replyMatches).test(reply), '');
+
+  if (testCase.expect?.replyAvoids) add('replyAvoids', `回复没说「${testCase.expect.replyAvoids}」`, !new RegExp(testCase.expect.replyAvoids).test(reply), reply.match(new RegExp(testCase.expect.replyAvoids))?.[0] || '');
   add('draft', '出了草稿', wantsDraft ? items.length > 0 : null, wantsDraft ? `${items.length} 张卡` : '');
 
   if (wantsDraft && items.length) {
@@ -84,7 +94,7 @@ export function checkCase(testCase, last) {
     }
 
     if (testCase.expect?.staycation) {
-      add('hotel', '围绕一家酒店排（第1天有酒店卡）', items.some(i => i.day === 0 && i.type === 'place' && /酒店|度假|宾馆|山居|庄园|丽思|Club Med/i.test(i.name)), '');
+      add('hotel', '围绕一家酒店排（第1天有酒店卡）', items.some(i => i.day === 0 && i.type === 'place' && /酒店|饭店|度假|宾馆|客栈|民宿|山庄|山居|庄园|丽思|Club Med/i.test(i.name)), '');
       add('notfar', '本地住一晚不安排城际交通', !items.some(i => i.type === 'leave' || i.type === 'arrive'), '');
       add('hotelprice', '酒店价格说明是查询时、还没预订', !/[¥￥]\s*\d/.test(reply) || /(?:没|未)(?:有)?(?:预订|订)/.test(reply), '');
     }

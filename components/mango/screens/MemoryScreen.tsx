@@ -6,7 +6,7 @@ import { ApiError, useTravel } from "@/components/mango/travel/TravelProvider";
 
 type Entry = { key: string; category: string; value: string; quote?: string; updatedAt?: string };
 type Profile = { revision: number; updatedAt: string | null; entries: Entry[] };
-const categories: Record<string, string> = { crowd: "人流", pace: "节奏", schedule: "作息", budget: "预算", transport: "交通", accommodation: "住宿", food: "饮食", interests: "兴趣", other: "其他" };
+const categories: Record<string, string> = { crowd: "人流", pace: "节奏", schedule: "作息", budget: "预算", transport: "交通", loyalty: "会员", accommodation: "住宿", food: "饮食", interests: "兴趣", other: "其他" };
 const labels: Record<string, [string, string]> = { "crowd.avoid": ["喜欢避开人群", "不特别避开人群"], "pace.easy": ["喜欢轻松的节奏", "不特别要求轻松节奏"], "budget.low": ["优先节省预算", "不特别要求低预算"], "transport.fewer_moves": ["喜欢少换地方", "不特别限制移动次数"] };
 const tripFields: Record<string, (value: string) => string> = { "trip.origin": v => `出发地：${v}`, "trip.start_date": v => `出发日期：${v}`, "trip.day_count": v => `行程天数：${v}天`, "trip.style": v => `旅行风格：${v}`, "trip.intensity": v => `旅行强度：${v}`,
   // Keys seeded by first-run onboarding.

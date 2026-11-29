@@ -1,7 +1,7 @@
-import type { Trip, PlaceCard, Message, ActivityStep, TripBrief } from './types';
+import type { Trip, PlaceCard, Message, ActivityStep, TripBrief, StayPick, StayDatesForm } from './types';
 import type { ProposalChange } from './proposal';
 import { readJson } from './read-json';
-type AgentResult = { reply:string; proposal?:Trip|null; proposalChange?:ProposalChange; cards?:PlaceCard[]; suggestions?:string[]; askLocation?:boolean; tripPreferences?:Record<string,boolean>; tripMode?:{mode:'explore'|'stay';manual:boolean;switched:boolean}; tripBrief?:TripBrief; evidence?:Message['evidence']; profileMemory?:Message['profileMemory']; searchReports?:unknown[]; knowledgeImports?:unknown[] };
+type AgentResult = { reply:string; proposal?:Trip|null; proposalChange?:ProposalChange; cards?:PlaceCard[]; suggestions?:string[]; askLocation?:boolean; tripPreferences?:Record<string,boolean>; tripMode?:{mode:'explore'|'stay';manual:boolean;switched:boolean}; stayPicks?:StayPick[]; form?:StayDatesForm; tripBrief?:TripBrief; evidence?:Message['evidence']; profileMemory?:Message['profileMemory']; searchReports?:unknown[]; knowledgeImports?:unknown[] };
 type AgentEvent = { type:string; stage?:string; activity?:ActivityStep; profileMemory?:Message['profileMemory']; result?:AgentResult; error?:string; code?:string };
 type Options = {
   user: string; requestKey: string; resume: boolean; retryFailed: boolean; signal: AbortSignal;

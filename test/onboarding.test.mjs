@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createTravelProfileStore, profilePreferences } from '../lib/mango/travel-profile.mjs';
-import { onboardingChanges, needsOnboarding, saveOnboarding, withoutMeta, ONBOARDED_KEY } from '../lib/mango/onboarding.mjs';
+import { onboardingChanges, needsOnboarding, saveOnboarding, withoutMeta, ONBOARDED_KEY, ONBOARDING_GROUPS, LOYALTY_TIERS } from '../lib/mango/onboarding.mjs';
+import { readMemberships, membershipChange } from '../lib/mango/loyalty.mjs';
 import { coreInstructions } from '../lib/mango/agent.mjs';
 
 // A: first-run onboarding seeds the profile through the normal store.
@@ -91,4 +92,19 @@ test('who sees onboarding, and meta entries stay out of sight', () => {
 test('团团 is told how to read the onboarding keys and to avoid food.avoid', () => {
   for (const key of ['companions.usual', 'budget.level', 'budget.splurge', 'accommodation.style', 'food.likes', 'food.avoid', 'interests.weekend']) assert.ok(coreInstructions.includes(key), key);
   assert.match(coreInstructions, /food\.avoid 里的忌口在挑餐厅和小吃时必须避开/);
+});
+
+test('问卷里的酒店会员：一个品牌一条，记高的那档；每个品牌每档的叫法都和权益表一致', () => {
+  const changes = onboardingChanges({ loyalty: ['marriott_1', 'marriott_2', 'hilton_2', 'fliggy_3'] }).filter(change => change.category === 'loyalty');
+  assert.deepEqual(changes, [
+    { action: 'set', key: 'loyalty.marriott', category: 'loyalty', value: '尊贵白金卡会员', quote: '首次引导：万豪白金' },
+    { action: 'set', key: 'loyalty.hilton', category: 'loyalty', value: '钻石会籍', quote: '首次引导：希尔顿钻石' },
+    { action: 'set', key: 'loyalty.fliggy', category: 'loyalty', value: 'F4', quote: '首次引导：飞猪F4' },
+  ].sort((a, b) => changes.findIndex(c => c.key === a.key) - changes.findIndex(c => c.key === b.key)));
+  for (const [id, label] of Object.entries(ONBOARDING_GROUPS.loyalty.options)) {
+    const [member] = readMemberships(label);
+    assert.ok(member, `${label} 认不出`);
+    const change = membershipChange(member);
+    assert.deepEqual([change.key, change.value], LOYALTY_TIERS[id], `${label} 的编号或等级名和权益表对不上`);
+  }
 });

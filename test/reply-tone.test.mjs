@@ -157,3 +157,9 @@ test('N1 rules: translates English weather, strips meta-reference phrasing, appe
   assert.equal(closing.reply, '没问题，先好好休息。');
   assert.deepEqual(closing.suggestions, []);
 });
+
+test('行前备忘里叫用户自己去问、去看价目的句子不补「票价出发前看一眼」；同一句里真报了价的照样提醒', () => {
+  const tip = '※ 迷你吧的零食先看价目牌，或者问一句是不是免费的；浴袍、毛巾这些别带走，会照价扣款。';
+  assert.equal(remindUnverifiedReply(tip, { facts: [], sources: [] }), tip);
+  assert.match(remindUnverifiedReply('门票 80 元，到了可以问一句有没有学生票。', { facts: [], sources: [] }), /（/);
+});

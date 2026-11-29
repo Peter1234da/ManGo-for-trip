@@ -6,10 +6,10 @@ const tc01 = '周末不想出上海，预算 1500，想找个能泡澡看夜景�
 const tc02 = '帮我做份北京 4 天特种兵攻略，故宫长城环球影城都要去';
 const vague = '周末不知道干嘛，在杭州';
 const spa = '周五下班太累了，帮我在杭州找个带私汤的酒店睡到周日';
-const both = '想住温泉酒店，也想打卡古迹';
+const both = '这周末就想躺平不想出门，也想打卡古迹';
 
 for (const [label, selected, manual, text, modelHint, expected, switched] of [
-  ['TC-01 自动识别酒店歇两晚', 'explore', false, tc01, 'explore', 'stay', false],
+  ['TC-01 自动：酒店歇两晚不是强信号，按读需求的判断', 'explore', false, tc01, 'stay', 'stay', false],
   ['TC-02 手选微度假转探索', 'stay', true, tc02, 'stay', 'explore', true],
   ['TC-03 手选微度假，没有强信号', 'stay', true, vague, 'explore', 'stay', false],
   ['手选探索转私汤微度假', 'explore', true, spa, 'explore', 'stay', true],
@@ -44,6 +44,7 @@ test('Staycation asks the per-night budget unless it is clear', async () => {
   assert.equal(stayBudgetKnown('周末不知道干嘛，在杭州'), false);
   assert.equal(stayBudgetKnown('每晚 800 以内', { count: 2 }), true);
   assert.equal(stayBudgetKnown('不设上限'), true);
+  assert.equal(stayBudgetKnown('想在上海住一晚好酒店，就住「上海浦东丽思卡尔顿酒店」，12月12日入住，2天1晚'), true, 'a named hotel needs no budget question');
   assert.equal(readStayRequest('每晚 1500 以内').budget, 1500, 'the budget chips read back as a nightly budget');
 });
 
@@ -54,4 +55,10 @@ test('in Staycation, answering the date, nights or budget goes on planning howev
     assert.equal(wantsTripEssentialsPrompt({ input, messages: [{ role: 'agent', text: '你说个日子我就去挑。' }], tripMode: stay }), true, input);
   }
   assert.equal(wantsTripEssentialsPrompt({ input: '这周六入住', messages: [{ role: 'agent', text: '你说个日子我就去挑。' }], tripMode: { mode: 'explore', manual: false } }), false, 'explore keeps the old rule');
+});
+
+test('only "the hotel itself is the point" counts as a Staycation signal', async () => {
+  const { hasStaySignal } = await import('../lib/mango/trip-mode.mjs');
+  for (const text of ['这周末不想出门', '就在酒店待着', '躺平两天', '补觉', '睡到自然醒']) assert.equal(hasStaySignal(text), true, text);
+  for (const text of ['帮我在杭州找个好酒店', '想住一晚好酒店', '找个带私汤的酒店', '温泉酒店', '就住「杭州柏悦酒店」']) assert.equal(hasStaySignal(text), false, text);
 });

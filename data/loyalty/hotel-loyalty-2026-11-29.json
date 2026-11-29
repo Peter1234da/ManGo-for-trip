@@ -1,0 +1,1882 @@
+[
+  {
+    "program": "万豪旅享家 Marriott Bonvoy",
+    "tiers": [
+      {
+        "name": "会员",
+        "qualifyNights": 0,
+        "benefits": [
+          {
+            "text": "定级条件：基础会籍，无房晚门槛。 〔https://www.marriott.com.cn/loyalty/member-benefits.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格住宿可赚基础积分。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "基础积分率和累积范围因参与品牌而异。"
+          },
+          {
+            "text": "会籍另外赠送的早餐、行政酒廊、升级、延迟退房、迎宾礼和提前入住的统一承诺：官方页未写。 〔https://www.marriott.com.cn/loyalty/member-benefits.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "尊贵银卡会员",
+        "qualifyNights": 10,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 10 个有效房晚。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格住宿赚取额外 10% 积分。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "部分品牌按计划参与范围执行。"
+          },
+          {
+            "text": "可申请优先延迟退房，视房态。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "没有统一保证时刻。度假会及条款指定品牌不适用。"
+          },
+          {
+            "text": "会籍专属早餐、酒廊、升房、迎宾礼、提前入住：官方页未写。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/member-benefits.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "尊贵金卡会员",
+        "qualifyNights": 25,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 25 个有效房晚。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "额外 25% 积分。每次合格住宿按品牌赠 250 或 500 点迎宾积分。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "StudioRes 及加勒比、中美洲、墨西哥和南美洲的万豪城市宜选酒店除外。"
+          },
+          {
+            "text": "抵达时视房态升优选客房，例如景观房、高楼层、转角房或行政楼层。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "条款未承诺套房。丽思卡尔顿不含可直接使用行政酒廊的房型。度假会等品牌按条款除外。"
+          },
+          {
+            "text": "当天早上联系前台，视房态延迟至 14:00。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "万豪度假会、Marriott Grand Residence Club、丽思卡尔顿隐世精品度假酒店、喜来登和威斯汀度假俱乐部、斯科茨代尔指定公寓俱乐部除外。"
+          },
+          {
+            "text": "会籍专属早餐、酒廊、提前入住：官方页未写。 〔https://www.marriott.com.cn/loyalty/member-benefits.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "尊贵白金卡会员",
+        "qualifyNights": 50,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 50 个有效房晚。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格住宿获基础积分之上的 50% 奖励积分。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按品牌参与范围。"
+          },
+          {
+            "text": "入住时视房态升级本人一间房，全程适用，可含套房。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "丽思卡尔顿的套房升级仅供钛金及大使，且不含可直接进酒廊房型。 万豪度假会、Marriott Grand Residence Club、丽思卡尔顿隐世精品度假酒店、喜来登和威斯汀度假俱乐部、StudioRes、斯科茨代尔指定公寓俱乐部除外。"
+          },
+          {
+            "text": "参与酒店的合格住宿可申请 16:00 延迟退房，常规酒店提供保证。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "度假酒店、会议酒店、Design Hotels、StudioRes 的 16:00 视房态。万豪旅享家公寓为 14:00，房态允许可到 16:00。万豪度假会、Marriott Grand Residence Club、丽思卡尔顿隐世精品度假酒店、喜来登和威斯汀度假俱乐部、斯科茨代尔指定公寓俱乐部不适用。"
+          },
+          {
+            "text": "会员与一名同房宾客可用指定品牌开放的酒廊。大陆常见适用品牌有万豪、JW 万豪、万丽、傲途格、德尔塔、喜来登、威斯汀、艾美，以及设酒廊的万怡。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "万豪、JW 万豪、万丽、傲途格、德尔塔的度假酒店除外。喜来登、威斯汀、艾美的度假酒店可适用，酒廊关闭或未设时无替代。丽思卡尔顿、瑞吉、艾迪逊、豪华精选、W 等品牌不含酒廊礼遇。设酒廊的大陆万怡关闭酒廊时提供双人餐厅早餐。赔付按条款第 4.3.c.iv 项。"
+          },
+          {
+            "text": "每次合格住宿一份迎宾礼。大陆瑞吉、豪华精选、W、臻品之选、喜来登、威斯汀和艾美可选 1,000 分、赠礼或每日双人早餐。福朋、雅乐轩可选 500 分、赠礼或每日双早。万豪、JW 万豪、万丽、傲途格、德尔塔的亚洲度假酒店可选每日双早或 1,000 分，亚洲非度假酒店按积分或餐饮赠礼及酒廊规则。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "丽思卡尔顿、艾迪逊、Design Hotels 等迎宾项为 1,000 分。设酒廊的大陆万怡给 500 分并可用酒廊早餐，无酒廊的万怡按 500 分、餐饮赠礼或每日餐饮礼券选择。Four Points Flex 和 Series by Marriott 的双早须有合规营业餐厅。万枫、源宿等迎宾选项按品牌表，品牌房价自带早餐另计。StudioRes 不提供迎宾礼。"
+          },
+          {
+            "text": "适用的大中华区亲子礼遇可给同住儿童免费早餐。白金及以上，成人选迎宾早餐、付费买自助早餐或获酒廊早餐时，同住 12 岁及以下儿童可享相应礼遇。 〔https://www.marriott.com.cn/kids.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按亲子礼遇页的酒店、儿童人数、餐厅和用餐条件执行。"
+          },
+          {
+            "text": "普通提前入住的统一承诺：官方页未写。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/member-benefits.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "尊贵钛金卡会员",
+        "qualifyNights": 75,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 75 个有效房晚。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格住宿获基础积分之上的 75% 奖励积分。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按品牌参与范围。"
+          },
+          {
+            "text": "入住时视房态升级本人一间房，全程适用，可含套房。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "丽思卡尔顿可视房态升套房，且不含可直接进酒廊房型。 万豪度假会、Marriott Grand Residence Club、丽思卡尔顿隐世精品度假酒店、喜来登和威斯汀度假俱乐部、StudioRes、斯科茨代尔指定公寓俱乐部除外。"
+          },
+          {
+            "text": "参与酒店的合格住宿可申请 16:00 延迟退房，常规酒店提供保证。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "度假酒店、会议酒店、Design Hotels、StudioRes 的 16:00 视房态。万豪旅享家公寓为 14:00，房态允许可到 16:00。万豪度假会、Marriott Grand Residence Club、丽思卡尔顿隐世精品度假酒店、喜来登和威斯汀度假俱乐部、斯科茨代尔指定公寓俱乐部不适用。"
+          },
+          {
+            "text": "会员与一名同房宾客可用指定品牌开放的酒廊。大陆常见适用品牌有万豪、JW 万豪、万丽、傲途格、德尔塔、喜来登、威斯汀、艾美，以及设酒廊的万怡。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "万豪、JW 万豪、万丽、傲途格、德尔塔的度假酒店除外。喜来登、威斯汀、艾美的度假酒店可适用，酒廊关闭或未设时无替代。丽思卡尔顿、瑞吉、艾迪逊、豪华精选、W 等品牌不含酒廊礼遇。设酒廊的大陆万怡关闭酒廊时提供双人餐厅早餐。赔付按条款第 4.3.c.iv 项。"
+          },
+          {
+            "text": "每次合格住宿一份迎宾礼。大陆瑞吉、豪华精选、W、臻品之选、喜来登、威斯汀和艾美可选 1,000 分、赠礼或每日双人早餐。福朋、雅乐轩可选 500 分、赠礼或每日双早。万豪、JW 万豪、万丽、傲途格、德尔塔的亚洲度假酒店可选每日双早或 1,000 分，亚洲非度假酒店按积分或餐饮赠礼及酒廊规则。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "丽思卡尔顿、艾迪逊、Design Hotels 等迎宾项为 1,000 分。设酒廊的大陆万怡给 500 分并可用酒廊早餐，无酒廊的万怡按 500 分、餐饮赠礼或每日餐饮礼券选择。Four Points Flex 和 Series by Marriott 的双早须有合规营业餐厅。万枫、源宿等迎宾选项按品牌表，品牌房价自带早餐另计。StudioRes 不提供迎宾礼。"
+          },
+          {
+            "text": "适用的大中华区亲子礼遇可给同住儿童免费早餐。白金及以上，成人选迎宾早餐、付费买自助早餐或获酒廊早餐时，同住 12 岁及以下儿童可享相应礼遇。 〔https://www.marriott.com.cn/kids.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按亲子礼遇页的酒店、儿童人数、餐厅和用餐条件执行。"
+          },
+          {
+            "text": "普通提前入住的统一承诺：官方页未写。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/member-benefits.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "尊贵大使会员",
+        "qualifyNights": 100,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 100 个有效房晚，且已完成住宿的年度合格消费至少 23,000 美元。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格住宿获基础积分之上的 75% 奖励积分。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按品牌参与范围。"
+          },
+          {
+            "text": "入住时视房态升级本人一间房，全程适用，可含套房。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "丽思卡尔顿可视房态升套房，且不含可直接进酒廊房型。 万豪度假会、Marriott Grand Residence Club、丽思卡尔顿隐世精品度假酒店、喜来登和威斯汀度假俱乐部、StudioRes、斯科茨代尔指定公寓俱乐部除外。"
+          },
+          {
+            "text": "参与酒店的合格住宿可申请 16:00 延迟退房，常规酒店提供保证。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "度假酒店、会议酒店、Design Hotels、StudioRes 的 16:00 视房态。万豪旅享家公寓为 14:00，房态允许可到 16:00。万豪度假会、Marriott Grand Residence Club、丽思卡尔顿隐世精品度假酒店、喜来登和威斯汀度假俱乐部、斯科茨代尔指定公寓俱乐部不适用。"
+          },
+          {
+            "text": "会员与一名同房宾客可用指定品牌开放的酒廊。大陆常见适用品牌有万豪、JW 万豪、万丽、傲途格、德尔塔、喜来登、威斯汀、艾美，以及设酒廊的万怡。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "万豪、JW 万豪、万丽、傲途格、德尔塔的度假酒店除外。喜来登、威斯汀、艾美的度假酒店可适用，酒廊关闭或未设时无替代。丽思卡尔顿、瑞吉、艾迪逊、豪华精选、W 等品牌不含酒廊礼遇。设酒廊的大陆万怡关闭酒廊时提供双人餐厅早餐。赔付按条款第 4.3.c.iv 项。"
+          },
+          {
+            "text": "每次合格住宿一份迎宾礼。大陆瑞吉、豪华精选、W、臻品之选、喜来登、威斯汀和艾美可选 1,000 分、赠礼或每日双人早餐。福朋、雅乐轩可选 500 分、赠礼或每日双早。万豪、JW 万豪、万丽、傲途格、德尔塔的亚洲度假酒店可选每日双早或 1,000 分，亚洲非度假酒店按积分或餐饮赠礼及酒廊规则。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "丽思卡尔顿、艾迪逊、Design Hotels 等迎宾项为 1,000 分。设酒廊的大陆万怡给 500 分并可用酒廊早餐，无酒廊的万怡按 500 分、餐饮赠礼或每日餐饮礼券选择。Four Points Flex 和 Series by Marriott 的双早须有合规营业餐厅。万枫、源宿等迎宾选项按品牌表，品牌房价自带早餐另计。StudioRes 不提供迎宾礼。"
+          },
+          {
+            "text": "适用的大中华区亲子礼遇可给同住儿童免费早餐。白金及以上，成人选迎宾早餐、付费买自助早餐或获酒廊早餐时，同住 12 岁及以下儿童可享相应礼遇。 〔https://www.marriott.com.cn/kids.mi｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按亲子礼遇页的酒店、儿童人数、餐厅和用餐条件执行。"
+          },
+          {
+            "text": "Your24 可申请自选入住时间及对应的 24 小时后退房时间，例如 21:00 入住、次日 21:00 退房。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/member-benefits.mi｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "每次住宿只适用一间房。须在抵达前两天当地 15:00 前联系大使服务，视供应确认。万豪度假会、Marriott Grand Residence Club、喜来登和威斯汀度假俱乐部、Design Hotels、StudioRes 等指定品牌或酒店除外。"
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": "标准房可全积分兑换，点数随酒店、日期及供应变化。所有会籍同一订单用标准奖励或 PointSavers 连住五晚，免所需积分最低的一晚。精选房、免房券及积分加现金不适用。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/redeem/hotels.mi｜2026-11-29〕",
+      "pointsPlusCash": "部分酒店提供同晚现金加积分，按酒店、日期和供应报价，现金部分不赚积分。另外可在同一行程组合不同的现金房晚和积分房晚。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/redeem/hotels.mi｜2026-11-29〕",
+      "other": "参与酒店可用即时兑换抵扣挂房账的房费、餐饮、水疗等。公开兑换表每 250 分折合 1 美元，例如 1,250 分抵 5 美元、25,000 分抵 100 美元。须向酒店确认参与和可兑金额，兑换不返现。中国大陆额外独立比率官方页未写。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/redeem/hotels/instant-rewards.mi｜2026-11-29〕"
+    },
+    "bookingChannels": "万豪官网、官方应用、预订中心或酒店直接渠道的合格房价及合格奖励住宿可享对应权益。通常第三方在线旅行订单为非合格房价。飞猪方面，万豪与阿里巴巴公布过店铺由合资公司运营和会籍互联。任意旗舰店产品是否可绑定会员号并累积积分及房晚、享入住礼遇，通用公开条款未逐商品写明。 〔https://www.marriott.com.cn/loyalty/terms/default.mi｜2026-11-29〕〔https://www.marriott.com.cn/loyalty/member-benefits.mi｜2026-11-29〕〔https://www.alibabagroup.com/en-US/document-1491836292151902208｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "万豪旅享家常客计划细则及条款",
+        "url": "https://www.marriott.com.cn/loyalty/terms/default.mi",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "万豪会员礼遇比较",
+        "url": "https://www.marriott.com.cn/loyalty/member-benefits.mi",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "万豪积分兑换住宿",
+        "url": "https://www.marriott.com.cn/loyalty/redeem/hotels.mi",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "万豪会员亲子早餐礼遇",
+        "url": "https://www.marriott.com.cn/kids.mi",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "阿里巴巴与万豪合资公司及飞猪店公告",
+        "url": "https://www.alibabagroup.com/en-US/document-1491836292151902208",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "万豪即时礼赏兑换及抵扣金额",
+        "url": "https://www.marriott.com.cn/loyalty/redeem/hotels/instant-rewards.mi",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "希尔顿荣誉客会 Hilton Honors",
+    "tiers": [
+      {
+        "name": "会员",
+        "qualifyNights": 0,
+        "benefits": [
+          {
+            "text": "定级条件：基础会籍，无房晚门槛。 〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "参与酒店合格消费赚取基础积分。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品牌基准不同。中国希尔顿惠庭的合格消费每美元赚 10 基础分，按条款适用。"
+          },
+          {
+            "text": "申请延迟退房，酒店视房态处理。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一时刻官方页未写。"
+          },
+          {
+            "text": "普遍会籍早餐、酒廊、升房、欢迎礼、保证提前入住：官方页未写。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "银会籍",
+        "qualifyNights": 10,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 10 晚、4 次合格住宿，或 2,500 美元合格消费。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "参与酒店合格消费赚取基础积分。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品牌基准不同。中国希尔顿惠庭的合格消费每美元赚 10 基础分，按条款适用。"
+          },
+          {
+            "text": "申请延迟退房，酒店视房态处理。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一时刻官方页未写。"
+          },
+          {
+            "text": "合格住宿奖励积分 +20%。指定品牌每次住宿两瓶水。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "度假费已含瓶装水则不额外赠送。"
+          },
+          {
+            "text": "普遍会籍早餐、酒廊、升房、保证提前入住：官方页未写。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "金会籍",
+        "qualifyNights": 25,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 25 晚、15 次合格住宿，或 6,000 美元合格消费。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格住宿多赚 80% 基础积分。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按合格消费和酒店参与规则。"
+          },
+          {
+            "text": "中国大陆的适用品牌按“我的方式”提供每日欧陆式早餐，会员本人及最多一名登记同房宾客。指定品牌可提供积分或其他迎宾礼遇，按品牌及会籍执行。 〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "美国指定品牌使用每日餐饮额度。摩庭、YOTEL 和希尔顿精选按官方品牌及地区条款。各品牌自带早餐与会籍早餐分开，花园等品牌须按该品牌的“我的方式”选项。"
+          },
+          {
+            "text": "在适用品牌登记入住时视房态为本人一间房升房。可升级到优选房，包括部分行政楼层或带酒廊房型。套房无常规承诺。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "升级仅适用条款列明的酒店，包括华尔道夫、LXR、康莱德、希尔顿、格芮精选、逸林、启缤等。花园、欢朋、惠庭、欣庭、摩庭、分时度假俱乐部等不提供。"
+          },
+          {
+            "text": "升到合资格酒廊房时，会员加一位登记同房客人可使用行政酒廊。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "须有开放的行政酒廊。特色俱乐部、别墅和全包度假村指定房型等按细则排除。"
+          },
+          {
+            "text": "申请延迟退房，酒店视房态处理。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一时刻官方页未写。"
+          },
+          {
+            "text": "保证提前入住：官方页未写。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "钻石会籍",
+        "qualifyNights": 50,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 50 晚、25 次合格住宿，或 11,500 美元合格消费。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格住宿多赚 100% 基础积分。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按合格消费和酒店参与规则。"
+          },
+          {
+            "text": "中国大陆的适用品牌按“我的方式”提供每日欧陆式早餐，会员本人及最多一名登记同房宾客。指定品牌可提供积分或其他迎宾礼遇，按品牌及会籍执行。 〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "美国指定品牌使用每日餐饮额度。摩庭、YOTEL 和希尔顿精选按官方品牌及地区条款。各品牌自带早餐与会籍早餐分开，花园等品牌须按该品牌的“我的方式”选项。"
+          },
+          {
+            "text": "在适用品牌登记入住时视房态为本人一间房升房。可含入门、标准或单卧套房，行政套房、别墅和特色房型通常除外。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "升级仅适用条款列明的酒店，包括华尔道夫、LXR、康莱德、希尔顿、格芮精选、逸林、启缤等。花园、欢朋、惠庭、欣庭、摩庭、分时度假俱乐部等不提供。"
+          },
+          {
+            "text": "在设有适用行政酒廊的酒店，会员及一名同住登记客人可用酒廊。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "须有开放的行政酒廊。特色俱乐部、别墅和全包度假村指定房型等按细则排除。"
+          },
+          {
+            "text": "申请延迟退房，酒店视房态处理。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一时刻官方页未写。"
+          },
+          {
+            "text": "保证提前入住：官方页未写。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "曜钻会籍",
+        "qualifyNights": 80,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 80 晚或 40 次合格住宿，且合格消费达 18,000 美元。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/p/hilton-honors/tier-updates/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格住宿多赚 120% 基础积分。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按合格消费和酒店参与规则。"
+          },
+          {
+            "text": "中国大陆的适用品牌按“我的方式”提供每日欧陆式早餐，会员本人及最多一名登记同房宾客。指定品牌可提供积分或其他迎宾礼遇，按品牌及会籍执行。 〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "美国指定品牌使用每日餐饮额度。摩庭、YOTEL 和希尔顿精选按官方品牌及地区条款。各品牌自带早餐与会籍早餐分开，花园等品牌须按该品牌的“我的方式”选项。"
+          },
+          {
+            "text": "在适用品牌登记入住时视房态为本人一间房升房。可含雅致、标准、单卧套房。到级获得一次升房确认奖励，依库存可确认最多连续七晚、最高单卧套房，120 晚可获第二次。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "升级仅适用条款列明的酒店，包括华尔道夫、LXR、康莱德、希尔顿、格芮精选、逸林、启缤等。花园、欢朋、惠庭、欣庭、摩庭、分时度假俱乐部等不提供。"
+          },
+          {
+            "text": "在设有适用酒廊的酒店，会员与一名登记宾客可用酒廊。指定高级俱乐部另有准入权益。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "须有开放的行政酒廊。特色俱乐部、别墅和全包度假村指定房型等按细则排除。"
+          },
+          {
+            "text": "合格住宿保证当地 16:00 退房。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/p/hilton-honors/tier-updates/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "仅限以曜钻会员为主要住客的一间合格客房，部分合作住宿设施除外。"
+          },
+          {
+            "text": "保证提前入住：官方页未写。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/member-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": "标准房及高级房可用全积分，按酒店、日期、房型及库存报价。银会籍及以上同店连续全积分兑换标准房时，第 5、10、15、20 晚按 0 分，单次最长按 20 晚计算，须预订获确认。积分加现金、高级房及适用细则排除的促销不享此项。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/points/｜2026-11-29〕",
+      "pointsPlusCash": "“积分+钱购”从 5,000 分起，按 1,000 分递增，付款滑块显示剩余现金。标准房和高级房均可按供应选择。现金部分可按条款赚分。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/points/｜2026-11-29〕",
+      "other": "积分还可兑换体验及合作伙伴奖励。常规房账固定抵扣比率和大陆单独兑换比率官方页未写。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕〔https://www.hilton.com/zh-hans/hilton-honors/points/｜2026-11-29〕"
+    },
+    "bookingChannels": "通过希尔顿官网、官方应用、全球预订中心、直接联系酒店或使用条款所列合资格订房系统可享相应礼遇。一般第三方网站、套餐及其他非合资格预订不能获得酒店内会员礼遇。飞猪希尔顿旗舰店的绑定、累积房晚/积分和入住礼遇，通用公开条款未逐商品写明。 〔https://www.hilton.com/zh-hans/hilton-honors/terms/｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "希尔顿荣誉客会条款与细则",
+        "url": "https://www.hilton.com/zh-hans/hilton-honors/terms/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "希尔顿各会籍礼遇",
+        "url": "https://www.hilton.com/zh-hans/hilton-honors/member-benefits/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "希尔顿会籍更新及曜钻问答",
+        "url": "https://www.hilton.com/zh-hans/p/hilton-honors/tier-updates/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "希尔顿积分用途",
+        "url": "https://www.hilton.com/zh-hans/hilton-honors/points/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "洲际优悦会 IHG One Rewards",
+    "tiers": [
+      {
+        "name": "俱乐部会员",
+        "qualifyNights": 0,
+        "benefits": [
+          {
+            "text": "定级条件：基础会籍，无房晚门槛。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "可申请延迟至 14:00，视酒店房源。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "适用于洲际酒店集团旗下品牌酒店。"
+          },
+          {
+            "text": "大中华区以合资格房价住筑格酒店，会员及一名登记同房宾客可享暖心早餐。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "含中国大陆，适用于所有会籍。"
+          },
+          {
+            "text": "其他品牌通用会籍早餐、行政酒廊、升级、迎宾礼或提前入住：官方页未写。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "银卡精英会员",
+        "qualifyNights": 10,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 10 个合资格房晚。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "可申请延迟至 14:00，视酒店房源。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "适用于洲际酒店集团旗下品牌酒店。"
+          },
+          {
+            "text": "大中华区以合资格房价住筑格酒店，会员及一名登记同房宾客可享暖心早餐。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "含中国大陆，适用于所有会籍。"
+          },
+          {
+            "text": "大中华区银卡和金卡也有迎宾礼遇。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "官方礼遇条款未写大中华区银卡和金卡的统一选项及点数。"
+          },
+          {
+            "text": "合格住宿可获额外 20% 积分。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按合格消费和品牌计划规则。"
+          },
+          {
+            "text": "其他品牌通用会籍早餐、行政酒廊、升级及提前入住：官方页未写。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "金卡精英会员",
+        "qualifyNights": 20,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 20 个合资格房晚或 40,000 点定级积分。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "可申请延迟至 14:00，视酒店房源。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "适用于洲际酒店集团旗下品牌酒店。"
+          },
+          {
+            "text": "大中华区以合资格房价住筑格酒店，会员及一名登记同房宾客可享暖心早餐。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "含中国大陆，适用于所有会籍。"
+          },
+          {
+            "text": "大中华区银卡和金卡也有迎宾礼遇。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "官方礼遇条款未写大中华区银卡和金卡的统一选项及点数。"
+          },
+          {
+            "text": "合格住宿可获额外 40% 积分。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按合格消费和品牌计划规则。"
+          },
+          {
+            "text": "行政酒廊与确认套房为进阶奖赏。住满 40 或 70 晚可选年度酒廊使用权，会员可带一位宾客。20、40 或 70 晚可选相应套房券，最高连续五晚，抵达前 14 天至 24 小时申请。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "须主动选择。年度酒廊须酒店设有并开放，澳门洲际联盟度假酒店不适用。套房券视库存，可为入门套房或高级客房，筑格、avid、Ruby、六善、指定公寓式酒店等除外，也不含酒廊。"
+          },
+          {
+            "text": "其他品牌通用会籍早餐和提前入住：官方页未写。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "白金卡精英会员",
+        "qualifyNights": 40,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 40 个合资格房晚或 60,000 点定级积分。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "可申请延迟至 14:00，视酒店房源。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "适用于洲际酒店集团旗下品牌酒店。"
+          },
+          {
+            "text": "大中华区以合资格房价住筑格酒店，会员及一名登记同房宾客可享暖心早餐。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "含中国大陆，适用于所有会籍。"
+          },
+          {
+            "text": "入住时酒店视房源免费升级本人一间房，可含套房。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "升级到俱乐部楼层不自动附带酒廊待遇。洲际公寓、voco 公寓、皇冠假日公寓、Ruby 等可能不适用。"
+          },
+          {
+            "text": "白金和钻石可请求提前登记入住，视房态，时间由酒店决定。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "适用于洲际酒店集团旗下品牌酒店。"
+          },
+          {
+            "text": "合格住宿可获额外 60% 积分。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按合格消费和品牌计划规则。"
+          },
+          {
+            "text": "行政酒廊与确认套房为进阶奖赏。住满 40 或 70 晚可选年度酒廊使用权，会员可带一位宾客。20、40 或 70 晚可选相应套房券，最高连续五晚，抵达前 14 天至 24 小时申请。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "须主动选择。年度酒廊须酒店设有并开放，澳门洲际联盟度假酒店不适用。套房券视库存，可为入门套房或高级客房，筑格、avid、Ruby、六善、指定公寓式酒店等除外，也不含酒廊。"
+          },
+          {
+            "text": "可选迎宾积分或饮品/小食。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按品牌及地区。Ruby 指定酒店仅积分，部分全包度假村为酒店额度或积分。数字登记入住仅可选积分。"
+          },
+          {
+            "text": "筑格以外的白金会籍通用免费早餐：官方页未写。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "钻石卡精英会员",
+        "qualifyNights": 70,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 70 个合资格房晚或 120,000 点定级积分。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "可申请延迟至 14:00，视酒店房源。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "适用于洲际酒店集团旗下品牌酒店。"
+          },
+          {
+            "text": "大中华区以合资格房价住筑格酒店，会员及一名登记同房宾客可享暖心早餐。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "含中国大陆，适用于所有会籍。"
+          },
+          {
+            "text": "入住时酒店视房源免费升级本人一间房，可含套房。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "升级到俱乐部楼层不自动附带酒廊待遇。洲际公寓、voco 公寓、皇冠假日公寓、Ruby 等可能不适用。"
+          },
+          {
+            "text": "白金和钻石可请求提前登记入住，视房态，时间由酒店决定。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "适用于洲际酒店集团旗下品牌酒店。"
+          },
+          {
+            "text": "合格住宿可获额外 100% 积分。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按合格消费和品牌计划规则。"
+          },
+          {
+            "text": "行政酒廊与确认套房为进阶奖赏。住满 40 或 70 晚可选年度酒廊使用权，会员可带一位宾客。20、40 或 70 晚可选相应套房券，最高连续五晚，抵达前 14 天至 24 小时申请。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "须主动选择。年度酒廊须酒店设有并开放，澳门洲际联盟度假酒店不适用。套房券视库存，可为入门套房或高级客房，筑格、avid、Ruby、六善、指定公寓式酒店等除外，也不含酒廊。"
+          },
+          {
+            "text": "在全服务及指定有限服务品牌可选每日热早餐作迎宾礼，会员及另一名登记同房宾客共两份。也可按品牌选积分或饮品/小食。 〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/frequently-asked-questions｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "早餐涵盖丽晶、洲际、洲至奢选、华邑、英迪格、voco、皇冠假日、逸衡、假日、金普顿和指定 Garner。特定迪拜、多哈洲际公寓和澳门洲际联盟酒店除外。部分度假村仅额度或积分，Ruby 指定门店和数字登记入住仅积分。不含客房送餐、特色餐厅或部分特餐。"
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": "使用积分兑换奖励住宿，通常为一间标准房、按双人入住。中文兑换页显示 10,000 点起，所需点数随品牌、酒店及日期变化，以实时报价为准。白金和钻石可有奖励住宿促销折扣。通用连续第五晚免费规则官方页未写。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/frequently-asked-questions｜2026-11-29〕〔https://www.ihg.com/onerewards/content/cn/zh/tier-benefits｜2026-11-29〕〔https://www.ihg.com/onerewards/content/cn/zh/redeem-rewards｜2026-11-29〕",
+      "pointsPlusCash": "积分加现金是用现金购买差额积分后兑换奖励房晚。按条款和酒店政策取消时，购买的积分可退回会员账户，现金购分费用不退。现金付给大陆境外的 SCH，大陆酒店和 SCH 均不为该部分开具中国大陆增值税发票。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc｜2026-11-29〕",
+      "other": "中国大陆会员可通过洲际优悦会微信小程序的奖励目录兑换商品和礼券。通用积分抵房账固定比例官方页未写。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc｜2026-11-29〕"
+    },
+    "bookingChannels": "官网、官方应用、洲际优悦会微信小程序、宾客关怀中心、酒店直订及指定 Iberostar 渠道可享大部分礼遇。授权旅行社必须有洲际直连分销协议并支持合格商品，可按协议累积，大部分酒店内礼遇仍以官方条款所列渠道为准。普通在线旅行代理订单通常不合格。飞猪洲际官方旗舰店的会员号绑定及逐商品累积、入住礼遇，通用公开条款未逐商品写明。大中华区本地协议价及定期结算的公司协议价也可合资格。 〔https://www.ihg.com/content/cn/zh/customer-care/member-tc｜2026-11-29〕〔https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "洲际优悦会会员条款",
+        "url": "https://www.ihg.com/content/cn/zh/customer-care/member-tc",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "洲际优悦会各级礼遇",
+        "url": "https://www.ihg.com/onerewards/content/cn/zh/tier-benefits",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "洲际优悦会礼遇及进阶奖赏条款",
+        "url": "https://www.ihg.com/content/cn/zh/customer-care/member-tc/2nd-page.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "洲际宾客关怀常见问题",
+        "url": "https://www.ihg.com/content/cn/zh/customer-care/frequently-asked-questions",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "洲际优悦会积分兑换选项",
+        "url": "https://www.ihg.com/onerewards/content/cn/zh/redeem-rewards",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "凯悦天地 World of Hyatt",
+    "tiers": [
+      {
+        "name": "会员",
+        "qualifyNights": 0,
+        "benefits": [
+          {
+            "text": "定级条件：基础会籍，无房晚门槛。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "认可消费赚基本积分。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "大部分参与酒店每美元 5 点，Hyatt Studios 为 2.5 点。"
+          },
+          {
+            "text": "会籍额外赠送早餐、酒廊、升房、提前入住、延迟退房及迎宾礼：官方页未写。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "探索者",
+        "qualifyNights": 10,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 10 个认可房晚或 25,000 点基本积分。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格消费多赚 10% 奖励积分，适用酒店提供瓶装水。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "礼遇以参与酒店或品牌条款为准。"
+          },
+          {
+            "text": "按要求在离店日延迟退房至 14:00。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://world.hyatt.com/content/gp/en/my-account/badges/late-checkout.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "设有娱乐场的酒店、凯悦度假村及凯悦悠选品牌公寓视供应。Hyatt Vacation Club 不提供。普通适用酒店按请求办理。"
+          },
+          {
+            "text": "登记入住时视房态安排预订房型内的优选客房。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "酒店可安排较高楼层等。无跨房型套房升级承诺。"
+          },
+          {
+            "text": "会籍自带早餐、嘉宾轩、提前入住时间及独立迎宾礼：官方页未写。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "冒险家",
+        "qualifyNights": 30,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 30 个认可房晚或 50,000 点基本积分。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格消费多赚 20% 奖励积分，适用酒店提供瓶装水。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "礼遇以参与酒店或品牌条款为准。"
+          },
+          {
+            "text": "按要求在离店日延迟退房至 14:00。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://world.hyatt.com/content/gp/en/my-account/badges/late-checkout.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "设有娱乐场的酒店、凯悦度假村及凯悦悠选品牌公寓视供应。Hyatt Vacation Club 不提供。普通适用酒店按请求办理。"
+          },
+          {
+            "text": "登记入住时视房态安排最佳可用房。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "常规升级排除套房和可使用嘉宾轩的客房。"
+          },
+          {
+            "text": "嘉宾轩可通过符合条件的进阶奖励取得。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "奖励另行获取及使用，限参与酒店和供应。"
+          },
+          {
+            "text": "会籍自带早餐、提前入住时间和独立迎宾礼：官方页未写。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "环球客",
+        "qualifyNights": 60,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 60 个认可房晚或 100,000 点基本积分。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格消费多赚 30% 奖励积分，适用酒店提供瓶装水。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "礼遇以参与酒店或品牌条款为准。"
+          },
+          {
+            "text": "登记入住时可视房态升至最佳可用房，包括标准套房及嘉宾轩房。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "酒店定义标准套房。非标准套房不包含，例如尊贵、特色及总统套房。凯悦嘉荟、嘉轩、嘉寓、Me and All、嘉迎、Hyatt Select、凯悦悠选品牌公寓、Hyatt Vacation Club 及 Residences at Grand Hyatt Deer Valley 不适用。"
+          },
+          {
+            "text": "住有开放嘉宾轩的适用酒店，会员与登记同住客人可使用酒廊并享酒廊早餐。无嘉宾轩或关闭时，可按条款享每日全套早餐，通常覆盖每房最多两名成人及两名儿童。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "儿童年龄由酒店定义。不含客房送餐或入住日早餐，已含早餐的特殊房价不重复加送。亚太凯悦嘉轩、嘉寓等指定品牌及酒店有个别早餐规则。"
+          },
+          {
+            "text": "按要求在离店日延迟退房至 16:00。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://world.hyatt.com/content/gp/en/my-account/badges/late-checkout.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "设有娱乐场的酒店、凯悦度假村及凯悦悠选品牌公寓视供应。Hyatt Vacation Club 不提供。普通适用酒店按请求办理。"
+          },
+          {
+            "text": "早到时如预订房型未就绪，可优先安排已准备好的较高房型或随后开放的符合条件的客房。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "视有无已准备好的合适房间，无统一保证时间。"
+          },
+          {
+            "text": "Hyatt Studios 适用住宿有品牌专属迎宾礼遇。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "仅适用于该品牌。其他品牌统一迎宾礼官方页未写。"
+          }
+        ]
+      },
+      {
+        "name": "终身环球客",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：终身累积 1,000,000 点基本积分。房晚门槛官方页未写。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "合格消费多赚 30% 奖励积分，适用酒店提供瓶装水。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "礼遇以参与酒店或品牌条款为准。"
+          },
+          {
+            "text": "登记入住时可视房态升至最佳可用房，包括标准套房及嘉宾轩房。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "酒店定义标准套房。非标准套房不包含，例如尊贵、特色及总统套房。凯悦嘉荟、嘉轩、嘉寓、Me and All、嘉迎、Hyatt Select、凯悦悠选品牌公寓、Hyatt Vacation Club 及 Residences at Grand Hyatt Deer Valley 不适用。"
+          },
+          {
+            "text": "住有开放嘉宾轩的适用酒店，会员与登记同住客人可使用酒廊并享酒廊早餐。无嘉宾轩或关闭时，可按条款享每日全套早餐，通常覆盖每房最多两名成人及两名儿童。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "儿童年龄由酒店定义。不含客房送餐或入住日早餐，已含早餐的特殊房价不重复加送。亚太凯悦嘉轩、嘉寓等指定品牌及酒店有个别早餐规则。"
+          },
+          {
+            "text": "按要求在离店日延迟退房至 16:00。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://world.hyatt.com/content/gp/en/my-account/badges/late-checkout.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "设有娱乐场的酒店、凯悦度假村及凯悦悠选品牌公寓视供应。Hyatt Vacation Club 不提供。普通适用酒店按请求办理。"
+          },
+          {
+            "text": "早到时如预订房型未就绪，可优先安排已准备好的较高房型或随后开放的符合条件的客房。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "视有无已准备好的合适房间，无统一保证时间。"
+          },
+          {
+            "text": "Hyatt Studios 适用住宿有品牌专属迎宾礼遇。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "仅适用于该品牌。其他品牌统一迎宾礼官方页未写。"
+          },
+          {
+            "text": "额外年度奖励包括 4 次套房升级奖励、类别 1–7 免费住宿奖励及尊荣宾客奖励。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按官方年度奖励和兑换要求执行。"
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": "保留公开的酒店类别积分表。2026 年新版在各类别设五个兑分档位，具体日期按公布的固定档位；普通住宿、全包和 Miraval 有不同表，须有奖励库存。通用连住免额外一晚规则官方页未写。 〔https://newsroom.hyatt.com/awardchartupdates｜2026-11-29〕〔https://world.hyatt.com/content/gp/zh-hans/rewards/free-nights-upgrades.html｜2026-11-29〕",
+      "pointsPlusCash": "积分加现金通常用该档全积分的一半，其余现金按所选房型较标准房价享相应折扣，公开兑换页列约五至七成折扣。适用标准房及有开放库存的指定高房型。 〔https://world.hyatt.com/content/gp/zh-hans/rewards/free-nights-upgrades.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+      "other": "参与酒店可在退房时用积分抵扣合格的客房账单杂费，如餐饮、水疗、电影、泊车和交通。按酒店定价货币换算。兑换表例示 1,000 分抵 10 美元、8,000 分抵 100 美元、35,000 分抵 500 美元、65,000 分抵 1,000 美元。官方表未承诺普遍抵扣房费，大陆额外兑换率官方页未写。 〔https://world.hyatt.com/content/gp/zh-hans/rewards/dining-spa-more.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕"
+    },
+    "bookingChannels": "凯悦官网、官方应用、全球服务中心或适用酒店合格直订，以认可房价付款或按规定兑换住宿奖励并提供会员号。普通在线第三方零售房价属于不认可房价。飞猪凯悦旗舰店的绑定、累积积分/房晚和入住礼遇，通用公开条款未逐商品写明。 〔https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html｜2026-11-29〕〔https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "凯悦天地会籍与礼遇",
+        "url": "https://world.hyatt.com/content/gp/zh-hans/tiers-and-benefits.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "凯悦天地细则及条款",
+        "url": "https://www.hyatt.com/help/zh-CN/terms/world-of-hyatt",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "凯悦延迟退房说明",
+        "url": "https://world.hyatt.com/content/gp/en/my-account/badges/late-checkout.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "凯悦免费住宿、升级及积分加现金奖励表",
+        "url": "https://world.hyatt.com/content/gp/zh-hans/rewards/free-nights-upgrades.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "凯悦兑换表调整公告",
+        "url": "https://newsroom.hyatt.com/awardchartupdates",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "凯悦使用积分兑换餐饮、水疗及客房账单消费",
+        "url": "https://world.hyatt.com/content/gp/zh-hans/rewards/dining-spa-more.html",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "雅高心悦界 ALL Accor",
+    "tiers": [
+      {
+        "name": "经典卡",
+        "qualifyNights": 0,
+        "benefits": [
+          {
+            "text": "定级条件：基础会籍，无房晚门槛。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "大陆参与酒店提供会员价及早餐专享区域等礼遇。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "专享区域视座位可用。餐饮或房价条件见大陆条款。"
+          },
+          {
+            "text": "会籍另赠早餐、行政酒廊、升房、迎宾饮品、提前入住及延迟退房：官方页未写。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "银卡",
+        "qualifyNights": 10,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 10 个等级房晚或 2,000 等级积分。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "银卡及以上合格入住有迎宾饮品，会员及登记同住宾客可享，常见形式为应用内电子饮品券。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品类和提供方式随酒店品牌。"
+          },
+          {
+            "text": "大陆参与酒店可安排精英会员楼层。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "视当天房态。"
+          },
+          {
+            "text": "可请求延迟退房，须提出请求，视空房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一保证时刻官方页未写。"
+          },
+          {
+            "text": "会籍另赠早餐、行政酒廊、普遍升房及提前入住：官方页未写。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "金卡",
+        "qualifyNights": 30,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 30 个等级房晚或 7,000 等级积分。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "银卡及以上合格入住有迎宾饮品，会员及登记同住宾客可享，常见形式为应用内电子饮品券。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品类和提供方式随酒店品牌。"
+          },
+          {
+            "text": "大陆参与酒店可安排精英会员楼层。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "视当天房态。"
+          },
+          {
+            "text": "可请求提前入住或延迟退房，二选一，须提出请求，视空房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一保证时刻官方页未写。"
+          },
+          {
+            "text": "入住时视房态升一级房型，符合条件时可含普通套房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "排除别墅、专有套房、特色套房及总统套房。莱佛士最高普通套房。宜必思、宜必思尚品、Adagio Original/Access/Premium、Jo&Joe、单一房型酒店等不适用。"
+          },
+          {
+            "text": "中国大陆参加升级礼遇的酒店提供每日一份免费早餐。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "须会员本人预订并入住，适用参与酒店及合资格房价。餐厅未设、房价已含早餐或店方条款例外按官方说明。白金及以上可按条件选择行政酒廊，费尔蒙金尊酒廊有单独资格。"
+          },
+          {
+            "text": "金卡统一行政酒廊准入：官方页未写。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "白金卡",
+        "qualifyNights": 60,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 60 个等级房晚或 14,000 等级积分。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "银卡及以上合格入住有迎宾饮品，会员及登记同住宾客可享，常见形式为应用内电子饮品券。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品类和提供方式随酒店品牌。"
+          },
+          {
+            "text": "大陆参与酒店可安排精英会员楼层。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "视当天房态。"
+          },
+          {
+            "text": "可同时请求提前入住和延迟退房，须提出请求，视空房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一保证时刻官方页未写。"
+          },
+          {
+            "text": "入住时视房态升一级房型，符合条件时可含普通套房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "排除别墅、专有套房、特色套房及总统套房。莱佛士最高普通套房。宜必思、宜必思尚品、Adagio Original/Access/Premium、Jo&Joe、单一房型酒店等不适用。"
+          },
+          {
+            "text": "中国大陆参加升级礼遇的酒店提供每日最多两份免费早餐。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "须会员本人预订并入住，适用参与酒店及合资格房价。餐厅未设、房价已含早餐或店方条款例外按官方说明。白金及以上可按条件选择行政酒廊，费尔蒙金尊酒廊有单独资格。"
+          },
+          {
+            "text": "白金及以上每次入住可免费使用设有且开放的行政酒廊。费尔蒙金尊通常需要更高会籍。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按官方所列酒店。费尔蒙金尊属钻石及以上特权，最多两成人及两儿童。"
+          },
+          {
+            "text": "白金及以上可获得套房升级奖励。按适用酒店和可订房型使用，提前确认。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions-limitless.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "奖励有库存与合格房型限制，每晚按适用条款核销。"
+          }
+        ]
+      },
+      {
+        "name": "钻石卡",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：每自然年 26,000 等级积分。没有公布按单独房晚定级的路径。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "银卡及以上合格入住有迎宾饮品，会员及登记同住宾客可享，常见形式为应用内电子饮品券。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品类和提供方式随酒店品牌。"
+          },
+          {
+            "text": "大陆参与酒店可安排精英会员楼层。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "视当天房态。"
+          },
+          {
+            "text": "可同时请求提前入住和延迟退房，须提出请求，视空房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一保证时刻官方页未写。"
+          },
+          {
+            "text": "入住时视房态升一级房型，符合条件时可含普通套房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "排除别墅、专有套房、特色套房及总统套房。莱佛士最高普通套房。宜必思、宜必思尚品、Adagio Original/Access/Premium、Jo&Joe、单一房型酒店等不适用。"
+          },
+          {
+            "text": "中国大陆参加升级礼遇的酒店提供每日最多两份免费早餐。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "须会员本人预订并入住，适用参与酒店及合资格房价。餐厅未设、房价已含早餐或店方条款例外按官方说明。白金及以上可按条件选择行政酒廊，费尔蒙金尊酒廊有单独资格。"
+          },
+          {
+            "text": "白金及以上每次入住可免费使用设有且开放的行政酒廊。包括符合条件的费尔蒙金尊酒廊。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按官方所列酒店。费尔蒙金尊属钻石及以上特权，最多两成人及两儿童。"
+          },
+          {
+            "text": "白金及以上可获得套房升级奖励。按适用酒店和可订房型使用，提前确认。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions-limitless.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "奖励有库存与合格房型限制，每晚按适用条款核销。"
+          }
+        ]
+      },
+      {
+        "name": "无限会籍（中国大陆权益页称心悦卡）",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：仅限受邀。房晚门槛官方页未写。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions-limitless.html｜2026-11-29〕〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "银卡及以上合格入住有迎宾饮品，会员及登记同住宾客可享，常见形式为应用内电子饮品券。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品类和提供方式随酒店品牌。"
+          },
+          {
+            "text": "大陆参与酒店可安排精英会员楼层。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "视当天房态。"
+          },
+          {
+            "text": "可同时请求提前入住和延迟退房，须提出请求，视空房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "统一保证时刻官方页未写。"
+          },
+          {
+            "text": "入住时视房态升一级房型，符合条件时可含普通套房。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "排除别墅、专有套房、特色套房及总统套房。莱佛士最高普通套房。宜必思、宜必思尚品、Adagio Original/Access/Premium、Jo&Joe、单一房型酒店等不适用。"
+          },
+          {
+            "text": "中国大陆参加升级礼遇的酒店提供每日最多两份免费早餐。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "须会员本人预订并入住，适用参与酒店及合资格房价。餐厅未设、房价已含早餐或店方条款例外按官方说明。白金及以上可按条件选择行政酒廊，费尔蒙金尊酒廊有单独资格。"
+          },
+          {
+            "text": "白金及以上每次入住可免费使用设有且开放的行政酒廊。包括符合条件的费尔蒙金尊酒廊。 〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按官方所列酒店。费尔蒙金尊属钻石及以上特权，最多两成人及两儿童。"
+          },
+          {
+            "text": "白金及以上可获得套房升级奖励。按适用酒店和可订房型使用，提前确认。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions-limitless.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "奖励有库存与合格房型限制，每晚按适用条款核销。"
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": "通过奖励积分按固定价值抵扣部分或全部可抵费用，酒店日期随现金房价变化。参与计划房价可在积分足够时覆盖适用住宿费用。通用积分分类表及连续第五晚免费规则官方页未写。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/use/booking-with-points/index.zh.shtml｜2026-11-29〕",
+      "pointsPlusCash": "预订参与酒店的合资格房价可用积分与认可支付方式组合。官方用积分预订页示例为 1,000 分抵 20 欧元，2,000 分抵 40 欧元。要求预付的特定房价须用认可方式补足。 〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://all.accor.com/loyalty-program/use/booking-with-points/index.zh.shtml｜2026-11-29〕〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕",
+      "other": "中国大陆参与酒店退房抵扣房费或适用现场消费，每 200 分抵 4 欧元，以 200 分递增，不能超过含税账单。部分门店不接受某些餐饮、水疗或日用房抵扣。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕"
+    },
+    "bookingChannels": "中国大陆合格渠道包括官网、官方应用、雅高心悦界微信小程序、预订中心、酒店直订、直连的传统大客户管理公司，及雅高与合作伙伴直营品牌旗舰店中明确标明的雅高心悦界会员专属产品。该商品可依合格住宿规则累积积分和等级房晚，并按等级与活动规则享礼遇。雅高确认与飞猪合作，官方通用页未逐商品写明会员号绑定方式。一般经销商或第三方代理房价不合资格。 〔https://all.accor.com/a/zh/offers/boost-your-points.html｜2026-11-29〕〔https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html｜2026-11-29〕〔https://group.accor.com/en/news-stories/digital-factory-china｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "雅高心悦界会员条款",
+        "url": "https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "雅高心悦界礼遇和等级",
+        "url": "https://all.accor.com/loyalty-program/cards-status-benefits-details/index.zh.shtml",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "雅高心悦界条款及无限会籍",
+        "url": "https://all.accor.com/a/zh/loyalty-program/legal/terms-and-conditions-limitless.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "雅高中国大陆会员礼遇及合资格渠道细则",
+        "url": "https://all.accor.com/a/zh/offers/boost-your-points.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "雅高用奖励积分预订住宿",
+        "url": "https://all.accor.com/loyalty-program/use/booking-with-points/index.zh.shtml",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "雅高中国数字业务及飞猪合作说明",
+        "url": "https://group.accor.com/en/news-stories/digital-factory-china",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "香格里拉会 Shangri-La Circle",
+    "tiers": [
+      {
+        "name": "黄金级",
+        "qualifyNights": 0,
+        "benefits": [
+          {
+            "text": "定级条件：免费基础会籍，无房晚门槛。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "符合儿童餐饮计划时，会员同住的 6 岁及以下儿童每房最多两名可免费享用指定全日制餐厅自助餐。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品牌、餐厅和儿童名额按儿童餐饮条款，成人需按相应资格用餐。"
+          },
+          {
+            "text": "合资格消费每美元 1 点积分。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按各酒店及合格消费规定。"
+          },
+          {
+            "text": "成人会籍免费早餐、贵宾廊、升房、迎宾礼、提前入住与延迟退房的通用承诺：官方页未写。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "翡翠级",
+        "qualifyNights": 20,
+        "benefits": [
+          {
+            "text": "定级条件：会籍年度 20 个合资格间夜或 6,000 等级积分。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "符合儿童餐饮计划时，会员同住的 6 岁及以下儿童每房最多两名可免费享用指定全日制餐厅自助餐。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品牌、餐厅和儿童名额按儿童餐饮条款，成人需按相应资格用餐。"
+          },
+          {
+            "text": "可按要求申请 11:00 提前入住及 16:00 延迟退房，均视供应。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "北京国贸大酒店、杭州香格里拉饭店·水知心居、巴黎、东京、多伦多、温哥华、伦敦香格里拉等按总条款除外。"
+          },
+          {
+            "text": "确认的标准房或贵宾阁房可视到店房态在同类客房中升级。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "仅同一类别，最高至豪华阁或盛贸阁，不含行政套房及以上。须至少提前 72 小时预订，每次住宿最多七晚。北京国贸大酒店、杭州香格里拉饭店·水知心居及条款指定境外酒店除外。"
+          },
+          {
+            "text": "合资格房价或客房奖励住店，每天会员及一名同房同伴可享免费早餐。供应地点为咖啡厅或指定餐厅。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "不含客房送餐。按酒店的咖啡厅、餐厅或贵宾廊供应安排。"
+          },
+          {
+            "text": "参与的香格里拉、嘉里、盛贸酒店可选一项迎宾礼。 JEN 提供会员及同房同伴迎宾饮品，每次入住一次。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "翡翠级可选 10 美元餐饮额度、10 美元洗衣额度或 100 分。钻石级选项按条款及酒店。须合格预订。"
+          },
+          {
+            "text": "合资格消费比黄金级多赚 25% 奖励积分。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "按合格消费。"
+          },
+          {
+            "text": "翡翠级通用贵宾廊准入：官方页未写。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "钻石级",
+        "qualifyNights": 50,
+        "benefits": [
+          {
+            "text": "定级条件：会籍年度 50 个合资格间夜或 15,000 等级积分。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "符合儿童餐饮计划时，会员同住的 6 岁及以下儿童每房最多两名可免费享用指定全日制餐厅自助餐。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品牌、餐厅和儿童名额按儿童餐饮条款，成人需按相应资格用餐。"
+          },
+          {
+            "text": "可按要求申请 08:00 提前入住及 18:00 延迟退房，均视供应。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "北京国贸大酒店、杭州香格里拉饭店·水知心居、巴黎、东京、多伦多、温哥华、伦敦香格里拉等按总条款除外。"
+          },
+          {
+            "text": "确认的标准房或贵宾阁房可视到店房态在同类客房中升级。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "仅同一类别，最高至豪华阁或盛贸阁，不含行政套房及以上。须至少提前 72 小时预订，每次住宿最多七晚。北京国贸大酒店、杭州香格里拉饭店·水知心居及条款指定境外酒店除外。"
+          },
+          {
+            "text": "合资格房价或客房奖励住店，每天会员及一名同房同伴可享免费早餐。供应地点为咖啡厅或贵宾廊。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "不含客房送餐。按酒店的咖啡厅、餐厅或贵宾廊供应安排。"
+          },
+          {
+            "text": "参与的香格里拉、嘉里、盛贸酒店提供当地精致礼品，并可选三项迎宾礼之一。 JEN 提供会员及同房同伴迎宾饮品，每晚一次。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "翡翠级可选 10 美元餐饮额度、10 美元洗衣额度或 100 分。钻石级选项按条款及酒店。须合格预订。"
+          },
+          {
+            "text": "参与酒店的贵宾廊在正常开放时，会员可带一名同房同伴及一名额外宾客。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "依指定贵宾廊和运营时间，超出人数可能收费。"
+          },
+          {
+            "text": "合资格消费比黄金级多赚 50% 奖励积分。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "积分按适用房价和杂费计算。"
+          }
+        ]
+      },
+      {
+        "name": "帝星级",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：最高会籍，仅限受邀。房晚门槛官方页未写。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "符合儿童餐饮计划时，会员同住的 6 岁及以下儿童每房最多两名可免费享用指定全日制餐厅自助餐。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "品牌、餐厅和儿童名额按儿童餐饮条款，成人需按相应资格用餐。"
+          },
+          {
+            "text": "可按要求申请 08:00 提前入住及 18:00 延迟退房，均视供应。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "北京国贸大酒店、杭州香格里拉饭店·水知心居、巴黎、东京、多伦多、温哥华、伦敦香格里拉等按总条款除外。"
+          },
+          {
+            "text": "确认的标准房或贵宾阁房可视到店房态在同类客房中升级。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "仅同一类别，最高至豪华阁或盛贸阁，不含行政套房及以上。须至少提前 72 小时预订，每次住宿最多七晚。北京国贸大酒店、杭州香格里拉饭店·水知心居及条款指定境外酒店除外。"
+          },
+          {
+            "text": "合资格房价或客房奖励住店，每天会员及一名同房同伴可享免费早餐。供应地点为咖啡厅或贵宾廊。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "不含客房送餐。按酒店的咖啡厅、餐厅或贵宾廊供应安排。"
+          },
+          {
+            "text": "参与的香格里拉、嘉里、盛贸酒店提供当地精致礼品，并可选三项迎宾礼之一。 JEN 提供会员及同房同伴迎宾饮品，每晚一次。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "翡翠级可选 10 美元餐饮额度、10 美元洗衣额度或 100 分。钻石级选项按条款及酒店。须合格预订。"
+          },
+          {
+            "text": "参与酒店的贵宾廊在正常开放时，会员可带一名同房同伴及一名额外宾客。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "依指定贵宾廊和运营时间，超出人数可能收费。"
+          },
+          {
+            "text": "合资格消费比黄金级多赚 50% 奖励积分。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "积分按适用房价和杂费计算。"
+          },
+          {
+            "text": "适用钻石级礼遇，并有独立会籍欢迎礼包。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/polaris/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "礼包为接受邀请后提供的会籍礼，不是每次入住礼。额外帝星住店细则须登录专页，公开页未写。"
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": "参与香格里拉、嘉里、JEN 及盛贸酒店提供积分客房奖励，按房价动态计算，兑换值为 15 分抵 1 美元或等值当地货币。官方称无日期禁用，有限库存。应至少提前一天通过官方兑换渠道预订。通用连续第五晚免费官方页未写。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/redeem-points/｜2026-11-29〕",
+      "pointsPlusCash": "现金加积分限参与酒店指定房型的优享价和优享早餐价，至少 500 分，15 分抵 1 美元或等值当地货币。税费和服务费按酒店处理。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/redeem-points/｜2026-11-29〕",
+      "other": "餐饮等即时奖励按 15 分抵 1 美元或等值当地货币，适用参与场所及消费。还可兑换礼品、水疗或转航空里程。通用额外大陆房费抵扣兑换率官方页未写。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕〔https://www.shangri-la.com/cn/corporate/shangrilacircle/redeem-points/｜2026-11-29〕"
+    },
+    "bookingChannels": "以合资格房价通过香格里拉官网、香格里拉会应用、微信小程序、官方订房热线、酒店直订或香格里拉认可的渠道预订。条款点名飞猪、携程等第三方在线平台原则上不合资格，香格里拉另行认可的除外。飞猪旗舰店的现行认可商品、会员号绑定和积分房晚/礼遇执行清单官方页未写。 〔https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "香格里拉会条款与细则",
+        "url": "https://www.shangri-la.com/cn/corporate/shangrilacircle/terms-conditions/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "香格里拉会会员权益",
+        "url": "https://www.shangri-la.com/cn/corporate/shangrilacircle/membership-benefits/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "香格里拉会积分兑换说明",
+        "url": "https://www.shangri-la.com/cn/corporate/shangrilacircle/redeem-points/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "香格里拉帝星级会籍公众入口",
+        "url": "https://www.shangri-la.com/polaris/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "华住会",
+    "tiers": [
+      {
+        "name": "星会员",
+        "qualifyNights": 0,
+        "benefits": [
+          {
+            "text": "定级条件：免费基础会籍，无房晚门槛。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "本人用合资格渠道预订并入住，可延迟至 13:00 退房。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "仅适用支持会员权益的酒店。星程品牌可至 14:00。"
+          },
+          {
+            "text": "本人合格住宿房费可累积 1 倍积分。 〔https://m.huazhu.com/help/membership｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "指定门店及活动规则另列。"
+          },
+          {
+            "text": "会籍默认免费早餐：官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "统一行政酒廊、免费房型或套房升级、统一提前入住时刻及每次迎宾礼：官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "银会员",
+        "qualifyNights": 3,
+        "benefits": [
+          {
+            "text": "定级条件：星会员累计 3 个客历间夜升级，可计入入会前符合条件的历史间夜。官方另列购买途径。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "本人用合资格渠道预订并入住，可延迟至 13:00 退房。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "仅适用支持会员权益的酒店。星程品牌可至 15:00。"
+          },
+          {
+            "text": "本人合格住宿房费可累积 1.5 倍积分。 〔https://m.huazhu.com/help/membership｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "指定门店及活动规则另列。"
+          },
+          {
+            "text": "会籍默认免费早餐：官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "统一行政酒廊、免费房型或套房升级、统一提前入住时刻及每次迎宾礼：官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "玫瑰金会员",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：移动官网权益表在银会员与金会员之间列示。公开升级规则未列间夜门槛。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/mgm/?has_video=true｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "本人用合资格渠道预订并入住，可延迟至 13:00 退房。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "仅适用支持会员权益的酒店。该级星程专属延长时刻官方页未写。"
+          },
+          {
+            "text": "本人合格住宿房费可累积 1.5 倍积分。 〔https://m.huazhu.com/help/membership｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "指定门店及活动规则另列。"
+          },
+          {
+            "text": "会籍默认免费早餐、公开直升路径：官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "统一行政酒廊、免费房型或套房升级、统一提前入住时刻及每次迎宾礼：官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "金会员",
+        "qualifyNights": 5,
+        "benefits": [
+          {
+            "text": "定级条件：银会员在一个会员周期内本人入住满 5 个定级间夜。官方另列购买途径。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "本人用合资格渠道预订并入住，可延迟至 14:00 退房。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "仅适用支持会员权益的酒店。星程品牌可至 16:00。"
+          },
+          {
+            "text": "会员本人预订并入住时，免费早餐一份。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "海友品牌暂不提供。适用带华住会权益标志的酒店，按具体门店说明。"
+          },
+          {
+            "text": "本人合格住宿房费可累积 2 倍积分。 〔https://m.huazhu.com/help/membership｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "指定门店及活动规则另列。"
+          },
+          {
+            "text": "统一行政酒廊、免费房型或套房升级、统一提前入住时刻及每次迎宾礼：官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "铂金会员",
+        "qualifyNights": 20,
+        "benefits": [
+          {
+            "text": "定级条件：金会员在一个会员周期内满 20 个定级间夜，未到店且未取消最多 3 次。官方另列入会 90 天内 15 晚的快速路径。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "本人用合资格渠道预订并入住，可延迟至 14:00 退房。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "仅适用支持会员权益的酒店。星程品牌可至 16:00。"
+          },
+          {
+            "text": "会员本人预订并入住时，免费早餐按房间入住人数最多两份。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "海友品牌暂不提供。适用带华住会权益标志的酒店，按具体门店说明。"
+          },
+          {
+            "text": "本人合格住宿房费可累积 2 倍积分。 〔https://m.huazhu.com/help/membership｜2026-11-29〕",
+            "guaranteed": true,
+            "exceptions": "指定门店及活动规则另列。"
+          },
+          {
+            "text": "统一行政酒廊、免费房型或套房升级、统一提前入住时刻及每次迎宾礼：官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": null,
+      "pointsPlusCash": null,
+      "other": "官方会员说明确认积分可支付房费、兑换商城奖品，也列有雅高积分互换说明。全网统一积分兑免房、分类定价、连住免一晚、积分加现金细则及房费抵扣比例官方页未写。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕"
+    },
+    "bookingChannels": "华住官网、华住会应用、微信等官方渠道预订且本人入住，可据带权益标志的门店规则享积分和房晚，客服中心或酒店上门则按相关规则。代订与第三方订单不可直接认定为本人定级间夜。飞猪华住官方旗舰店是否可绑定账号、积房晚和享待遇，所查公开会籍条款未逐商品写明。 〔https://m.huazhu.com/help/membership｜2026-11-29〕〔https://campaign.huazhu.com/static/2019/privacy-policy/｜2026-11-29〕〔https://hrewards.huazhu.com/｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "华住会员秘籍",
+        "url": "https://m.huazhu.com/help/membership",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "华住会员服务条款及会员权益",
+        "url": "https://campaign.huazhu.com/static/2019/privacy-policy/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "华住会官网会员专属权益",
+        "url": "https://hrewards.huazhu.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "华住会官方赠卡页的玫瑰金会籍说明",
+        "url": "https://campaign.huazhu.com/mgm/?has_video=true",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "亚朵会员",
+    "tiers": [
+      {
+        "name": "注册会员",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：亚朵公开酒店房价标有“注册会员”。等级完整顺序、房晚门槛及升级条件官方帮助页未写。 〔https://wechat.yaduo.com/H5/atourlife/quest_eight.html｜2026-11-29〕〔https://wechat.yaduo.com/atour/hotel/detail?id=1100185｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "统一免费早餐份数、行政酒廊、房型或套房升级、延迟退房、欢迎礼及提前入住：官方页未写。 〔https://wechat.yaduo.com/H5/atourlife/quest_eight.html｜2026-11-29〕〔https://wechat.yaduo.com/atour/hotel/detail?id=1100185｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": "亚朵官方北京中关村苏州桥酒店预订页公开显示带“注册会员9.2折积分兑房”字样的指定房型价项，证明该门店存在积分兑房入口。实际所需积分、是否能全积分兑换及通用定价和连住免晚规则官方页未写。 〔https://wechat.yaduo.com/atour/hotel/detail?id=1100185｜2026-11-29〕〔https://wechat.yaduo.com/H5/atourlife/quest_eight.html｜2026-11-29〕",
+      "pointsPlusCash": null,
+      "other": null
+    },
+    "bookingChannels": "酒店官网/应用和微信有官方预订入口。官方优惠券说明将电子券限于亚朵官网、微信或应用上的会员订单，门店可用会员注册手机号查询会员。各等级酒店礼遇的完整渠道要求、第三方订单或飞猪亚朵旗舰店的会员号绑定、房晚与积分累积，公开帮助页未写。 〔https://wechat.yaduo.com/H5/atourlife/quest_eight.html｜2026-11-29〕〔https://wechat.yaduo.com/H5/atourlife/quest_ten.html｜2026-11-29〕〔https://wechat.yaduo.com/H5/atourlife/coupon_descr.html｜2026-11-29〕〔https://wechat.yaduo.com/atour/hotel/detail?id=1100185｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "亚朵服务中心：会员等级与权益",
+        "url": "https://wechat.yaduo.com/H5/atourlife/quest_eight.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "亚朵服务中心：门店查询会员信息",
+        "url": "https://wechat.yaduo.com/H5/atourlife/quest_ten.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "亚朵电子优惠券公开说明",
+        "url": "https://wechat.yaduo.com/H5/atourlife/coupon_descr.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "亚朵官方北京中关村苏州桥门店预订页",
+        "url": "https://wechat.yaduo.com/atour/hotel/detail?id=1100185",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "飞猪会员",
+    "tiers": [
+      {
+        "name": "F1",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：公开平台文件可核实 F1 等级名称。现行定级里程数字、额外条件及是否以酒店间夜直升，官方页未写；2021 年只覆盖 F1–F4 的规则公告不用于现行定级。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://seller.fliggy.com/ruleDiff/customer/#/detail?id=11003466｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "该级跨酒店通用早餐、行政酒廊、房型或套房升级、延迟退房、迎宾礼与提前入住：官方页未写。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "酒店商品可面向指定飞猪会员等级提供会员价，接入的品牌可按映射规则提供酒店会籍或商品权益。 〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=118698&docType=1&source=search&treeId=702｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "针对等级及其是否在售、参与品牌、具体房型和价格计划，以商品及合作活动条款为准。"
+          }
+        ]
+      },
+      {
+        "name": "F2",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：公开平台文件可核实 F2 等级名称。现行定级里程数字、额外条件及是否以酒店间夜直升，官方页未写；2021 年只覆盖 F1–F4 的规则公告不用于现行定级。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://seller.fliggy.com/ruleDiff/customer/#/detail?id=11003466｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "该级跨酒店通用早餐、行政酒廊、房型或套房升级、延迟退房、迎宾礼与提前入住：官方页未写。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "酒店商品可面向指定飞猪会员等级提供会员价，接入的品牌可按映射规则提供酒店会籍或商品权益。 〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=118698&docType=1&source=search&treeId=702｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "针对等级及其是否在售、参与品牌、具体房型和价格计划，以商品及合作活动条款为准。"
+          }
+        ]
+      },
+      {
+        "name": "F3",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：公开平台文件可核实 F3 等级名称。现行定级里程数字、额外条件及是否以酒店间夜直升，官方页未写；2021 年只覆盖 F1–F4 的规则公告不用于现行定级。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://seller.fliggy.com/ruleDiff/customer/#/detail?id=11003466｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "该级跨酒店通用早餐、行政酒廊、房型或套房升级、延迟退房、迎宾礼与提前入住：官方页未写。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "酒店商品可面向指定飞猪会员等级提供会员价，接入的品牌可按映射规则提供酒店会籍或商品权益。 〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=118698&docType=1&source=search&treeId=702｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "针对等级及其是否在售、参与品牌、具体房型和价格计划，以商品及合作活动条款为准。"
+          }
+        ]
+      },
+      {
+        "name": "F4",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：公开平台文件可核实 F4 等级名称。现行定级里程数字、额外条件及是否以酒店间夜直升，官方页未写；2021 年只覆盖 F1–F4 的规则公告不用于现行定级。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://seller.fliggy.com/ruleDiff/customer/#/detail?id=11003466｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "该级跨酒店通用早餐、行政酒廊、房型或套房升级、延迟退房、迎宾礼与提前入住：官方页未写。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "酒店商品可面向指定飞猪会员等级提供会员价，接入的品牌可按映射规则提供酒店会籍或商品权益。 〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=118698&docType=1&source=search&treeId=702｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "针对等级及其是否在售、参与品牌、具体房型和价格计划，以商品及合作活动条款为准。"
+          }
+        ]
+      },
+      {
+        "name": "F5",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：公开平台文件可核实 F5 等级名称。现行定级里程数字、额外条件及是否以酒店间夜直升，官方页未写；2021 年只覆盖 F1–F4 的规则公告不用于现行定级。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://seller.fliggy.com/ruleDiff/customer/#/detail?id=11003466｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "该级跨酒店通用早餐、行政酒廊、房型或套房升级、延迟退房、迎宾礼与提前入住：官方页未写。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "酒店商品可面向指定飞猪会员等级提供会员价，接入的品牌可按映射规则提供酒店会籍或商品权益。 〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=118698&docType=1&source=search&treeId=702｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "针对等级及其是否在售、参与品牌、具体房型和价格计划，以商品及合作活动条款为准。"
+          }
+        ]
+      },
+      {
+        "name": "F6",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：公开平台文件可核实 F6 等级名称。现行定级里程数字、额外条件及是否以酒店间夜直升，官方页未写；2021 年只覆盖 F1–F4 的规则公告不用于现行定级。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://seller.fliggy.com/ruleDiff/customer/#/detail?id=11003466｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "该级跨酒店通用早餐、行政酒廊、房型或套房升级、延迟退房、迎宾礼与提前入住：官方页未写。 〔https://open.fliggy.com/docs/api.htm?apiId=73316｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "酒店商品可面向指定飞猪会员等级提供会员价，接入的品牌可按映射规则提供酒店会籍或商品权益。 〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=118698&docType=1&source=search&treeId=702｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "针对等级及其是否在售、参与品牌、具体房型和价格计划，以商品及合作活动条款为准。"
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": null,
+      "pointsPlusCash": null,
+      "other": "飞猪公开帮助页将现行里程说明指向飞猪应用的会员中心。2021 年公告说明当时里程可换超级红包或合作酒店积分。现行抵扣房费比例、全积分免房、积分加现金和各级在用权益细则官方页未写。 〔https://service.alitrip.com/HelpCenterDetail.htm?childcategoryId=1000121443&id=1061087027&parentCategoryId=1000029286｜2026-11-29〕〔https://seller.fliggy.com/ruleDiff/customer/#/detail?id=11003466｜2026-11-29〕"
+    },
+    "bookingChannels": "合作酒店接入后，飞猪用于会员下单的绑定流程可匹配品牌会员号。酒店与飞猪需约定价格、权益和积分政策，并按商品与价格计划执行。品牌旗店、普通代理及不同价项分别核对；仅能绑定会员号的证据无法推出积分、定级房晚和所有住店礼遇。 〔https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235｜2026-11-29〕〔https://open.fliggy.com/docs/doc.htm?articleId=118698&docType=1&source=search&treeId=702｜2026-11-29〕〔https://open.fliggy.com/docs/api.htm?apiId=72389｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "飞猪开放平台酒店会员信息字段说明",
+        "url": "https://open.fliggy.com/docs/api.htm?apiId=73316",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "飞猪酒店会员对接与绑定说明",
+        "url": "https://open.fliggy.com/docs/doc.htm?articleId=104375&docType=1&treeId=235",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "飞猪酒店会员互通合作条件",
+        "url": "https://open.fliggy.com/docs/doc.htm?articleId=118698&docType=1&source=search&treeId=702",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "飞猪酒店价格计划的会员价标签说明",
+        "url": "https://open.fliggy.com/docs/api.htm?apiId=72389",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "飞猪服务中心里程入口说明",
+        "url": "https://service.alitrip.com/HelpCenterDetail.htm?childcategoryId=1000121443&id=1061087027&parentCategoryId=1000029286",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "飞猪 2021 年会员与里程规则变更公告",
+        "url": "https://seller.fliggy.com/ruleDiff/customer/#/detail?id=11003466",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "program": "淘宝 88VIP",
+    "tiers": [
+      {
+        "name": "88VIP 年卡（生活卡、购物卡、全能卡）",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：按交易与开通条件及对应收费标准提供。三种卡为权益组合。房晚门槛官方页未写。 〔https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html｜2026-11-29〕〔https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "淘宝协议允许合作权益随卡种、账户和活动变化，具体酒店礼遇从会员中心及合作方条款核对。 〔https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html｜2026-11-29〕〔https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "88VIP 身份本身没有公开的全酒店入住保证。"
+          },
+          {
+            "text": "全平台通用免费早餐、行政酒廊、升房、延迟退房、迎宾礼和提前入住：官方页未写。 〔https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html｜2026-11-29〕〔https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      },
+      {
+        "name": "88VIP 购物月卡",
+        "qualifyNights": null,
+        "benefits": [
+          {
+            "text": "定级条件：购物月卡邀请试点，属于不同产品期限。房晚门槛官方页未写。 〔https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html｜2026-11-29〕〔https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          },
+          {
+            "text": "淘宝协议允许合作权益随卡种、账户和活动变化，具体酒店礼遇从会员中心及合作方条款核对。 〔https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html｜2026-11-29〕〔https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "88VIP 身份本身没有公开的全酒店入住保证。"
+          },
+          {
+            "text": "对符合资格、可享万豪金卡或希尔顿一住升金等权益的用户，首次开卡后 365 天内仅一次申领机会。 〔https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": "官方按可享权益者表述，具体资格、会籍升级及订单范围按会员中心和合作方规则。"
+          },
+          {
+            "text": "全平台通用免费早餐、行政酒廊、升房、延迟退房、迎宾礼和提前入住：官方页未写。 〔https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html｜2026-11-29〕〔https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7｜2026-11-29〕",
+            "guaranteed": false,
+            "exceptions": null
+          }
+        ]
+      }
+    ],
+    "points": {
+      "freeNight": null,
+      "pointsPlusCash": null,
+      "other": null
+    },
+    "bookingChannels": "从淘宝应用会员中心核对适用的飞猪或酒店联名权益及资格，以对应飞猪商品或酒店官方规则预订。联名礼遇由合作方提供，适用开通账号或绑定账户。购物折扣不构成通用酒店折扣。88VIP 的酒店积分兑换、积分加现金/抵账及固定订房折扣，公开协议未写。 〔https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html｜2026-11-29〕〔https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7｜2026-11-29〕",
+    "sources": [
+      {
+        "title": "淘宝88VIP会员服务协议",
+        "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_tmall/suit_bu1_tmall201903151049_99115.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "title": "天猫88VIP新版权益规则",
+        "url": "https://pages.tmall.com/wow/z/member-club/default/89RZJ2IFLT7",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  }
+]

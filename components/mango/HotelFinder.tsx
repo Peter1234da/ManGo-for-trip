@@ -8,6 +8,8 @@ import { LocateError, locateCity } from './travel/locate';
 
 type Package = { title: string; price: number | null; link: string };
 type Hotel = { id: string; name: string; category: string; district: string; priceLabel: string; rating: number | null; review: string; photos: string[]; link: string; reason?: string; package?: Package | null };
+/** 第一轮挑出的一家：定位、理由、真实短处、两条提醒（装修年份、周六溢价）。点「就住这家」时整张带回给团团。 */
+export type StayHotel = Hotel & { slot?: string; downside?: string; warnings?: { kind: string; text: string }[]; cost?: number | null; lng?: number; lat?: number; brand?: string; renovated?: string; city?: string; address?: string };
 type Profile = { stay: string; play: string; eat: string; avoid: string; deal: string; sources: { title: string; url: string }[] };
 
 const CITY_KEY = 'mango-explore-city-v1';
@@ -27,13 +29,13 @@ function checkInDays(): [string, Date][] {
  * 首页 Staycation 模式里「帮我挑几家好酒店」打开的面板：城市、入住、预算、心情 → 团团从飞猪挑三家 → 酒店详情 →
  * 就住这家，交给团团排。挑好以后关掉面板，把要说的话发给团团。
  */
-export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string) => void; onClose: () => void }) {
+export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string, choice?: StayHotel) => void; onClose: () => void }) {
   const travel = useTravel();
   const [city, setCity] = useState(() => { try { return localStorage.getItem(CITY_KEY) || ''; } catch { return ''; } });
   const [mood, setMood] = useState(''), [budget, setBudget] = useState<number | null>(1500);
   const days = checkInDays();
   const [dayIndex, setDayIndex] = useState(days.length > 1 ? 1 : 0), [nights, setNights] = useState(1);
-  const [picks, setPicks] = useState<Hotel[] | null>(null), [others, setOthers] = useState<Hotel[]>([]), [more, setMore] = useState(false);
+  const [picks, setPicks] = useState<StayHotel[] | null>(null), [others, setOthers] = useState<Hotel[]>([]), [more, setMore] = useState(false);
   const [open, setOpen] = useState<Hotel | null>(null);
   const [loading, setLoading] = useState(false), [locating, setLocating] = useState(false), [note, setNote] = useState('');
   const checkIn = days[Math.min(dayIndex, days.length - 1)][1];
@@ -46,7 +48,7 @@ export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string) => void;
     try { localStorage.setItem(CITY_KEY, name); } catch { /* 记不住就下次再输 */ }
     try {
       const params = new URLSearchParams({ city: name, checkIn: iso(checkIn), checkOut: iso(checkOut), ...(budget ? { budget: String(budget) } : {}), ...(mood ? { mood } : {}) });
-      const data = await travel.request<{ places: Hotel[]; picks: Hotel[] }>(`/api/staycation/hotels?${params}`);
+      const data = await travel.request<{ places: Hotel[]; picks: StayHotel[] }>(`/api/staycation/hotels?${params}`);
       setPicks(data.picks); setOthers(data.places.filter(place => !data.picks.some(pick => pick.id === place.id)));
       if (!data.picks.length) setNote('这个预算里飞猪没找到合适的，放宽一点预算试试。');
     } catch (error) { setPicks(null); setNote((error as Error).message); }
@@ -58,14 +60,13 @@ export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string) => void;
     catch (error) { setNote(error instanceof LocateError ? error.message.replace('直接告诉团团从哪出发就好', '手动输入城市就好') : '暂时定位不到，手动输入城市就好。'); }
     finally { setLocating(false); }
   };
-  const ask = (hotel: Hotel | null) => {
+  const ask = (hotel: StayHotel | null) => {
     onClose();
     const stay = `${md(checkIn)}入住，${nights + 1}天${nights}晚`;
     const money = budget ? `，预算每晚${budget}以内` : '';
     const feel = mood ? `，这次想${mood}` : '';
-    onAsk(hotel
-      ? `想在${name}住一晚好酒店，就住「${hotel.name}」，${stay}${money}${feel}，围绕酒店帮我排一下这趟微度假。`
-      : `想在${name}住一晚好酒店，${stay}${money}${feel}，帮我挑一家，围绕酒店排一下这趟微度假。`);
+    if (hotel) onAsk(`想在${name}住一晚好酒店，就住「${hotel.name}」，${stay}${money}${feel}，围绕酒店帮我排一下这趟 Staycation。`, { ...hotel, city: name });
+    else onAsk(`想在${name}住一晚好酒店，${stay}${money}${feel}，帮我挑一家，围绕酒店排一下这趟 Staycation。`);
   };
 
   return <Sheet label="帮我挑几家好酒店" top={56} onClose={onClose} head={<><SheetClose /><span className="mg-sheet__title">帮我挑几家好酒店</span></>}>
@@ -83,15 +84,7 @@ export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string) => void;
       </div>
       {picks && picks.length > 0 && <div className="mg-stay__results">
         <div className="mg-home__label-row"><h2 className="mg-home__label">团团挑的 {picks.length} 家</h2>{others.length > 0 && <button type="button" className="mg-home__more mg-stay__more mg-press" onClick={() => setMore(!more)}>{more ? '收起' : `还有 ${others.length} 家`}</button>}</div>
-        <div className="mg-stay__picks">{picks.map((hotel, i) => <button type="button" key={hotel.id} className="mg-stay__pick mg-press" onClick={() => setOpen(hotel)}>
-          {hotel.photos[0] ? <img src={hotel.photos[0]} alt="" loading="lazy" /> : <span className="mg-stay__photo-plain" aria-hidden="true"><Icon name="map" size={22} /></span>}
-          <span className="mg-stay__pick-body">
-            <b className="mg-stay__hotel-name">{i === 0 && <em>最合这次</em>}{hotel.name}</b>
-            <span className="mg-stay__meta mg-ellipsis">{[hotel.category, hotel.district].filter(Boolean).join(' · ')}</span>
-            {hotel.reason && <span className="mg-stay__reason">{hotel.reason}</span>}
-            <span className="mg-stay__price-row">{hotel.package && <span className="mg-stay__pkg mg-ellipsis">有套餐</span>}{hotel.priceLabel && <span className="mg-stay__price">{hotel.priceLabel}<small> / 晚</small></span>}</span>
-          </span>
-        </button>)}</div>
+        <StayPicks picks={picks} city={name} onPlan={hotel => ask(hotel)} />
         {more && <div className="mg-home__shelf mg-stay__shelf" role="group" aria-label="更多酒店">{others.map(hotel => <button type="button" key={hotel.id} className="mg-stay__hotel mg-press" onClick={() => setOpen(hotel)}>
           {hotel.photos[0] ? <img src={hotel.photos[0]} alt="" loading="lazy" /> : <span className="mg-stay__photo-plain" aria-hidden="true"><Icon name="map" size={22} /></span>}
           <span className="mg-stay__hotel-body"><b className="mg-stay__hotel-name">{hotel.name}</b><span className="mg-ellipsis">{[hotel.category, hotel.district].filter(Boolean).join(' · ')}</span>{hotel.priceLabel && <span className="mg-stay__price">{hotel.priceLabel}<small> / 晚</small></span>}</span>
@@ -105,8 +98,28 @@ export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string) => void;
   </Sheet>;
 }
 
+/** 团团挑的几家：卡片上写定位、理由、要注意的地方和提醒；点开是详情，「就住这家」交给 onPlan。首页面板和对话里共用。 */
+export function StayPicks({ picks, city, onPlan, disabled = false }: { picks: StayHotel[]; city: string; onPlan: (hotel: StayHotel) => void; disabled?: boolean }) {
+  const [open, setOpen] = useState<StayHotel | null>(null);
+  return <>
+    <div className="mg-stay__picks">{picks.map((hotel, i) => <button type="button" key={hotel.id} className="mg-stay__pick mg-press" onClick={() => setOpen(hotel)}>
+      {hotel.photos[0] ? <img src={hotel.photos[0]} alt="" loading="lazy" /> : <span className="mg-stay__photo-plain" aria-hidden="true"><Icon name="map" size={22} /></span>}
+      <span className="mg-stay__pick-body">
+        <b className="mg-stay__hotel-name">{(hotel.slot || i === 0) && <em>{hotel.slot || '最合这次'}</em>}{hotel.name}</b>
+        <span className="mg-stay__meta mg-ellipsis">{[hotel.category, hotel.district].filter(Boolean).join(' · ')}</span>
+        {hotel.reason && <span className="mg-stay__reason">{hotel.reason}</span>}
+        {hotel.downside && <span className="mg-stay__downside">要注意：{hotel.downside}</span>}
+        {hotel.warnings?.map(warning => <span key={warning.kind} className="mg-stay__warn">{warning.text}</span>)}
+        <span className="mg-stay__price-row">{hotel.package && <span className="mg-stay__pkg mg-ellipsis">有套餐</span>}{hotel.priceLabel && <span className="mg-stay__price">{hotel.priceLabel}<small> / 晚</small></span>}</span>
+      </span>
+    </button>)}</div>
+    {/* 详情抽屉挂到屏幕层，才能盖住整页（外面可能还有一层面板）。 */}
+    {open && typeof document !== 'undefined' && createPortal(<HotelSheet hotel={open} city={city} disabled={disabled} onClose={() => setOpen(null)} onPlan={() => { setOpen(null); onPlan(open); }} />, document.querySelector('.mg-screen') || document.body)}
+  </>;
+}
+
 /** 酒店详情：住、玩、吃、避坑（来自网页原文，团团整理），套餐值不值，去飞猪或交给团团排。 */
-function HotelSheet({ hotel, city, onClose, onPlan }: { hotel: Hotel; city: string; onClose: () => void; onPlan: () => void }) {
+function HotelSheet({ hotel, city, onClose, onPlan, disabled = false }: { hotel: Hotel; city: string; onClose: () => void; onPlan: () => void; disabled?: boolean }) {
   const travel = useTravel();
   const [profile, setProfile] = useState<Profile | null>(null), [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -118,7 +131,7 @@ function HotelSheet({ hotel, city, onClose, onPlan }: { hotel: Hotel; city: stri
   }, [hotel.name, city]);
   const rows: [string, string][] = profile ? ([['住', profile.stay], ['玩', profile.play], ['吃', profile.eat], ['避坑', profile.avoid]] as [string, string][]).filter(([, text]) => text) : [];
   return <Sheet label={hotel.name} top={56} onClose={onClose} head={<><SheetClose /><span className="mg-sheet__title mg-ellipsis">{hotel.name}</span></>}
-    footer={<div className="mg-sheet__foot">{hotel.link && <a className="mg-btn mg-btn--soft mg-press" href={hotel.link} target="_blank" rel="noreferrer"><Icon name="external" size={16} />去飞猪看</a>}<SheetAction variant="primary" onAction={onPlan}>就住这家，帮我排</SheetAction></div>}>
+    footer={<div className="mg-sheet__foot">{hotel.link && <a className="mg-btn mg-btn--soft mg-press" href={hotel.link} target="_blank" rel="noreferrer"><Icon name="external" size={16} />去飞猪看</a>}<SheetAction variant="primary" disabled={disabled} onAction={onPlan}>就住这家，帮我排</SheetAction></div>}>
     <div className="mg-staysheet">
       {hotel.photos[0] && <img className="mg-staysheet__photo" src={hotel.photos[0]} alt="" />}
       <p className="mg-staysheet__meta">{[hotel.category, hotel.district, hotel.priceLabel && `飞猪查询时 ${hotel.priceLabel}/晚`].filter(Boolean).join(' · ')}</p>

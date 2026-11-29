@@ -30,11 +30,11 @@ async function call(path, options = {}) {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 /** 发一句话，等这一轮做完，返回结果和耗时。 */
-async function ask(text, history, draft, tripMode) {
+async function ask(text, history, draft, tripMode, stayChoice = null) {
   const started = Date.now();
   const job = await call('/api/agent/chat', { method: 'POST', body: JSON.stringify({
     input: text, messageId: randomUUID(), images: [], messages: history,
-    context: { tripMode, proposalContractVersion: 1, trip: null, draft, candidateCards: [], recentEvidence: [], selectedDestination: draft ? { city: draft.city, cityName: draft.cityName } : null, lastEvents: [] },
+    context: { tripMode, proposalContractVersion: 1, trip: null, draft, candidateCards: [], recentEvidence: [], selectedDestination: draft ? { city: draft.city, cityName: draft.cityName } : null, lastEvents: [], ...(stayChoice ? { stayChoice } : {}) },
   }) });
   for (;;) {
     const state = await call(`/api/agent/jobs/${job.id}`);
@@ -49,11 +49,14 @@ async function ask(text, history, draft, tripMode) {
 
 async function runCase(testCase) {
   const history = [], turns = [];
-  let draft = null, tripMode = testCase.tripMode;
-  for (const text of testCase.turns) {
+  let draft = null, tripMode = testCase.tripMode, picks = [];
+  for (const step of testCase.turns) {
+    // 「@pick」= 在第一轮的酒店卡片上点第一家「就住这家」，和页面上一样把这家带给团团。
+    const choice = step === '@pick' ? picks[0] || null : null;
+    const text = choice ? `就住「${choice.name}」，帮我排这趟 Staycation。` : step;
     let turn;
     for (let attempt = 0; ; attempt++) {
-      try { turn = await ask(text, history, draft, tripMode); break; }
+      try { turn = await ask(text, history, draft, tripMode, choice); break; }
       catch (error) { if (error.status === 429 && attempt < 4) { await sleep(20000); continue; } turn = { status: 'error', error: error.message, result: null, ms: 0 }; break; }
     }
     turns.push({ input: text, ...turn });
@@ -61,6 +64,7 @@ async function runCase(testCase) {
     if (turn.result?.reply) history.push({ id: randomUUID(), role: 'agent', text: turn.result.reply });
     if (turn.result?.tripMode) tripMode = turn.result.tripMode;
     if (turn.result?.proposal) draft = turn.result.proposal;
+    if (turn.result?.stayPicks?.length) picks = turn.result.stayPicks;
     if (turn.status !== 'completed') break;
   }
   return score(testCase, { id: testCase.id, title: testCase.title, kind: testCase.kind, turns });
@@ -73,7 +77,7 @@ function score(testCase, result) {
   const last = turns.at(-1)?.result || {};
   const failed = turns.filter(t => t.status !== 'completed');
   const checks = [{ id: 'turns', label: '每一轮都正常完成', pass: failed.length === 0, detail: failed.map(t => `「${t.input.slice(0, 12)}」${t.error || t.status}`).join('；') },
-    ...checkCase(testCase, { ...last, proposal: last.proposal || draft }).filter(c => !(failed.length && c.id === 'replied'))];
+    ...checkCase(testCase, { ...last, proposal: last.proposal || draft }, turns).filter(c => !(failed.length && c.id === 'replied'))];
   return { ...result, turns, checks };
 }
 

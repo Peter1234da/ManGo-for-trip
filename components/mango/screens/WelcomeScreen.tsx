@@ -4,27 +4,29 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { useRouter } from 'next/navigation';
 import { Button, MangoBot, Screen, type MangoBotHandle } from '@/components/mango';
 import { loginReturnPath, useTravel } from '../travel/TravelProvider';
-import { ONBOARDING_GROUPS } from '../../../lib/mango/onboarding.mjs';
+import { ONBOARDING_GROUPS, LOYALTY_BRANDS } from '../../../lib/mango/onboarding.mjs';
 
 type Group = keyof typeof ONBOARDING_GROUPS;
 type Answers = Partial<Record<Group, string[]>>;
 type Part = { group: Group; prompt?: string };
 
-// One question per screen in 团团's own voice; the last screen is a free note that goes to 团团 as a chat message.
+// One question per screen in 团团's own voice (酒店会员 can take several); the last screen is a free note that goes to 团团 as a chat message.
 const SCREENS: { title: string; parts: Part[] }[] = [
   { title: '平时出去玩，一般跟谁一块儿？', parts: [{ group: 'companions' }] },
   { title: '花钱这块，你一般是哪种？', parts: [{ group: 'budgetLevel' }, { group: 'splurge', prompt: '愿意在哪儿多花点？可以多选' }] },
   { title: '住宿，一般住哪一档？', parts: [{ group: 'accommodation' }] },
+  { title: '有哪家的会员吗？', parts: [{ group: 'loyalty', prompt: '点品牌再选等级，团团排酒店时帮你把权益用上；没有就直接下一步' }] },
   { title: '吃的玩的，也跟我说说', parts: [] },
 ];
 const LAST = SCREENS.length - 1;
 /** Columns per question: two across, so the tiles stay close to square; the four splurges share one row. */
-const COLUMNS: Partial<Record<Group, number>> = { companions: 2, budgetLevel: 2, splurge: 4, accommodation: 2 };
+const COLUMNS: Partial<Record<Group, number>> = { companions: 2, budgetLevel: 2, splurge: 4, accommodation: 2, loyalty: 2 };
 const ICONS: Record<Group, Record<string, string>> = {
   companions: { solo: '🎒', couple: '💑', family: '🏡', kids: '🧒', elders: '👵', friends: '🙌' },
   budgetLevel: { shoestring: '🧮', value: '👍', comfort: '🛋️', lavish: '✨' },
   splurge: { stay: '🛏️', food: '🍜', fun: '🎡', transport: '🚄' },
   accommodation: { budget: '🏠', comfort: '🏨', upscale: '🌟', luxury: '👑' },
+  loyalty: {},
 };
 
 function Options({ group, picked, onToggle }: { group: Group; picked: string[]; onToggle: (id: string) => void }) {
@@ -42,8 +44,35 @@ function Options({ group, picked, onToggle }: { group: Group; picked: string[]; 
   </div>;
 }
 
+/** 会员：先列品牌，点一下卡片翻过来选等级；选好翻回正面显示等级。再点已选的那档或「没有」就取消。 */
+function LoyaltyOptions({ picked, onPick }: { picked: string[]; onPick: (brand: string, id: string | null) => void }) {
+  const [open, setOpen] = useState<string | null>(null);
+  return <div className="mg-welcome__options" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', flexGrow: Math.ceil(LOYALTY_BRANDS.length / 2) }}>
+    {LOYALTY_BRANDS.map((brand, index) => {
+      const chosen = picked.find(id => id.startsWith(`${brand.id}_`)) || null;
+      const tier = chosen ? brand.tiers[Number(chosen.slice(brand.id.length + 1))]?.[0] : '';
+      const flipped = open === brand.id;
+      const pick = (id: string | null) => { onPick(brand.id, id); setOpen(null); };
+      return <div key={brand.id} className={`mg-welcome__flip${flipped ? ' is-open' : ''}`} style={{ '--i': index } as CSSProperties}>
+        <button type="button" className={`mg-welcome__option mg-welcome__face mg-press${chosen ? ' is-on' : ''}`} aria-pressed={!!chosen} aria-expanded={flipped}
+          aria-hidden={flipped} tabIndex={flipped ? -1 : 0} onClick={() => setOpen(brand.id)}>
+          <b>{brand.name}</b>{tier && <small>{tier}</small>}
+        </button>
+        <div className="mg-welcome__option mg-welcome__face mg-welcome__tiers" role="group" aria-label={`${brand.name}的等级`} aria-hidden={!flipped}>
+          <span className="mg-welcome__tiers-name" aria-hidden="true">{brand.name}</span>
+          {brand.tiers.map(([short], i) => {
+            const id = `${brand.id}_${i}`;
+            return <button type="button" key={id} tabIndex={flipped ? 0 : -1} aria-pressed={chosen === id} className={`mg-welcome__tier mg-press${chosen === id ? ' is-on' : ''}`} onClick={() => pick(chosen === id ? null : id)}>{short}</button>;
+          })}
+          <button type="button" tabIndex={flipped ? 0 : -1} className="mg-welcome__tier mg-welcome__tier--none mg-press" onClick={() => pick(null)}>没有</button>
+        </div>
+      </div>;
+    })}
+  </div>;
+}
+
 /**
- * First run, before home: three screens of taps and one note that seed the profile. A mango-coloured block on top
+ * First run, before home: four screens of taps and one note that seed the profile. A mango-coloured block on top
  * holds the question and 团团; the options fill the sheet below, so nothing leaves a blank half-screen. Moving on
  * slides the new question in from the right, 上一题 from the left. 以后再说 leaves straight away. Taps are saved as
  * option ids; anything typed goes to 团团 as a chat message, and he decides what to remember.
@@ -115,7 +144,9 @@ export function WelcomeScreen() {
     <div key={step} className="mg-welcome__panel" data-dir={direction}>
       {screen.parts.map(part => <section key={part.group} className="mg-welcome__part" style={{ flexGrow: Math.ceil(Object.keys(ONBOARDING_GROUPS[part.group].options).length / (COLUMNS[part.group] || 2)) }}>
         {part.prompt && <p className="mg-welcome__prompt">{part.prompt}</p>}
-        <Options group={part.group} picked={draft[part.group] || []} onToggle={id => toggle(part.group, id)}/>
+        {part.group === 'loyalty'
+          ? <LoyaltyOptions picked={draft.loyalty || []} onPick={(brand, id) => setDraft(current => ({ ...current, loyalty: [...(current.loyalty || []).filter(value => !value.startsWith(`${brand}_`)), ...(id ? [id] : [])] }))}/>
+          : <Options group={part.group} picked={draft[part.group] || []} onToggle={id => toggle(part.group, id)}/>}
       </section>)}
       {step === LAST && <textarea className="mg-welcome__note" maxLength={300} placeholder="爱吃的、不爱吃的、喜欢干什么...都可以告诉我哦！"
         aria-label="想让团团知道的" value={note} onChange={event => setNote(event.target.value)}/>}

@@ -856,6 +856,18 @@ p.mg-send-note { align-self: stretch; max-width: none; text-align: left; cursor:
 .mg-welcome__ask[data-dir="back"], .mg-welcome__panel[data-dir="back"] { animation: mg-welcome-from-left 420ms var(--mg-ease-out) both; }
 .mg-welcome__option { animation: mg-welcome-rise 460ms var(--mg-ease-out) both; animation-delay: calc(var(--i, 0) * 35ms + 60ms); }
 @media (prefers-reduced-motion: reduce) { .mg-welcome__ask, .mg-welcome__panel, .mg-welcome__option { animation: none; } }
+/* 会员题：品牌卡点一下翻到背面选等级。 */
+.mg-welcome__flip { position: relative; min-width: 0; perspective: 900px; animation: mg-welcome-rise 460ms var(--mg-ease-out) both; animation-delay: calc(var(--i, 0) * 35ms + 60ms); }
+.mg-welcome__face { position: absolute; inset: 0; animation: none; backface-visibility: hidden; -webkit-backface-visibility: hidden; transition: transform 460ms var(--mg-ease-out), border-color var(--mg-dur-base), background var(--mg-dur-base); }
+.mg-welcome__flip.is-open > .mg-welcome__face:first-child { transform: rotateY(180deg); }
+.mg-welcome__tiers { transform: rotateY(-180deg); flex-direction: row; flex-wrap: wrap; align-content: center; justify-content: center; gap: 5px; padding: 6px; cursor: default; border-color: var(--mg-mango); }
+.mg-welcome__flip.is-open > .mg-welcome__tiers { transform: rotateY(0); }
+.mg-welcome__tiers-name { flex-basis: 100%; font-size: 12px; line-height: 16px; font-weight: 600; color: var(--mg-ink-muted); text-align: center; }
+.mg-welcome__tier { appearance: none; border: 0; font: inherit; font-size: 13px; line-height: 18px; font-weight: 600; padding: 4px 8px; border-radius: var(--mg-radius-pill); background: var(--mg-surface); color: var(--mg-ink); cursor: pointer; }
+.mg-welcome__tier.is-on { background: var(--mg-accent); color: var(--mg-on-accent); }
+.mg-welcome__tier--none { background: none; color: var(--mg-ink-muted); font-weight: 400; }
+@media (prefers-reduced-motion: reduce) { .mg-welcome__flip { animation: none; } .mg-welcome__face { transition: none; } }
+
 @media (min-width: 768px) {
   .mg-welcome__hero, .mg-welcome__panel, .mg-welcome__foot { width: 100%; max-width: 560px; margin-inline: auto; }
 }
@@ -1137,6 +1149,27 @@ textarea.mg-input { resize: vertical; min-height: 84px; }
 .mg-stay__hotel-name em { font-style: normal; font-size: 11px; font-weight: 600; padding: 1px 7px; margin-right: 6px; border-radius: var(--mg-radius-pill); background: var(--mg-mango-cream); color: var(--mg-mango-deep); vertical-align: 2px; }
 .mg-stay__meta { font-size: 12px; line-height: 16px; color: var(--mg-ink-muted); }
 .mg-stay__reason { font-size: 13px; line-height: 19px; color: var(--mg-ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mg-stay__downside { font-size: 12px; line-height: 17px; color: var(--mg-ink-muted); }
+.mg-stay__warn { font-size: 12px; line-height: 17px; color: var(--mg-mango-deep); }
+.mg-stay__warn::before { content: '※ '; }
+.mg-thread .mg-stay__picks { margin: 0; width: 100%; max-width: 520px; }
+/* Staycation 缺日期时的填表卡：月历点入住日，滚轮选住几晚。 */
+.mg-stay-dates { width: 100%; max-width: 360px; display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: var(--mg-radius-card); background: var(--mg-surface); box-shadow: var(--mg-shadow-soft); color: var(--mg-ink); }
+.mg-stay-dates__head { display: flex; align-items: center; justify-content: space-between; font-size: 15px; }
+.mg-stay-dates__next svg { transform: scaleX(-1); }
+.mg-stay-dates__head button:disabled { opacity: .3; }
+.mg-stay-dates__grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; text-align: center; }
+.mg-stay-dates__dow { font-size: 11.5px; line-height: 24px; color: var(--mg-ink-subtle); }
+.mg-stay-dates__day { appearance: none; border: 0; font: inherit; font-size: 14px; aspect-ratio: 1; min-height: 36px; border-radius: 50%; background: none; color: var(--mg-ink); cursor: pointer; }
+.mg-stay-dates__day:disabled { color: var(--mg-ink-subtle); opacity: .45; cursor: default; }
+.mg-stay-dates__day[aria-pressed="true"] { background: var(--mg-accent); color: var(--mg-on-accent); font-weight: 700; }
+.mg-stay-dates__nights { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; font-size: 14px; }
+.mg-stay-dates__wheel { position: relative; width: 112px; height: 120px; overflow-y: auto; scroll-snap-type: y mandatory; scrollbar-width: none; padding: 40px 0; box-sizing: border-box; border-radius: var(--mg-radius-item); background: var(--mg-fill-100);
+  -webkit-mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); }
+.mg-stay-dates__wheel::-webkit-scrollbar { display: none; }
+.mg-stay-dates__night { appearance: none; border: 0; font: inherit; display: block; width: 100%; height: 40px; scroll-snap-align: center; background: none; color: var(--mg-ink-muted); font-size: 15px; cursor: pointer; }
+.mg-stay-dates__night[aria-selected="true"] { color: var(--mg-ink); font-weight: 700; font-size: 17px; }
+.mg-stay-dates__go { width: 100%; }
 .mg-stay__price-row { margin-top: auto; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
 .mg-stay__price-row .mg-stay__price { margin-left: auto; font-size: 16px; line-height: 22px; font-weight: 700; }
 .mg-stay__pkg { font-size: 11.5px; padding: 2px 8px; border-radius: var(--mg-radius-pill); background: var(--mg-mango-cream); color: var(--mg-mango-deep); }

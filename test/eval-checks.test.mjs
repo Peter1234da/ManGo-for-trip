@@ -58,3 +58,14 @@ test('模式评测按最后一轮的模式和纠偏标志打分，追问也能�
   assert.equal(verdict(checkCase(sample, { ...result, tripMode: { mode: 'explore', switched: false } }), 'switched'), false);
   assert.equal(verdict(checkCase({ kind: 'plan' }, result), 'switched'), undefined);
 });
+
+test('Staycation 第一轮：点卡片的用例检查挑了几家、有没有定位、多快出来', () => {
+  const sample = { kind: 'plan', expect: { staycation: true }, turns: ['杭州住一晚', '@pick'] };
+  const turns = [{ ms: 21000, result: { stayPicks: [{ slot: '景观出片', name: 'A' }, { slot: '馆内玩乐', name: 'B' }] } }, { ms: 80000, result: {} }];
+  const checks = checkCase(sample, { reply: '' }, turns);
+  assert.equal(checks.find(c => c.id === 'picks').pass, true);
+  assert.equal(checks.find(c => c.id === 'picksfast').pass, true);
+  const slow = checkCase(sample, { reply: '' }, [{ ...turns[0], ms: 45000 }, turns[1]]);
+  assert.equal(slow.find(c => c.id === 'picksfast').pass, false);
+  assert.equal(checkCase({ ...sample, turns: ['杭州住一晚'] }, { reply: '' }, turns).find(c => c.id === 'picks'), undefined);
+});
