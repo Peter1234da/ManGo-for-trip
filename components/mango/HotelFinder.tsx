@@ -6,6 +6,7 @@ import { createPortal } from 'react-dom';
 import { Icon } from './Icon';
 import { Sheet, SheetAction, SheetClose } from './Sheet';
 import { useTravel } from './travel/TravelProvider';
+import { usePlacePhotos } from './travel/usePlacePhotos';
 import { LocateError, locateCity } from './travel/locate';
 
 type Package = { title: string; price: number | null; link: string };
@@ -128,6 +129,7 @@ export function StayPicks({ picks, city, onPlan, disabled = false }: { picks: St
 function HotelSheet({ hotel, city, onClose, onPlan, disabled = false }: { hotel: StayHotel; city: string; onClose: () => void; onPlan: () => void; disabled?: boolean }) {
   const travel = useTravel();
   const [profile, setProfile] = useState<Profile | null>(null), [failed, setFailed] = useState(false);
+  const photos = usePlacePhotos(hotel.name, hotel.city || city, hotel.photos);
   useEffect(() => {
     const controller = new AbortController();
     const params = new URLSearchParams({ hotel: hotel.name, city, ...(hotel.package ? { pkg: hotel.package.title, ...(hotel.package.price ? { pkgPrice: String(hotel.package.price) } : {}) } : {}) });
@@ -139,7 +141,7 @@ function HotelSheet({ hotel, city, onClose, onPlan, disabled = false }: { hotel:
   return <Sheet label={hotel.name} top={56} onClose={onClose} head={<><SheetClose /><span className="mg-sheet__title mg-ellipsis">{hotel.name}</span></>}
     footer={<div className="mg-sheet__foot">{hotel.link && <a className="mg-btn mg-btn--soft mg-press" href={hotel.link} target="_blank" rel="noreferrer"><Icon name="external" size={16} />去飞猪看</a>}<SheetAction variant="primary" disabled={disabled} onAction={onPlan}>就住这家，帮我排</SheetAction></div>}>
     <div className="mg-staysheet">
-      {hotel.photos.length > 0 && <div className="mg-staysheet__gallery" aria-label="酒店照片">{hotel.photos.map(src => <img key={src} className="mg-staysheet__photo" src={src} alt="" loading="lazy" />)}</div>}
+      {photos.length > 0 && <div className="mg-staysheet__gallery" aria-label="酒店照片">{photos.map(src => <img key={src} className="mg-staysheet__photo" src={src} alt="" loading="lazy" />)}</div>}
       <p className="mg-staysheet__meta">{[hotel.category, hotel.district, hotel.priceLabel && `飞猪查询时 ${hotel.priceLabel}/晚`].filter(Boolean).join(' · ')}</p>
       {hotel.reason && <div className="mg-staysheet__summary"><b>团团说</b><p className="mg-staysheet__reason">{hotel.reason}{hotel.downside ? ` 要注意：${hotel.downside}` : ''}</p></div>}
       {!profile && !failed && <p className="mg-stay__note" role="status">团团在看这家酒店的资料…</p>}

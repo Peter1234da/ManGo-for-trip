@@ -85,3 +85,10 @@ test('点名酒店：书名号里的、「住在杭州新新饭店」都认；�
   assert.equal(readStayRequest('入住上海浦东丽思卡尔顿酒店').hotel, '上海浦东丽思卡尔顿酒店');
   for (const text of ['杭州，预算1500，想住一晚好酒店', '想住个温泉酒店', '住五星酒店', '住进西湖边的酒店', '酒店我自己订']) assert.equal(readStayRequest(text).hotel, '', text);
 });
+
+test('高德照片：只取名字对得上的那家，换成 https；对不上就不给', async () => {
+  const { placePhotos } = await import('../lib/mango/cloud-api.mjs');
+  const pois = [{ name: '新新饭店停车场', photos: [{ url: 'https://x/a' }] }, { name: '杭州新新饭店', photos: [{ url: 'http://aos-cdn-image.amap.com/1.jpg' }, { url: 'https://store.is.autonavi.com/2' }] }];
+  assert.deepEqual(placePhotos(pois, '杭州新新饭店'), ['https://aos-cdn-image.amap.com/1.jpg', 'https://store.is.autonavi.com/2']);
+  assert.deepEqual(placePhotos([{ name: '西湖国宾馆', photos: [{ url: 'https://x/b' }] }], '杭州新新饭店'), []);
+});
