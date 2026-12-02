@@ -4,3 +4,4 @@ export * from './editor.mjs';
 export * from './canvas.mjs';
 export * from './adapters.mjs';
 export { createDragController } from './drag.mjs';
+export * from './location.mjs';

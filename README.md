@@ -41,7 +41,7 @@
    - 首页顶部切到 **Staycation**（还在打磨），说「杭州，每晚 1500 以内，12 月 5 日入住，住 1 晚，想住一晚好酒店」。约半分钟后出三家酒店卡片，左右滑动切换；点「就住这家，帮我排」，团团围绕这家酒店排两天。
    - 想看会员权益：说「就住「上海浦东丽思卡尔顿酒店」，12 月 12 日入住，住 1 晚，我是万豪白金」。
 
-选填：`AMAP_SERVICE_KEY`、`AMAP_JS_KEY`、`AMAP_SECURITY_CODE`（高德，用于地图、定位和更多酒店照片），`DEEPSEEK_API_KEY`（读网页原文，让酒店详情更全），`FLYAI_API_KEY`（飞猪，不填也能查）。完整配置项见 `.dev.vars.example`。
+选填：`AMAP_SERVICE_KEY`、`AMAP_JS_KEY`、`AMAP_SECURITY_CODE`（高德，用于国内的地图、定位和更多酒店照片；国外行程的定位和底图用 OpenStreetMap 的公开数据，不用填 Key），`DEEPSEEK_API_KEY`（读网页原文，让酒店详情更全），`FLYAI_API_KEY`（飞猪，不填也能查）。完整配置项见 `.dev.vars.example`。
 
 ## 目录
 
@@ -49,7 +49,7 @@
 | --- | --- |
 | `app/` | 页面路由（Next.js 按文件名生效）；没有对应页面的请求（`/api/*` 接口、照片等）都由 `app/[...path]/route.ts` 交给 `lib/mango/cloud-api.mjs`。 |
 | `components/mango/` | 全部界面组件；`screens/` 是一页一个的页面，`travel/` 是前端状态（`TravelProvider.tsx`）、画布、离线、海报等功能模块。 |
-| `lib/mango/` | 服务端逻辑：接口路由、账号登录、团团的对话与排行程流程（`agent.mjs`、`trip-pipeline.mjs`）、搜索、知识库、高德、天气、飞猪等。 |
+| `lib/mango/` | 服务端逻辑：接口路由、账号登录、团团的对话与排行程流程（`agent.mjs`、`trip-pipeline.mjs`）、搜索、知识库、高德与国外地点（`overseas-places.mjs`）、天气、飞猪等。 |
 | `packages/travel-kit/` | 和框架无关的行程编辑器、卡片素材目录和画布模型，前后端共用。 |
 | `db/schema.ts`、`drizzle/` | 数据库表结构和迁移文件（迁移只增不删）。 |
 | `data/` | 知识库原始资料（`knowledge/`）和各省景点照片（`travel-photos/`）。 |

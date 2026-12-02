@@ -1,6 +1,6 @@
 import { createAmapRouteResolver, refreshTransport, type TripEditor, type TransportMode } from "./CanvasKit";
 
-type Place = { id: string; name: string; lng: number; lat: number; source: "amap"; crs: "GCJ-02"; address?: string; city?: string };
+type Place = { id: string; name: string; lng: number; lat: number; source: "amap" | "osm"; crs: "GCJ-02" | "WGS-84"; address?: string; city?: string };
 type Request = <T>(path: string, options?: { signal?: AbortSignal }) => Promise<T>;
 
 /** Straight-line distance in km between two map points. */
@@ -85,7 +85,8 @@ export async function verifyDraft(editor: TripEditor, request: Request, signal: 
     try {
       const city = item.cityName || trip.cityName || "";
       const { places } = await request<{ places: Place[] }>(`/api/places?q=${encodeURIComponent(query)}&city=${encodeURIComponent(city)}`, { signal });
-      const hit = places.find(place => place.name.replace(/\s/g, "") === query.replace(/\s/g, "")) || places.find(place => samePlace(place.name, query));
+      // 国外地点由服务端按城市范围和名字核对过（日文汉字和简体字对不上字面），直接用。
+      const hit = places.find(place => place.source === "osm") || places.find(place => place.name.replace(/\s/g, "") === query.replace(/\s/g, "")) || places.find(place => samePlace(place.name, query));
       if (hit && !signal.aborted) editor.dispatch({ type: "update", itemId: item.id, patch: { location: hit } });
     } catch { /* Not found or offline: the stop stays 位置待定. */ }
   }

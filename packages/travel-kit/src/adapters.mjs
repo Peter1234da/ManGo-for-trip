@@ -1,4 +1,5 @@
 import { routeCategory } from './editor.mjs';
+import { isAmapLocation } from './location.mjs';
 /** Adapter for the existing same-origin /api/route endpoint. No API key in the UI. */
 export function createAmapRouteResolver({ fetchImpl = globalThis.fetch, endpoint = '/api/route' } = {}) {
   return async function resolve(connection, trip, { signal } = {}) {
@@ -7,9 +8,8 @@ export function createAmapRouteResolver({ fetchImpl = globalThis.fetch, endpoint
     if (!mode || !fromItem || !toItem || routeCategory(fromItem, toItem, connection.mode) !== 'road') return null;
     const from = trip.items.find(item => item.id === connection.fromId)?.location;
     const to = trip.items.find(item => item.id === connection.toId)?.location;
-    const located = place => place?.source === 'amap' && place.crs === 'GCJ-02' &&
-      Number.isFinite(place.lng) && Number.isFinite(place.lat);
-    if (!located(from) || !located(to)) return null;
+    // 高德只给国内地点算路线；国外的点留给直线距离估算。
+    if (!isAmapLocation(from) || !isAmapLocation(to)) return null;
     const response = await fetchImpl(endpoint, { method: 'POST', signal,
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ mode, from: [from.lng, from.lat], to: [to.lng, to.lat], fromId: from.id, toId: to.id }),

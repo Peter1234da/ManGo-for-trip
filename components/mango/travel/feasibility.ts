@@ -1,7 +1,7 @@
 import { executionDate, executionForDate, executionQuote, conditionMessages, type ExecutionDetails, type ExecutionClause } from '@/lib/mango/execution.mjs';
 import { canUseVenueExecution, type FactSubject } from '@/lib/mango/fact-subject.mjs';
 import { addDays } from '@/lib/mango/calendar-date.mjs';
-import { buildCanvasModel, connectionSignature, type CanvasConstraint, type EditorSnapshot } from './CanvasKit';
+import { buildCanvasModel, connectionSignature, isMapLocation, type CanvasConstraint, type EditorSnapshot } from './CanvasKit';
 
 type ReviewState = 'missing' | 'reference' | 'planned' | 'warning' | 'conflict';
 type ExecutionFact = {
@@ -91,7 +91,7 @@ function windowsFor(fact: ExecutionFact) {
 }
 function sourceIdFor(fact: ExecutionFact, sources: ReviewSource[], date: string) { return references(fact, sources).find(source => source.isCurrent && ['official', 'operator'].includes(source.sourceType) && source.excerpt.includes(executionQuote(fact.quote)) && (!source.validFrom || date >= source.validFrom) && (!source.validUntil || date <= source.validUntil))?.id; }
 const clock = (value: number) => `${String(Math.floor(value / 60)).padStart(2, '0')}:${String(Math.round(value % 60)).padStart(2, '0')}`;
-const located = (item: EditorSnapshot['trip']['items'][number]) => item.location?.source === 'amap' && item.location.crs === 'GCJ-02' && Number.isFinite(item.location.lng) && Number.isFinite(item.location.lat);
+const located = (item: EditorSnapshot['trip']['items'][number]) => isMapLocation(item.location);
 function needsVenueReview(item: EditorSnapshot['trip']['items'][number]) {
   // A missing POI never exempts a real attraction, meal, cafe, or accommodation.
   if (item.type === 'place' || item.type === 'food' || item.activityKind === 'stay' || item.activityKind === 'coffee' || item.accommodation === true) return true;

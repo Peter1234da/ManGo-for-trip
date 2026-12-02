@@ -1,4 +1,5 @@
 import type { Trip, TripItem } from './types';
+import { isMapLocation } from './CanvasKit';
 
 // AMap URI modes: https://lbs.amap.com/api/uri-api/guide/travel/route
 // An external route opens from the user's location; no trip origin is invented.
@@ -14,7 +15,7 @@ type NavigationLink = { url: string; label: string; note?: string };
 
 export function navigationForItem(trip: Trip | null, item: TripItem): NavigationLink | null {
   const place = item.location;
-  if (!place || place.source !== 'amap' || place.crs !== 'GCJ-02' || !Number.isFinite(place.lng) || !Number.isFinite(place.lat)) return null;
+  if (!place || !isMapLocation(place)) return null;
   const legs = (trip?.extras?.connections || []).filter(value => {
     if (!value || typeof value !== 'object') return false;
     const connection = value as { fromId?: string; toId?: string; category?: string };
@@ -23,6 +24,15 @@ export function navigationForItem(trip: Trip | null, item: TripItem): Navigation
   }) as { mode?: string; category?: string }[];
   const leg = legs.find(value => value.category === 'road') || legs[0];
   const route = leg?.mode ? routes[leg.mode] : undefined;
+  // 高德在国外没有导航，国外的点交给谷歌地图（当地最常用，手机上会直接打开地图 App）。
+  if (place.source === 'osm') {
+    const google = { walk: 'walking', car: 'driving', taxi: 'driving', bus: 'transit', metro: 'transit', bicycle: 'bicycling' }[leg?.mode || ''];
+    const url = new URL(google ? 'https://www.google.com/maps/dir/' : 'https://www.google.com/maps/search/');
+    url.searchParams.set('api', '1');
+    if (google) { url.searchParams.set('destination', `${place.lat},${place.lng}`); url.searchParams.set('travelmode', google); }
+    else url.searchParams.set('query', `${place.lat},${place.lng}`);
+    return { url: url.href, label: google ? (route?.label || '查看路线') : '在谷歌地图查看地点', ...(route?.note && google ? { note: route.note.replace('高德', '谷歌地图') } : {}) };
+  }
   // Unknown, overnight and intercity tickets have no matching URI route mode.
   // Open the actual destination rather than silently choosing walking/driving.
   const url = new URL(route ? 'https://uri.amap.com/navigation' : 'https://uri.amap.com/marker');

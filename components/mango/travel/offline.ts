@@ -1,6 +1,6 @@
 import type { Trip } from './types';
 import { getIdentitySnapshot, subscribeIdentity } from './identity';
-import { createTripEditor, type Connection, type TripDocument, type TripItem as EditorItem, type TravelAsset } from './CanvasKit';
+import { createTripEditor, isAmapLocation, type Connection, type TripDocument, type TripItem as EditorItem, type TravelAsset } from './CanvasKit';
 import { ensureTravelCatalog, getTravelLibrary } from './catalog';
 import { offlineSummary, renderOfflineContent } from './offline-view.mjs';
 
@@ -78,7 +78,7 @@ function retainRoutes(trip: Trip,record: OfflineRecord) {
     if(leg.category==='scheduled'){record.scheduledConnections=(record.scheduledConnections||0)+1;continue;}
     const from=snapshot.trip.items.find(item=>item.id===leg.fromId),to=snapshot.trip.items.find(item=>item.id===leg.toId);
     const points=leg.coordinates;
-    const located=[from,to].every(item=>item?.location?.source==='amap'&&item.location.crs==='GCJ-02');
+    const located=[from,to].every(item=>isAmapLocation(item?.location));
     const geometry=Array.isArray(points)&&points.length>=2&&points.every(point=>Array.isArray(point)&&point.length>=2&&Number.isFinite(point[0])&&Number.isFinite(point[1])&&Math.abs(point[0])<=180&&Math.abs(point[1])<=90);
     if(!from||!to||!located||leg.crs!=='GCJ-02'||leg.status!=='ready'||leg.durationMinutes===null||!leg.source||!leg.queriedAt||!geometry){record.routesMissing=(record.routesMissing||0)+1;continue;}
     record.routes!.push({day:from.day,fromId:from.id,toId:to.id,fromName:from.name,toName:to.name,mode:leg.mode,source:leg.source,queriedAt:leg.queriedAt,durationMinutes:leg.durationMinutes,

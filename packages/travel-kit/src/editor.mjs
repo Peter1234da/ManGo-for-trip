@@ -3,6 +3,8 @@
  * Every operation produces a draft. Only a successful external save may call
  * acknowledgeSave; this module never writes to storage or calls a network API.
  */
+import { isMapLocation } from './location.mjs';
+
 export const TRANSPORT_MODES = Object.freeze([
   'unknown', 'walk', 'bicycle', 'car', 'taxi', 'bus', 'metro', 'train', 'flight', 'ferry',
 ]);
@@ -76,7 +78,7 @@ function validResult(result) {
 
 /** Keep only the actual adjacent pairs; changed endpoints invalidate estimates. */
 export function routeCategory(from, to, mode = 'unknown') {
-  const located = item => item.location?.source === 'amap' && item.location.crs === 'GCJ-02' && Number.isFinite(item.location.lng) && Number.isFinite(item.location.lat);
+  const located = item => isMapLocation(item.location);
   if (from.day !== to.day) return 'overnight';
   if ([from, to].some(item => item.routeRole === 'context' && !item.placeQuery && !located(item))) return 'context';
   if (located(from) && located(to) && from.location.id && from.location.id === to.location.id) return 'same_place';

@@ -9,6 +9,7 @@ import { navigateTo, NavLink } from "../NavLink";
 import { Icon } from "../Icon";
 import { useAnimatedPresence } from "../useAnimatedPresence";
 import { useTravelCatalog } from "./catalog";
+import { isMapLocation } from "./CanvasKit";
 
 type Overlay = object;
 type MapView = {
@@ -24,6 +25,7 @@ type SDK = {
   Polyline: new (options: Record<string, unknown>) => Overlay;
   Pixel: new (x: number, y: number) => object;
   InfoWindow: new (options: Record<string, unknown>) => InfoWindow;
+  TileLayer: new (options: Record<string, unknown>) => Overlay;
 };
 type MapRuntime = { view: MapView; engine: SDK };
 type MapWindow = Window & { AMap?: SDK; _AMapSecurityConfig?: { serviceHost: string } };
@@ -54,8 +56,7 @@ async function loadMap(): Promise<SDK> {
 
 type MapItem = EditorSnapshot["trip"]["items"][number];
 function isLocated(item: MapItem) {
-  return item.location?.source === "amap" && item.location.crs === "GCJ-02"
-    && Number.isFinite(item.location.lng) && Number.isFinite(item.location.lat);
+  return isMapLocation(item.location);
 }
 import { PERIODS as periods } from "./time";
 
@@ -72,6 +73,8 @@ export function CanvasMap({ snapshot, day }: { snapshot: EditorSnapshot; day: nu
   const ready = runtime !== null;
   const visible = snapshot.trip.items.filter(item => day === null || item.day === day);
   const located = visible.filter(isLocated);
+  // 高德底图在国外放大后没有街道，只剩一片灰；行程里有国外地点时，叠一层 OpenStreetMap 的公开底图。
+  const abroad = snapshot.trip.items.some(item => item.location?.source === "osm");
   const detailAction = useRef<(() => void) | null>(null);
   const closeDetail = useCallback(() => { detailAction.current = null; setFocusedId(null); }, []);
   const fit = () => {
@@ -93,6 +96,13 @@ export function CanvasMap({ snapshot, day }: { snapshot: EditorSnapshot; day: nu
     }).catch(e => { if (active) setError(e.message); });
     return () => { active = false; view?.off("click", closeDetail); view?.destroy(); overlays.current = []; };
   }, [retry, closeDetail]);
+  useEffect(() => {
+    if (!runtime || !abroad) return;
+    const layer = new runtime.engine.TileLayer({ tileSize: 256, zIndex: 2, zooms: [3, 19],
+      getTileUrl: (x: number, y: number, z: number) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png` });
+    runtime.view.add([layer]);
+    return () => runtime.view.remove([layer]);
+  }, [runtime, abroad]);
   useEffect(() => {
     if (focusedId && !snapshot.trip.items.some(item => item.id === focusedId && (day === null || item.day === day))) setFocusedId(null);
   }, [snapshot, day, focusedId]);
@@ -136,6 +146,7 @@ export function CanvasMap({ snapshot, day }: { snapshot: EditorSnapshot; day: nu
       <button className="mg-canvas-mini" aria-label="缩小地图" disabled={!ready} onClick={() => zoom(-1)}>−</button>
       <button className="mg-canvas-mini" aria-label="放大地图" disabled={!ready} onClick={() => zoom(1)}>＋</button>
     </div>
+    {abroad && <a className="mg-canvas-map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap</a>}
     {status && <div className="mg-canvas-map-status" role="status">{status}{error && <button className="mg-canvas-mini" onClick={() => setRetry(x => x + 1)}>重试</button>}</div>}
     {runtime && <MapPlacePopup runtime={runtime} item={located.find(item => item.id === focusedId) ?? null} snapshot={snapshot} onClose={closeDetail} onExit={() => {
       const action = detailAction.current; detailAction.current = null; action?.();
