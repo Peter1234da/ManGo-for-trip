@@ -15,7 +15,7 @@ const MODES = {
 
 /**
  * 团团缺日期时出现在回复下面：上面月历点日子，下面滚轮选晚数 / 天数，点按钮就把一句话发给团团接着排。
- * 排行程时再点一下已选的日子可以取消，按钮变成「日子还没定，先按 N 天排」。
+ * 排行程时再点一下已选的日子可以取消，按钮变成「直接按 N 天排」。
  */
 export function DatesCard({ mode, date, count: initial, disabled = false, onPick }: { mode: 'stay' | 'trip'; date?: string | null; count: number; disabled?: boolean; onPick: (text: string) => void }) {
   const spec = MODES[mode];
@@ -42,7 +42,7 @@ export function DatesCard({ mode, date, count: initial, disabled = false, onPick
     onPick(day ? `${day.getMonth() + 1}月${day.getDate()}日出发，玩${count}天` : `日子还没定，先按${count}天排`);
   };
   const action = mode === 'stay' ? (picked ? '就这样，接着查' : '先点一个入住日')
-    : picked ? '就这样，开始排' : `日子还没定，先按 ${count} 天排`;
+    : picked ? '就这样，开始排' : `直接按 ${count} 天排`;
 
   return <section className="mg-stay-dates" aria-label={spec.label}>
     <div className="mg-stay-dates__head">
