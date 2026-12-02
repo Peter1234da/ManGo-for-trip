@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ticketSelfServiceHandoff } from '../lib/mango/reply-check.mjs';
+import { ticketSelfServiceHandoff, replyConflicts } from '../lib/mango/reply-check.mjs';
+import { summarizeFlyai } from '../lib/mango/flyai.mjs';
+import { finalSheet } from '../lib/mango/trip-pipeline.mjs';
 import { remindUnverifiedReply } from '../lib/mango/evidence.mjs';
 
 test('ticket replies catch the observed ways of pushing lookup back to the traveller', () => {
@@ -60,4 +62,38 @@ test('explicitly missing flight prices do not generate another request to check 
   for (const reply of ['几个班次都还有票，价格那边暂时没显示出来。', '这次没拿到可确认的票价，要不要我换个时段再查？']) {
     assert.equal(remindUnverifiedReply(reply, { sources: [], facts: [] }), reply);
   }
+});
+
+const flyaiItem = (no, priceField, price) => ({ [priceField]: price, jumpUrl: 'https://router.feizhu.com/ws/x', totalDuration: '230',
+  journeys: [{ journeyType: '直达', segments: [{ marketingTransportNo: no, depStationName: '白云国际机场', arrStationName: '羽田机场',
+    depDateTime: '2026-12-12 15:10:00', arrDateTime: '2026-12-12 20:00:00', duration: '230', seatClassName: '经济舱' }] }] });
+
+test('flight fares come from ticketPrice and train fares from price', () => {
+  const flight = summarizeFlyai({ status: 0, data: { itemList: [flyaiItem('CZ3085', 'ticketPrice', '3357.00')] } }, 'search-flight', { origin: '广州', destination: '东京', depDate: '2026-12-12' });
+  assert.equal(flight.options[0].lowestPrice, '¥3357');
+  assert.match(flight.sources[0].excerpt, /查询时最低价 ¥3357\/人/);
+  const train = summarizeFlyai({ status: 0, data: { itemList: [flyaiItem('D924', 'price', '218.00')] } }, 'search-train', { origin: '广州', destination: '长沙', depDate: '2026-12-12' });
+  assert.equal(train.options[0].lowestPrice, '¥218');
+});
+
+const flightTrip = () => ({ dayCount: 1, startDate: '2026-12-12', items: [
+  { id: 'a', name: '白云国际机场', type: 'leave', day: 0, period: 1, time: '出发', timing: { startMinute: 875 } },
+  { id: 'b', name: '羽田机场', type: 'arrive', day: 0, period: 2, time: '落地', timing: { startMinute: 1175 } }],
+  extras: { connections: [{ fromId: 'a', toId: 'b', kind: 'travel', mode: 'flight', durationMinutes: 240, schedule: { trainNo: 'JL088', departure: '14:35', arrival: '19:35' },
+    sources: [{ provider: 'flyai', excerpt: 'JL088 白云国际机场 14:35 出发；查询时最低价 ¥3357/人。' }] }] } });
+
+test('the trip sheet carries the flight number and its query-time fare', () => {
+  assert.match(finalSheet(flightTrip(), {}, { brief: { origin: '广州' } }), /大交通：白云国际机场→羽田机场 JL088 14:35出发 19:35到 约4小时 飞猪查询时¥3357\/人起，未预订/);
+});
+
+test('a reply that drops the flight number found on Feizhu goes back for a rewrite', () => {
+  const summary = { startDate: '2026-12-12', nightsBetweenDays: 0, nightsByCity: {} };
+  assert.ok(replyConflicts('第1天 · 12月12日\n· 白云国际机场｜14:35 出发，飞约4小时到日本', flightTrip(), summary).some(c => c.includes('JL088')));
+  assert.deepEqual(replyConflicts('第1天 · 12月12日\n· 白云国际机场｜坐 JL088，14:35 出发', flightTrip(), summary), []);
+});
+
+test('free Wi-Fi is a service, not a fare, so it gets no price reminder', () => {
+  const reply = '※ 便利店和车站都有免费Wi-Fi，扫码连接很方便。';
+  assert.equal(remindUnverifiedReply(reply, { sources: [], facts: [] }), reply);
+  assert.match(remindUnverifiedReply('这个园子门票免费。', { sources: [], facts: [] }), /（/);
 });
