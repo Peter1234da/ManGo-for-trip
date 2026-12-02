@@ -3,7 +3,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperti
 import { usePathname, useRouter } from 'next/navigation';
 import { BotAvatar, Button, Composer, IconButton, MangoBot, MessageBubble, MoreMenuButton, NavLink, Notice, Screen, ScreenDock, TopBar } from '@/components/mango';
 import { HotelFinder, StayPicks } from '../HotelFinder';
-import { StayDatesCard } from '../StayDatesCard';
+import { DatesCard } from '../DatesCard';
 import { Icon } from '../Icon';
 import { UserAvatar } from '@/components/mango/UserAvatar';
 import { useTravel } from '../travel/TravelProvider';
@@ -190,7 +190,9 @@ export function ChatScreen({editing=false}:{editing?:boolean}){
      {m.role==='agent'&&m.status==='cancelled'&&<span className="mg-lede">回复已停止</span>}
      {m.status!=='cancelled'&&<>{state.replyReveal?.messageId!==m.id&&<EvidenceView evidence={m.evidence}/>} {m.cards?.length?<RecommendationShelf cards={m.cards}/>:null}
       {m.stayPicks?.length&&state.replyReveal?.messageId!==m.id?<StayPicks picks={m.stayPicks} city={m.stayPicks[0].city||state.tripBrief?.destination||''} disabled={state.busy} onPlan={hotel=>act(travel.chooseStayHotel({...hotel,city:hotel.city||state.tripBrief?.destination||''},`就住「${hotel.name}」，帮我排这趟 Staycation。`))}/>:null}
-      {m.form?.kind==='stay-dates'&&m===state.messages.at(-1)&&state.replyReveal?.messageId!==m.id?<StayDatesCard checkIn={m.form.checkIn} nights={m.form.nights||1} disabled={state.busy} onPick={text=>act(travel.send(text))}/>:null}</>}
+      {m.form&&m===state.messages.at(-1)&&state.replyReveal?.messageId!==m.id?(m.form.kind==='stay-dates'
+        ?<DatesCard mode="stay" date={m.form.checkIn} count={m.form.nights||1} disabled={state.busy} onPick={text=>act(travel.send(text))}/>
+        :<DatesCard mode="trip" date={m.form.startDate} count={m.form.dayCount||5} disabled={state.busy} onPick={text=>act(travel.send(text))}/>):null}</>}
     </div>)}
     {state.busy&&!state.replyReveal&&!activeRun&&<PlanningActivity label={stageLabel(state.stage)} stage={state.stage} reduced={state.settings.reduced}/>}
     {trip&&<TripPreview trip={trip} saved={state.role==='viewer'?null:!state.draft} href={canvasHref}/>}

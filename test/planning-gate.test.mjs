@@ -143,3 +143,24 @@ test('reply check: preserves model day-by-day explanations across closing paragr
   const chengduReply = '第一天下午刚到成都先回酒店歇口气，不硬塞景点；后面两天再慢慢逛成都大熊猫繁育研究基地、人民公园和成都博物馆。\n\n第二天上午去成都大熊猫繁育研究基地，下午去人民公园喝茶；最后一天上午逛成都博物馆，室内有座位不累。';
   assert.deepEqual(replyConflicts(chengduReply, chengdu.proposal, chengdu.creationSummary), []);
 });
+
+test('日历卡发来的话由代码直接读出；日子没定、大概时间都算说清了', async () => {
+  const { extractSpokenBrief, roughTripDate } = await import('../lib/mango/planning-brief.mjs');
+  const picked = extractSpokenBrief('12月12日出发，玩7天', '2026-12-02');
+  assert.equal(picked.startDate, '2026-12-12');
+  assert.equal(picked.dayCount, 7);
+  assert.equal(extractSpokenBrief('日子还没定，先按7天排', '2026-12-02').dayCount, 7);
+  assert.deepEqual(roughTripDate('日子还没定，先按7天排'), { roughDate: null });
+  assert.deepEqual(roughTripDate('先不定日期，一共走7天或以上吧'), { roughDate: null });
+  assert.deepEqual(roughTripDate('12月中旬吧。不要太早起'), { roughDate: '12月中旬' });
+  assert.deepEqual(roughTripDate('元旦前后去厦门'), { roughDate: '元旦前后' });
+  assert.deepEqual(roughTripDate('下个月去成都'), { roughDate: '下个月' });
+  assert.equal(roughTripDate('去大理玩5天，走走停停'), null);
+});
+
+test('没定出发日的行程不贴眼下几天的天气预报', async () => {
+  const { creationChangeNotes } = await import('../lib/mango/itinerary-creation.mjs');
+  const weather = [{ city: '成都', status: 'ok', days: [{ date: '2026-12-02', desc: 'Haze', minC: 11, maxC: 20 }] }];
+  const summary = { startDate: null, dayCount: 5, unlocatedPlaces: [], deferredItems: [], addedSlots: [], timingReview: { adjustments: [], conflicts: [] } };
+  assert.doesNotMatch(String(creationChangeNotes(summary, weather, [], '第1天', null) || ''), /天气预报/);
+});

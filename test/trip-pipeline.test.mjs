@@ -149,8 +149,29 @@ test('missing items: one intake call with a single tool asks only what is missin
   assert.deepEqual(calls[0].body.tool_choice, { type: 'function', function: { name: 'read_trip_request' } });
   assert.equal(res.proposal, null);
   assert.doesNotMatch(res.reply, /从哪(?:儿|里)?出发/, 'a reply asking the known origin is replaced');
-  assert.match(res.reply, /出发日期/);
+  // 出发日期不再用文字问：回复下面出「出发日 + 玩几天」的卡，天数带上已知的 2 天。
+  assert.deepEqual(res.form, { kind: 'trip-dates', startDate: null, dayCount: 2 });
+  assert.doesNotMatch(res.reply, /哪天走|几号|出发日期/);
+  assert.ok(!res.suggestions.some(value => /号|出发/.test(value)), 'date answers come from the card, not suggestion chips');
   assert.equal(res.askLocation, false);
+});
+
+test('卡片发来的「日子还没定，先按7天排」和「12月中旬」这类大概时间，都不再追问哪天出发', async t => {
+  for (const input of ['日子还没定，先按2天排', '丽江两天一夜，12月中旬去，轻松点，人少的地方']) {
+    const calls = mockModel(t, {
+      intake: () => toolCall('read_trip_request', { destination: '丽江', reply: '哪天出发？', suggestions: [], askLocation: false, profileChanges: [] }),
+      schedule: () => toolCall('submit_itinerary', lijiangPlan),
+      narrate: () => textReply('第1天\n上午\n· 丽江古城｜慢慢逛。\n\n第2天\n上午\n· 白沙古镇｜看壁画。'),
+    });
+    const messages = input.startsWith('日子') ? [{ role: 'user', text: '想去丽江玩，轻松点，人少的地方' }, { role: 'agent', text: '挑一下哪天出发、玩几天。' }] : [];
+    const res = await runAgent({ input, messages, context: { proposalContractVersion: 1 } }, config, undefined, { profileStore: lijiangProfile() });
+    assert.ok(res.proposal, `${input} → 直接排出行程`);
+    assert.equal(res.proposal.startDate ?? null, null, '没有出发日就不写日期');
+    assert.ok(!res.form, '不再出日期卡');
+    assert.ok(!res.metrics.toolCalls.some(call => ['search_train', 'search_flight'].includes(call.name)), '没定日子不查车票机票');
+    const sheet = calls.find(call => call.stage === 'narrate').body.messages.at(-1).content;
+    assert.match(sheet, input.includes('中旬') ? /时间大概在12月中旬/ : /出发日还没定/);
+  }
 });
 
 test('questions stay in the chat loop with the small tool set, and the chat can hand a planning request to the pipeline', async t => {
