@@ -59,6 +59,34 @@ test('city-centre luxury first: top brands, then international, then the rest; f
   assert.equal(rankStayCandidates(places, '杭州', '泡汤放空').at(-1).id, 'a', 'a resort mood ignores distance but brands still lead');
 });
 
+test('Chinese names of luxury brands count, homestays and serviced flats fall behind real hotels (live 飞猪 2026-12-02)', async () => {
+  const { rankStayCandidates, brandTier, notHotel } = await import('../lib/mango/staycation.mjs');
+  for (const name of ['海南土福湾嘉佩乐度假酒店', '青城山六善酒店', '三亚艾迪逊酒店']) assert.equal(brandTier({ name }), 2, name);
+  for (const name of ['上海南新雅皇冠假日酒店', '上海凯宾斯基大酒店', '成都尼依格罗酒店']) assert.equal(brandTier({ name }), 1, name);
+  for (const name of ['传家合院·度假民宿（宽窄巷子店）', '上海闲舍shinehouse独栋别墅', '上海淮海路新天地雅诗阁酒店']) assert.ok(notHotel({ name }), name);
+  for (const name of ['三亚半岭温泉海韵别墅度假酒店', '上海西郊宾馆', '成都居舍酒店']) assert.ok(!notHotel({ name }), name);
+  const at = [104.07, 30.66];
+  const places = [{ id: 'homestay', name: '传家合院·度假民宿（宽窄巷子店）' }, { id: 'plain', name: '成都居舍酒店' }, { id: 'niccolo', name: '成都尼依格罗酒店' }].map(p => ({ ...p, lng: at[0], lat: at[1] }));
+  assert.deepEqual(rankStayCandidates(places, '成都').map(p => p.id), ['niccolo', 'plain', 'homestay']);
+});
+
+test('hotel details drop the model\'s 未提及 / 未写明 filler instead of showing it', async () => {
+  const { dropUnstated } = await import('../lib/mango/staycation.mjs');
+  assert.equal(dropUnstated('未提及'), '');
+  assert.equal(dropUnstated('资料未写明房型朝向。'), '');
+  assert.equal(dropUnstated('宠物：未提及'), '');
+  assert.equal(dropUnstated('恒温泳池全天开放；SPA未提及'), '恒温泳池全天开放');
+  assert.equal(dropUnstated('无边泳池看西湖。'), '无边泳池看西湖。');
+});
+
+test('a pick\'s downside never repeats the renovation or weekend reminders shown under the card (live 2026-12-02)', async () => {
+  const { stayDownside } = await import('../lib/mango/staycation.mjs');
+  assert.equal(stayDownside('2015年装修，公区可能显旧'), '');
+  assert.equal(stayDownside('2009年翻新前底子，房间偏老式'), '');
+  assert.equal(stayDownside('周六价格明显上涨'), '');
+  assert.equal(stayDownside('步行街商圈，临街可能吵'), '步行街商圈，临街可能吵');
+});
+
 test('the two reminders use only real numbers: renovated over ten years ago, Saturday 40% dearer than Friday', async () => {
   const { stayWarnings, weekendNights } = await import('../lib/mango/stay-picks.mjs');
   assert.deepEqual(stayWarnings({ renovated: '2012' }, null, 2026).map(w => w.kind), ['old']);
