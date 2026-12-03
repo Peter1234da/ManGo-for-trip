@@ -322,10 +322,10 @@ test('local D1 database (when present) matches 592 Yunnan coordinates, 32 planni
   const geoItems = JSON.parse(readFileSync(geoJsonPath, 'utf8'));
   const planItems = JSON.parse(readFileSync(planningJsonPath, 'utf8'));
 
-  const matchedCount = sqlite.prepare("SELECT COUNT(*) AS c FROM knowledge_places WHERE geo_status='matched' AND lng IS NOT NULL AND lat IS NOT NULL").get().c;
+  const matchedCount = sqlite.prepare("SELECT COUNT(*) AS c FROM knowledge_places WHERE province='云南' AND geo_status='matched' AND lng IS NOT NULL AND lat IS NOT NULL").get().c;
   const nfWithCoord = sqlite.prepare("SELECT COUNT(*) AS c FROM knowledge_places WHERE geo_status IN ('not_found','ambiguous') AND (lng IS NOT NULL OR lat IS NOT NULL)").get().c;
   const areaCount = sqlite.prepare('SELECT COUNT(*) AS c FROM knowledge_places WHERE area_poi=1').get().c;
-  const planCount = sqlite.prepare('SELECT COUNT(*) AS c FROM scenic_profiles WHERE planning_json IS NOT NULL').get().c;
+  const planCount = sqlite.prepare("SELECT COUNT(*) AS c FROM scenic_profiles WHERE province='云南' AND planning_json IS NOT NULL").get().c;
   assert.equal(matchedCount, 592);
   assert.equal(nfWithCoord, 0);
   assert.equal(areaCount, 7);

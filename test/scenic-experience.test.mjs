@@ -178,6 +178,9 @@ test('scenic-profile-store returns experience layer across lookupPlaceFacts, sea
   assert.equal(readWalk.status, 'ok');
   assert.equal(readWalk.patternFound, true);
   assert.match(readWalk.content, /观光车接驳/);
+  // 资料里的步行强度写的是 light / moderate / hard，读出来不能丢。
+  assert.equal(shilin.profile.experience.walkingIntensity.level, 'moderate');
+  assert.match(readWalk.content, /步行强度：适中/);
 
   // 4. attachItineraryProfiles: attaches experience facts with 游客经验 label, skips null experience cleanly
   const candidate = {
@@ -206,7 +209,7 @@ test('scenic-profile-store returns experience layer across lookupPlaceFacts, sea
   );
 });
 
-test('local D1 database (when present) has all 32 Yunnan experience profiles merged', async t => {
+test('local D1 database (when present) has the Yunnan 32 and six-province 136 experience profiles merged', async t => {
   const dbPath = new URL('../.wrangler/state/v3/d1/miniflare-D1DatabaseObject/faaf2b0445ab934c3aac48ddf0cdfade8f9bac050be98993748742cdd2cb05fb.sqlite', import.meta.url);
   if (!existsSync(dbPath)) {
     t.skip('local D1 sqlite file not present in this environment');
@@ -216,6 +219,8 @@ test('local D1 database (when present) has all 32 Yunnan experience profiles mer
   t.after(() => sqlite.close());
   const service = createKnowledgeService({ db: wrapSqliteAsD1(sqlite) });
   const stat = await service.status();
-  assert.equal(stat.experienceProfileCount, 32);
+  // 云南 32 条之后，2026-12 又补了川渝、湘鄂、京陕、广东共 136 条。
+  assert.equal(stat.experienceProfileCount, 168);
   assert.equal(stat.mergedProfileCount, 500);
+  assert.equal(sqlite.prepare("SELECT COUNT(*) AS c FROM scenic_profiles WHERE province='云南' AND experience_json IS NOT NULL").get().c, 32);
 });
