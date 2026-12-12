@@ -6,8 +6,8 @@ import { Button, Composer, EmptyState, Icon, IconButton, MoreMenuButton, NavLink
 import type { MenuItem } from "@/components/mango/PopoverMenu";
 import { useTravel } from "../travel/TravelProvider";
 import type { Trip } from "../travel/types";
-import { assetPresentation, buildCanvasModel, createAmapRouteResolver, createDragController, refreshTransport, type CanvasNode, type DragPreview, type DragSource, type EditorCommand, type TripEditor, type TravelLibrary, type TripItem, type TransportMode } from "../travel/CanvasKit";
-import { useTravelCatalog } from "../travel/catalog";
+import { buildCanvasModel, createAmapRouteResolver, createDragController, refreshTransport, type CanvasNode, type DragPreview, type DragSource, type EditorCommand, type TripEditor, type TripItem, type TransportMode } from "../travel/CanvasKit";
+import { assetPresentation, useTravelCatalog, type TravelLibrary } from "../travel/catalog";
 import { useCanvasViewport, ZOOM_MAX, ZOOM_MIN } from "../travel/useCanvasViewport";
 import { SaveTripDialog } from "../SaveTripDialog";
 import { completeLegs, estimateMinutes, fillTravelTimes, legKm } from "../travel/verify";

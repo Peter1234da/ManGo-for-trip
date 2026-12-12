@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useTravel } from "@/components/mango/travel/TravelProvider";
-import { useTravelCatalog } from "@/components/mango/travel/catalog";
+import { useTravelCatalog, type TravelLibrary } from "@/components/mango/travel/catalog";
 import { getIdentitySnapshot, subscribeIdentity } from "@/components/mango/travel/identity";
 import {
   loadTripSummaries,
@@ -12,7 +12,7 @@ import {
   syncTripCacheAccount,
   type TripSummary,
 } from "@/components/mango/travel/trip-cards-cache";
-import type { TravelLibrary, TripItem as KitItem } from "@/components/mango/travel/CanvasKit";
+import type { TripItem as KitItem } from "@/components/mango/travel/CanvasKit";
 import type { Trip } from "@/components/mango/travel/types";
 
 if (typeof window !== "undefined") {

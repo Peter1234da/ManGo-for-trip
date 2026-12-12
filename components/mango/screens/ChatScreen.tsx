@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { BotAvatar, Button, Composer, IconButton, MangoBot, MessageBubble, MoreMenuButton, NavLink, Notice, Screen, ScreenDock, TopBar } from '@/components/mango';
 import { HotelFinder, StayPicks } from '../HotelFinder';
@@ -8,10 +8,10 @@ import { Icon } from '../Icon';
 import { UserAvatar } from '@/components/mango/UserAvatar';
 import { useTravel } from '../travel/TravelProvider';
 import { HOME_MODES, HomeModeSwitch, HomeWelcome } from '../HomeWelcome';
-import { useTravelCatalog } from '../travel/catalog';
 import type { ChatIntent, Trip } from '../travel/types';
 import { ConflictPanel } from '../travel/ConflictPanel';
 import { RecommendationShelf } from '../travel/RecommendationShelf';
+import { TripCover } from '../travel/TripCover';
 import { EvidenceView } from '../travel/EvidenceView';
 import { ChatImages } from '../ChatImages';
 import { AssistantReply } from '../AssistantReply';
@@ -33,12 +33,10 @@ function stageLabel(stage:string){
 
 /** The trip in chat: one big card, no buttons on it; tapping it opens the canvas. */
 function TripPreview({trip,saved,href}:{trip:Trip;saved:boolean|null;href:string}){
- const {library}=useTravelCatalog();
- // Only this trip's own photos, never another city's.
- const photos=useMemo(()=>[...new Set(trip.items.flatMap(item=>{if(typeof item.photoUrl==='string')return [item.photoUrl];try{const asset=library.resolveItem(item as never).asset;return asset?.kind==='photo'&&asset.src?[asset.src]:[];}catch{return [];}}))].slice(0,3),[trip,library]);
+ const badge=saved!==null&&<span className={`mg-trip-preview__badge${saved?' is-saved':''}`}>{saved?'已保存':'还没保存'}</span>;
  const days=Math.min(3,trip.dayCount);
  return <NavLink href={href} className="mg-trip-preview mg-press" aria-label={`打开行程画布：${trip.title}`}>
-  <div className={`mg-trip-preview__photos mg-trip-preview__photos--${photos.length}`}>{photos.length?photos.map(src=><img key={src} src={src} alt="" loading="lazy" decoding="async" draggable={false}/>):<Icon name="map" size={28}/>}{saved!==null&&<span className={`mg-trip-preview__badge${saved?' is-saved':''}`}>{saved?'已保存':'还没保存'}</span>}</div>
+  <TripCover trip={trip}>{badge}</TripCover>
   <div className="mg-trip-preview__body">
    <h2>{trip.title}</h2><p className="mg-trip-preview__meta">{trip.dayCount} 天 · {trip.items.length} 站</p>
    {Array.from({length:days},(_,day)=>{const names=trip.items.filter(i=>i.day===day).map(item=>item.name),city=trip.items.find(i=>i.day===day&&i.cityName)?.cityName;return <div key={day} className="mg-trip-preview__day"><div className="mg-trip-preview__dayn">第 {day+1} 天{city&&<small>{city}</small>}</div><div className="mg-trip-preview__line">{names.length?names.map((name,i)=><span key={i}>{name}</span>):<em>留点空白</em>}</div>{names.length>0&&<span className="mg-trip-preview__count">{names.length} 站</span>}</div>;})}

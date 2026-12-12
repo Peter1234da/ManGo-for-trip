@@ -108,11 +108,11 @@ test('bailian: when one model\'s free quota runs out, the same call goes to anot
   };
   const resolved = resolveModelConfig(modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'sk-b' }));
   const events = [];
-  const meter = { before: () => events.push('check'), record: entry => events.push([entry.model, entry.usageKnown]) };
+  const meter = { before: () => events.push('check'), record: entry => events.push([entry.provider, entry.model, entry.usageKnown]) };
   const result = await createModelSession(resolved, 'sk-b').complete([{ role: 'user', content: '你好' }], [], undefined, 'auto', { meter });
   assert.equal(result.message.content, 'ok');
   assert.deepEqual(models, ['qwen4-max', 'deepseek-v4.1-flash']);
-  assert.deepEqual(events, ['check', 'check', ['deepseek-v4.1-flash', false]]);
+  assert.deepEqual(events, ['check', 'check', ['百炼', 'deepseek-v4.1-flash', false]]);
   globalThis.fetch = async () => new Response(JSON.stringify({ error: { code: 'AllocationQuota.FreeTierOnly' } }), { status: 403 });
   await assert.rejects(createModelSession(resolved, 'sk-b').complete([{ role: 'user', content: '你好' }], []), error => error.code === 'AGENT_PROVIDER_403');
 });
@@ -160,8 +160,10 @@ test('百炼分段工具调用跨字节合并，在最后的空选择事件计�
   data = prefix;
   await assert.rejects(run(), { code: 'AGENT_INCOMPLETE' });
   assert.equal(calls[1].usageKnown, false);
+  assert.equal(calls[1].failed, true);
   data = prefix + 'data: {bad\n';
   await assert.rejects(run(), { code: 'AGENT_TIMEOUT' });
   assert.equal(calls.length, 3);
   assert.equal(calls[2].usageKnown, false);
+  assert.equal(calls[2].failed, true);
 });

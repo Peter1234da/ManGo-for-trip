@@ -71,6 +71,25 @@ test('requests to OpenStreetMap are spaced at least a second apart and repeated 
   assert.ok(waits.length === 1 && waits[0] >= 1000);
 });
 
+test('国内查询也按同一时限更新城市和地点，取消后不浪费下一个请求的间隔', async () => {
+  let clock = 0;
+  const waits = [];
+  const city = { lat: '30.24', lon: '120.15' };
+  const place = { ...city, name: '西湖', osm_type: 'way', osm_id: 8, display_name: '西湖, 杭州市' };
+  const { fetchImpl, calls } = fakeFetch({ 杭州: [city], 西湖: [place] });
+  const places = createOverseasPlaces({ fetchImpl, now: () => clock, sleep: async ms => { waits.push(ms); clock += ms; } });
+  const [first, second] = await Promise.all([places.searchDomestic('西湖', '杭州'), places.searchDomestic('西湖', '杭州')]);
+  assert.deepEqual(first, second);
+  assert.equal(first.length, 1);
+  assert.equal(calls.length, 2);
+  await assert.rejects(places.searchDomestic('苏堤', '杭州', AbortSignal.abort()), { name: 'AbortError' });
+  assert.equal(calls.length, 2);
+  assert.equal(waits.length, 1);
+  clock += 24 * 3600 * 1000;
+  await places.searchDomestic('西湖', '杭州');
+  assert.deepEqual(calls.map(url => url.searchParams.get('q')), ['杭州', '西湖', '杭州', '西湖']);
+});
+
 test('Japanese and traditional characters match their simplified names', () => {
   assert.ok(overseasNameMatches('谷中银座', '谷中銀座'));
   assert.ok(overseasNameMatches('滨离宫恩赐庭园', '浜離宮恩賜庭園'));

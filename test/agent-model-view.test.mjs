@@ -44,13 +44,19 @@ test('一般准备问题不报猜测的天气与预约规则，明确咨询票�
     return Response.json({ choices: [{ message: { tool_calls: [{ id: 'r', type: 'function',
       function: { name: 'reply_to_user', arguments: JSON.stringify(args) } }] } }], usage: { total_tokens: 50 } });
   });
-  const send = input => runAgent({ input, messages: [], context: {} }, { provider: 'bailian', key: 'fake', fastModel: 'quick' });
+  let loads = 0;
+  const send = input => runAgent({ input, messages: [], context: {} }, { provider: 'bailian', key: 'fake', fastModel: 'quick' }, undefined, {
+    loadTripHistory: async () => ++loads === 1 ? { trips: [{ cityName: '杭州', title: '旧游记' }], tripCount: 34 } : null,
+  });
   const result = await send('去杭州玩，需要提前准备什么？');
   assert.doesNotMatch(result.reply, /冬天|实名预约/);
   assert.match(result.reply, /穿惯的鞋/);
   assert.deepEqual(calls[0].tools.map(tool => tool.function.name), ['reply_to_user']);
   assert.equal(calls[0].model, 'quick');
+  assert.equal(loads, 1);
+  assert.match(JSON.stringify(calls[0].messages), /保存过 34 趟行程.*旧游记/);
   await send('雷峰塔需要预约吗？');
+  assert.doesNotMatch(JSON.stringify(calls.at(-1).messages), /这是你们第一次一起排行程|旧游记/);
   const tools = calls.at(-1).tools.map(tool => tool.function.name);
   assert.ok(tools.includes('search_web') && tools.includes('read_source') && tools.includes('lookup_place_facts'));
 });
@@ -85,7 +91,7 @@ test('单一景点的用时、步行只带原文一次，引用保留，不能�
       function: { name: 'reply_to_user', arguments: JSON.stringify({ reply }) } }] } }], usage: { total_tokens: 65 } });
   });
   const answer = await runAgent({ input, messages: [], context: {} }, { provider: 'bailian', key: 'fake', fastModel: 'quick' },
-    undefined, { knowledgeService });
+    undefined, { knowledgeService, loadTripHistory: () => assert.fail('单景点有出处问答不读历史行程') });
   assert.equal(calls.length, 1);
   assert.equal(calls[0].model, 'quick');
   assert.deepEqual(calls[0].tools.map(tool => tool.function.name), ['reply_to_user']);

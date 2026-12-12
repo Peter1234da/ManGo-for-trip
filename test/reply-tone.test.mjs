@@ -1,10 +1,28 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { PERSONA, relationshipBlock, buildRelationship } from '../lib/mango/persona.mjs';
-import { markUnattributed, remindUnverifiedReply } from '../lib/mango/evidence.mjs';
+import { markUnattributed, remindUnverifiedReply, rankCards } from '../lib/mango/evidence.mjs';
 import { compileItineraryCreation, creationReplyText, creationSummaryText, creationChangeNotes, creationRequirements } from '../lib/mango/itinerary-creation.mjs';
 import { stripMetaReferencePhrasing, ensureNextStepOption } from '../lib/mango/reply-check.mjs';
 import { weatherDescZh } from '../lib/mango/weather.mjs';
+import { temperatureRange } from '../lib/mango/temperature.mjs';
+
+test('负温范围不把负号和连接号挤在一起，零度和缺测有明确区别', () => {
+  assert.equal(temperatureRange({ minC: -12, maxC: -6 }), '-12 到 -6℃');
+  assert.equal(temperatureRange({ minC: -3, maxC: 0 }), '-3 到 0℃');
+  assert.equal(temperatureRange({ minC: 0, maxC: 11 }), '0—11℃');
+  assert.equal(temperatureRange({ minC: null, maxC: -5 }), '未知 到 -5℃');
+});
+
+test('只有有来源的偏好改变推荐顺序，同分保留原有顺序', () => {
+  const cards = ['甲', '乙', '丙', '丁'].map((title, i) => ({ title, evidence: {
+    facts: [{ status: i % 2 ? 'sourced' : 'unverified', tags: ['quiet'] }],
+  } }));
+  const ranked = rankCards(cards, { avoidCrowds: true });
+  assert.deepEqual(ranked.map(row => row.title), ['乙', '丁', '甲', '丙']);
+  assert.ok(ranked.every(row => !Object.hasOwn(row, 'index')));
+  assert.ok(cards.every(row => !row.fit));
+});
 
 const backedEvidence = {
   sources: [{

@@ -2,6 +2,7 @@
 
 import { useEffect, useEffectEvent, useMemo, useState, useSyncExternalStore } from "react";
 import { useRouter } from "next/navigation";
+import { temperatureRange } from "@/lib/mango/temperature.mjs";
 import { Button, Composer, EmptyState, Icon, IconButton, MangoBot, NavLink, Screen, ScreenBody, ScreenDock, TopBar } from "@/components/mango";
 import { useTravel } from "@/components/mango/travel/TravelProvider";
 import { saveOfflineTrip, refreshOfflineReader } from "@/components/mango/travel/offline";
@@ -130,7 +131,7 @@ function TripDay({ownerId}: {ownerId:string|null}) {
           </div>
           <div className="mg-card mg-card--quiet mg-today__weather"><div>
             <b>{city} · {forecast?`${forecast.date} 天气`:"近期天气"}</b>
-            {weatherBusy?<p role="status">正在查询天气…</p>:weatherError || weather?.status!=="ok"?<p>{weatherError || weather?.error || weather?.note || "天气待查询"}</p>:<p>{forecast?`${forecast.desc} · ${forecast.minC??"未知"}–${forecast.maxC??"未知"}℃${forecast.chanceOfRain===null?"":` · 降水概率 ${forecast.chanceOfRain}%`}`:`当前 ${weather.current?.desc || "天气待核实"} · ${weather.current?.tempC??"未知"}℃`}{!forecast && date && <><br/>这一天的预报还没出来。</>}</p>}
+            {weatherBusy?<p role="status">正在查询天气…</p>:weatherError || weather?.status!=="ok"?<p>{weatherError || weather?.error || weather?.note || "天气待查询"}</p>:<p>{forecast?`${forecast.desc} · ${temperatureRange(forecast)}${forecast.chanceOfRain===null?"":` · 降水概率 ${forecast.chanceOfRain}%`}`:`当前 ${weather.current?.desc || "天气待核实"} · ${weather.current?.tempC??"未知"}℃`}{!forecast && date && <><br/>这一天的预报还没出来。</>}</p>}
           </div><IconButton label="刷新天气" icon="refresh" variant="plain" aria-disabled={weatherBusy} onClick={()=>{if(!weatherBusy)setWeatherRefresh(value=>value+1);}}/></div>
           <div className="mg-section-label" style={{paddingLeft:0}}>{isToday?"今天":"这一天"}的安排 · {finished}/{items.length} 已完成</div>
           <div className="mg-today__list">{items.map((item,index)=>{const isDone=done.includes(item.id);return <button key={item.id} type="button" className="mg-today__item mg-press" disabled={!progressEnabled} aria-pressed={isDone} aria-label={`${isDone?"取消完成":"标记完成"}：${item.name}`} onClick={()=>toggle(item)}><span className="mg-today__tick">{isDone?<Icon name="check" size={14}/>:index+1}</span><span>{item.name}</span><time>{itemTime(item, times)}</time></button>;})}</div>

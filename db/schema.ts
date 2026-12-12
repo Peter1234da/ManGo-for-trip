@@ -4,7 +4,7 @@ export const trips = sqliteTable("trips", {
  document: text("document").notNull(), revision: integer("revision").notNull(),
  createdAt: text("created_at").notNull(), updatedAt: text("updated_at").notNull(),
  readToken: text("read_token").notNull(), editToken: text("edit_token").notNull()
-});
+}, table => [index("trips_owner_updated").on(table.owner, table.updatedAt)]);
 
 export const travelProfiles = sqliteTable("travel_profiles", {
  userId: text("user_id").primaryKey(),

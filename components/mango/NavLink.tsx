@@ -168,10 +168,10 @@ export function NavLink({ href, direction, historyBack, onClick, ...rest }: NavL
 
   // vinext 1.0.0-beta.5 bundles <Link>'s own prefetch against a renamed chunk ("ee is not a function"), so it never
   // prefetched anything and every tap waited a full round trip through the tunnel. The router's prefetch works:
-  // plain pages are fetched once the link is on screen and the browser is idle; pages with a query (one trip, one
-  // place) only when the finger or pointer reaches the link, so a long list does not flood the connection.
+  // Prefetch plain pages while idle. Wait for intent for detail links and the profile:
+  // the latter pulls in the entire photo catalog from the home screen's avatar.
   useEffect(() => {
-    if (href.includes("?") || href.startsWith("http")) return;
+    if (href === "/me" || href.includes("?") || href.startsWith("http")) return;
     const idle = window.requestIdleCallback ?? ((fn: () => void) => window.setTimeout(fn, 300));
     const cancel = window.cancelIdleCallback ?? window.clearTimeout;
     const handle = idle(() => { try { router.prefetch(href); } catch { /* prefetch is only a speed-up */ } });

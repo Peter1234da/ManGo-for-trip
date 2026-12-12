@@ -254,6 +254,28 @@ test('in the day-block layout only the stop titles are checked: a lake named ins
   assert.deepEqual(replyConflicts('第1天 · 12月1日\n下午\n· 才村码头｜沿湖走。\n· 窗边看洱海暮色｜回房泡茶。\n\n第2天 · 12月2日\n傍晚\n· 洱海｜等日落。', proposal, creationSummary), []);
 });
 
+test('按当天的完整站名和计划时刻核对，另一站沿用原时刻不算顺延失败', () => {
+  const trip = { dayCount: 2, items: [
+    { id: 'a', name: '西湖', type: 'place', day: 0, timing: { startMinute: 570 } },
+    { id: 'b', name: '雷峰塔', type: 'place', day: 0, timing: { startMinute: 840, durationMinutes: 90 } },
+    { id: 'c', name: '西湖边家常菜', type: 'food', day: 1, timing: { startMinute: 735, durationMinutes: 75 } },
+    { id: 'd', name: '茶园步道', type: 'place', day: 1, timing: { startMinute: 810, durationMinutes: 90 } },
+  ] };
+  const summary = { timingReview: { adjustments: [
+    { itemId: 'b', name: '雷峰塔', dayNumber: 1, originalTiming: { startMinute: 810 }, timing: trip.items[1].timing },
+  ] } };
+  const reply = '第1天\n上午\n· 西湖｜09:30 从断桥沿着白堤走。\n下午\n· 雷峰塔｜建议14:00–15:30，登塔看湖。\n\n第2天\n下午\n· 西湖边家常菜｜12:15 找家店吃顿家常菜。\n· 茶园步道｜建议13:30–15:00，沿茶园小路散步。';
+  const check = text => replyConflicts(text, trip, summary);
+  assert.deepEqual(check(reply), []);
+  assert.deepEqual(check(reply.replace('建议13:30–15:00', '13:30')), []);
+  assert.ok(check(reply.replace('西湖边家常菜', '西湖')).some(x => x.includes('西湖')));
+  assert.ok(check(reply.replace('西湖边家常菜', '西湖游览')).some(x => x.includes('西湖')));
+  for (const bad of [reply.replace('14:00', '13:30'), reply.replace('14:00', '13：30'),
+    reply.replace('第2天', '第1天'), reply + '\n雷峰塔还是13:30进去。', '13:30 开始游览雷峰塔。']) {
+    assert.ok(check(bad).some(x => x.includes('雷峰塔')), bad);
+  }
+});
+
 test('an origin said for this trip replaces the remembered one', async t => {
   const calls = mockModel(t, {
     schedule: () => toolCall('submit_itinerary', { ...lijiangPlan, items: lijiangItems }),
@@ -554,7 +576,7 @@ test('tool arguments with an empty or bare value (qwen3.8-flash wrote `"origin":
   assert.equal(parseToolArguments('not json'), null);
 });
 
-test('简单单城游在说明到达前开始定位，一处只查一次，完成后才按原序交卡片', async t => {
+test('简单单城游每收到一张完整的卡片就开始定位，一处只查一次，完成后才按原序交卡片', async t => {
   const config = { provider: 'bailian', fastModel: 'flash', key: 'test-key' };
   const input = '从杭州出发，在杭州玩两天，日子还没定，轻松一点，想打卡经典景点，帮我排个行程。';
   const items = [
@@ -564,37 +586,126 @@ test('简单单城游在说明到达前开始定位，一处只查一次，完�
     { name: '村里吃饭', dayNumber: 2, period: 1, type: 'food' },
   ];
   const notes = ['先沿着白堤走走，看看湖边的柳树。', '走累了就到湖滨找间小馆子尝尝杭帮菜。', '在茶园的小路上散散步，找个地方歇歇脚。', '在村里尝尝龙井虾仁，吃完就慢慢往回走。'];
-  const draft = { items, notes, title: '在杭州慢慢逛', cityName: '杭州', dayCount: 2, intro: '两天各玩一片，想歇脚就停下来喝杯茶。', profileChanges: [] };
+  const draft = { items: items.map((item, index) => ({ ...item, time: notes[index] })), title: '在杭州慢慢逛', cityName: '杭州', dayCount: 2, intro: '两天各玩一片，想歇脚就停下来喝杯茶。', profileChanges: [] };
   const query = [], early = [];
   const calls = mockModel(t, { schedule: body => {
     if (!body.stream) return toolCall('submit_itinerary', draft);
     const source = JSON.stringify(draft);
-    const split = source.indexOf(',"notes"');
+    const firstStop = source.indexOf('},{') + 1;
+    const split = source.lastIndexOf('},{') + 1;
     const chunk = args => 'data: ' + JSON.stringify({ choices: [{ delta: { tool_calls: [args] } }] }) + '\n\n';
-    const start = chunk({ id: 'id', index: 0, function: { name: 'submit_itinerary', arguments: source.slice(0, split) } });
+    const start = chunk({ id: 'id', index: 0, function: { name: 'submit_itinerary', arguments: source.slice(0, firstStop) } });
+    const more = chunk({ index: 0, function: { arguments: source.slice(firstStop, split) } });
     const end = chunk({ index: 0, function: { arguments: source.slice(split) } }) +
       'data: {"choices":[{"finish_reason":"tool_calls","delta":{}}]}\n\ndata: {"choices":[],"usage":{"total_tokens":42}}\n\ndata: [DONE]\n';
     return new Response(new ReadableStream({ async start(c) {
       const enc = new TextEncoder();
       c.enqueue(enc.encode(start));
       await new Promise(resolve => setImmediate(resolve));
-      early.push(...query);
+      early.push(query.slice());
+      c.enqueue(enc.encode(more));
+      await new Promise(resolve => setImmediate(resolve));
+      early.push(query.slice());
       c.enqueue(enc.encode(end));
       c.close();
     } }), { headers: { 'Content-Type': 'text/event-stream' } });
   } });
   const runner = () => runAgent({ input, messages: [], context: { proposalContractVersion: 1 } }, config, undefined, {
+    loadTripHistory: () => assert.fail('直接排新行程不读旧行程'),
     searchPlaces: async (name, city) => { query.push(city + name); return []; },
   });
   const result = await runner();
   assert.equal(calls.length, 1);
   assert.equal(calls[0].body.stream, true);
-  assert.deepEqual(early, ['杭州西湖', '杭州龙井村']);
-  assert.deepEqual(query, early);
+  const schema = calls[0].body.tools[0].function.parameters;
+  assert.equal(schema.properties.notes, undefined);
+  assert.ok(schema.properties.items.items.required.includes('time'));
+  assert.deepEqual(early, [['杭州西湖'], ['杭州西湖', '杭州龙井村']]);
+  assert.deepEqual(query, early.at(-1));
   assert.deepEqual(result.proposal.items.map(item => item.time), notes);
   assert.equal(result.usage.total_tokens, 42);
-  draft.notes = notes.slice(1);
+  assert.equal(result.model, 'flash');
+  assert.equal(result.provider, '百炼');
+  delete draft.items[1].time;
   await assert.rejects(runner(), { code: 'AGENT_INVALID_RESULT' });
+  assert.equal(calls.length, 3, '两次都漏掉用餐说明就停止，不多花一次调用或把相邻说明串错');
+  assert.equal(calls.at(-1).body.model, 'flash');
+});
+
+test('点名的景点被写成喝茶休息时仍能定位，不重复生成城市、天数和已有钟点的时段', async t => {
+  const conf = { provider: 'bailian', fastModel: 'flash', key: 'test-key' };
+  const items = [
+    { name: '西湖', type: 'place', dayNumber: 1, startMinute: 570, durationMinutes: 120, time: '顺着白堤走到断桥边看看湖面。' },
+    { name: '湖滨午饭', type: 'food', dayNumber: 1, startMinute: 720, durationMinutes: 70, time: '就近找家店尝尝杭帮菜。' },
+    { name: '龙井村', type: 'rest', dayNumber: 2, startMinute: 900, durationMinutes: 90, time: '进村看看梯田再找个茶室喝茶。' },
+    { name: '农家菜', type: 'food', dayNumber: 2, startMinute: 1080, durationMinutes: 60, time: '回去前先吃一顿农家菜。' },
+  ];
+  const calls = mockModel(t, { schedule: () => toolCall('submit_itinerary', {
+    items, title: '在杭州喝茶看湖', intro: '留够坐下来喝茶的时间，玩累了就歇会儿。', profileChanges: [],
+  }) });
+  const visits = [];
+  const run = (more = '') => runAgent({
+    input: '从杭州出发，在杭州玩两天，日子还没定，轻松一点，想打卡西湖和龙井村，帮我排个行程。' + more,
+    messages: [], context: { proposalContractVersion: 1 },
+  }, conf, undefined, { searchPlaces: async (name, city) => {
+    visits.push(name);
+    return [{ id: 'id-' + name, name, city, lng: 120.13, lat: 30.25 }];
+  } });
+  const res = await run();
+  assert.equal(calls.length, 1);
+  const schema = calls[0].body.tools[0].function.parameters;
+  const instructions = calls[0].body.messages[0].content;
+  for (const name of ['西湖', '龙井村']) assert.ok(instructions.includes(name), '同一份点名列表交给排程和地图');
+  assert.match(schema.properties.items.items.properties.name.description, /定位/);
+  assert.equal(schema.properties.dayCount, undefined);
+  assert.equal(schema.properties.cityName, undefined);
+  assert.ok(!schema.properties.items.items.required.includes('period'));
+  assert.equal(res.proposal.dayCount, 2);
+  assert.equal(res.proposal.cityName, '杭州');
+  assert.deepEqual(res.proposal.items.map(item => item.period), [0, 1, 1, 2]);
+  assert.equal(res.proposal.items[2].type, 'place');
+  assert.equal(res.proposal.items[2].location?.id, 'id-龙井村');
+  assert.equal(visits.filter(name => name === '龙井村').length, 1);
+  const rest = await run('在龙井村只想坐下来休息。');
+  assert.equal(rest.proposal.items[2].type, 'rest');
+  assert.equal(rest.proposal.items[2].location?.id, 'id-龙井村');
+  items[2].type = 'food';
+  items[2].time = '找家茶室坐下喝杯龙井，配些茶点，闻着茶香发发呆。';
+  const tea = await run();
+  assert.equal(tea.proposal.items[2].type, 'place');
+  assert.equal(tea.proposal.items[2].location?.id, 'id-龙井村');
+  assert.equal(tea.metrics.modelCalls, 1);
+  items[2].time = '在村里的小馆子吃顿农家菜再喝杯茶。';
+  const meal = await run('龙井村就去吃饭。');
+  assert.equal(meal.proposal.items[2].type, 'food');
+  assert.equal(meal.proposal.items[2].location?.id, 'id-龙井村');
+  assert.equal(meal.proposal.items[1].location, undefined, '泛称的餐馆不能借用西湖的坐标');
+});
+
+test('普通行程的结构错误只用快速模型修一次，实质冲突仍需完整复核', async t => {
+  const input = '从丽江出发，在丽江玩两天，日子还没定，轻松一点，想打卡两个古镇，帮我排个行程。';
+  const conf = { provider: 'bailian', fastModel: 'flash', model: 'main', key: 'test-key' };
+  const draft = { ...lijiangPlan, intro: '两个古镇各留一天，慢慢走不着急。' };
+  const calls = mockModel(t, { schedule: (_body, count) => {
+    if (count === 1) return json({ choices: [{ message: { tool_calls: [{
+      id: 'bad-json', type: 'function', function: { name: 'submit_itinerary', arguments: '{"items":[{"dayNumber":1' },
+    }] } }], usage: { total_tokens: 80 } });
+    if (count === 3) return toolCall('submit_itinerary', { ...draft, items: draft.items.map((card, i) =>
+      i === 2 ? { ...card, name: draft.items[0].name } : card) });
+    return toolCall('submit_itinerary', draft);
+  } });
+  const run = () => runAgent({ input, messages: [], context: { proposalContractVersion: 1 } }, conf, undefined, { searchPlaces: async () => [] });
+  const fixed = await run();
+  assert.equal(fixed.metrics.scheduleRepair.code, 'INVALID_SCHEDULE_FORMAT');
+  assert.equal(fixed.proposal.items.length, 4);
+  assert.equal(fixed.usage.total_tokens, 220, '两次调用都要统计');
+  assert.deepEqual(calls.map(c => c.body.model), ['flash', 'flash']);
+  const replanned = await run();
+  assert.equal(replanned.metrics.scheduleRepair.phase, 'destination');
+  assert.equal(replanned.model, 'main');
+  assert.deepEqual(replanned.metrics.modelRounds.map(call => call.model), ['flash', 'main']);
+  assert.deepEqual(replanned.proposal.items.filter(i => i.type === 'place').map(i => i.name), ['丽江古城', '白沙古镇']);
+  assert.deepEqual(calls.map(c => c.body.model), ['flash', 'flash', 'flash', 'main']);
 });
 
 test('团团不能把一趟的同行人换个名字存为长期习惯，同行人仍在这次的原话中', async t => {
@@ -726,6 +837,8 @@ test('按口味排行程只生成一次，食物资料有出处，询问营业�
   assert.equal(body.tools[0].function.parameters.properties.intercity, undefined);
   assert.equal(JSON.parse(body.messages.at(-1).content).pack.foodGuides[0].excerpt, source.snippet);
   assert.equal(meal.evidence.sources[0].url, source.url);
+  assert.equal(meal.model, 'test-fast');
+  assert.equal(meal.provider, 'DeepSeek');
   await run('核对营业时间。');
   assert.ok(calls.filter(call => call.stage === 'schedule').at(-1).body.tools.some(tool => tool.function.name === 'search_web'));
 });

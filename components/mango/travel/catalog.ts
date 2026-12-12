@@ -3,7 +3,8 @@ import { useEffect, useSyncExternalStore } from 'react';
 import { createTravelLibrary, type TravelAsset, type PlaceCard as LibraryCard, type Region, type TravelCatalog, type TravelLibrary } from '../../../packages/travel-kit/src/library.mjs';
 import type { PlaceCard } from './types';
 import { getIdentitySnapshot, subscribeIdentity } from './identity';
-export type { TravelAsset, LibraryCard, Region };
+export { assetPresentation } from '../../../packages/travel-kit/src/library.mjs';
+export type { TravelAsset, TravelLibrary, LibraryCard, Region };
 export type FactualSource={title:string;url:string;publishedAt?:string|null;retrievedAt?:string|null;claim?:string;[key:string]:unknown};
 type LocalCatalog=TravelCatalog & {transportDefaults?:Record<string,string>};
 
@@ -88,7 +89,11 @@ function captureOwner():Owner{watchIdentity();const userId=confirmedUser();if(!u
 function notifyAccount(userId:string){if(typeof BroadcastChannel==='undefined')return;try{const signal=new BroadcastChannel(channelName(userId));signal.postMessage('changed');signal.close();}catch{/* Changes remain persisted in this account. */}}
 export async function ensureTravelCatalog(){watchIdentity();await loading;}
 export function getTravelLibrary(){return confirmedUser()===snapshot.userId?snapshot.library:seedLibrary;}
-export function useTravelCatalog(){useEffect(()=>{void ensureTravelCatalog();},[]);return useSyncExternalStore(listener=>{listeners.add(listener);return()=>listeners.delete(listener);},()=>snapshot.userId&&confirmedUser()!==snapshot.userId?serverSnapshot:snapshot,()=>serverSnapshot);}
+export function subscribeCatalog(listener: () => void) {
+  listeners.add(listener);
+  return () => { listeners.delete(listener); };
+}
+export function useTravelCatalog(){useEffect(()=>{void ensureTravelCatalog();},[]);return useSyncExternalStore(subscribeCatalog,()=>snapshot.userId&&confirmedUser()!==snapshot.userId?serverSnapshot:snapshot,()=>serverSnapshot);}
 export function currentLibraryCard(card:PlaceCard){const local=confirmedUser()===snapshot.userId&&overrides.cards.some(row=>row.id===card.id)?snapshot.cards.find(row=>row.id===card.id):null;return local?{...card,...local,evidence:local.evidence||card.evidence}:card;}
 export function cardPhoto(id:string){const library=getTravelLibrary(),card=library.getCard(id);return card?.assetId?library.getAsset(card.assetId):null;}
 function mergeRows<T extends {id:string}>(a:T[],b:T[]){return [...new Map([...a,...b].map(row=>[row.id,row])).values()];}

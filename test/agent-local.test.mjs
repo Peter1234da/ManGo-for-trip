@@ -11,12 +11,14 @@ const draft = { title: '杭州两天', city: 'hangzhou', cityName: '杭州', day
   { id: 'tea', type: 'place', day: 1, period: 2, name: '龙井村', time: '沿着茶园走一段' },
 ] };
 const request = (input, context = {}) => runAgent({ input, messages: [], context: { proposalContractVersion: 1, ...context } },
-  { provider: 'bailian', key: 'mock' }, undefined, { beforeModel: () => assert.fail('不应请求模型') });
+  { provider: 'bailian', key: 'mock' }, undefined, { beforeModel: () => assert.fail('不应请求模型'), loadTripHistory: () => assert.fail('本地答复不用查历史行程') });
 
 test('简单招呼和查看指定日期使用当前草稿，保留餐饮与实际时段，不产生模型用量', async () => {
   for (const input of ['你好', '嗨！', '谢谢你']) {
     const result = await request(input);
     assert.equal(result.usage.total_tokens, 0);
+    assert.equal(result.provider, '本地');
+    assert.equal(result.model, null);
     assert.equal(result.metrics.modelCalls, 0);
     assert.ok(result.reply);
   }

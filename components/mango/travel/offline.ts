@@ -1,7 +1,7 @@
 import type { Trip } from './types';
 import { getIdentitySnapshot, subscribeIdentity } from './identity';
-import { buildTripTiming, createTripEditor, formatMinute, isAmapLocation, type Connection, type TripDocument, type TripItem as EditorItem, type TravelAsset } from './CanvasKit';
-import { ensureTravelCatalog, getTravelLibrary } from './catalog';
+import { buildTripTiming, createTripEditor, formatMinute, isAmapLocation, type Connection, type TripDocument, type TripItem as EditorItem } from './CanvasKit';
+import type { TravelAsset, TravelLibrary } from './catalog';
 import { offlineSummary, renderOfflineContent } from './offline-view.mjs';
 
 type OfflineSource = { title: string; url: string };
@@ -25,7 +25,7 @@ export type OfflineRecord = {
   items: { id: string; day: number; period: number; name: string; time: string; cityName: string; address: string; sources: OfflineSource[]; facts: OfflineFact[]; art?: OfflineArt; imageNote?: string; imageState?: 'unavailable' | 'failed' }[];
   images?: Record<string,string>; routes?: OfflineRoute[]; routesMissing?: number; routesNotApplicable?: number; scheduledConnections?: number;
 };
-const DB='mango-offline-v1',STORE='trips-by-account',CACHE='mango-offline-shell-v5';
+const DB='mango-offline-v1',STORE='trips-by-account',CACHE='mango-offline-shell-v6';
 const storageId=(ownerId:string,tripId:string)=>`${encodeURIComponent(ownerId)}:${tripId}`;
 const SHELL=['/offline.html','/offline.css','/offline.js','/offline-view.mjs'];
 type AccountLease = ReturnType<typeof captureOfflineAccount>;
@@ -120,8 +120,14 @@ async function buildOfflineTrip(trip: Trip,account: AccountLease): Promise<Offli
   // Freeze the clicked saved revision before waiting for artwork requests.
   const saved=structuredClone(trip),record={...offlineRecord(saved),ownerId:account.ownerId,storageId:storageId(account.ownerId,trip.id!)};
   retainRoutes(saved,record);
-  let library: ReturnType<typeof getTravelLibrary>;
-  try{await ensureTravelCatalog();account.check();library=getTravelLibrary();}
+  let library: TravelLibrary;
+  try {
+    const { ensureTravelCatalog, getTravelLibrary } = await import('./catalog');
+    account.check();
+    await ensureTravelCatalog();
+    account.check();
+    library=getTravelLibrary();
+  }
   catch{account.check();for(const item of record.items)if(saved.items.find(source=>source.id===item.id)?.type==='place'||saved.items.find(source=>source.id===item.id)?.type==='food')item.imageNote='素材目录暂时无法读取，已保留文字。';return record;}
   const bodies=new Map<string,{id:string;promise:Promise<string>}>();
   await Promise.all(record.items.map(async item=>{

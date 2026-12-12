@@ -102,5 +102,5 @@ test('rank: partial coverage — weak single-term matches', () => {
   const full = doc('喜洲古镇安静，街边有不少咖啡馆。');
   const partial = doc('丽江古镇游客很多，商业街热闹。');
   const results = rankDocuments([partial, full], '安静 古镇 咖啡');
-  // TODO(human): decide and assert the intended behavior for `partial`.
-})
+  assert.equal(results[0]?.id, full.id, '弱相关的同类地点不能排在多项直接命中的资料前面。');
+});

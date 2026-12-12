@@ -634,11 +634,14 @@ export function TravelProvider({children}:{children:ReactNode}){
   const here=location.pathname+location.search,returnTo=!leftOnPurpose.current&&here!=='/'?`?return_to=${encodeURIComponent(here)}`:'';
   leftOnPurpose.current=false;router.replace(`/login${returnTo}`);
  },[needsLogin,needsPhoneBinding,leavingLogin,router]);
- const privateView=!publicPage&&(session.status==='checking'||session.status==='unavailable')||needsLogin||needsPhoneBinding||leavingLogin;
+ // Keep a mounted editor during a session recheck. A redirect to login, however,
+ // should not mount the private page, fetch its photos or run its effects.
+ const redirectingToLogin=needsLogin||needsPhoneBinding;
+ const privateView=!publicPage&&(session.status==='checking'||session.status==='unavailable')||redirectingToLogin||leavingLogin;
  return <Context.Provider value={{activitySignalAt,session,account,updateAvatar,guest,enterAsGuest,leaveGuest:()=>{router.push(`/login?return_to=${encodeURIComponent(location.pathname+location.search)}`);},refreshSession,signIn,signOut,deleteAccount,inspectLegacyImport,importLegacy,listWorkspaces,openWorkspace,saveConversation,state,editor:editorRef.current,undoDraft,redoDraft,setComposerDraft:composerDraft=>patch({composerDraft}),setTripMode:tripMode=>{patch({tripMode});persistWorkspace();},chooseStayHotel:(hotel,text)=>{patch({stayChoice:hotel});return send(text,[]);},setTripTagChoice:(key,value)=>{patch({tripTagChoices:{...current.current.tripTagChoices,[key]:value}});persistWorkspace();},addComposerImages,removeComposerImage,retrySync,request:requestFromView,send,retry:(id)=>send(current.current.messages.find(m=>m.id===id)?.text||'',[],id),cancel,setDraft,saveDraft,loadTrip,loadYunnan,newConversation,chatHref,discardDraft,toggleFavorite,updateSettings,acceptRemote:()=>acceptRemote(),resolveConflict:choice=>acceptRemote(choice),clearError:()=>patch({error:''})}}>
   <SplashScreen settled={!privateView||session.status==='unavailable'}/>
   {exitNotice&&!privateView&&<div role="status" aria-live="polite" className="mg mg-exit-notice" onClick={()=>setExitNotice('')}>{exitNotice}</div>}
   {privateView&&<div className="mg mg-screen" style={{display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:16,padding:24,textAlign:'center'}} role="status" aria-label={session.status==='checking'?'正在打开':undefined}><MangoBot static size={64}/>{session.status==='unavailable'&&<><p>网络好像不太好，连上后再试试。</p><div style={{display:'flex',gap:8}}><button className="mg-btn mg-btn--soft" onClick={()=>void refreshSession().catch(()=>{})}>重新连接</button><button className="mg-btn mg-btn--soft" onClick={()=>{router.push('/login');}}>登录</button></div></>}</div>}
-  {identity.current!==undefined&&<div style={{display:privateView?'none':'contents'}} aria-hidden={privateView} inert={privateView}><Fragment key={session.userId||'signed-out'}>{children}</Fragment></div>}
+  {identity.current!==undefined&&!redirectingToLogin&&<div style={{display:privateView?'none':'contents'}} aria-hidden={privateView} inert={privateView}><Fragment key={session.userId||'signed-out'}>{children}</Fragment></div>}
  </Context.Provider>;
 }

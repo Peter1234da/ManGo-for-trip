@@ -54,11 +54,22 @@ function renderRoutes(record, day) {
   const legend=routes.map((route,index)=>`<li><b>${index+1}. ${escape(route.fromName)} → ${escape(route.toName)}</b><br>${escape(modes[route.mode] || route.mode)} · 约 ${Math.round(route.durationMinutes)} 分钟${Number.isFinite(route.distanceMeters) ? ` · ${(route.distanceMeters/1000).toFixed(1)} 公里` : ''}<br><small>来源：${escape(route.source)} · 查询：${escape(dateText(route.queriedAt))}</small></li>`).join('');
   return `<details class="route-block" open><summary>${routes.length} 段离线路线示意</summary><p class="muted">仅保留当时查询的道路形状，不含地图底图，不提供实时导航。没有结果的路段不会被连接。</p><svg class="offline-route" viewBox="0 0 680 300" role="img" aria-label="第 ${day+1} 天已查询路线示意，非导航地图">${strokes}</svg><ol class="route-legend">${legend}</ol></details>`;
 }
+// Saved copies can contain an edited clock followed by the activity
+// description, an old period label, or just a sentence.
+function itemHeading(item) {
+  const text = String(item.time || '').trim();
+  const clock = text.match(/^(?:[01]?\d|2[0-3])[:：][0-5]\d(?=\s|$)/)?.[0];
+  const label = clock || periods[item.period] || '';
+  const note = clock ? text.slice(clock.length).trim() : text === label ? '' : text;
+  const meta = [label, item.cityName].filter(Boolean).map(escape).join(' · ');
+  return `<div class="item-time">${meta}</div><h3>${escape(item.name)}</h3>${note ? `<p>${escape(note)}</p>` : ''}`;
+}
+
 export function renderOfflineContent(record) {
   const days=Array.from({length:record.dayCount},(_,day)=>{
     const items=list(record.items).filter(item=>item.day===day);
-    return `<section class="day"><h2>第 ${day+1} 天</h2>${renderRoutes(record,day)}${items.map(item=>`<article class="item"><div class="item-time">${escape(item.time || periods[item.period])}${item.cityName?' · '+escape(item.cityName):''}</div><h3>${escape(item.name)}</h3>${item.address?`<p>${escape(item.address)}</p>`:''}${renderArt(item,record)}${list(item.facts).map(fact=>`<p class="fact">${escape(fact.text)}（${escape(factStatus(fact.status))}）</p>`).join('')}${renderSources(item.sources)}</article>`).join('') || '<p class="muted">这一天没有安排。</p>'}</section>`;
+    return `<section class="day"><h2>第 ${day+1} 天</h2>${renderRoutes(record,day)}${items.map(item=>`<article class="item">${itemHeading(item)}${item.address?`<p>${escape(item.address)}</p>`:''}${renderArt(item,record)}${list(item.facts).map(fact=>`<p class="fact">${escape(fact.text)}（${escape(factStatus(fact.status))}）</p>`).join('')}${renderSources(item.sources)}</article>`).join('') || '<p class="muted">这一天没有安排。</p>'}</section>`;
   }).join('');
   const overview=list(record.facts).length || list(record.sources).length ? `<section class="day"><h2>行程资料</h2>${list(record.facts).map(fact=>`<p class="fact">${escape(fact.text)}（${escape(factStatus(fact.status))}）</p>`).join('')}${renderSources(record.sources)}</section>` : '';
-  return days+overview+'<p class="muted">副本不会自动更新。联网后重新保存，可以更新这份行程。AI、实时地图、天气和来源网页仍需联网。</p>';
+  return days+overview+'<p class="muted">行程有变化时，记得联网后再保存一次。</p>';
 }

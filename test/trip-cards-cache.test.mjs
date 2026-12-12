@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { DatabaseSync } from 'node:sqlite';
+import { readFileSync } from 'node:fs';
 import { createCloudStore, summarizeTrip } from '../lib/mango/cloud-store.mjs';
 import { materialLibrary } from '../lib/mango/agent-catalog.mjs';
 import {
@@ -11,6 +13,40 @@ import {
   syncTripCacheAccount,
   writeTripSummariesCache,
 } from '../components/mango/travel/trip-cards-cache.ts';
+
+test('引导页只计数，聊天按账号读最近十二条摘要，数量和隐私边界不受截断影响', async t => {
+  const sql = new DatabaseSync(':memory:');
+  t.after(() => sql.close());
+  for (const file of ['0000_spicy_gorilla_man', '0016_trips_owner_updated']) {
+    sql.exec(readFileSync(new URL('../drizzle/' + file + '.sql', import.meta.url), 'utf8'));
+  }
+  const insert = sql.prepare('INSERT INTO trips VALUES (?, ?, ?, 1, ?, ?, ?, ?)');
+  for (let i = 1; i <= 16; i++) {
+    const date = '2026-11-' + String(i).padStart(2, '0');
+    insert.run('trip-' + i, i === 16 ? 'b' : 'a', JSON.stringify({ cityName: '广州', title: '第' + i + '趟',
+      items: [{ name: '酒店地址' }], evidence: { sources: ['原文'] } }), date, date, 'read', 'edit');
+  }
+  const plans = [];
+  const db = { prepare(statement) {
+    return { bind(...args) {
+      plans.push(sql.prepare('EXPLAIN QUERY PLAN ' + statement).all(...args).map(row => row.detail).join(' '));
+      return { first: () => sql.prepare(statement).get(...args), all: () => ({ results: sql.prepare(statement).all(...args) }) };
+    } };
+  } };
+  const store = createCloudStore(db, 'a');
+  assert.equal(await store.count(), 15);
+  const recent = await store.historyForChat();
+  assert.equal(recent.tripCount, 15);
+  assert.equal(recent.trips.length, 12);
+  assert.deepEqual(recent.trips[0], { cityName: '广州', title: '第15趟', updatedAt: '2026-11-15' });
+  assert.equal(recent.trips.at(-1).title, '第4趟');
+  assert.doesNotMatch(JSON.stringify(recent), /第16趟|酒店地址|原文/);
+  assert.deepEqual(await createCloudStore(db, 'c').historyForChat(), { trips: [], tripCount: 0 });
+  for (const plan of plans) {
+    assert.match(plan, /trips_owner_updated/);
+    assert.doesNotMatch(plan, /SCAN trips|TEMP B-TREE/);
+  }
+});
 
 function fakeSessionStorage() {
   const map = new Map();

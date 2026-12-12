@@ -113,6 +113,13 @@
       "when": 1797080400000,
       "tag": "0015_standalone_model_usage",
       "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1797090540000,
+      "tag": "0016_trips_owner_updated",
+      "breakpoints": true
     }
   ]
 }
