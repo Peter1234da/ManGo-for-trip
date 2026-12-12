@@ -34,7 +34,7 @@ test('picks occasion tips first, at most three, and fills with general ones', ()
 test('message to the hotel only when it is worth telling ahead', () => {
   assert.equal(stayMessage({ hotel: '某酒店', checkIn: '2026-12-05', occasions: ['sleep'] }), null);
   const message = stayMessage({ hotel: '杭州西子湖四季酒店', checkIn: '2026-12-05', nights: 1, occasions: ['anniversary', 'late'], text: '结婚纪念日' });
-  assert.equal(message, '您好，我预订了12月5日入住杭州西子湖四季酒店，住1晚。这次是结婚纪念日，想问问能不能帮忙简单布置一下房间或准备一张卡片；退房后还要赶车，想问问退房后能不能寄存行李、用一下泳池或淋浴间。如果不方便也没关系，谢谢！');
+  assert.equal(message, '您好，我计划12月5日入住杭州西子湖四季酒店，住1晚。这次是结婚纪念日，想问问能不能帮忙简单布置一下房间或准备一张卡片；退房后还要赶车，想问问退房后能不能寄存行李、用一下泳池或淋浴间。如果不方便也没关系，谢谢！');
 });
 
 test('narrate lines say these are asks, and nothing when empty', () => {

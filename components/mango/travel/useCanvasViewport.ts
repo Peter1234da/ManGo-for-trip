@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useLayoutEffect, useRef, type RefObject, type PointerEvent, type KeyboardEvent, type FocusEvent } from 'react';
+import { useEffectEvent, useEffect, useLayoutEffect, useRef, type RefObject, type PointerEvent, type KeyboardEvent, type FocusEvent } from 'react';
 
 type Point={x:number;y:number};
 type Pinch={distance:number;zoom:number;world:Point};
@@ -11,7 +11,6 @@ const clamp=(value:number)=>Math.max(ZOOM_MIN,Math.min(ZOOM_MAX,value));
 export function useCanvasViewport(viewport:RefObject<HTMLDivElement|null>,zoom:number,setZoom:(value:number)=>void,enabled:boolean,cancelDrag:()=>void,storageKey:string){
   const scale=useRef(zoom),pointers=useRef(new Map<number,Point>()),pinch=useRef<Pinch|null>(null);
   const pending=useRef<Point|null>(null);
-  scale.current=zoom;
   const commitZoom=(value:number,anchor?:Point,world?:Point)=>{
     const element=viewport.current;if(!element)return;
     const next=clamp(value),at=anchor||{x:element.clientWidth/2,y:element.clientHeight/2};
@@ -20,10 +19,18 @@ export function useCanvasViewport(viewport:RefObject<HTMLDivElement|null>,zoom:n
     if(next===scale.current){element.scrollTo(scroll.x,scroll.y);return;}
     pending.current=scroll;scale.current=next;setZoom(next);
   };
-  useLayoutEffect(()=>{const at=pending.current;if(at&&viewport.current){viewport.current.scrollTo(at.x,at.y);pending.current=null;}},[zoom,viewport]);
-  const zoomAt=useRef(commitZoom);zoomAt.current=commitZoom;
+  const wheelZoom=useEffectEvent(commitZoom);
+  useLayoutEffect(()=>{
+    scale.current=zoom;
+    const at=pending.current;
+    if(at&&viewport.current){viewport.current.scrollTo(at.x,at.y);pending.current=null;}
+  },[zoom,viewport]);
   const activeKey=useRef('');
-  const persist=()=>{const element=viewport.current;if(!element||activeKey.current!==storageKey||pending.current)return;try{localStorage.setItem(storageKey,JSON.stringify({zoom:scale.current,x:element.scrollLeft,y:element.scrollTop}));}catch{/* Losing a viewport preference never loses itinerary content. */}};
+  const persist=useEffectEvent((element:HTMLDivElement|null)=>{
+    if(!element||activeKey.current!==storageKey||pending.current)return;
+    try{localStorage.setItem(storageKey,JSON.stringify({zoom:scale.current,x:element.scrollLeft,y:element.scrollTop}));}
+    catch{/* A viewport preference never changes the itinerary. */}
+  });
   useEffect(()=>{
     const element=viewport.current;if(!enabled||!element)return;
     const changed=activeKey.current!==storageKey;activeKey.current=storageKey;
@@ -34,16 +41,21 @@ export function useCanvasViewport(viewport:RefObject<HTMLDivElement|null>,zoom:n
         else element.scrollTo(saved.x,saved.y);
       }else if(changed){element.scrollTo(0,0);if(scale.current!==1){scale.current=1;setZoom(1);}}
     }catch{/* Invalid viewport preferences are safe to ignore. */}
-    const save=()=>persist();element.addEventListener('scroll',save,{passive:true});
-    return()=>{element.removeEventListener('scroll',save);};
-  },[enabled,storageKey,viewport]);
-  useEffect(()=>{if(enabled)persist();},[zoom,enabled,storageKey]);
+    let timer:number|undefined;
+    const save=()=>{clearTimeout(timer);timer=window.setTimeout(()=>{timer=undefined;persist(element);},120);};
+    const flush=()=>{if(timer!==undefined){clearTimeout(timer);timer=undefined;persist(element);}};
+    element.addEventListener('scroll',save,{passive:true});
+    window.addEventListener('pagehide',flush);
+    return()=>{element.removeEventListener('scroll',save);window.removeEventListener('pagehide',flush);flush();};
+  },[enabled,storageKey,viewport,setZoom]);
+  useEffect(()=>{if(enabled)persist(viewport.current);},[zoom,enabled,viewport,storageKey]);
 
   useEffect(()=>{
     const element=viewport.current;if(!enabled||!element)return;
-    const wheel=(event:WheelEvent)=>{if(!event.ctrlKey&&!event.metaKey)return;event.preventDefault();const rect=element.getBoundingClientRect();zoomAt.current(scale.current*Math.exp(-event.deltaY*.005),{x:event.clientX-rect.left,y:event.clientY-rect.top});};
+    const activePointers=pointers.current;
+    const wheel=(event:WheelEvent)=>{if(!event.ctrlKey&&!event.metaKey)return;event.preventDefault();const rect=element.getBoundingClientRect();wheelZoom(scale.current*Math.exp(-event.deltaY*.005),{x:event.clientX-rect.left,y:event.clientY-rect.top});};
     element.addEventListener('wheel',wheel,{passive:false});
-    return()=>{element.removeEventListener('wheel',wheel);pointers.current.clear();pinch.current=null;};
+    return()=>{element.removeEventListener('wheel',wheel);activePointers.clear();pinch.current=null;};
   },[enabled,viewport]);
   const point=(event:PointerEvent<HTMLDivElement>)=>{const rect=event.currentTarget.getBoundingClientRect();return{x:event.clientX-rect.left,y:event.clientY-rect.top};};
   const pair=()=>{const [a,b]=[...pointers.current.values()];return a&&b?{distance:Math.max(1,Math.hypot(b.x-a.x,b.y-a.y)),mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2}}:null;};

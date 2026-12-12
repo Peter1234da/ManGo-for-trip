@@ -77,19 +77,42 @@ export async function fillTravelTimes(editor: TripEditor, signal?: AbortSignal) 
  *  A place it cannot confirm shows as 位置待定; an estimated time shows as 约 on the canvas. */
 export async function verifyDraft(editor: TripEditor, request: Request, signal: AbortSignal) {
   const trip = editor.snapshot().trip;
-  for (const item of trip.items) {
-    if (signal.aborted) return;
-    // A named sight is looked up by its name when 团团 gave no search words; meals and rests have no fixed spot.
+  // A single search per city and place. The server spaces map requests, so
+  // overlap network latency without queuing an entire long itinerary at once.
+  const lookupKey = (item: typeof trip.items[number], fallback: string) => {
     const query = typeof item.placeQuery === "string" && item.placeQuery ? item.placeQuery : item.type === "place" ? item.name : "";
-    if (!query || item.location) continue;
-    try {
-      const city = item.cityName || trip.cityName || "";
-      const { places } = await request<{ places: Place[] }>(`/api/places?q=${encodeURIComponent(query)}&city=${encodeURIComponent(city)}`, { signal });
-      // 国外地点由服务端按城市范围和名字核对过（日文汉字和简体字对不上字面），直接用。
-      const hit = places.find(place => place.source === "osm") || places.find(place => place.name.replace(/\s/g, "") === query.replace(/\s/g, "")) || places.find(place => samePlace(place.name, query));
-      if (hit && !signal.aborted) editor.dispatch({ type: "update", itemId: item.id, patch: { location: hit } });
-    } catch { /* Not found or offline: the stop stays 位置待定. */ }
+    return !query || item.location ? "" : `/api/places?q=${encodeURIComponent(query)}&city=${encodeURIComponent(item.cityName || fallback)}`;
+  };
+  const searches = new Map<string, typeof trip.items[number][]>();
+  for (const item of trip.items) {
+    const key = lookupKey(item, trip.cityName || "");
+    if (!key) continue;
+    const group = searches.get(key);
+    if (group) group.push(item);
+    else searches.set(key, [item]);
   }
+  const pending = searches.entries();
+  async function locate() {
+    for (const [path, items] of pending) {
+      if (signal.aborted) return;
+      try {
+        const { places } = await request<{ places: Place[] }>(path, { signal });
+        if (signal.aborted) return;
+        const query = String(items[0].placeQuery || items[0].name);
+        // 国外地点由服务端按城市范围和名字核对过（日文汉字和简体字对不上字面），直接用。
+        const hit = places.find(place => place.source === "osm") || places.find(place => place.name.replace(/\s/g, "") === query.replace(/\s/g, "")) || places.find(place => samePlace(place.name, query));
+        if (!hit) continue;
+        for (const item of items) {
+          const current = editor.snapshot().trip;
+          const match = current.items.find(candidate => candidate.id === item.id);
+          if (match && match.name === item.name && lookupKey(match, current.cityName || "") === path) {
+            editor.dispatch({ type: "update", itemId: item.id, patch: { location: hit } });
+          }
+        }
+      } catch { /* Not found or offline: the stop stays 位置待定. */ }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(searches.size, 3) }, locate));
   if (signal.aborted) return;
   await completeLegs(editor, signal);
 }

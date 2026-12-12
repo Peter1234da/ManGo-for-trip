@@ -24,7 +24,7 @@ export async function startAgentWorker(baseUrl, { settings: suppliedSettings } =
       try {
         const response = await fetch(url, { method: 'POST', headers: { 'X-Mango-Worker': token }, signal: AbortSignal.any([controller.signal, AbortSignal.timeout(360000)]) });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const result = await response.json(); idle = !result.worked; lastError = '';
+        const result = await response.json(); idle = !result.worked && !result.waited; lastError = '';
       } catch (error) {
         if (controller.signal.aborted) break;
         const code = error.message?.startsWith('HTTP ') ? error.message : 'waiting for local server';

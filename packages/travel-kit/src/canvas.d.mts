@@ -78,6 +78,10 @@ export interface CanvasOptions {
   /** Caller must select constraints applicable to the intended travel date. */
   constraints?: Record<string, CanvasConstraint>;
 }
+export function formatMinute(value: number): string;
+export function buildTripTiming(snapshot: DeepReadonly<CanvasSnapshot>, options?: Pick<CanvasOptions, 'constraints' | 'dayStartMinutes'>): {
+  byId: Map<string, CanvasTiming>; warnings: CanvasWarning[];
+};
 /** Pure per-day flow projection. Original item.time text is never parsed. */
 export function buildCanvasModel(snapshot: DeepReadonly<CanvasSnapshot>, options?: CanvasOptions): CanvasModel;
 export function screenToCanvas(point: CanvasPoint, camera: CanvasCamera): CanvasPoint;

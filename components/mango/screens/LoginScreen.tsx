@@ -1,16 +1,16 @@
 "use client";
 
-import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { flushSync } from "react-dom";
 import { useRouter } from "next/navigation";
 import { IconButton, MangoBot, type MangoBotHandle } from "@/components/mango";
 import { CodeSlots, type CodeStatus } from "@/components/mango/CodeSlots";
-import { transitionTo } from "@/components/mango/NavLink";
+import { NavLink, transitionTo } from "@/components/mango/NavLink";
 import { reducedMotion } from "@/components/mango/motion";
 import { loginReturnPath, useTravel } from "@/components/mango/travel/TravelProvider";
 import { numberLogin } from '../travel/number-login';
 import { PasswordForm } from '../PasswordForm';
+import { TravelScene } from '../TravelScene';
 import { readJson } from '../travel/read-json';
 
 type Step = "welcome" | "phone" | "code" | "done" | "password";
@@ -176,8 +176,13 @@ export function LoginScreen() {
       {/* 第一屏：团团和字标在中间，登录方式在底部。 */}
       <section className="mg-in__pane mg-in__welcome" inert={step !== "welcome"}>
         <div className="mg-in__brand">
-          <div className="mg-in__brand-bot"><MangoBot ref={welcomeBot} size={70} greet /></div>
-          <img className="mg-in__word" src="/login/wordmark.webp" width={228} height={75} alt="ManGo!" draggable={false} />        </div>
+          <div className="mg-in__brand-bot">
+            <TravelScene mode="explore">
+              <span className="mg-home__pet"><MangoBot ref={welcomeBot} size="100%" gear="explore" greet /></span>
+            </TravelScene>
+          </div>
+          <img className="mg-in__word" src="/login/wordmark.webp" width={228} height={75} alt="ManGo!" draggable={false} />
+        </div>
         <div className="mg-in__actions">
           <p className="mg-in__status" role="status" aria-live="polite">{step === "welcome" ? status : ""}</p>
           {options?.number?.enabled && <button type="button" className="mg-in__btn mg-press" disabled={busy} onClick={() => void enterNumber()}>本机号码登录 / 注册</button>}
@@ -185,7 +190,7 @@ export function LoginScreen() {
           <button type="button" className="mg-in__btn mg-in__btn--soft mg-press" disabled={busy || !options?.password?.enabled} onClick={() => openPassword('login')}>密码登录</button>
           {options?.debug?.enabled && <button type="button" className="mg-in__btn mg-in__btn--quiet mg-press" disabled={busy} onClick={() => void enterDebug()}>本地调试 · 无需手机号</button>}
           {options && !options.phone?.enabled && <p className="mg-in__status">短信服务尚未开通，暂时无法注册或找回密码。</p>}
-          <p className="mg-in__terms">继续即表示同意<Link href="/terms">用户协议</Link>和<Link href="/privacy">隐私政策</Link></p>
+          <p className="mg-in__terms">继续即表示同意<NavLink href="/terms">用户协议</NavLink>和<NavLink href="/privacy">隐私政策</NavLink></p>
         </div>
       </section>
 

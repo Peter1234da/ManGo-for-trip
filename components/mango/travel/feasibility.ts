@@ -1,7 +1,7 @@
 import { executionDate, executionForDate, executionQuote, conditionMessages, type ExecutionDetails, type ExecutionClause } from '@/lib/mango/execution.mjs';
 import { canUseVenueExecution, type FactSubject } from '@/lib/mango/fact-subject.mjs';
 import { addDays } from '@/lib/mango/calendar-date.mjs';
-import { buildCanvasModel, connectionSignature, isMapLocation, type CanvasConstraint, type EditorSnapshot } from './CanvasKit';
+import { buildTripTiming, connectionSignature, isMapLocation, type CanvasConstraint, type EditorSnapshot } from './CanvasKit';
 
 type ReviewState = 'missing' | 'reference' | 'planned' | 'warning' | 'conflict';
 type ExecutionFact = {
@@ -105,6 +105,39 @@ function countReviewItems(items: readonly ItemReview[]) {
   };
 }
 
+type ReviewStop = EditorSnapshot['trip']['items'][number];
+function venueRules(item: ReviewStop, startDate: string | null, options: FeasibilityOptions) {
+  const expectedDate = startDate ? addDays(startDate, item.day) : null, explicitDate = executionDate(item.date);
+  const dateConflict = !!(expectedDate && explicitDate && expectedDate !== explicitDate);
+  const date = dateConflict ? null : explicitDate || expectedDate;
+  const sources = sourcesFor(item.evidence), facts = [...factsFor(item.evidence), ...(options.structuredFacts?.[item.id] || [])];
+  const venueActivity = needsVenueReview(item);
+  const evaluations=facts.map(fact=>({fact,result:executionForDate(fact,sources,date)}));
+  const structured:EvaluatedFact[]=evaluations.flatMap(({fact,result})=>result.clauses.map(execution=>({...fact,execution})));
+  const windows = strongest(structured.filter(fact => venueActivity && fact.kind === 'opening_hours' && fact.execution.scope === 'venue' && windowsFor(fact)));
+  const closures = strongest(structured.filter(fact => venueActivity && fact.kind === 'closure' && fact.execution.scope === 'venue' && typeof fact.execution.closed === 'boolean'));
+  const windowVersions = new Set(windows.map(fact => JSON.stringify(windowsFor(fact))));
+  const closureVersions = new Set(closures.map(fact => fact.execution.closed));
+  const contradictory = venueActivity && (facts.some(fact => ['opening_hours', 'closure'].includes(fact.kind || '') && fact.execution?.scope !== 'access' && fact.status === 'conflict') || windowVersions.size > 1 || closureVersions.size > 1);
+  const basis = closures.find(fact => fact.execution.closed) || windows[0] || closures[0];
+  const constraint: CanvasConstraint | null = date && basis && !contradictory
+    ? { date, sourceId: sourceIdFor(basis, sources, date), ...(windows[0] ? { openingWindows: windowsFor(windows[0])! } : {}), ...(closures[0] ? { closed: closures[0].execution.closed } : {}) } : null;
+  return { expectedDate, explicitDate, dateConflict, date, sources, facts, venueActivity, evaluations, structured, windows, closures, contradictory, basis, constraint };
+}
+
+// Canvas redraws only need the applicable opening windows, not a second full
+// layout, route geometry, review messages, or source lists for every stop.
+export function canvasConstraints(trip: EditorSnapshot['trip']) {
+  const startDate = executionDate(trip.startDate) || executionDate(trip.departureDate) || executionDate(trip.date);
+  const constraints: Record<string, CanvasConstraint> = {};
+  for (const item of trip.items) {
+    if (!needsVenueReview(item) || !item.evidence || (!startDate && !item.date)) continue;
+    const { constraint } = venueRules(item, startDate, {});
+    if (constraint) constraints[item.id] = constraint;
+  }
+  return constraints;
+}
+
 /** Pure review: never fetches, books, edits, saves, or upgrades a cloud service. */
 export function buildFeasibilityReview(snapshot: EditorSnapshot, options: FeasibilityOptions = {}): FeasibilityReview {
   const trip = snapshot.trip, startDate = executionDate(trip.startDate) || executionDate(trip.departureDate) || executionDate(trip.date);
@@ -112,11 +145,8 @@ export function buildFeasibilityReview(snapshot: EditorSnapshot, options: Feasib
   const constraints: Record<string, CanvasConstraint> = {};
   const lastEntryFacts: Record<string, EvaluatedFact[]> = {};
   const items: ItemReview[] = trip.items.map(item => {
-    const expectedDate = startDate ? addDays(startDate, item.day) : null, explicitDate = executionDate(item.date);
-    const dateConflict = !!(expectedDate && explicitDate && expectedDate !== explicitDate);
-    const date = dateConflict ? null : explicitDate || expectedDate;
-    const sources = sourcesFor(item.evidence), facts = [...factsFor(item.evidence), ...(options.structuredFacts?.[item.id] || [])];
-    const venueActivity = needsVenueReview(item);
+    const { expectedDate, explicitDate, dateConflict, date, sources, facts, venueActivity, evaluations,
+      structured, windows, closures, contradictory, basis, constraint } = venueRules(item, startDate, options);
     const opening = facts.filter(fact => fact.kind === 'opening_hours');
     const closure = facts.filter(fact => fact.kind === 'closure');
     const reservations = opening.filter(fact => fact.execution?.reservationRequired !== undefined || /预约|預約|预订|預訂/.test(text(fact.text) + text(fact.quote)));
@@ -135,20 +165,13 @@ export function buildFeasibilityReview(snapshot: EditorSnapshot, options: Feasib
       const accessEvidence = closure.filter(fact => fact.execution?.scope === 'access' || (['sourced', 'published_rule', 'expired', 'conflict'].includes(fact.status || '') && (text(fact.quote) || text(fact.text))));
       if (accessEvidence.length) checks.push(evidenceCheck('access-evidence', '通行资料', accessEvidence, sources, date, '通行条件仍待核实。'));
     }
-    const evaluations=facts.map(fact=>({fact,result:executionForDate(fact,sources,date)}));
-    const structured:EvaluatedFact[]=evaluations.flatMap(({fact,result})=>result.clauses.map(execution=>({...fact,execution})));
     const exact=structured.filter(fact=>fact.execution.priority===2);
     const pendingRules=evaluations.map(({fact,result})=>({fact,pending:result.blocked.filter(block=>!(block.conditions.every(reason=>['holiday','seasonal','weekly_exception'].includes(reason))&&block.fields.length&&block.fields.every(field=>exact.some(candidate=>candidate.execution.scope===block.scope&&candidate.execution[field]!==undefined)))).flatMap(block=>block.conditions.map(reason=>conditionMessages[reason]))})).filter(row=>row.pending.length);
     if(pendingRules.length)checks.push({key:'calendar-exceptions',label:'例外与适用条件',state:'warning',message:[...new Set(pendingRules.flatMap(row=>row.pending))].join(' '),sources:[...new Map(pendingRules.flatMap(({fact})=>references(fact,sources)).map(source=>[source.id,source])).values()]});
-    const windows = strongest(structured.filter(fact => venueActivity && fact.kind === 'opening_hours' && fact.execution.scope === 'venue' && windowsFor(fact)));
-    const closures = strongest(structured.filter(fact => venueActivity && fact.kind === 'closure' && fact.execution.scope === 'venue' && typeof fact.execution.closed === 'boolean'));
-    const windowVersions = new Set(windows.map(fact => JSON.stringify(windowsFor(fact))));
-    const closureVersions = new Set(closures.map(fact => fact.execution.closed));
-    const contradictory = venueActivity && (facts.some(fact => ['opening_hours', 'closure'].includes(fact.kind || '') && fact.execution?.scope !== 'access' && fact.status === 'conflict') || windowVersions.size > 1 || closureVersions.size > 1);
     if (contradictory) checks.push({ key: 'constraint', label: '自动时段核对', state: 'conflict', message: '同一优先级的开放或关闭条件互相冲突，本项没有套用自动时段约束。' });
-    else if (date && (windows.length || closures.length)) {
-      const basis = closures.find(fact => fact.execution.closed) || windows[0] || closures[0], recurring=[...windows,...closures].some(fact=>fact.execution.basis==='published_rule');
-      constraints[item.id] = { date, sourceId: sourceIdFor(basis, sources, date), ...(windows[0] ? { openingWindows: windowsFor(windows[0])! } : {}), ...(closures[0] ? { closed: closures[0].execution.closed } : {}) };
+    else if (constraint) {
+      const recurring=[...windows,...closures].some(fact=>fact.execution.basis==='published_rule');
+      constraints[item.id] = constraint;
       checks.push({ key: 'constraint', label: '自动时段核对', state: constraints[item.id].closed || recurring ? 'warning' : 'reference', basis:recurring?'published_rule':'dated', message: `${basis.execution.priority===2?'已优先采用明确日期的例外条款。':''}${constraints[item.id].closed ? '来源规则在到访日标记该场所关闭，需调整安排并再次确认。' : windows[0] ? `按${recurring?'每周公开规则':'结构化窗口'}核对：${windowsFor(windows[0])!.map(window => `${clock(window.startMinute)}–${clock(window.endMinute)}`).join('、')}。只用于发现计划冲突。` : '资料提供场所关闭状态；仍缺结构化开放窗口，不能据此判定计划可执行。'}${recurring?' 查询时公开规则缺少完整有效起止日，出发前仍需复核。':''}`, sources: [...new Map([...windows,...closures].flatMap(fact=>references(fact,sources)).map(source=>[source.id,source])).values()] });
     } else if (venueActivity) checks.push({ key: 'constraint', label: '自动时段核对', state: 'missing', message: '该到访日尚无可用的开放窗口或场所关闭条款；未命中每周规则也不等于当天开放。不会从文字猜出营业时间。' });
     const accessClosures=strongest(structured.filter(fact=>fact.kind==='closure'&&fact.execution.scope==='access'&&typeof fact.execution.closed==='boolean'));
@@ -164,18 +187,29 @@ export function buildFeasibilityReview(snapshot: EditorSnapshot, options: Feasib
     else if (reservationFacts.length) checks.push({ key: 'booking', label: '预约条件核对', state: 'reference', message: reservationFacts[0].execution.reservationRequired ? '来源记载需要预约；尚未确认名额，也未完成任何预约。' : '来源记载无需预约；出发前仍需确认到访日政策。', sources: references(reservationFacts[0], sources) });
     return { id: item.id, name: item.name, day: item.day, date, checks };
   });
+  const stops = new Map(trip.items.map(item => [item.id, item]));
   const usableConnections = snapshot.connections.map(connection => {
-    const from = trip.items.find(item => item.id === connection.fromId), to = trip.items.find(item => item.id === connection.toId);
+    const from = stops.get(connection.fromId), to = stops.get(connection.toId);
     const valid = from && to && located(from) && located(to) && connection.status === 'ready' && connection.mode !== 'unknown'
       && typeof connection.durationMinutes === 'number' && Number.isFinite(connection.durationMinutes) && connection.durationMinutes >= 0 && !!connection.source && !!connection.queriedAt && Number.isFinite(Date.parse(connection.queriedAt))
       && connection.signature === connectionSignature(trip, from, to, connection.mode);
     return valid ? connection : { ...connection, status: connection.status === 'ready' ? 'stale' as const : connection.status, durationMinutes: null };
   });
-  const model = buildCanvasModel({ ...snapshot, connections: usableConnections }, { constraints });
+  const model = buildTripTiming({ trip, connections: usableConnections }, { constraints });
+  const incomingById = new Map<string, typeof usableConnections[number]>();
+  for (const leg of usableConnections) {
+    if (!incomingById.has(leg.toId) || leg.category === 'road') incomingById.set(leg.toId, leg);
+  }
+  const conflicts = new Map<string, string[]>();
+  for (const warning of model.warnings) {
+    if (!warning.itemId || !['locked_time_conflict', 'day_overflow', 'venue_closed', 'opening_hours_conflict'].includes(warning.code)) continue;
+    const messages = conflicts.get(warning.itemId) || [];
+    messages.push(warning.message);
+    conflicts.set(warning.itemId, messages);
+  }
   for (const entry of items) {
-    const item = trip.items.find(item => item.id === entry.id)!, node = model.nodes.find(node => node.id === entry.id)!;
-    const incoming = usableConnections.find(connection => connection.toId === entry.id && connection.category === 'road') || usableConnections.find(connection => connection.toId === entry.id), previous = incoming && model.nodes.find(node => node.id === incoming.fromId);
-    const timing = node.timing;
+    const item = stops.get(entry.id)!, timing = model.byId.get(entry.id)!;
+    const incoming = incomingById.get(entry.id), previous = incoming && model.byId.get(incoming.fromId);
     entry.checks.push({ key: 'timing', label: '活动时间与停留', state: timing.startMinute === null || timing.durationMinutes === null ? 'missing' : 'planned', message: `${timing.label}${timing.durationMinutes === null ? '；未填写明确停留分钟数' : `；停留 ${timing.durationMinutes} 分钟`}。计划时刻不等于预约时段。` });
     const admission = lastEntryFacts[entry.id];
     if (admission?.length) {
@@ -184,8 +218,8 @@ export function buildFeasibilityReview(snapshot: EditorSnapshot, options: Feasib
       const sourceList = sourcesFor(item.evidence);
       entry.checks.push({ key: 'admission', label: '停止入场', state: late ? 'conflict' : timing.startMinute === null ? 'missing' : recurring ? 'warning' : 'reference', basis: recurring ? 'published_rule' : 'dated', message: `原文记载 ${clock(cutoff)} 停止入场；这是入场截止，不是闭馆时刻。${timing.startMinute === null ? '尚无明确到达时刻，无法核对。' : late ? `计划 ${clock(timing.startMinute)} 到达，已到或超过停止入场时刻，需提前安排。` : `计划 ${clock(timing.startMinute)} 到达，在此截止前；仍需预留排队与安检时间。`}${recurring ? ' 查询时公开规则缺少完整有效起止日，出发前复核。' : ''}`, sources: [...new Map(admission.flatMap(fact => references(fact, sourceList)).map(source => [source.id, source])).values()] });
     }
-    const warnings = model.warnings.filter(warning => warning.itemId === entry.id && ['locked_time_conflict', 'day_overflow', 'venue_closed', 'opening_hours_conflict'].includes(warning.code));
-    if (warnings.length) entry.checks.push({ key: 'schedule', label: '已发现的安排冲突', state: 'conflict', message: warnings.map(warning => warning.message).join(' ') });
+    const warnings = conflicts.get(entry.id);
+    if (warnings) entry.checks.push({ key: 'schedule', label: '已发现的安排冲突', state: 'conflict', message: warnings.join(' ') });
     if (!incoming) entry.checks.push({ key: 'transport', label: '到达与衔接', state: 'missing', message: '这是行程首项；出发地到此处的交通未包含在相邻路段核对中。' });
     else if (incoming.kind === 'overnight') entry.checks.push({ key: 'transport', label: '跨日衔接', state: 'missing', message: '跨日移动不按同日驾车处理；需单独核实车次、航班或住宿衔接。' });
     else if (incoming.category === 'context' || incoming.category === 'same_place') entry.checks.push({ key: 'transport', label: '说明衔接', state: 'reference', message: incoming.category === 'same_place' ? '同一地点内安排，不作为独立道路查询。' : '无具体地点的行程说明，不作为独立道路；实际地点之间另列交通连接。' });
@@ -193,8 +227,8 @@ export function buildFeasibilityReview(snapshot: EditorSnapshot, options: Feasib
     else if (incoming.mode === 'unknown') entry.checks.push({ key: 'transport', label: '前一段交通', state: 'missing', message: '尚未选择交通方式，耗时与衔接待核对。' });
     else if (incoming.status !== 'ready' || incoming.durationMinutes === null) entry.checks.push({ key: 'transport', label: '前一段交通', state: 'missing', message: incoming.status === 'stale' ? '路线或日期已改变，旧交通结果不能继续计算，请重新核对。' : '缺少有效的已查询交通耗时；地图直线距离不能替代道路时间。' });
     else entry.checks.push({ key: 'transport', label: '前一段交通', state: 'reference', message: `本次估算约 ${Math.round(incoming.durationMinutes)} 分钟，来源 ${incoming.source}，查询于 ${new Date(incoming.queriedAt!).toLocaleString('zh-CN')}。不保证出行当天路况。` });
-    if (incoming?.kind === 'travel' && incoming.status === 'ready' && incoming.durationMinutes !== null && previous?.timing.endMinute !== null && previous?.timing.endMinute !== undefined && timing.startMinute !== null) {
-      const buffer = timing.startMinute - previous.timing.endMinute - incoming.durationMinutes;
+    if (incoming?.kind === 'travel' && incoming.status === 'ready' && incoming.durationMinutes !== null && previous?.endMinute !== null && previous?.endMinute !== undefined && timing.startMinute !== null) {
+      const buffer = timing.startMinute - previous.endMinute - incoming.durationMinutes;
       entry.checks.push({ key: 'buffer', label: '衔接余量', state: buffer < 0 ? 'conflict' : buffer < minimumBufferMinutes ? 'warning' : 'planned', message: `按当前停留与交通估算，${buffer < 0 ? `还差 ${Math.ceil(-buffer)} 分钟` : `剩余 ${Math.floor(buffer)} 分钟`}。预留 ${minimumBufferMinutes} 分钟仅为规划建议，不包括未知排队或安检时间。` });
     } else entry.checks.push({ key: 'buffer', label: '衔接余量', state: 'missing', message: '前后明确时间、停留或实际交通耗时不足，暂时不能计算缓冲。' });
     // Preserve the item's prose in the prompt, but never parse it as a clock.

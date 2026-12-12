@@ -52,7 +52,7 @@ export function DatesCard({ mode, date, count: initial, disabled = false, onPick
     </div>
     <div className="mg-stay-dates__grid" role="grid">
       {WEEK.map(name => <span key={name} className="mg-stay-dates__dow" aria-hidden="true">{name}</span>)}
-      {cells.map((value, i) => value ? <button type="button" key={iso(value)} role="gridcell" className="mg-stay-dates__day mg-press" aria-pressed={picked === iso(value)} aria-label={`${value.getMonth() + 1}月${value.getDate()}日`}
+      {cells.map((value, i) => value ? <button type="button" key={iso(value)} role="gridcell" className="mg-stay-dates__day mg-press" aria-selected={picked === iso(value)} aria-label={`${value.getMonth() + 1}月${value.getDate()}日`}
         disabled={value < today || value > last} onClick={() => choose(iso(value))}>{value.getDate()}</button> : <span key={`blank-${i}`} />)}
     </div>
     <div className="mg-stay-dates__nights">

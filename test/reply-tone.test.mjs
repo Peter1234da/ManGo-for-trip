@@ -143,6 +143,8 @@ test('N1 rules: translates English weather, strips meta-reference phrasing, appe
   const notes = creationChangeNotes(creationSummary, [{ city: '成都', status: 'ok', days: [{ date: '2026-11-20', desc: 'Smoky haze', minC: 14, maxC: 18 }] }], [], modelBody);
   assert.match(notes, /顺延/);
   assert.match(notes, /11-20 霾 14—18℃/);
+  const cold = creationChangeNotes(creationSummary, [{ city: '成都', status: 'ok', days: [{ date: '2026-11-20', desc: 'Freezing fog', minC: -9, maxC: -3 }] }], [], modelBody);
+  assert.match(cold, /11-20 冻雾 -9 到 -3℃/);
   assert.ok(!/Smoky haze/i.test(notes));
 
   const outOfRangeNotes = creationChangeNotes(creationSummary, [{ city: '成都', status: 'ok', days: [{ date: '2026-11-15', desc: 'Smoky haze', minC: 14, maxC: 18 }] }], [], modelBody);

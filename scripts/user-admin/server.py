@@ -48,25 +48,42 @@ def snapshot(path):
         db.execute('BEGIN')
         users = [dict(row) for row in db.execute('''SELECT a.id,a.kind,a.display_name,a.phone_identity,a.created_at,c.username
             FROM accounts a LEFT JOIN account_credentials c ON c.user_id=a.id ORDER BY a.created_at DESC''')]
-        login_rows = [dict(row) for row in db.execute('SELECT user_id,logged_in_at,source FROM account_login_events ORDER BY logged_in_at DESC')]
-        jobs = [dict(row) for row in db.execute('SELECT user_id,status,created_at,total_tokens,metrics_json FROM agent_jobs')]
+        logins = {}
+        for row in db.execute('SELECT user_id,logged_in_at,source FROM account_login_events ORDER BY logged_in_at DESC'):
+            logins.setdefault(row['user_id'], []).append(dict(row))
+        # Aggregate before joining. Multiple usage rows must not multiply the
+        # job count or the number of logins, even for users with no chat jobs.
+        jobs = {}
+        for row in db.execute('''SELECT user_id, status, COUNT(*) AS requests, MAX(created_at) AS latest,
+            SUM(created_at >= :day AND created_at < :end) AS today_requests,
+            SUM(total_tokens) AS tokens,
+            SUM(CASE WHEN created_at >= :day AND created_at < :end THEN total_tokens ELSE 0 END) AS today_tokens,
+            SUM(CASE WHEN json_valid(metrics_json) THEN json_extract(metrics_json,'$.decision.usage.total_tokens') END) AS decision,
+            SUM(CASE WHEN json_valid(metrics_json) THEN json_extract(metrics_json,'$.unknownUsageCalls') END) AS unknown_calls
+            FROM agent_jobs GROUP BY user_id, status''', {'day': day, 'end': day + 86400000}):
+            jobs.setdefault(row['user_id'], []).append(row)
+        standalone = {row['user_id']: dict(row) for row in db.execute('''SELECT user_id, MAX(updated_at) AS latest,
+            SUM(total_tokens) AS tokens, SUM(unknown_calls) AS unknown_calls,
+            SUM(CASE WHEN day_start=? THEN total_tokens ELSE 0 END) AS today_tokens
+            FROM standalone_model_usage GROUP BY user_id''', (day,))}
         counters = {r['key']: dict(r) for r in db.execute('SELECT key,count,expires_at FROM api_limits WHERE expires_at>?', (now,))}
     for user in users:
         identity = user.pop('phone_identity') or ''
         user['phone'] = identity.split(':', 1)[1] if identity.startswith(('sms:', 'development:1')) else None
         user['type'] = '调试账号' if identity == 'development:debug' else '模拟手机号' if identity.startswith('development:') else '正式手机号' if identity.startswith('sms:') else '游客' if user['kind'] == 'guest' else '旧账号 / 未绑手机'
-        user['logins'] = [r for r in login_rows if r['user_id'] == user['id']]
-        owned = [r for r in jobs if r['user_id'] == user['id']]
-        user['requests'] = len(owned)
-        user['todayRequests'] = sum(r['created_at'] >= day for r in owned)
-        user['tokens'] = sum(r['total_tokens'] for r in owned)
-        user['todayTokens'] = sum(r['total_tokens'] for r in owned if r['created_at'] >= day)
-        user['decisionTokens'] = 0
-        user['statuses'] = {status: sum(r['status'] == status for r in owned) for status in ['queued', 'running', 'completed', 'failed', 'cancelled']}
-        user['lastActivity'] = max([r['created_at'] for r in owned] + [r['logged_in_at'] for r in user['logins']] + [0]) or None
-        for job in owned:
-            metrics = json.loads(job['metrics_json'] or '{}')
-            user['decisionTokens'] += (metrics.get('decision') or {}).get('usage', {}).get('total_tokens', 0) or 0
+        uid = user['id']
+        user['logins'] = logins.get(uid, [])
+        owned, extra = jobs.get(uid, []), standalone.get(uid, {})
+        user['requests'] = sum(r['requests'] for r in owned)
+        user['todayRequests'] = sum(r['today_requests'] for r in owned)
+        user['tokens'] = sum(r['tokens'] for r in owned) + extra.get('tokens', 0)
+        user['todayTokens'] = sum(r['today_tokens'] for r in owned) + extra.get('today_tokens', 0)
+        user['unknownCalls'] = sum(r['unknown_calls'] or 0 for r in owned) + extra.get('unknown_calls', 0)
+        user['decisionTokens'] = sum(r['decision'] or 0 for r in owned)
+        user['statuses'] = dict.fromkeys(['queued', 'running', 'completed', 'failed', 'cancelled'], 0)
+        user['statuses'].update({r['status']: r['requests'] for r in owned})
+        user['lastActivity'] = max([r['latest'] for r in owned] + [extra.get('latest', 0),
+            user['logins'][0]['logged_in_at'] if user['logins'] else 0]) or None
         user['services'] = {service: counters.get(f'{service}:day:{user["id"]}') for service in ['map', 'search']}
     return {'users': users, 'limits': limits(), 'generatedAt': now, 'dayStart': day}
 

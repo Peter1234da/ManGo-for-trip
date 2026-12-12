@@ -8,18 +8,18 @@ import { useTravel } from "./travel/TravelProvider";
  * 团团 standing on the chat composer. While the reply is worked on he thinks (chin in hand, eyes up, three dots over his
  * head); when it arrives he is pleased, when it fails he is startled. Reading back up the conversation, he ducks
  * behind the composer so he never sits over the messages being read. While you type he leans in and nods along
- * (listening); while the reply is being revealed he talks it out (talking). He can be tapped like everywhere else.
+ * (listening). He can be tapped like everywhere else.
  */
-export function ComposerPet({ bar, gear }: { bar: RefObject<HTMLDivElement | null>; input?: RefObject<HTMLTextAreaElement | null>; gear?: MangoGear }) {
+export function ComposerPet({ bar, gear }: { bar?: RefObject<HTMLDivElement | null>; gear?: MangoGear }) {
   const { state } = useTravel();
   const seat = useRef<HTMLDivElement>(null), bot = useRef<MangoBotHandle>(null);
-  const thinking = state.busy && !state.replyReveal;
+  const thinking = state.busy;
   const [focused, setFocused] = useState(false);
   const listening = !state.busy && focused && !!state.composerDraft?.trim();
 
   // Whether the composer's input has focus, so he only listens while someone is actually typing to him.
   useEffect(() => {
-    const node = bar.current;
+    const node = bar?.current ?? seat.current?.closest(".mg-screen")?.querySelector<HTMLElement>("[data-mg-composer]");
     if (!node) return;
     const sync = () => setFocused(node.contains(document.activeElement));
     node.addEventListener("focusin", sync);
@@ -29,6 +29,7 @@ export function ComposerPet({ bar, gear }: { bar: RefObject<HTMLDivElement | nul
   }, [bar]);
 
   useEffect(() => {
+    if (gear) return;
     const thread = seat.current?.closest(".mg-screen")?.querySelector<HTMLElement>(".mg-thread");
     if (!thread) return;
     let frame = 0;
@@ -43,7 +44,7 @@ export function ComposerPet({ bar, gear }: { bar: RefObject<HTMLDivElement | nul
     grow.observe(thread);
     check();
     return () => { thread.removeEventListener("scroll", later); grow.disconnect(); cancelAnimationFrame(frame); };
-  }, [bar]);
+  }, [gear]);
 
   // When the work ends: pleased if it answered, startled if it failed.
   const wasBusy = useRef(state.busy);
@@ -57,8 +58,8 @@ export function ComposerPet({ bar, gear }: { bar: RefObject<HTMLDivElement | nul
   }, [state.busy, state.messages]);
 
   return (
-    <div ref={seat} className="mg-composer-pet" aria-hidden="true">
-      <MangoBot ref={bot} gear={gear} state={thinking ? "thinking" : state.replyReveal ? "talking" : listening ? "listening" : "idle"} size="100%" />
+    <div ref={seat} className={gear ? "mg-home__pet" : "mg-composer-pet"} aria-hidden="true">
+      <MangoBot ref={bot} gear={gear} state={thinking ? "thinking" : listening ? "listening" : "idle"} size="100%" />
     </div>
   );
 }

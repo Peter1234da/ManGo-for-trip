@@ -1,8 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
-import { quoteComparable } from '../lib/mango/travel-profile.mjs';
-import { planningBrief, displayBrief, scopedTravelerProfile, saidInConversation } from '../lib/mango/planning-brief.mjs';
+import { quoteComparable, tripOnlyInference, extractSpokenBrief, planningBrief, displayBrief, scopedTravelerProfile, saidInConversation } from '../lib/mango/planning-brief.mjs';
 import { asksKnownOrigin } from '../lib/mango/reply-check.mjs';
 import { createKnowledgeService } from '../lib/mango/knowledge-store.mjs';
 import { tagFacts, tripTags } from '../components/mango/travel/trip-tags.ts';
@@ -81,6 +80,33 @@ test('style, intensity and companions said in this conversation appear even when
   assert.equal(shown.intensity, '轻松');
   assert.equal(shown.companions, '带娃');
   assert.deepEqual(tripTags(tagFacts(shown, null)).map(tag => tag.label), ['丽江', '广州出发', '带娃', '轻松', '古城和束河慢慢逛']);
+});
+
+test('旅行助手自拟的记忆键不会把这次的同行人、酒店和金额变成长久偏好', () => {
+  const temporary = [
+    { key: 'interests.parents_trip', value: '常和父母出游', quote: '带爸妈去北京玩3天，他们走不了太多路' },
+    { key: 'accommodation.hotel_name', value: '湖畔酒店', quote: '就住「湖畔酒店」' },
+    { key: 'accommodation.bathtub_night_view', value: '偏好带浴缸的酒店', quote: '想找个能泡澡看夜景的酒店歇两晚' },
+    { key: 'budget.low', value: 'true', quote: '预算 1500' },
+    { key: 'interests.food_first', value: '旅行以吃为主', quote: '主要想吃' },
+    { key: 'pace.easy', value: 'false', quote: '节奏紧凑' },
+    { key: 'pace.easy', value: 'true', quote: '他们走不了太多路' },
+    { key: 'crowd.avoid', value: 'true', quote: '人少点的馆子更好' },
+    { key: 'transport.fewer_moves', value: 'false', quote: '帮我做份北京 4 天特种兵攻略' },
+  ];
+  const lasting = [
+    { key: 'budget.level', value: '舒适', quote: '首次引导：舒适' },
+    { key: 'food.preference', value: '喜欢美食', quote: '我每次旅行都主要想吃美食' },
+    { key: 'schedule.wake_time', value: '不爱早起', quote: '我不爱早起' },
+    { key: 'loyalty.marriott', value: '尊贵白金卡会员', quote: '这次我还有万豪白金' },
+    { key: 'trip.origin', value: '上海', quote: '这次我从上海出发' },
+  ];
+  assert.ok(temporary.every(tripOnlyInference));
+  const profile = { entries: [...lasting, ...temporary] };
+  assert.deepEqual(scopedTravelerProfile(profile, '想在上海休息两天').entries, lasting);
+  assert.equal(profile.entries.length, lasting.length + temporary.length);
+  assert.equal(extractSpokenBrief('想吃美食和小吃').style, '当地美食');
+  assert.equal(extractSpokenBrief('不想吃小吃').style, null);
 });
 
 test('known origin is not asked again: the detector the planner uses as a guard', () => {

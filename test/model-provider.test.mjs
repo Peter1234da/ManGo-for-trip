@@ -107,9 +107,12 @@ test('bailian: when one model\'s free quota runs out, the same call goes to anot
     return new Response(JSON.stringify({ id: 'r2', choices: [{ message: { role: 'assistant', content: 'ok' }, finish_reason: 'stop' }], usage: {} }), { status: 200 });
   };
   const resolved = resolveModelConfig(modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'sk-b' }));
-  const result = await createModelSession(resolved, 'sk-b').complete([{ role: 'user', content: '你好' }], []);
+  const events = [];
+  const meter = { before: () => events.push('check'), record: entry => events.push([entry.model, entry.usageKnown]) };
+  const result = await createModelSession(resolved, 'sk-b').complete([{ role: 'user', content: '你好' }], [], undefined, 'auto', { meter });
   assert.equal(result.message.content, 'ok');
   assert.deepEqual(models, ['qwen4-max', 'deepseek-v4.1-flash']);
+  assert.deepEqual(events, ['check', 'check', ['deepseek-v4.1-flash', false]]);
   globalThis.fetch = async () => new Response(JSON.stringify({ error: { code: 'AllocationQuota.FreeTierOnly' } }), { status: 403 });
   await assert.rejects(createModelSession(resolved, 'sk-b').complete([{ role: 'user', content: '你好' }], []), error => error.code === 'AGENT_PROVIDER_403');
 });
@@ -119,4 +122,46 @@ test('百炼没写 BAILIAN_FAST_MODEL 时默认 qwen3.8-flash；写成空就不�
   assert.equal(modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'k' }).fastModel, 'qwen3.8-flash');
   assert.equal(modelConfigFromEnv({ AGENT_PROVIDER: 'bailian', BAILIAN_API_KEY: 'k', BAILIAN_FAST_MODEL: '' }).fastModel, '');
   assert.equal(modelConfigFromEnv({ AGENT_PROVIDER: 'deepseek', DEEPSEEK_API_KEY: 'k' }).fastModel, undefined);
+});
+
+test('百炼分段工具调用跨字节合并，在最后的空选择事件计量一次，断流不交稿', async t => {
+  const cfg = resolveModelConfig({ provider: 'bailian', fastModel: 'flash' });
+  const session = createModelSession(cfg, 'test');
+  const usage = { prompt_tokens: 5, completion_tokens: 9, total_tokens: 14 };
+  const seen = [], calls = [], bodies = [];
+  const meter = { async before() {}, async record(entry, stats) { calls.push({ ...entry, stats }); } };
+  const call = (name, text) => 'data: ' + JSON.stringify({ choices: [{ delta: { tool_calls: [
+    { index: 0, ...(name && { id: 'one' }), function: { name, arguments: text } },
+  ] } }] }) + '\r\n\r\n';
+  const prefix = ': keep-alive\r\n' + call('submit_itinerary', '{"items":["西湖"]') + call(null, '}');
+  const end = 'data: {"choices":[{"delta":{},"finish_reason":"tool_calls"}]}\n\n' +
+    'data: ' + JSON.stringify({ choices: [], usage }) + '\n\ndata: [DONE]';
+  let data = prefix + end;
+  t.mock.method(globalThis, 'fetch', async (_, init) => {
+    bodies.push(JSON.parse(init.body));
+    const bytes = new TextEncoder().encode(data);
+    const split = bytes.indexOf(0xe8) + 1; // Split 西 in the middle of its UTF-8 bytes.
+    return new Response(new ReadableStream({ start(c) {
+      c.enqueue(bytes.slice(0, split)); c.enqueue(bytes.slice(split)); c.close();
+    } }), { headers: { 'content-type': 'text/event-stream;charset=utf-8' } });
+  });
+  const run = () => session.complete([], [], undefined, 'auto', {
+    thinking: false, meter, stage: 'schedule', onArguments: (name, args) => seen.push([name, args]),
+  });
+  const result = await run();
+  assert.equal(bodies[0].stream, true);
+  assert.deepEqual(bodies[0].stream_options, { include_usage: true });
+  assert.deepEqual(seen[0], ['submit_itinerary', '{"items":["西湖"]']);
+  assert.equal(result.message.tool_calls[0].function.arguments, '{"items":["西湖"]}');
+  assert.equal(result.message.tool_calls[0].id, 'one');
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].stats.total_tokens, 14);
+  assert.deepEqual(calls[0].tools, ['submit_itinerary']);
+  data = prefix;
+  await assert.rejects(run(), { code: 'AGENT_INCOMPLETE' });
+  assert.equal(calls[1].usageKnown, false);
+  data = prefix + 'data: {bad\n';
+  await assert.rejects(run(), { code: 'AGENT_TIMEOUT' });
+  assert.equal(calls.length, 3);
+  assert.equal(calls[2].usageKnown, false);
 });

@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { IconButton, Screen, ScreenBody, TopBar } from "@/components/mango";
 
 const UPDATED = "2026 年 11 月 26 日";
@@ -79,9 +80,10 @@ function Privacy() {
 }
 
 export function LegalScreen({ kind }: { kind: "terms" | "privacy" }) {
+  const router = useRouter();
   return (
     <Screen name="legal">
-      <TopBar lead={<IconButton label="返回" icon="back" onClick={() => { if (history.length > 1) history.back(); else location.assign("/"); }} />} title={kind === "terms" ? "用户协议" : "隐私政策"} />
+      <TopBar lead={<IconButton label="返回" icon="back" onClick={() => { if (history.length > 1) history.back(); else router.replace("/"); }} />} title={kind === "terms" ? "用户协议" : "隐私政策"} />
       <ScreenBody>
         <article className="mg-legal">
           <p className="mg-note">更新日期：{UPDATED}</p>

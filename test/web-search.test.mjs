@@ -215,6 +215,41 @@ test('bailian: only URLs the search tool actually returned are kept; made-up URL
   assert.equal(hit.results[0].siteName, '示例游记');
 });
 
+test('联网用量只算真实调用，缓存命中不再扣，额度拒绝也不能转成空结果', async t => {
+  const stats = [], events = [];
+  const options = { ...bailianOptions, meter: {
+    before: () => events.push('before'),
+    record: (entry, usage) => { events.push('record'); stats.push([entry.stage, entry.usageKnown, usage.total_tokens]); },
+  } };
+  t.mock.method(globalThis, 'fetch', async () => {
+    events.push('fetch');
+    const match = await bailianReply([{ title: '玉龙雪山测试丁', url: 'https://example.com/meter', snippet: '玉龙雪山测试丁的票务信息。' }]).json();
+    return Response.json({ ...match, usage: { input_tokens: 980, output_tokens: 17 } });
+  });
+  const hit = await webSearch('玉龙雪山测试丁', options);
+  assert.equal(hit.status, 'ok');
+  assert.equal((await webSearch('玉龙雪山测试丁', options)).cached, true);
+  options.meter.before = () => { throw Object.assign(new Error('今日额度耗尽'), { code: 'AGENT_TOKEN_LIMIT' }); };
+  await assert.rejects(webSearch('杭州预报测试戊', options), { code: 'AGENT_TOKEN_LIMIT' });
+  assert.deepEqual(events, ['before', 'fetch', 'record']);
+  assert.deepEqual(stats, [['web', true, 997]]);
+});
+
+test('返回格式错误也记实际用量，写入失败后停止请求', async t => {
+  let requests = 0;
+  const totals = [];
+  t.mock.method(globalThis, 'fetch', async () => {
+    requests++;
+    return Response.json({ usage: { input_tokens: 60, output_tokens: 10 } });
+  });
+  const meter = { before() {}, record: (_, usage) => totals.push(usage.total_tokens) };
+  await webSearch('不完整返回甲', { ...bailianOptions, meter });
+  assert.deepEqual(totals, [70]);
+  meter.record = () => { throw new Error('写入失败'); };
+  await assert.rejects(webSearch('不完整返回乙', { ...bailianOptions, meter }), { code: 'AGENT_METERING' });
+  assert.equal(requests, 2);
+});
+
 test('bailian: an error response is reported as unavailable without exposing the key', async t => {
   const originalFetch = globalThis.fetch;
   t.after(() => { globalThis.fetch = originalFetch; });

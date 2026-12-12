@@ -26,6 +26,7 @@ function seed(db, id, phone) {
   db.prepare("INSERT INTO travel_profiles (user_id,entries,revision,updated_at) VALUES (?,'[]',1,'n')").run(id);
   db.prepare("INSERT INTO trips (id,owner,document,revision,created_at,updated_at,read_token,edit_token) VALUES (?,?,'{}',1,'n','n','r','e')").run(`trip-${id}`, id);
   db.prepare("INSERT INTO agent_jobs (id,user_id,request_key,input_hash,created_at,updated_at) VALUES (?,?,'k','h',1,1)").run(`job-${id}`, id);
+  db.prepare("INSERT INTO standalone_model_usage(user_id,day_start,stage,model,updated_at) VALUES (?,0,'web','mock',1)").run(id);
   db.prepare("INSERT INTO agent_job_parts (job_id,kind,part,content) VALUES (?,'x',0,'c')").run(`job-${id}`);
   db.prepare("INSERT INTO agent_job_events (job_id,event_json,created_at) VALUES (?,'{}',1)").run(`job-${id}`);
 }
@@ -40,7 +41,7 @@ test('注销账号 removes every row of that account, including votes and commen
 
   await deleteAccountData(d1(db), 'me');
 
-  for (const [table, column] of [['accounts', 'id'], ['auth_sessions', 'user_id'], ['account_credentials', 'user_id'], ['travel_profiles', 'user_id'], ['trips', 'owner'], ['agent_jobs', 'user_id'], ['account_login_events', 'user_id']])
+  for (const [table, column] of [['accounts', 'id'], ['auth_sessions', 'user_id'], ['account_credentials', 'user_id'], ['travel_profiles', 'user_id'], ['trips', 'owner'], ['agent_jobs', 'user_id'], ['standalone_model_usage', 'user_id'], ['account_login_events', 'user_id']])
     assert.equal(count(db, `${table} WHERE ${column} = ?`, 'me'), 0, table);
   assert.equal(count(db, "agent_job_parts WHERE job_id = 'job-me'"), 0);
   assert.equal(count(db, "trip_votes WHERE trip_id = 'trip-me' OR user_id = 'me'"), 0);

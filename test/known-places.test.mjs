@@ -19,6 +19,14 @@ test('a place already pinned in the knowledge base is found without asking Amap'
   assert.equal(lake.name, '湖北省武汉市东湖景区');
 });
 
+test('广州、惠州等市名的州不能被当成行政区后缀去掉', async () => {
+  const seen = [];
+  const capture = { prepare: () => ({ bind: city => ({ all: async () => { seen.push(city); return { results: [] }; } }) }) };
+  for (const name of ['广州','惠州市','杭州','泉州','大理自治州']) await findKnownPlaces(capture, '古城', name);
+  assert.deepEqual(seen, ['广州','惠州','杭州','泉州','大理']);
+  assert.equal(knownPlaceScore('西湖', '杭州市西湖景区', [], '杭州'), 2);
+});
+
 test('a short name does not grab a longer, different place', () => {
   assert.equal(knownPlaceScore('东湖', '东湖海洋世界', [], '武汉'), 0);
   assert.equal(knownPlaceScore('老码头火锅', '故宫博物院', ['故宫'], '北京'), 0);

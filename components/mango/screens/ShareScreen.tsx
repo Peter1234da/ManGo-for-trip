@@ -24,7 +24,9 @@ async function copyText(text: string) {
 
 export function ShareScreen() {
   const identity = useIdentity();
-  return <AccountShareScreen key={identity.userId || 'public'} ownerId={identity.userId} identityReady={identity.ready && identity.status === 'authenticated'} />;
+  const {state: {trip}} = useTravel();
+  const view = JSON.stringify([identity.userId, trip?.id, trip?.revision]);
+  return <AccountShareScreen key={view} ownerId={identity.userId} identityReady={identity.ready && identity.status === 'authenticated'} />;
 }
 function AccountShareScreen({ownerId, identityReady}: {ownerId: string | null; identityReady: boolean}) {
   const { state, request, saveDraft } = useTravel();
@@ -46,14 +48,15 @@ function AccountShareScreen({ownerId, identityReady}: {ownerId: string | null; i
     });
     return () => { unsubscribe(); cancelOperations(); revokePages(); };
   }, [ownerId]);
-  useEffect(() => { cancelOperations(); revokePages(); setPages([]); setGenerating(false); setLinks(null); }, [id, trip?.revision]);
 
   // Two buttons, one per link: fetch both links the first time, then hand this one to the phone's share sheet, or copy it.
   const sendLink = async (permission: Permission) => {
     if (!id || !isOwner || busy) return;
+    const token = generation.current;
     setBusy(permission); setNotice("");
     try {
       const ready = links ?? await request<Links>(`/api/trips/${encodeURIComponent(id)}/links`, { method: "POST", body: {} });
+      if (token !== generation.current || getIdentitySnapshot().userId !== ownerId) return;
       setLinks(ready);
       const url = new URL(permission === "edit" ? ready.editPath : ready.viewPath, location.origin).href;
       if (navigator.share) {

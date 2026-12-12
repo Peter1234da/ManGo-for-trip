@@ -55,11 +55,10 @@ function paragraph(text: string): ReactNode {
 
 /** The whole answer as one block of prose. Chat stays a bubble; an itinerary or
  * list written with the vocabulary above is laid out full width by day, time of
- * day and stop. `visibleEnd` reveals it progressively. */
-export function AssistantReply({ text, visibleEnd = text.length }: { text: string; visibleEnd?: number }) {
-  const blocks = useMemo(() => parse(text.slice(0, visibleEnd).split(/\n+/u).map(part => part.trim()).filter(Boolean)), [text, visibleEnd]);
-  // Decide the layout from the full text so the reveal doesn't jump from bubble to flat.
-  const structured = useMemo(() => parse(text.split(/\n+/u).map(part => part.trim()).filter(Boolean)).some(block => block.kind !== "para"), [text]);
+ * day and stop. */
+export function AssistantReply({ text }: { text: string }) {
+  const blocks = useMemo(() => parse(text.split(/\n+/u).map(part => part.trim()).filter(Boolean)), [text]);
+  const structured = blocks.some(block => block.kind !== "para");
   if (!blocks.length) return null;
   if (!structured) {
     return <MessageBubble from="bot">

@@ -11,7 +11,6 @@ import type { ChatIntent, ChatImage } from './travel/types';
 import { ChatImages } from './ChatImages';
 import { IMAGE_ONLY_PROMPT } from '@/lib/mango/chat-images.mjs';
 import { ComposerPet } from './ComposerPet';
-import type { MangoGear } from './MangoBot';
 import { composerMorphs } from './motion';
 import { useVoiceInput } from './useVoiceInput';
 
@@ -23,8 +22,6 @@ type ComposerProps = {
   value?: string; onValueChange?: (value: string) => void; menu?: MenuItem[];
   /** 团团 sits on the bar as a little pet and follows the reply (the chat screen). */
   pet?: boolean;
-  /** The pet's outfit on the home page: backpack and suitcase, or towel and a hot cup. */
-  petGear?: MangoGear;
   /** Places picked elsewhere (发现) that ride along with the next message; each can be taken off with ×. */
   chips?: ComposerChip[]; onRemoveChip?: (id: string) => void;
 };
@@ -33,7 +30,7 @@ export type ComposerChip = { id: string; label: string; photo?: string };
 /** Claude's pill composer, with multiline input and the user's Enter preference. Focused (or holding a draft) it
  *  opens into a writing card: the text gets the full width on top, + and send settle into a row beneath. The
  *  change morphs with a view transition, so the bar visibly grows into the card instead of jumping. */
-export function Composer({ placeholder, onSend, onNewConversation, value, onValueChange, menu, disabled = false, pet = false, petGear, chips = [], onRemoveChip }: ComposerProps) {
+export function Composer({ placeholder, onSend, onNewConversation, value, onValueChange, menu, disabled = false, pet = false, chips = [], onRemoveChip }: ComposerProps) {
   const travel = useTravel(), router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false), panelId = useId();
   const [preparing, setPreparing] = useState(false), [imageError, setImageError] = useState('');
@@ -53,6 +50,7 @@ export function Composer({ placeholder, onSend, onNewConversation, value, onValu
     if (onSend(trimmed, images) === false) return;
     setImageError('');
     change('');
+    if (matchMedia('(pointer: coarse)').matches) field.current?.blur();
     if (document.activeElement !== field.current) morph(false);
   };
   const onKeyDown = (e: KeyboardEvent<HTMLTextAreaElement>) => {
@@ -112,9 +110,10 @@ export function Composer({ placeholder, onSend, onNewConversation, value, onValu
     catch (error) { setImageError((error as Error).message); }
     finally { setPreparing(false); }
   };
-  const items: MenuItem[] = [
-    { label: '相册', icon: 'photo', immediate: true, onSelect: () => picker.current?.click() },
-    { label: '拍照', icon: 'camera', immediate: true, onSelect: () => camera.current?.click() },
+  type ComposerAction = MenuItem & { picker?: 'photo' | 'camera' };
+  const items: ComposerAction[] = [
+    { label: '相册', icon: 'photo', picker: 'photo' },
+    { label: '拍照', icon: 'camera', picker: 'camera' },
     ...(menu ?? composerMenu(intent => {
       if (onNewConversation) { onNewConversation(intent); return; }
       const href = travel.newConversation(intent);
@@ -127,8 +126,9 @@ export function Composer({ placeholder, onSend, onNewConversation, value, onValu
     if (next) field.current?.blur();
     setMenuOpen(next);
   };
-  const choose = (item: MenuItem) => {
+  const choose = (item: ComposerAction) => {
     // A file picker must open inside the tap itself, before anything re-renders.
+    if (item.picker) { (item.picker === 'photo' ? picker : camera).current?.click(); setMenuOpen(false); return; }
     if (item.immediate) { item.onSelect?.(); setMenuOpen(false); return; }
     setMenuOpen(false);
     if (item.href) router.push(item.href); else item.onSelect?.();
@@ -143,7 +143,7 @@ export function Composer({ placeholder, onSend, onNewConversation, value, onValu
   }, [menuOpen]);
   const attached = images.length > 0 || chips.length > 0 || preparing || !!imageError || !!voice.error;
   const composer = (
-    <div ref={bar} data-mg-composer="" className={`mg-composer mg-composer--multiline${ready ? ' is-ready' : ''}${travel.state.busy && !travel.state.replyReveal ? ' is-loading' : ''}${cardOpen || attached ? ' is-open' : ''}${attached ? ' has-images' : ''}`}>
+    <div ref={bar} data-mg-composer="" className={`mg-composer mg-composer--multiline${ready ? ' is-ready' : ''}${travel.state.busy ? ' is-loading' : ''}${cardOpen || attached ? ' is-open' : ''}${attached ? ' has-images' : ''}`}>
       <input ref={picker} type="file" accept="image/jpeg,image/png,image/webp" multiple hidden aria-label="选择图片" onChange={event => { const files = Array.from(event.target.files || []); event.target.value = ''; void addImages(files); }} />
       <input ref={camera} type="file" accept="image/*" capture="environment" hidden aria-label="拍照" onChange={event => { const files = Array.from(event.target.files || []); event.target.value = ''; void addImages(files); }} />
       {attached && <div className="mg-composer__attachments">
@@ -171,5 +171,5 @@ export function Composer({ placeholder, onSend, onNewConversation, value, onValu
       </button>)}
     </div></div>
   </div>;
-  return <div ref={stack} className="mg-composer-stack">{pet ? <div className="mg-composer-dock"><ComposerPet bar={bar} gear={petGear} />{composer}</div> : composer}{panel}</div>;
+  return <div ref={stack} className="mg-composer-stack">{pet ? <div className="mg-composer-dock"><ComposerPet bar={bar} />{composer}</div> : composer}{panel}</div>;
 }

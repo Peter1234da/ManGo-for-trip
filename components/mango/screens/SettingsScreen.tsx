@@ -5,6 +5,7 @@ import { canReplyHaptic } from "@/components/mango/travel/preferences";
 import { Button, IconButton, ListCell, ListGroup, Screen, ScreenBody, Select, Toggle, TopBar } from "@/components/mango";
 import { useTravel } from "@/components/mango/travel/TravelProvider";
 import { APP_VERSION } from "@/components/mango/version";
+import { HOME_PHOTOS } from '../home-photos';
 import { PasswordForm } from '../PasswordForm';
 
 const subscribeCapabilities = () => () => {};
@@ -59,6 +60,14 @@ export function SettingsContent() {
       <ListGroup style={{ marginTop: 20 }}>
         <ListCell title="用户协议" href="/terms" />
         <ListCell title="隐私政策" href="/privacy" />
+        <details className="mg-photo-credits">
+          <summary>首页照片来源</summary>
+          <p>照片按比例缩小并压缩，点地名可查看原图和作者。</p>
+          {Object.values(HOME_PHOTOS).map(([name, author, license, source]) => <p key={source}>
+            <a href={`https://commons.wikimedia.org/wiki/File:${source}`} target="_blank" rel="noreferrer">{name} · {author}</a>
+            {' '}<a href={`https://creativecommons.org/licenses/${license}/`} target="_blank" rel="noreferrer">CC {license.toUpperCase().replace('/', ' ')}</a>
+          </p>)}
+        </details>
       </ListGroup>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", padding: "32px 0 24px" }}><span className="mg-settings__wordmark" role="img" aria-label="ManGo！" /><span className="mg-settings__version">v{APP_VERSION}</span></div>
     </>

@@ -12,7 +12,7 @@ const PERIOD_LABELS = ['上午', '下午', '傍晚'];
 const finite = value => typeof value === 'number' && Number.isFinite(value);
 const minutes = value => finite(value) && value >= 0 ? value : null;
 const known = value => value !== null;
-const formatMinute = value => {
+export const formatMinute = value => {
   if (!known(value)) return null;
   const rounded = Math.round(value);
   const days = Math.floor(rounded / 1440);
@@ -133,6 +133,25 @@ function bridgeLabelPoint(to, geometry) {
   return { x: to.x + geometry.nodeWidth / 2, y: to.y - geometry.nodeGap / 2 };
 }
 
+// Read-only consumers need the same post-route minutes and warnings as the
+// canvas, without copying artwork, evidence, and SVG paths for every stop.
+function projectTiming(items, dayCount, connections, options) {
+  const groups = Array.from({ length: dayCount }, () => []);
+  const warnings = [], byId = new Map();
+  for (const item of items) groups[item.day].push(item);
+  const edgesByPair = new Map(connections.map(edge => [`${edge.fromId}\u0000${edge.toId}`, edge]));
+  groups.forEach((group, day) => {
+    const times = calculateTiming(group, edgesByPair, options.dayStartMinutes?.[day], options.constraints, warnings);
+    group.forEach((item, index) => byId.set(item.id, times[index]));
+  });
+  return { groups, warnings, byId };
+}
+
+export function buildTripTiming({ trip, connections = [] }, options = {}) {
+  const { warnings, byId } = projectTiming(tripItems(trip), trip.dayCount, connections, options);
+  return { warnings, byId };
+}
+
 /**
  * Render data only. Explicit timing is a plan, never proof of opening/booking.
  * item.time is preserved as a note and is not parsed. constraints must already
@@ -143,15 +162,13 @@ export function buildCanvasModel(snapshot, options = {}) {
   const items = tripItems(trip);
   const geometry = geometryFor(options.geometry);
   const { nodeWidth, nodeHeight, nodeGap, columnGap, padding, headerHeight } = geometry;
-  const warnings = [];
   const connections = Array.isArray(snapshot.connections) ? snapshot.connections : [];
-  const edgesByPair = new Map(connections.map(edge => [`${edge.fromId}\u0000${edge.toId}`, edge]));
+  const { groups, warnings, byId: timingById } = projectTiming(items, trip.dayCount, connections, options);
   const days = [];
   const nodes = [];
   let contentBottom = padding + headerHeight + nodeHeight;
   for (let day = 0; day < trip.dayCount; day++) {
-    const group = items.filter(item => item.day === day);
-    const timings = calculateTiming(group, edgesByPair, options.dayStartMinutes?.[day], options.constraints, warnings);
+    const group = groups[day];
     const x = padding + day * (nodeWidth + columnGap);
     const nodeIds = [];
     group.forEach((item, index) => {
@@ -159,7 +176,7 @@ export function buildCanvasModel(snapshot, options = {}) {
       const { card, asset } = resolution(options.library, item);
       nodes.push({ id: item.id, day, period: item.period, index,
         x, y, width: nodeWidth, height: nodeHeight, item: copy(item),
-        card: copy(card), asset: copy(asset), timing: timings[index] });
+        card: copy(card), asset: copy(asset), timing: timingById.get(item.id) });
       nodeIds.push(item.id);
       contentBottom = Math.max(contentBottom, y + nodeHeight);
     });
@@ -285,6 +302,8 @@ export function buildPosterModel(saved, { library, includeAccommodation = false,
   }
   const trip = saved.trip;
   const items = tripItems(trip);
+  const timing = includeExactTimes ? projectTiming(items, trip.dayCount, saved.extras?.connections || [], {}).byId : null;
+  const itemsById = new Map(items.map(item => [item.id, item]));
   const credits = new Map();
   const visible = new Set();
   const days = Array.from({ length: trip.dayCount }, (_, day) => ({ day, label: `第 ${day + 1} 天`, stops: [], connections: [] }));
@@ -297,8 +316,8 @@ export function buildPosterModel(saved, { library, includeAccommodation = false,
       period: item.period, periodLabel: PERIOD_LABELS[item.period],
       ...(card?.id ? { cardId: card.id } : {}), asset: art };
     if (includeExactTimes) {
-      const startMinute = minutes(item.timing?.startMinute), durationMinutes = minutes(item.timing?.durationMinutes);
-      if (known(startMinute)) stop.startMinute = startMinute;
+      const { startMinute, durationMinutes } = timing.get(item.id);
+      if (known(startMinute)) stop.startMinute = Math.round(startMinute);
       if (known(durationMinutes)) stop.durationMinutes = durationMinutes;
     }
     days[item.day].stops.push(stop);
@@ -306,16 +325,15 @@ export function buildPosterModel(saved, { library, includeAccommodation = false,
     if (art?.attribution) credits.set(art.id, { assetId: art.id, ...art.attribution });
   }
   // Hidden accommodation endpoints are not replaced with invented direct routes.
-  const dayById = new Map(items.map(item => [item.id, item.day]));
   for (const edge of saved.extras?.connections || []) {
     if (!visible.has(edge.fromId) || !visible.has(edge.toId)) continue;
     const mode = Object.hasOwn(MODE_LABELS, edge.mode) ? edge.mode : 'unknown';
-    const overnight = edge.kind === 'overnight' || dayById.get(edge.fromId) !== dayById.get(edge.toId);
-    const fromItem = items.find(item => item.id === edge.fromId), toItem = items.find(item => item.id === edge.toId);
+    const fromItem = itemsById.get(edge.fromId), toItem = itemsById.get(edge.toId);
+    const overnight = edge.kind === 'overnight' || fromItem.day !== toItem.day;
     const category = routeCategory(fromItem, toItem, mode);
     const art = ['overnight', 'context', 'same_place'].includes(category) ? null : posterAsset(library?.transport?.(mode));
     const durationMinutes = overnight ? null : travelDuration(edge);
-    days[dayById.get(edge.fromId)].connections.push({ fromId: edge.fromId, toId: edge.toId,
+    days[fromItem.day].connections.push({ fromId: edge.fromId, toId: edge.toId,
       kind: overnight ? 'overnight' : 'travel', category, fromName: fromItem.name, toName: toItem.name, mode, durationMinutes,
       label: category === 'context' ? '说明地点未定 · 不单独查询道路' : category === 'same_place' ? '同一地点内安排 · 无需跨区交通' : category === 'scheduled' ? `${edge.schedule?.trainNo || MODE_LABELS[mode]}${includeExactTimes && edge.schedule ? ` · ${edge.schedule.departure || ''}–${edge.schedule.arrival || ''}` : ''}` : overnight ? '跨日衔接' : `${MODE_LABELS[mode]}${known(durationMinutes) ? ` · 约 ${Math.round(durationMinutes)} 分钟` : ''}`,
       asset: art });

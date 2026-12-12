@@ -1,6 +1,6 @@
 import type { Trip } from './types';
 import { getIdentitySnapshot, subscribeIdentity } from './identity';
-import { createTripEditor, isAmapLocation, type Connection, type TripDocument, type TripItem as EditorItem, type TravelAsset } from './CanvasKit';
+import { buildTripTiming, createTripEditor, formatMinute, isAmapLocation, type Connection, type TripDocument, type TripItem as EditorItem, type TravelAsset } from './CanvasKit';
 import { ensureTravelCatalog, getTravelLibrary } from './catalog';
 import { offlineSummary, renderOfflineContent } from './offline-view.mjs';
 
@@ -73,10 +73,16 @@ function offlineRecord(trip: Trip): OfflineRecord {
 function retainRoutes(trip: Trip,record: OfflineRecord) {
   // The editor rechecks adjacency and signatures, discarding stale receipts.
   const snapshot=createTripEditor(trip as TripDocument,{stash:(trip.extras?.stash||[]) as EditorItem[],connections:(trip.extras?.connections||[]) as Connection[]}).snapshot();
+  const times = buildTripTiming(snapshot).byId;
+  for (const item of record.items) {
+    const start = times.get(item.id)?.startMinute;
+    if (start != null) item.time = [formatMinute(start), item.time.replace(/^\d{1,2}[:：]\d{2}(?=\s|$)\s*/, "")].filter(Boolean).join(" ");
+  }
+  const stops = new Map(snapshot.trip.items.map(item => [item.id, item]));
   for(const leg of snapshot.connections){
     if(leg.kind!=='travel'||leg.category==='context'||leg.category==='same_place'){record.routesNotApplicable=(record.routesNotApplicable||0)+1;continue;}
     if(leg.category==='scheduled'){record.scheduledConnections=(record.scheduledConnections||0)+1;continue;}
-    const from=snapshot.trip.items.find(item=>item.id===leg.fromId),to=snapshot.trip.items.find(item=>item.id===leg.toId);
+    const from=stops.get(leg.fromId),to=stops.get(leg.toId);
     const points=leg.coordinates;
     const located=[from,to].every(item=>isAmapLocation(item?.location));
     const geometry=Array.isArray(points)&&points.length>=2&&points.every(point=>Array.isArray(point)&&point.length>=2&&Number.isFinite(point[0])&&Number.isFinite(point[1])&&Math.abs(point[0])<=180&&Math.abs(point[1])<=90);
@@ -154,7 +160,21 @@ async function prepareShell(account: AccountLease): Promise<boolean> {
     await registration.update();account.check();
     const worker=registration.installing||registration.waiting||registration.active;
     if(!worker)return false;
-    if(worker.state!=='activated')await new Promise<void>((resolve,reject)=>{const timeout=setTimeout(()=>{worker.removeEventListener('statechange',changed);reject(new Error('离线页面准备超时'));},15000);function changed(){if(worker!.state==='activated'||worker!.state==='redundant'){clearTimeout(timeout);worker!.removeEventListener('statechange',changed);worker!.state==='activated'?resolve():reject(new Error('离线页面没有激活'));}}worker.addEventListener('statechange',changed);changed();});
+    if(worker.state!=='activated')await new Promise<void>((resolve,reject)=>{
+      const timeout=setTimeout(()=>{
+        worker.removeEventListener('statechange',changed);
+        reject(new Error('离线页面准备超时'));
+      },15000);
+      function changed(){
+        if(!worker||!['activated','redundant'].includes(worker.state))return;
+        clearTimeout(timeout);
+        worker.removeEventListener('statechange',changed);
+        if(worker.state==='activated')resolve();
+        else reject(new Error('离线页面没有激活'));
+      }
+      worker.addEventListener('statechange',changed);
+      changed();
+    });
     account.check();
     const cache=await caches.open(CACHE);account.check();const entries=await Promise.all(SHELL.map(path=>cache.match(path)));account.check();return entries.every(Boolean);
   }catch{account.check();return false;}

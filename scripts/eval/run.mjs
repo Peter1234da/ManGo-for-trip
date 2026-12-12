@@ -39,11 +39,11 @@ async function ask(text, history, draft, tripMode, stayChoice = null) {
   for (;;) {
     const state = await call(`/api/agent/jobs/${job.id}`);
     if (['completed', 'failed', 'cancelled'].includes(state.status)) {
-      return { jobId: job.id, status: state.status, error: state.error, ms: Date.now() - started, tokens: state.result?.usage?.total_tokens ?? null, cacheHit: state.result?.usage?.cache_hit_tokens ?? null, prompt: state.result?.usage?.prompt_tokens ?? null, result: state.result || null, metrics: state.metrics || null };
+      return { jobId: job.id, status: state.status, error: state.error, ms: Date.now() - started, tokens: state.result?.usage?.total_tokens ?? state.totalTokens ?? null, cacheHit: state.result?.usage?.cache_hit_tokens ?? null, prompt: state.result?.usage?.prompt_tokens ?? null, result: state.result || null, metrics: state.metrics || null };
     }
     // The server's own time budget is 240 s per message plus queueing; wait past it so a slow answer is scored, not dropped.
     if (Date.now() - started > 420000) return { jobId: job.id, status: 'timeout', ms: Date.now() - started, result: null };
-    await sleep(1500);
+    await sleep(300);
   }
 }
 
@@ -53,6 +53,10 @@ async function runCase(testCase) {
   for (const step of testCase.turns) {
     // 「@pick」= 在第一轮的酒店卡片上点第一家「就住这家」，和页面上一样把这家带给团团。
     const choice = step === '@pick' ? picks[0] || null : null;
+    if (step === '@pick' && !choice) {
+      turns.push({ input: '选择酒店', status: 'missing_choice', error: '没有可选的酒店卡片。', ms: 0, result: null });
+      break;
+    }
     const text = choice ? `就住「${choice.name}」，帮我排这趟 Staycation。` : step;
     let turn;
     for (let attempt = 0; ; attempt++) {
@@ -61,7 +65,7 @@ async function runCase(testCase) {
     }
     turns.push({ input: text, ...turn });
     history.push({ id: randomUUID(), role: 'user', text });
-    if (turn.result?.reply) history.push({ id: randomUUID(), role: 'agent', text: turn.result.reply });
+    if (turn.result?.reply) history.push({ id: randomUUID(), role: 'agent', text: turn.result.reply, draftProposed: Boolean(turn.result.proposal) });
     if (turn.result?.tripMode) tripMode = turn.result.tripMode;
     if (turn.result?.proposal) draft = turn.result.proposal;
     if (turn.result?.stayPicks?.length) picks = turn.result.stayPicks;
@@ -116,6 +120,10 @@ const previous = readdirSync(join(root, 'artifacts', 'evals')).filter(d => d < s
 const before = previous ? JSON.parse(readFileSync(join(root, 'artifacts', 'evals', previous, 'summary.json'), 'utf8')) : null;
 const summary = { stamp, label: label || (rescore && existsSync(join(outDir, 'summary.json')) ? JSON.parse(readFileSync(join(outDir, 'summary.json'), 'utf8')).label : ''), base, cases: results.map(r => ({ id: r.id, checks: Object.fromEntries(r.checks.filter(c => c.pass !== null).map(c => [c.id, c.pass])), seconds: Math.round(r.turns.reduce((s, t) => s + (t.ms || 0), 0) / 1000), tokens: r.turns.reduce((s, t) => s + (t.tokens || 0), 0),
   prompt: r.turns.reduce((s, t) => s + (t.prompt ?? t.result?.usage?.prompt_tokens ?? 0), 0), cacheHit: r.turns.reduce((s, t) => s + (t.cacheHit ?? t.result?.usage?.cache_hit_tokens ?? 0), 0),
+  unknownUsageCalls: r.turns.reduce((s, t) => s + ((t.result?.metrics || t.metrics)?.unknownUsageCalls || 0), 0),
+  stages: r.turns.flatMap(t => (t.result?.metrics || t.metrics)?.modelRounds || []).map(m => ({
+    stage: m.stage, model: m.model, ms: m.durationMs, tokens: m.usageKnown === false ? null : m.usage?.total_tokens ?? null,
+  })),
   modelCalls: r.turns.reduce((s, t) => s + (t.result?.metrics?.modelCalls || t.metrics?.modelCalls || 0), 0), readfeel: r.readfeel?.average ?? null })) };
 writeFileSync(join(outDir, 'summary.json'), JSON.stringify(summary, null, 2));
 

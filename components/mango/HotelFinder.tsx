@@ -1,5 +1,6 @@
 "use client";
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { namesHotel } from '@/lib/mango/hotel-offer.mjs';
 import { CardDeck, type DeckItem } from './CardDeck';
 import { Button } from './Button';
 import { createPortal } from 'react-dom';
@@ -38,23 +39,24 @@ export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string, choice?:
   const [mood, setMood] = useState(''), [budget, setBudget] = useState<number | null>(1500);
   const days = checkInDays();
   const [dayIndex, setDayIndex] = useState(days.length > 1 ? 1 : 0), [nights, setNights] = useState(1);
-  const [picks, setPicks] = useState<StayHotel[] | null>(null), [others, setOthers] = useState<Hotel[]>([]), [more, setMore] = useState(false);
+  const [selection, setSelection] = useState<{ query: string; picks: StayHotel[]; others: Hotel[] } | null>(null), [more, setMore] = useState(false);
   const [open, setOpen] = useState<Hotel | null>(null);
   const [loading, setLoading] = useState(false), [locating, setLocating] = useState(false), [note, setNote] = useState('');
   const checkIn = days[Math.min(dayIndex, days.length - 1)][1];
   const checkOut = new Date(checkIn); checkOut.setDate(checkIn.getDate() + nights);
   const name = city.trim().replace(/市$/, '');
+  const query = new URLSearchParams({ city: name, checkIn: iso(checkIn), checkOut: iso(checkOut), ...(budget ? { budget: String(budget) } : {}), ...(mood ? { mood } : {}) }).toString();
+  const { picks, others } = selection?.query === query ? selection : { picks: null, others: [] };
 
   const find = async () => {
     if (!name || loading) { if (!name) setNote('先说一下想住在哪座城市。'); return; }
-    setLoading(true); setNote(''); setMore(false);
+    setLoading(true); setSelection(null); setNote(''); setMore(false);
     try { localStorage.setItem(CITY_KEY, name); } catch { /* 记不住就下次再输 */ }
     try {
-      const params = new URLSearchParams({ city: name, checkIn: iso(checkIn), checkOut: iso(checkOut), ...(budget ? { budget: String(budget) } : {}), ...(mood ? { mood } : {}) });
-      const data = await travel.request<{ places: Hotel[]; picks: StayHotel[] }>(`/api/staycation/hotels?${params}`);
-      setPicks(data.picks); setOthers(data.places.filter(place => !data.picks.some(pick => pick.id === place.id)));
+      const data = await travel.request<{ places: Hotel[]; picks: StayHotel[] }>(`/api/staycation/hotels?${query}`);
+      setSelection({ query, picks: data.picks, others: data.places.filter(place => !data.picks.some(pick => pick.id === place.id)) });
       if (!data.picks.length) setNote('这个预算里飞猪没找到合适的，放宽一点预算试试。');
-    } catch (error) { setPicks(null); setNote((error as Error).message); }
+    } catch (error) { setSelection(null); setNote((error as Error).message); }
     finally { setLoading(false); }
   };
   const locate = async () => {
@@ -68,8 +70,8 @@ export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string, choice?:
     const stay = `${md(checkIn)}入住，${nights + 1}天${nights}晚`;
     const money = budget ? `，预算每晚${budget}以内` : '';
     const feel = mood ? `，这次想${mood}` : '';
-    if (hotel) onAsk(`想在${name}住一晚好酒店，就住「${hotel.name}」，${stay}${money}${feel}，围绕酒店帮我排一下这趟 Staycation。`, { ...hotel, city: name });
-    else onAsk(`想在${name}住一晚好酒店，${stay}${money}${feel}，帮我挑一家，围绕酒店排一下这趟 Staycation。`);
+    if (hotel) onAsk(`想在${name}找家好酒店，就住「${hotel.name}」，${stay}${money}${feel}，围绕酒店帮我排一下这趟微度假。`, { ...hotel, city: name });
+    else onAsk(`想在${name}找家好酒店，${stay}${money}${feel}，帮我挑一家，围绕酒店排一下这趟微度假。`);
   };
 
   return <Sheet label="帮我挑几家好酒店" top={56} onClose={onClose} head={<><SheetClose /><span className="mg-sheet__title">帮我挑几家好酒店</span></>}>
@@ -97,13 +99,16 @@ export function HotelFinder({ onAsk, onClose }: { onAsk: (text: string, choice?:
       </div>}
     </div>
     {/* 详情是叠在这个面板上的第二层抽屉，挂到屏幕层才能盖住整页。 */}
-    {open && typeof document !== 'undefined' && createPortal(<HotelSheet hotel={open} city={name} onClose={() => setOpen(null)} onPlan={() => ask(open)} />, document.querySelector('.mg-screen') || document.body)}
+    {open && picks && typeof document !== 'undefined' && createPortal(<HotelSheet hotel={open} city={name} onClose={() => setOpen(null)} onPlan={() => ask(open)} />, document.querySelector('.mg-screen') || document.body)}
   </Sheet>;
 }
 
 /** 团团挑的几家：卡片上写定位、理由、要注意的地方和提醒；点开是详情，「就住这家」交给 onPlan。首页面板和对话里共用。 */
-export function StayPicks({ picks, city, onPlan, disabled = false }: { picks: StayHotel[]; city: string; onPlan: (hotel: StayHotel) => void; disabled?: boolean }) {
+export function StayPicks({ picks: offers, city, onPlan, disabled = false }: { picks: StayHotel[]; city: string; onPlan: (hotel: StayHotel) => void; disabled?: boolean }) {
   const [open, setOpen] = useState<StayHotel | null>(null), [index, setIndex] = useState(0);
+  // 旧对话中保存的套餐也按完整店名核对。
+  const picks = useMemo(() => offers.map(hotel => hotel.package && !namesHotel(hotel.name, hotel.package.title)
+    ? { ...hotel, package: null } : hotel), [offers]);
   const current = picks[Math.min(index, picks.length - 1)];
   const items: DeckItem[] = picks.map((hotel, i) => ({ key: hotel.id, cover: hotel.photos[0], title: hotel.name, badge: hotel.slot || (i === 0 ? '最合这次' : ''),
     body: <>
@@ -136,13 +141,13 @@ function HotelSheet({ hotel, city, onClose, onPlan, disabled = false }: { hotel:
     travel.request<Profile>(`/api/staycation/profile?${params}`, { signal: controller.signal }).then(setProfile).catch(() => { if (!controller.signal.aborted) setFailed(true); });
     return () => controller.abort();
     // eslint-disable-next-line react-hooks/exhaustive-deps -- travel.request 每次渲染都是新函数，不能作为依赖。
-  }, [hotel.name, city]);
+  }, [hotel.name, hotel.package, city]);
   const rows: [string, string][] = profile ? ([['住', profile.stay], ['玩', profile.play], ['吃', profile.eat], ['能提供', profile.services || ''], ['能接受', profile.accepts || ''], ['避坑', profile.avoid]] as [string, string][]).filter(([, text]) => text) : [];
   return <Sheet label={hotel.name} top={56} onClose={onClose} head={<><SheetClose /><span className="mg-sheet__title mg-ellipsis">{hotel.name}</span></>}
     footer={<div className="mg-sheet__foot">{hotel.link && <a className="mg-btn mg-btn--soft mg-press" href={hotel.link} target="_blank" rel="noreferrer"><Icon name="external" size={16} />去飞猪看</a>}<SheetAction variant="primary" disabled={disabled} onAction={onPlan}>就住这家，帮我排</SheetAction></div>}>
     <div className="mg-staysheet">
       {photos.length > 0 && <div className="mg-staysheet__gallery" aria-label="酒店照片">{photos.map(src => <img key={src} className="mg-staysheet__photo" src={src} alt="" loading="lazy" />)}</div>}
-      <p className="mg-staysheet__meta">{[hotel.category, hotel.district, hotel.priceLabel && `飞猪查询时 ${hotel.priceLabel}/晚`].filter(Boolean).join(' · ')}</p>
+      <p className="mg-staysheet__meta">{[hotel.category, hotel.district, hotel.priceLabel && `飞猪查询时 ${hotel.priceLabel}/晚，未预订`].filter(Boolean).join(' · ')}</p>
       {hotel.reason && <div className="mg-staysheet__summary"><b>团团说</b><p className="mg-staysheet__reason">{hotel.reason}{hotel.downside ? ` 要注意：${hotel.downside}` : ''}</p></div>}
       {!profile && !failed && <p className="mg-stay__note" role="status">团团在看这家酒店的资料…</p>}
       {failed && <p className="mg-stay__note" role="status">这家的资料暂时没查到，去飞猪看看住客评价也行。</p>}

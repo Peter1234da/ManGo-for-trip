@@ -1,14 +1,16 @@
-import type { TripItem } from "./types";
+import type { Trip, TripItem } from "./types";
+import { buildTripTiming, formatMinute, type TripDocument, type Connection, type CanvasTiming } from "./CanvasKit";
 
 /** The three parts of a day an arrangement without a clock time falls into (TripItem.period). */
 export const PERIODS = ["上午", "下午", "傍晚"];
 
-/** Minutes since midnight as 09:30; a time past midnight wraps into the next day. */
-/** Route times come back from AMap in fractions of a minute, so the minute is rounded first. */
-export const clock = (value: number) => { const minute = Math.round(value); return `${String(Math.floor(minute / 60) % 24).padStart(2, "0")}:${String(minute % 60).padStart(2, "0")}`; };
+export const clock = formatMinute;
 
-/** When an arrangement happens: its clock time when it has one, else the part of the day. */
-export function itemTime(item: TripItem) {
-  const start = (item.timing as { startMinute?: number | null } | undefined)?.startMinute;
+export function tripTimes(trip: Trip | null | undefined) {
+  return trip ? buildTripTiming({ trip: trip as TripDocument, connections: (trip.extras?.connections || []) as Connection[] }).byId : undefined;
+}
+
+export function itemTime(item: TripItem, times: ReadonlyMap<string, CanvasTiming> | undefined) {
+  const start = times?.get(item.id)?.startMinute;
   return typeof start === "number" ? clock(start) : PERIODS[item.period];
 }

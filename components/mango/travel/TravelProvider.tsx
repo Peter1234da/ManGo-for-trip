@@ -2,9 +2,9 @@
 import { receiveAgentJob } from './agent-transport';
 import { verifyDraft } from './verify';
 import { readJson } from './read-json';
-import { Fragment, createContext, useContext, useCallback, useEffect, useRef, useState, type ReactNode, type Context as ReactContext } from 'react';
+import { Fragment, createContext, useContext, useCallback, useEffect, useEffectEvent, useRef, useState, type ReactNode, type Context as ReactContext } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { reconcileProposal, type ProposalChange } from './proposal';
+import { reconcileProposal } from './proposal';
 import { createTripEditor, type TripDocument, type TripItem as EditorItem, type Connection, type TripEditor, type EditorContent, type EditorSnapshot } from './CanvasKit';
 import { mergeTripChanges, type MergeChoice } from './merge';
 import { applyReadingPreferences, notifyReplyHaptic } from './preferences';
@@ -33,7 +33,13 @@ const PENDING_SHARE_KEY='mango-pending-share-v1';
 const INTENT_OPENERS:Record<ChatIntent,string>={
  guide:'把攻略贴过来吧，文字或链接都行。我帮你理出去哪些地方、怎么排，哪些信息要再核实，再按它排一份能改的行程。',
 };
-const initial: TravelState = { conversationSavedAt:null,replyReveal:null,editorHistory:null,composerDraft:'',composerImages:[],selectedDestination:null,events:[],syncError:'',syncing:false,ready:false,trip:null,draft:null,role:'owner',messages:[],cards:[],favorites:[],suggestions:[],tripPreferences:{},settings:{tone:'friendly',replyLength:'balanced',emoji:true,localVoice:false,theme:'system',font:'sans',textScale:1,reduced:false,transparency:false,enterToSend:true,replyHaptics:true},busy:false,saving:false,stage:'',error:'',conflict:null,offline:false };
+// Only unfinished messages need their edit base to resume or retry after a reload.
+function restoreMessage(message:Message):Message{
+ if(message.status==='pending'&&!message.jobKey)return {...message,status:'cancelled'};
+ if(message.status==='sent'&&message.jobBaseSignature)return {...message,jobBaseSignature:undefined};
+ return message;
+}
+const initial: TravelState = { conversationSavedAt:null,editorHistory:null,composerDraft:'',composerImages:[],selectedDestination:null,events:[],syncError:'',syncing:false,ready:false,trip:null,draft:null,role:'owner',messages:[],cards:[],favorites:[],suggestions:[],tripPreferences:{},settings:{tone:'friendly',replyLength:'balanced',emoji:true,localVoice:false,theme:'system',font:'sans',textScale:1,reduced:false,transparency:false,enterToSend:true,replyHaptics:true},busy:false,saving:false,stage:'',error:'',conflict:null,offline:false };
 export class ApiError extends Error { constructor(message:string, public status:number, public body:Record<string,unknown>){super(message);} }
 type ApiOptions = Omit<RequestInit,'body'> & {body?: unknown};
 type TravelContext = {
@@ -69,20 +75,26 @@ export function TravelProvider({children}:{children:ReactNode}){
  function setSession(next:AccountSession){publishIdentity(next);setSessionState(next);}
  const sameWorkspace=(generation:number,key:string)=>workspace.current===generation&&storageKey.current===key;
  function invalidateWorkspace(){
-  conflictReview.current=null;
+  conflictReview.current=null;lastWrite.current=null;
   editorUnsubscribe.current?.();editorUnsubscribe.current=null;editorRef.current=null;
   workspace.current++;loadSequence.current++;saveSequence.current++;sequence.current++;syncSequence.current++;
   loadAbort.current?.abort();loadAbort.current=null;syncAbort.current?.abort();syncAbort.current=null;abort.current?.abort();abort.current=null;saving.current=false;
  }
  function rememberWorkspace(){const user=identity.current;if(!user)return;const keys=accountKeys(user);try{sessionStorage.setItem(keys.activeWorkspace,storageKey.current);sessionStorage.setItem(keys.activeAccess,JSON.stringify(access.current));}catch{/* The URL still identifies the workspace. */}}
  function patch(update:Partial<TravelState>){current.current={...current.current,...update};setState(current.current);}
- function persistWorkspace():boolean{
+ const lastWrite=useRef<{key:string;fields:Partial<TravelState>}|null>(null);
+ function persistWorkspace(automatic=false):boolean{
   if(!identity.current||!storageKey.current||!current.current.ready)return false;
   if(blockedStorage.current.has(storageKey.current)){patch({error:'当前对话的本地保存不可用，请先保留当前内容再新建对话。'});return false;}
   try{
-   const {replyReveal,busy,saving,loadingTrip,syncError,syncing,stage,error,conflict,conflictDetails,offline,ready,...stored}=current.current;
-   void replyReveal;void busy;void saving;void loadingTrip;void syncError;void syncing;void stage;void error;void conflict;void conflictDetails;void offline;void ready;
-   localStorage.setItem(storageKey.current,JSON.stringify(stored));storageFailed.current=false;return true;
+   const {busy,saving,loadingTrip,syncError,syncing,stage,error,conflict,conflictDetails,offline,ready,...stored}=current.current;
+   void busy;void saving;void loadingTrip;void syncError;void syncing;void stage;void error;void conflict;void conflictDetails;void offline;void ready;
+   const last=lastWrite.current;
+   if(automatic&&last?.key===storageKey.current
+    &&Object.keys(stored).length===Object.keys(last.fields).length
+    &&Object.keys(stored).every(k=>Object.is(stored[k as keyof typeof stored],last.fields[k as keyof TravelState])))return true;
+   localStorage.setItem(storageKey.current,JSON.stringify(stored));
+   lastWrite.current={key:storageKey.current,fields:stored};storageFailed.current=false;return true;
   }catch{
    if(!storageFailed.current){storageFailed.current=true;patch({error:'浏览器无法保存本地草稿。请保持页面打开，联网确认保存后再离开。'});}
    return false;
@@ -125,7 +137,7 @@ export function TravelProvider({children}:{children:ReactNode}){
    }
    editor=createTripEditor(initial.trip,{...initial,baseline,history:restored});
   }
-  catch(e){
+  catch{
    // A damaged history must not destroy a readable current itinerary or replace
    // the raw workspace. Continue showing it, but pause writes to that key.
    blockedStorage.current.add(storageKey.current);
@@ -180,7 +192,7 @@ export function TravelProvider({children}:{children:ReactNode}){
   if(savedFavorites.failed)warnings.push('收藏未能完整恢复，原始收藏仍保留。');
   const settings={...initial.settings,...storedSettings(saved?.settings),...savedSettings.value},favorites=savedFavorites.value??(isStoredFavorites(saved?.favorites)?saved.favorites:[]);
   const editorHistory=installEditor(saved?.trip||null,saved?.draft||null,saved?.editorHistory,saved?.legacyHistory,warnings);
-  patch({...initial,...saved,editorHistory,loadingTrip:false,settings,favorites,ready:true,busy:false,saving:false,syncError:'',syncing:false,error:warnings.join(' '),conflict:null,conflictDetails:[],messages:(saved?.messages||[]).map((m:Message)=>m.status==='pending'&&!m.jobKey?{...m,status:'cancelled'}:m),offline:!navigator.onLine});
+  patch({...initial,...saved,editorHistory,loadingTrip:false,settings,favorites,ready:true,busy:false,saving:false,syncError:'',syncing:false,error:warnings.join(' '),conflict:null,conflictDetails:[],messages:(saved?.messages||[]).map(restoreMessage),offline:!navigator.onLine});
   const tripId=id||saved?.trip?.id;
   if(tripId&&accountRef.current&&!accountRef.current.requiresPhoneBinding){
    const generation=workspace.current,key=storageKey.current,load=++loadSequence.current,controller=new AbortController();loadAbort.current=controller;
@@ -315,7 +327,10 @@ export function TravelProvider({children}:{children:ReactNode}){
   return()=>{mounted.current=false;invalidateSessionRefresh(sessionState);invalidateWorkspace();accountChannel.current?.close();accountChannel.current=null;window.removeEventListener('focus',recheck);document.removeEventListener('visibilitychange',recheck);window.removeEventListener('storage',storage);window.removeEventListener('online',online);window.removeEventListener('offline',online);};
  // eslint-disable-next-line react-hooks/exhaustive-deps
  },[]);
- useEffect(()=>{if(state!==current.current||state.stage==='reply'||blockedStorage.current.has(storageKey.current))return;persistWorkspace();
+ useEffect(()=>{if(state!==current.current||blockedStorage.current.has(storageKey.current))return;
+  // The pending job key is written synchronously. Coalesce progress bursts, never the sent answer.
+  if(state.busy&&!state.composerDraft){const timer=window.setTimeout(()=>persistWorkspace(true),450);return()=>window.clearTimeout(timer);}
+  persistWorkspace(true);
  // eslint-disable-next-line react-hooks/exhaustive-deps
  },[state]);
  useEffect(()=>applyReadingPreferences(state.settings),[state.settings]);
@@ -340,8 +355,13 @@ export function TravelProvider({children}:{children:ReactNode}){
   }catch{if(active())patch({syncError:'暂时没能同步最新的行程，你的内容都还在。'});}
   finally{if(active()){syncAbort.current=null;patch({syncing:false});}}
  }
- useEffect(()=>{if(!state.trip?.id)return;const timer=setInterval(()=>void retrySync(),5000);return()=>{clearInterval(timer);syncSequence.current++;syncAbort.current?.abort();syncAbort.current=null;};
- // eslint-disable-next-line react-hooks/exhaustive-deps
+ const checkSync=useEffectEvent(()=>{if(!document.hidden)void retrySync();});
+ const stopSync=useEffectEvent(()=>{syncSequence.current++;syncAbort.current?.abort();syncAbort.current=null;});
+ useEffect(()=>{
+  if(!state.trip?.id)return;
+  const timer=setInterval(checkSync,5000);
+  document.addEventListener('visibilitychange',checkSync);
+  return()=>{clearInterval(timer);document.removeEventListener('visibilitychange',checkSync);stopSync();};
  },[state.trip?.id]);
  async function loadTrip(id:string){
   if(current.current.saving)throw new Error('请等当前保存结束，再打开其他行程。');
@@ -363,7 +383,7 @@ export function TravelProvider({children}:{children:ReactNode}){
    if(access.current?.id!==id)access.current=null;
    rememberWorkspace();
    const editorHistory=installEditor(draft?base:data.trip,draft,(draft||base.revision===data.trip.revision)?saved?.editorHistory:null,saved?.legacyHistory,warnings);
-   patch({...initial,...saved,editorHistory,trip:draft?base:data.trip,draft,messages:(saved?.messages||[]).map((m:Message)=>m.status==='pending'&&!m.jobKey?{...m,status:'cancelled'}:m),cards:saved?.cards||[],suggestions:saved?.suggestions||[],tripPreferences:saved?.tripPreferences||{},settings:current.current.settings,favorites:current.current.favorites,ready:true,loadingTrip:false,busy:false,saving:false,syncing:false,syncError:'',selectedDestination:saved?.selectedDestination||{city:(draft||data.trip).city,cityName:(draft||data.trip).cityName},offline:!navigator.onLine,role:data.role,conflict,conflictDetails:[],error:warnings.join(' ')||(blockedStorage.current.has(targetKey)?'原始数据已保留，此工作区暂停本地自动保存。':'')});
+   patch({...initial,...saved,editorHistory,trip:draft?base:data.trip,draft,messages:(saved?.messages||[]).map(restoreMessage),cards:saved?.cards||[],suggestions:saved?.suggestions||[],tripPreferences:saved?.tripPreferences||{},settings:current.current.settings,favorites:current.current.favorites,ready:true,loadingTrip:false,busy:false,saving:false,syncing:false,syncError:'',selectedDestination:saved?.selectedDestination||{city:(draft||data.trip).city,cityName:(draft||data.trip).cityName},offline:!navigator.onLine,role:data.role,conflict,conflictDetails:[],error:warnings.join(' ')||(blockedStorage.current.has(targetKey)?'原始数据已保留，此工作区暂停本地自动保存。':'')});
   }finally{if(active()){loadAbort.current=null;patch({loadingTrip:false});}}
  }
 
@@ -415,8 +435,7 @@ export function TravelProvider({children}:{children:ReactNode}){
    void request(`/api/agent/jobs/${encodeURIComponent(message.jobKey!)}/cancel`,{method:'POST'}).catch(()=>{});
   }
   sequence.current++;abort.current?.abort();abort.current=null;disarmReplyNotice();
-  const reveal=current.current.replyReveal;
-  patch({busy:false,stage:'',replyReveal:null,messages:current.current.messages.map(m=>m.id===reveal?.messageId?{...m,text:m.text.slice(0,reveal.visibleEnd),status:'cancelled'}:m.status==='pending'?{...m,status:'cancelled',...(m.activity?{activity:{...m.activity,status:'cancelled',finishedAt:Date.now()}}:{})}:m)});
+  patch({busy:false,stage:'',messages:current.current.messages.map(m=>m.status==='pending'?{...m,status:'cancelled',...(m.activity?{activity:{...m.activity,status:'cancelled',finishedAt:Date.now()}}:{})}:m)});
  }
  async function addComposerImages(files:File[]):Promise<void>{
   const user=identity.current,generation=workspace.current,key=storageKey.current;
@@ -478,7 +497,7 @@ export function TravelProvider({children}:{children:ReactNode}){
     user,requestKey:message.jobKey!,resume:!!previous?.jobKey,retryFailed:!!retryId&&!resumeOnly,signal:controller.signal,
     onRequestKey:jobKey=>{message.jobKey=jobKey;message.jobBaseSignature=JSON.stringify([s.trip,s.draft]);patch({messages:current.current.messages.map(m=>m.id===message.id?{...m,jobKey,jobBaseSignature:message.jobBaseSignature}:m)});persistWorkspace();},
     createInput:async()=>{const imagePayload=await imageRequest(user,history,attached);if(!active())throw new Error('当前对话已切换。');return {input:text,messageId:message.id,...imagePayload,context:{proposalContractVersion:1,trip:s.trip,draft:s.draft,candidateCards:s.cards,recentEvidence:s.messages.filter(m=>m.evidence).slice(-6).map(m=>m.evidence),selectedDestination:(s.draft||s.trip)?{city:(s.draft||s.trip)!.city,cityName:(s.draft||s.trip)!.cityName}:s.selectedDestination,lastEvents:s.events.slice(-8),tripPreferences:s.tripPreferences,tripMode:s.tripMode||undefined,stayChoice:s.stayChoice||undefined,intent:s.chatIntent||undefined,savedCardIds:s.favorites.map(c=>c.id),...s.settings}};},
-    onEvent:event=>{if(!active())return;setActivitySignalAt(Date.now());if((event.type==='status'||event.type==='heartbeat')&&event.stage)patch({stage:event.stage});if(event.type==='activity'&&event.activity)recordActivity(event.activity);if(event.type==='profile_memory'||event.type==='error')recordProfileMemory(event.profileMemory);},
+    onEvent:event=>{if(!active())return;setActivitySignalAt(Date.now());if((event.type==='status'||event.type==='heartbeat')&&event.stage&&event.stage!==current.current.stage)patch({stage:event.stage});if(event.type==='activity'&&event.activity)recordActivity(event.activity);if(event.type==='profile_memory'||event.type==='error')recordProfileMemory(event.profileMemory);},
    });
    try{await refreshSession();}catch{/* Retain a valid response if the network just went offline. */}
    if(identity.current!==user||identityVersion.current!==accountEpoch||!active())return '';if(!result?.reply)throw new Error('助手没有返回有效回复，请重试。');
@@ -486,30 +505,39 @@ export function TravelProvider({children}:{children:ReactNode}){
    const r=result;
    if(r.profileMemory?.changes?.length||['unavailable','conflict'].includes(r.profileMemory?.status||''))recordProfileMemory(r.profileMemory);
    const hasMemoryReceipt=!!current.current.messages.find(m=>m.id===message.id)?.profileMemory;
-   const replyId=crypto.randomUUID(),ends:number[]=[];
-   let offset=0;for(const glyph of Array.from(r.reply)){offset+=glyph.length;ends.push(offset);}
+   const replyId=crypto.randomUUID();
    if(r.proposal){setDraft(reconcileProposal(r.proposal,s.draft||s.trip,r.proposalChange));checkDraftOnMap();}
-   patch({stage:'reply',replyReveal:{messageId:replyId,visibleEnd:ends[0]},messages:[...current.current.messages.map(m=>m.id===message.id?{...m,status:'sent' as const,...(m.activity?{activity:{...m.activity,status:'complete' as const,finishedAt:Date.now()}}:{})}:m),{id:replyId,role:'agent',text:r.reply,status:'sent',...(r.proposal?{draftProposed:true}:{}),evidence:r.evidence,cards:r.cards,profileMemory:hasMemoryReceipt?undefined:r.profileMemory,searchReports:r.searchReports,knowledgeImports:r.knowledgeImports,...(r.stayPicks?.length?{stayPicks:r.stayPicks}:{}),...(r.form?{form:r.form}:{})}],stayChoice:null,cards:r.cards?.length?r.cards:s.cards,suggestions:r.suggestions||[],askLocation:r.askLocation===true,tripPreferences:r.tripPreferences||s.tripPreferences,tripMode:r.tripMode?{mode:r.tripMode.mode,manual:r.tripMode.manual}:s.tripMode,tripBrief:r.tripBrief?{...r.tripBrief,...(!r.tripBrief.destination&&current.current.tripBrief?.destination?{destination:current.current.tripBrief.destination}:{})}:current.current.tripBrief,...(r.proposal?{events:[...current.current.events,{text:'助手提出了新的行程草稿，尚未确认保存。',at:new Date().toISOString()}].slice(-12)}:{})});
-   // Save the complete answer once; presentation frames never rewrite local storage.
+   patch({stage:'reply',messages:[...current.current.messages.map(m=>m.id===message.id?{...m,jobBaseSignature:undefined,status:'sent' as const,...(m.activity?{activity:{...m.activity,status:'complete' as const,finishedAt:Date.now()}}:{})}:m),{id:replyId,role:'agent',text:r.reply,status:'sent',...(r.proposal?{draftProposed:true}:{}),evidence:r.evidence,cards:r.cards,profileMemory:hasMemoryReceipt?undefined:r.profileMemory,searchReports:r.searchReports,knowledgeImports:r.knowledgeImports,...(r.stayPicks?.length?{stayPicks:r.stayPicks}:{}),...(r.form?{form:r.form}:{})}],stayChoice:null,cards:r.cards?.length?r.cards:s.cards,suggestions:r.suggestions||[],askLocation:r.askLocation===true,tripPreferences:r.tripPreferences||s.tripPreferences,tripMode:r.tripMode?{mode:r.tripMode.mode,manual:r.tripMode.manual}:s.tripMode,tripBrief:r.tripBrief?{...r.tripBrief,...(!r.tripBrief.destination&&current.current.tripBrief?.destination?{destination:current.current.tripBrief.destination}:{})}:current.current.tripBrief,...(r.proposal?{events:[...current.current.events,{text:'助手提出了新的行程草稿，尚未确认保存。',at:new Date().toISOString()}].slice(-12)}:{})});
    persistWorkspace();
-   // Announce now, not after the reveal: background tabs throttle the reveal's timers.
    void deliverReplyNotice(r.proposal?'团团排好了':'团团回复你了',r.proposal?.title||noticeBody(r.reply));
-   const started=performance.now(),duration=Math.min(4000,ends.length*8);
-   let shown=1;
-   while(shown<ends.length){
-    await new Promise<void>(resolve=>setTimeout(resolve,16));
-    if(!active())return '';
-    shown=Math.min(ends.length,Math.max(shown+1,Math.floor((performance.now()-started)/duration*ends.length)));
-    patch({replyReveal:{messageId:replyId,visibleEnd:ends[shown-1]}});
-   }
    notifyReplyHaptic(current.current.settings);return r.reply;
-  }catch(e){if(!active())return '';const failure=e as Error & {status?:number;body?:Record<string,unknown>};if(failure.status&&failure.body)await handleAccountFailure({status:failure.status} as Response,failure.body,'/api/agent/chat');const messageText=controller.signal.aborted?'连接已暂停，重新打开对话或点击重试可恢复任务。':failure.message;void deliverReplyNotice('团团这次没想完',messageText);patch({error:messageText,messages:current.current.messages.map(m=>m.id===message.id?{...m,status:'failed',...(m.activity?{activity:{...m.activity,status:'failed',finishedAt:Date.now()}}:{})}:m)});throw new Error(messageText);}finally{clearTimeout(timeout);if(active()){abort.current=null;patch({busy:false,stage:'',replyReveal:null});}}
+  }catch(e){
+   if(!active())return '';
+   const failure=e as Error & {status?:number;body?:Record<string,unknown>};
+   if(failure.status&&failure.body)await handleAccountFailure({status:failure.status} as Response,failure.body,'/api/agent/chat');
+   if(!active())return '';
+   const rejected=failure.status===429&&failure.body?.code==='AGENT_USAGE_LIMIT';
+   const messageText=controller.signal.aborted?'连接已暂停，重新打开对话或点击重试可恢复任务。':failure.message;
+   if(!rejected)void deliverReplyNotice('团团这次没想完',messageText);
+   patch({error:messageText,messages:current.current.messages.map(m=>{
+    if(m.id!==message.id)return m;
+    // Admission was refused before the server created a job. Retry can submit
+    // directly. A dropped connection, in contrast, must resume the original job.
+    if(rejected)return {...m,status:'failed',jobKey:undefined,activity:undefined};
+    return {...m,status:'failed',...(m.activity?{activity:{...m.activity,status:'failed',finishedAt:Date.now()}}:{})};
+   })});
+   throw new Error(messageText);
+  }finally{
+   clearTimeout(timeout);
+   if(active()){abort.current=null;patch({busy:false,stage:''});}
+  }
  }
+ const resumeMessage=useEffectEvent((pending:Message)=>void send(pending.text,[],pending.id,true).catch(()=>{}));
  useEffect(()=>{
   if(!state.ready||state.loadingTrip||state.busy||session.status!=='authenticated'||account?.requiresPhoneBinding!==false)return;
   const pending=state.messages.find(message=>message.role==='user'&&message.status==='pending'&&message.jobKey);
   if(!pending)return;
-  const timer=window.setTimeout(()=>void send(pending.text,[],pending.id,true).catch(()=>{}),0);
+  const timer=window.setTimeout(()=>resumeMessage(pending),0);
   return ()=>window.clearTimeout(timer);
  },[state.ready,state.loadingTrip,state.busy,state.messages,session.status,account?.requiresPhoneBinding]);
  async function loadYunnan(){
@@ -530,7 +558,7 @@ export function TravelProvider({children}:{children:ReactNode}){
   invalidateWorkspace();access.current=null;
   const chatId=crypto.randomUUID();storageKey.current=`${accountKeys(identity.current!).workspace}:chat:${chatId}`;
   rememberWorkspace();
-  patch({conversationSavedAt:null,replyReveal:null,editorHistory:null,legacyHistory:undefined,composerDraft:'',composerImages:[],selectedDestination:null,draftRestoreDestination:null,events:[],syncError:'',syncing:false,trip:null,draft:null,role:'owner',cards:[],suggestions:[],askLocation:false,tripPreferences:{},tripBrief:null,tripTagChoices:{},tripMode:null,stayChoice:null,loadingTrip:false,busy:false,saving:false,stage:'',conflict:null,conflictDetails:[],error:'',
+  patch({conversationSavedAt:null,editorHistory:null,legacyHistory:undefined,composerDraft:'',composerImages:[],selectedDestination:null,draftRestoreDestination:null,events:[],syncError:'',syncing:false,trip:null,draft:null,role:'owner',cards:[],suggestions:[],askLocation:false,tripPreferences:{},tripBrief:null,tripTagChoices:{},tripMode:null,stayChoice:null,loadingTrip:false,busy:false,saving:false,stage:'',conflict:null,conflictDetails:[],error:'',
    chatIntent:intent||null,messages:intent?[{id:crypto.randomUUID(),role:'agent',text:INTENT_OPENERS[intent],status:'sent'}]:[]});
   return intent?`/?chat=${encodeURIComponent(chatId)}`:'/';
  }
@@ -610,7 +638,7 @@ export function TravelProvider({children}:{children:ReactNode}){
  return <Context.Provider value={{activitySignalAt,session,account,updateAvatar,guest,enterAsGuest,leaveGuest:()=>{router.push(`/login?return_to=${encodeURIComponent(location.pathname+location.search)}`);},refreshSession,signIn,signOut,deleteAccount,inspectLegacyImport,importLegacy,listWorkspaces,openWorkspace,saveConversation,state,editor:editorRef.current,undoDraft,redoDraft,setComposerDraft:composerDraft=>patch({composerDraft}),setTripMode:tripMode=>{patch({tripMode});persistWorkspace();},chooseStayHotel:(hotel,text)=>{patch({stayChoice:hotel});return send(text,[]);},setTripTagChoice:(key,value)=>{patch({tripTagChoices:{...current.current.tripTagChoices,[key]:value}});persistWorkspace();},addComposerImages,removeComposerImage,retrySync,request:requestFromView,send,retry:(id)=>send(current.current.messages.find(m=>m.id===id)?.text||'',[],id),cancel,setDraft,saveDraft,loadTrip,loadYunnan,newConversation,chatHref,discardDraft,toggleFavorite,updateSettings,acceptRemote:()=>acceptRemote(),resolveConflict:choice=>acceptRemote(choice),clearError:()=>patch({error:''})}}>
   <SplashScreen settled={!privateView||session.status==='unavailable'}/>
   {exitNotice&&!privateView&&<div role="status" aria-live="polite" className="mg mg-exit-notice" onClick={()=>setExitNotice('')}>{exitNotice}</div>}
-  {privateView&&<div className="mg mg-screen" style={{display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:16,padding:24,textAlign:'center'}} role="status" aria-label={session.status==='checking'?'正在打开':undefined}><MangoBot static size={64}/>{session.status==='unavailable'&&<><p>网络好像不太好，连上后再试试。</p><div style={{display:'flex',gap:8}}><button className="mg-btn mg-btn--soft" onClick={()=>void refreshSession().catch(()=>{})}>重新连接</button><button className="mg-btn mg-btn--soft" onClick={()=>{location.assign('/login');}}>登录</button></div></>}</div>}
+  {privateView&&<div className="mg mg-screen" style={{display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:16,padding:24,textAlign:'center'}} role="status" aria-label={session.status==='checking'?'正在打开':undefined}><MangoBot static size={64}/>{session.status==='unavailable'&&<><p>网络好像不太好，连上后再试试。</p><div style={{display:'flex',gap:8}}><button className="mg-btn mg-btn--soft" onClick={()=>void refreshSession().catch(()=>{})}>重新连接</button><button className="mg-btn mg-btn--soft" onClick={()=>{router.push('/login');}}>登录</button></div></>}</div>}
   {identity.current!==undefined&&<div style={{display:privateView?'none':'contents'}} aria-hidden={privateView} inert={privateView}><Fragment key={session.userId||'signed-out'}>{children}</Fragment></div>}
  </Context.Provider>;
 }

@@ -32,21 +32,32 @@
 .mg .mg-trip-replies .mg-reply-option::after { content: none; }
 /* One reply = one block of prose. */
 .mg-bubble:has(.mg-reply-prose) { max-width: min(92%, 620px); padding: 14px 18px; }
-.mg-reply-prose { font-size: 16px; line-height: 27px; }
+.mg-reply-prose { font-size: calc(16px * var(--mg-text-scale, 1)); line-height: 1.72; }
 .mg-reply-prose p { margin: 0; }
 .mg-reply-prose p + p { margin-top: 12px; }
 .mg-reply-prose b { font-weight: 600; }
 /* Itineraries and lists: full width on the page, no bubble — day, time of day, stop. */
 .mg-reply-flat { align-self: stretch; max-width: 680px; padding: 2px 4px; color: var(--mg-ink); overflow-wrap: anywhere; animation: mg-reply-flat-in var(--mg-dur-base, 300ms) ease-out both; }
 @keyframes mg-reply-flat-in { from { opacity: 0; } to { opacity: 1; } }
-.mg-reply-flat.mg-reply-prose > * + * { margin-top: 10px; }
-.mg-reply-flat .mg-reply-day { margin: 26px 0 0; font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: .01em; }
+.mg-reply-flat.mg-reply-prose > * + * { margin-top: 12px; }
+.mg-reply-flat .mg-reply-day {
+  display: flex; align-items: center; gap: 10px; margin: 28px 0 0; color: var(--mg-ink);
+  font-size: 19px; line-height: 28px; font-weight: 700; letter-spacing: -.01em;
+}
+.mg-reply-day::before { content: ""; width: 5px; height: 20px; border-radius: 5px; background: var(--mg-accent); }
+.mg-reply-day::after { content: ""; flex: 1; border-top: 1px solid var(--mg-hairline); }
 .mg-reply-flat .mg-reply-day:first-child { margin-top: 4px; }
-.mg-reply-flat .mg-reply-period { margin-top: 16px; font-size: 13px; line-height: 18px; color: var(--mg-ink-muted); }
-.mg-reply-flat .mg-reply-period + .mg-reply-stop, .mg-reply-flat .mg-reply-day + .mg-reply-period { margin-top: 6px; }
-.mg-reply-flat .mg-reply-stop { padding-left: 12px; border-left: 2px solid color-mix(in srgb, var(--mg-ink) 14%, transparent); }
-.mg-reply-flat .mg-reply-stop + .mg-reply-stop { margin-top: 8px; }
-.mg-reply-flat .mg-reply-gap { display: inline-block; width: .9em; }
+.mg-reply-flat .mg-reply-period { margin-top: 19px; font-size: 14px; font-weight: 600; line-height: 20px; color: var(--mg-ink-muted); }
+.mg-reply-flat .mg-reply-period + .mg-reply-stop { margin-top: 7px; }
+.mg-reply-flat .mg-reply-day + .mg-reply-period { margin-top: 13px; }
+.mg-reply-flat .mg-reply-stop { position: relative; padding-left: 18px; }
+.mg-reply-stop::before {
+  content: ""; position: absolute; left: 1px; top: .61em; height: 8px; width: 8px;
+  border-radius: 50%; border: 2px solid var(--mg-mango); background: var(--mg-bg-page);
+}
+.mg-reply-flat .mg-reply-stop + .mg-reply-stop { margin-top: 12px; }
+.mg-reply-flat .mg-reply-stop b { font-weight: 650; }
+.mg-reply-flat .mg-reply-gap { display: inline-block; width: .65em; }
 .mg-reply-flat .mg-reply-tips { margin-top: 18px; padding: 10px 14px; border-radius: 14px; background: var(--mg-surface); font-size: 14px; line-height: 22px; color: var(--mg-ink-muted); }
 .mg-reply-flat .mg-reply-tips p + p { margin-top: 4px; }
 .mg-reply-flat .mg-reply-tips + p { margin-top: 16px; }
@@ -353,26 +364,59 @@ html[data-mg-nav="left-back"]::view-transition-new(root) { animation-name: mg-na
 /* 登录（方案 1）. White page, mango only where it matters: 团团 and the wordmark in the middle, the ways in at the foot.
    Phone login slides to a second pane — title, one light-mango field with 团团 standing on it, one primary button —
    and the code slots take the field's place. Both panes stay mounted and move by opacity and transform only. */
-.mgs-login { --login-move: var(--mg-dur-morph) var(--mg-ease-sheet); --login-fade: var(--mg-dur-fast) var(--mg-ease-out); --in-ink: #3a2306; --in-muted: #7a5e3c; --in-mango: #ffb21f; --in-soft: #ffe9b8; --in-cream: #fff3d6; background: #fffdf9; color: var(--in-ink); color-scheme: light; }
-/* The login page is always white, so it keeps its own light colours in dark mode too: the shared ink token would turn
-   near-white there and vanish against it. */
+.mgs-login {
+  --login-move: var(--mg-dur-morph) var(--mg-ease-sheet);
+  --login-fade: var(--mg-dur-fast) var(--mg-ease-out);
+  --in-ink: var(--mg-ink); --in-muted: var(--mg-ink-muted); --in-mango: var(--mg-accent);
+  --in-soft: color-mix(in srgb, var(--mg-accent) 24%, var(--mg-bg-page));
+  --in-cream: color-mix(in srgb, var(--mg-accent) 12%, var(--mg-bg-page));
+  color: var(--in-ink); background: var(--mg-bg-page);
+}
 /* Pinned to the visible area. When the keyboard opens, iOS both shrinks the visible area and scrolls the page; a page
    that only shrank would be scrolled up (its back button out of sight) with bare background under it. Fixed to the
    top of the visible area instead, it always fills exactly the part above the keyboard. */
-.mg-screen.mgs-login { position: fixed; top: 0; left: 0; right: 0; transform: translateY(var(--mg-viewport-top, 0px)); container-type: size; }
+.mg-screen.mgs-login { max-width: none; position: fixed; top: 0; left: 0; right: 0; transform: translateY(var(--mg-viewport-top, 0px)); container-type: size; }
 .mg-in__pane { position: absolute; inset: 0; transition: opacity var(--login-fade), transform var(--login-move); }
+.mg-in__form, .mg-in__pass { max-width: 444px; margin-inline: auto; overflow-y: auto; }
+.mgs-login .mg-in__phone:focus-within { box-shadow: inset 0 0 0 2px var(--in-mango); }
 .mgs-login:not([data-step="welcome"]) .mg-in__welcome { opacity: 0; transform: translateX(-24px); pointer-events: none; }
 .mgs-login:is([data-step="welcome"], [data-step="password"]) .mg-in__form { opacity: 0; transform: translateX(24px); pointer-events: none; }
 /* 密码登录 is a third pane on the same stage, so it slides in and out like the phone pane instead of swapping the page. */
-.mg-in__pass { overflow-y: auto; }
 .mgs-login:not([data-step="password"]) .mg-in__pass { opacity: 0; transform: translateX(24px); pointer-events: none; }
-.mg-in__brand { position: absolute; left: 24px; right: 24px; top: 28%; display: flex; flex-direction: column; align-items: center; gap: 18px; }
-.mg-in__brand-bot { width: 70px; }
-.mg-in__word { display: block; width: 228px; height: auto; user-select: none; }
+.mg-in__welcome {
+  display: grid; grid-template-rows: minmax(min-content, 1fr) auto;
+  gap: 32px; max-width: 430px; margin-inline: auto; overflow-y: auto; overflow-x: hidden;
+  padding: max(24px, env(safe-area-inset-top)) 24px max(5cqh, calc(24px + env(safe-area-inset-bottom)));
+}
+.mg-in__brand { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+.mg-in__brand-bot { width: clamp(116px, 22cqh, 206px); margin-inline-end: 6%; }
+.mg-in__brand-bot .mg-travel-scene { max-width: none; }
+.mg-in__word { display: block; width: min(65%, 228px); height: auto; user-select: none; }
 .mg-in__bind-debug { display: flex; justify-content: center; padding: 0 24px; }
-.mg-in__actions { position: absolute; left: 24px; right: 24px; bottom: calc(40px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 12px; }
-.mg-in__btn { height: 56px; border: 0; border-radius: var(--mg-radius-pill); background: var(--in-mango); color: var(--in-ink); font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; }
-.mg-in__btn--soft { background: var(--in-soft); font-weight: 600; }
+.mg-in__actions { display: flex; flex-direction: column; gap: 12px; }
+.mg-in__actions .mg-in__status:empty { display: none; }
+.mg-in__btn { flex: none; height: 56px; border: 0; border-radius: var(--mg-radius-pill); background: var(--in-mango); color: var(--mg-on-accent); font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; }
+.mg-in__btn--soft { background: var(--in-soft); color: var(--in-ink); font-weight: 600; }
+@container (min-width: 760px) or ((min-width: 568px) and (max-height: 480px)) {
+  .mg-in__welcome {
+    max-width: 920px; padding-inline: clamp(20px, 5cqw, 48px); grid-template-rows: auto;
+    grid-template-columns: 1fr 1fr; gap: 0; align-content: center; align-items: center;
+  }
+  .mg-in__brand { padding-right: clamp(32px, 4cqw, 80px); border-right: 1px solid var(--mg-hairline); }
+  .mg-in__brand-bot { width: min(30cqh, 238px); }
+  .mg-in__word { width: min(76%, 255px); }
+  .mg-in__actions { margin-left: clamp(32px, 5cqw, 80px); }
+  .mg-in__form { max-height: 600px; margin-block: auto; }
+  .mg-in__pass { display: grid; align-items: safe center; }
+  .mg-in__pass > form { min-height: auto; }
+}
+@container (max-height: 590px) {
+  .mg-in__welcome { padding-block: 18px; gap: 14px; }
+  .mg-in__brand { gap: 4px; }
+  .mg-in__word { width: min(58%, 188px); }
+  .mg-in__actions { gap: 8px; }
+  .mg-in__actions .mg-in__btn { height: 48px; }
+}
 .mg-in__btn--quiet { background: none; height: 44px; font-size: 15px; font-weight: 500; color: var(--in-muted); }
 .mg-in__btn:disabled { opacity: 0.45; cursor: default; }
 .mg-in__link { height: 40px; border: 0; background: none; color: var(--in-muted); font: inherit; font-size: 15px; cursor: pointer; }
@@ -405,7 +449,7 @@ html[data-mg-nav="left-back"]::view-transition-new(root) { animation-name: mg-na
 .mg-in__phone { display: flex; align-items: center; gap: 12px; padding: 0 20px; border-radius: var(--mg-radius-pill); background: var(--in-soft); }
 .mg-in__prefix { flex: none; font-size: 18px; line-height: 24px; color: var(--in-muted); }
 .mg-in__field { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 20px; line-height: 26px; font-weight: 600; letter-spacing: 0.5px; color: var(--in-ink); font-variant-numeric: tabular-nums; }
-.mg-in__field::placeholder { color: #c4a678; font-weight: 400; }
+.mg-in__field::placeholder { color: var(--in-muted); font-weight: 400; }
 .mg .mg-in__field:focus-visible, .mg .mg-code__input:focus-visible { outline: none; }
 /* Code slots in the login's colours: cream while empty, light mango once a digit lands, a mango ring on the next one. */
 .mgs-login .mg-code { --gap: 10px; --code-radius: 16px; }
@@ -413,7 +457,7 @@ html[data-mg-nav="left-back"]::view-transition-new(root) { animation-name: mg-na
 .mgs-login .mg-code__slot[data-active] { background: var(--in-cream); box-shadow: inset 0 0 0 2px var(--in-mango); }
 .mgs-login .mg-code__fill { background: var(--in-soft); }
 .mgs-login .mg-code__digit { color: var(--in-ink); font-size: 26px; font-weight: 700; }
-.mgs-login .mg-code__wash { background: var(--in-mango); color: var(--in-ink); }
+.mgs-login .mg-code__wash { background: var(--in-mango); color: var(--mg-on-accent); }
 .mg-in__below { position: absolute; left: 28px; right: 28px; top: 304px; display: flex; flex-direction: column; gap: 6px; }
 .mg-in__below .mg-in__status { text-align: left; }
 .mg-in__hint { margin: 0; font-size: 14px; line-height: 20px; color: var(--in-muted); }
@@ -467,8 +511,15 @@ html[data-mg-nav="left-back"]::view-transition-new(root) { animation-name: mg-na
 :root[data-mg-panel="avatar"] .mg-profile__avatar .mg-user-avatar, :root[data-mg-panel="avatar"] .mg-avatar-editor__preview { view-transition-name: mg-avatar; }
 @media (prefers-reduced-motion: reduce) { .mg-avatar-editor__face { animation: none; } }
 
-/* A send that did not go through: one small line under the message, the reason and the retry together, no bubble. */
-.mg-send-note { appearance: none; align-self: flex-end; max-width: 80%; margin: 2px 0 0; padding: 0; border: 0; background: none; font: inherit; font-size: 12px; line-height: 18px; text-align: right; color: var(--mg-ink-muted); cursor: pointer; }
+/* The error can wrap independently without pushing the action off screen. */
+.mg-send-note { align-self: flex-end; font-size: 13px; line-height: 1.55; color: var(--mg-ink-muted); overflow-wrap: anywhere; }
+.mg button.mg-send-note {
+  display: inline-flex; align-items: center; justify-content: flex-end; gap: 12px;
+  max-width: 100%; min-height: 44px; margin: -4px 0; padding: 0;
+  border: 0; background: none; cursor: pointer; text-align: right; white-space: normal;
+}
+.mg-send-note > span { min-width: 0; text-wrap: pretty; }
+.mg-send-note > strong { flex: none; padding: 6px 12px; border: 1px solid currentColor; border-radius: 999px; font-weight: 600; white-space: nowrap; }
 p.mg-send-note { align-self: stretch; max-width: none; text-align: left; cursor: default; }
 .mg-send-note.is-failed { color: var(--mg-danger); }
 .mg-send-note:disabled { cursor: default; opacity: 0.6; }
@@ -517,7 +568,6 @@ p.mg-send-note { align-self: stretch; max-width: none; text-align: left; cursor:
 .mg-in__brand-bot .mg-tt, .mg-in__word, .mg-in__actions > * { animation: mg-rise 800ms cubic-bezier(.22, .8, .3, 1) calc(var(--rise-from) + var(--rise-at, 0ms)) backwards; }
 .mg-in__brand-bot .mg-tt { --rise-y: 28px; --rise-at: 0ms; }
 .mg-in__word { --rise-at: 120ms; }
-.mg-in__tagline { animation: mg-rise 800ms cubic-bezier(.22, .8, .3, 1) calc(var(--rise-from) + 200ms) backwards; }
 .mg-in__actions > :nth-child(2) { --rise-at: 260ms; }
 .mg-in__actions > :nth-child(3) { --rise-at: 340ms; }
 .mg-in__actions > :nth-child(4) { --rise-at: 420ms; }
@@ -1083,28 +1133,114 @@ textarea.mg-input { resize: vertical; min-height: 84px; }
 .mg :is(input[type="checkbox"], input[type="radio"]) { accent-color: var(--mg-accent); }
 
 /* ── 首页欢迎态 (ChatScreen · HomeWelcome) ─────────────────────────────────────────────────────────────────────
-   Shown inside the chat thread while the conversation is empty: 团团 and the question as a masthead on the left,
-   then the trip to pick up again and real places to look at. Collapses in place as soon as the first message sends. */
+   The same conversation grows from a trip idea into a readable itinerary. */
 .mg-home__me { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--mg-radius-pill); background: var(--mg-mango-cream); box-shadow: var(--mg-shadow-float); }
-.mg-home__welcome { min-height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 24px; margin: -16px -16px 0; padding: 0 24px 64px; }
-/* The big question: two heavy lines; the second line's keyword turns mango, the colour sweeping in left to right. */
-.mg-home__poster { margin: 0; font-size: 56px; line-height: 66px; font-weight: 900; letter-spacing: -0.03em; color: var(--mg-ink); animation: mg-rise 600ms var(--mg-ease-out) backwards; }
-.mg-home__mark { background: linear-gradient(90deg, var(--mg-mango) 50%, var(--mg-ink) 50%) 100% 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: mg-home-paint 700ms var(--mg-ease-out) 380ms forwards; }
-@keyframes mg-home-paint { to { background-position: 0 0; } }
-/* Examples: one row of small pills that slides sideways. */
-.mg-home__examples { display: flex; gap: 8px; margin: 0 -24px; padding: 0 24px; overflow-x: auto; scrollbar-width: none; }
-.mg-home__examples::-webkit-scrollbar { display: none; }
-.mg-home__example { flex: none; height: 36px; padding: 0 14px; border: 0; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); font: inherit; font-size: 14px; font-weight: 500; white-space: nowrap; color: var(--mg-ink); cursor: pointer; animation: mg-rise 500ms var(--mg-ease-out) backwards; animation-delay: calc(var(--i, 0) * 45ms + 160ms); }
-.mg-home__example--go { background: var(--mg-ink); color: var(--mg-bg-page); }
+.mg-screen.mg-chat-overlay { max-width: 752px; }
+.mg-chat-overlay .mg-thread { overflow-anchor: none; }
+.mg-screen.mg-chat-overlay.is-welcome { max-width: 884px; }
+.mg-chat-overlay > .mg-thread { overflow-x: hidden; }
+.mg-chat-overlay .mg-composer { background: var(--mg-surface); border: 1px solid var(--mg-hairline); }
+.mg-chat-overlay .mg-composer:focus-within { border-color: var(--mg-accent); }
+.mg-chat-overlay .mg-composer__input::placeholder { color: var(--mg-ink-muted); }
+.mg-chat-overlay .mg-composer .mg-send:disabled { opacity: 1; background: var(--mg-emphasis); color: var(--mg-ink-muted); }
+.mg-chat-overlay .mg-message { flex: none; min-width: 0; }
+.mg-message + .mg-message { margin-top: 9px; }
+.mg-home__welcome {
+  flex: none; display: grid; align-content: center; gap: clamp(22px, 5dvh, 48px);
+  width: 100%; max-width: 508px; margin: auto; padding: 12px 2px 28px;
+}
+.mg-home__intro { display: flex; align-items: center; justify-content: space-between; padding-inline: 5px; }
+.mg-home__poster {
+  flex: none; margin: 0; color: var(--mg-ink); font-size: clamp(34px, 11.6vw, 58px);
+  font-weight: 850; line-height: 1.19; letter-spacing: -.045em; animation: mg-rise 420ms var(--mg-ease-out) backwards;
+}
+.mg-home__mark { position: relative; color: var(--mg-mango); background: none; }
+.mg-home__mark::after {
+  content: ""; position: absolute; bottom: -.06em; left: 0; right: 0; height: .115em;
+  border-top: .07em solid var(--mg-accent); border-radius: 50%;
+  transform: rotate(-3deg); transform-origin: left; animation: mg-home-paint 480ms var(--mg-ease-out) 180ms backwards;
+}
+@keyframes mg-home-paint { from { transform: rotate(-3deg) scaleX(0); } }
+.mg-travel-scene { position: relative; flex: 1; max-width: 49%; aspect-ratio: 220 / 168; }
+.mg-travel-scene::before {
+  content: ""; position: absolute; inset: -23% -10% -16% 2%; pointer-events: none;
+  background: radial-gradient(ellipse closest-side, color-mix(in srgb, var(--mg-accent) 23%, transparent), transparent);
+}
+.mg-travel-scene > svg { position: absolute; width: 100%; height: 100%; color: var(--mg-mango); }
+.mg-home__pet { position: absolute; bottom: -3%; left: 30%; width: 57%; }
+.mg-home__examples { display: grid; gap: 12px; grid-template-columns: minmax(0,1fr); }
+.mg-home__example {
+  display: grid; grid-template-columns: clamp(78px, 23vw, 105px) minmax(0,1fr) auto; align-items: center;
+  padding: 8px 14px 8px 8px; gap: 14px; text-align: left; cursor: pointer;
+  color: var(--mg-ink); background: var(--mg-surface); border: 1px solid var(--mg-hairline); border-radius: 21px;
+  box-shadow: 0 3px 10px color-mix(in srgb, var(--mg-on-accent) 4%, transparent);
+  animation: mg-rise 360ms var(--mg-ease-out) backwards; animation-delay: calc(var(--i) * 50ms + 60ms);
+}
+.mg-home__example .mg-icon { color: var(--mg-ink-muted); }
+.mg-home__photo { display: block; width: 100%; height: clamp(60px, 8.1dvh, 82px); overflow: hidden; border-radius: 14px; background: var(--mg-fill-100); }
+.mg-home__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 400ms var(--mg-ease-out); }
+.mg-home__caption { display: grid; gap: 3px; white-space: normal; text-wrap: pretty; }
+.mg-home__caption strong { font-size: 17px; line-height: 1.4; font-weight: 650; letter-spacing: -.015em; }
+.mg-home__caption > span { font-size: 13px; line-height: 1.55; color: var(--mg-ink-muted); }
+.mg-home__find {
+  grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 46px; padding-inline: 20px; border-radius: 16px; background: var(--mg-accent); color: var(--mg-on-accent);
+  font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.mg-photo-credits { padding: 0 16px; }
+.mg-photo-credits summary { padding-block: 14px; font-size: 16px; cursor: pointer; }
+.mg-photo-credits p { font-size: 13px; line-height: 1.6; padding-bottom: 10px; color: var(--mg-ink-muted); }
+.mg-photo-credits a { text-decoration: underline; text-underline-offset: 3px; }
+@media (hover:hover) {
+  .mg-home__example:hover { border-color: var(--mg-accent); box-shadow: var(--mg-shadow-float); }
+  .mg-home__example:hover img { transform: scale(1.045); }
+  .mg-home__example:hover .mg-icon { color: var(--mg-ink); }
+}
+@media (max-width: 374px), (max-height: 675px) {
+  .mg-home__welcome { gap: 18px; padding: 4px 0 12px; }
+  .mg-home__intro { padding-inline: 0; }
+  .is-welcome .mg-composer:not(.is-open) .mg-composer__input::placeholder { font-size: 14px; }
+  .mg-home__examples { gap: 8px; }
+  .mg-home__example { gap: 10px; grid-template-columns: 68px minmax(0,1fr) 16px; padding: 6px 10px 6px 6px; border-radius: 17px; }
+  .mg-home__photo { height: 54px; border-radius: 12px; }
+  .mg-home__caption strong { font-size: 16px; }
+  .mg-home__caption > span { font-size: 12px; }
+}
+@media (min-width: 700px) {
+  .mg-chat-overlay { --inline-space: 30px; }
+  .mg-chat-overlay > .mg-thread, .mg-chat-head > .mg-topbar, .mg-chat-overlay > .mg-page__dock { padding-inline: var(--inline-space); }
+  .mg-chat-head > .mg-topbar { padding-top: 24px; }
+  .mg-chat-overlay > .mg-page__dock { padding-bottom: clamp(24px, 6vh, 64px); }
+  .mg-chat-overlay .mg-composer { padding-inline: 10px; min-height: 60px; gap: 8px; }
+  .mg-home__welcome { max-width: none; padding: 10px 0 14px; gap: clamp(24px, 5dvh, 48px); }
+  .mg-home__intro { padding: 0 5% 0 3%; }
+  .mg-home__poster { font-size: clamp(54px, min(8vw, 8.4dvh), 78px); }
+  .mg-travel-scene { max-width: min(44%, 33dvh); }
+  .mg-home__examples { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+  .mg-home__example { grid-template-columns: minmax(0,1fr) auto; gap: 14px 2px; padding: 8px 8px 18px; align-content: start; }
+  .mg-home__photo { grid-column: 1/-1; height: clamp(92px, 17.5dvh, 164px); }
+  .mg-home__caption { padding-left: 9px; }
+  .mg-home__caption strong { font-size: 18px; }
+  .mg-home__caption > span { font-size: 14px; }
+  .mg-home__example .mg-icon { margin-right: 6px; }
+  .mg-home__find { justify-self: center; }
+  .mg-home__welcome[data-mode="stay"] { gap: clamp(16px, 3dvh, 36px); }
+  .mg-home__welcome[data-mode="stay"] .mg-travel-scene { max-width: min(44%, 29dvh); }
+}
+@media (min-width: 700px) and (max-height: 690px) {
+  .mg-home__welcome { gap: 14px; padding-block: 6px; }
+  .mg-travel-scene { max-width: 26dvh; }
+  .mg-home__poster { font-size: 46px; }
+  .mg-home__photo { height: 92px; }
+}
 /* The top bar's mode switch: a small centred pill whose mango thumb springs across. */
-.mg-home-mode { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; width: 232px; padding: 3px; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); }
+.mg-home-mode { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; width: clamp(176px, calc(100vw - 142px), 240px); padding: 3px; border-radius: var(--mg-radius-pill); background: var(--mg-fill-100); }
 .mg-home-mode__thumb { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: var(--mg-radius-pill); background: var(--mg-accent); box-shadow: 0 2px 8px rgba(255, 178, 31, 0.35); transition: transform 500ms var(--mg-ease-spring), background-color var(--mg-dur-base), box-shadow var(--mg-dur-base); }
-.mg-home-mode.is-auto .mg-home-mode__thumb { background: color-mix(in srgb, var(--mg-accent) 45%, var(--mg-bg-page)); box-shadow: inset 0 0 0 1.5px var(--mg-accent); }
+.mg-home-mode.is-auto .mg-home-mode__thumb { background: var(--mg-emphasis); box-shadow: inset 0 0 0 1.5px var(--mg-accent); }
 .mg-home-mode[data-mode="stay"] .mg-home-mode__thumb { transform: translateX(100%); }
-.mg-home-mode button { position: relative; z-index: 1; height: 34px; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: var(--mg-ink-muted); cursor: pointer; transition: color var(--mg-dur-base); }
+.mg-home-mode button { position: relative; z-index: 1; height: 38px; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: var(--mg-ink-muted); cursor: pointer; transition: color var(--mg-dur-base); }
 .mg-home-mode button[aria-checked="true"] { color: var(--mg-on-accent); }
-/* On the home page 团团 sits bigger on the composer, dressed for the mode. */
-.is-welcome .mg-composer-pet { width: 92px; right: 24px; bottom: calc(100% - 6px); }
+.mg-home-mode.is-auto button[aria-checked="true"] { color: var(--mg-on-emphasis); }
 .mg-home__label-row { display: flex; align-items: baseline; justify-content: space-between; padding-right: 20px; }
 .mg-home__label { margin: 0; padding: 0 24px 10px; font-size: 13px; line-height: 18px; font-weight: 600; color: var(--mg-ink-muted); }
 .mg-home__more { font-size: 13px; line-height: 18px; color: var(--mg-ink-muted); padding: 0 4px; }
@@ -1162,7 +1298,7 @@ textarea.mg-input { resize: vertical; min-height: 84px; }
 .mg-stay-dates__dow { font-size: 11.5px; line-height: 24px; color: var(--mg-ink-subtle); }
 .mg-stay-dates__day { appearance: none; border: 0; font: inherit; font-size: 14px; aspect-ratio: 1; min-height: 36px; border-radius: 50%; background: none; color: var(--mg-ink); cursor: pointer; }
 .mg-stay-dates__day:disabled { color: var(--mg-ink-subtle); opacity: .45; cursor: default; }
-.mg-stay-dates__day[aria-pressed="true"] { background: var(--mg-accent); color: var(--mg-on-accent); font-weight: 700; }
+.mg-stay-dates__day[aria-selected="true"] { background: var(--mg-accent); color: var(--mg-on-accent); font-weight: 700; }
 .mg-stay-dates__nights { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; font-size: 14px; }
 .mg-stay-dates__wheel { position: relative; width: 112px; height: 120px; overflow-y: auto; scroll-snap-type: y mandatory; scrollbar-width: none; padding: 40px 0; box-sizing: border-box; border-radius: var(--mg-radius-item); background: var(--mg-fill-100);
   -webkit-mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); mask-image: linear-gradient(transparent, #000 35%, #000 65%, transparent); }
@@ -1188,11 +1324,13 @@ textarea.mg-input { resize: vertical; min-height: 84px; }
 .mg-staysheet__sources { margin: 0; font-size: 12px; line-height: 18px; color: var(--mg-ink-subtle); }
 .mg-staysheet__sources a { color: inherit; margin-right: 8px; }
 
-:root[data-mg-splash="hold"] :is(.mg-home__poster, .mg-home__mark, .mg-home__example) { animation-play-state: paused; }
-:root[data-mg-reduced="true"] :is(.mg-home__poster, .mg-home__example) { animation: none; }
-:root[data-mg-reduced="true"] .mg-home__mark { animation: none; background-position: 0 0; }
-@media (prefers-reduced-motion: reduce) { .mg-home__poster, .mg-home__example { animation: none; } .mg-home__mark { animation: none; background-position: 0 0; } }
-:root[data-mg-text-scale]:not([data-mg-text-scale="1"]) .mg-home__poster { font-size: 46px; line-height: 54px; }
+:root[data-mg-splash="hold"] :is(.mg-home__poster, .mg-home__example), :root[data-mg-splash="hold"] .mg-home__mark::after { animation-play-state: paused; }
+:root[data-mg-reduced="true"] :is(.mg-home__poster, .mg-home__example), :root[data-mg-reduced="true"] .mg-home__mark::after { animation: none; }
+:root[data-mg-reduced="true"] .mg-home__example img { transform: none; transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .mg-home__poster, .mg-home__example, .mg-home__mark::after { animation: none; }
+  .mg-home__example:hover img { transform: none; transition: none; }
+}
 
 /* 发现 · 高德地点墙：城市切换，两列照片卡（宽屏自动多列），照片左右滑，右上角「+」排进行程。 */
 .mg-explore__city { display: flex; }

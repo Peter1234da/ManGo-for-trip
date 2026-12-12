@@ -7,14 +7,14 @@ import { useTravelCatalog,currentLibraryCard,cardPhoto,sourceUrl } from '../trav
 import { CatalogSources } from '../travel/CatalogSources';
 import { EvidenceView } from '../travel/EvidenceView';
 import { navigationForItem } from '../travel/navigation';
-import { itemTime } from '../travel/time';
+import { itemTime, tripTimes } from '../travel/time';
 export function PlaceScreen(){
  const {cards:libraryCards,library}=useTravelCatalog();
  const travel=useTravel(),router=useRouter(),searchParams=useSearchParams(),params={card:searchParams.get('card')||'',item:searchParams.get('item')||''};
  const trip=travel.state.draft||travel.state.trip,item=trip?.items.find(i=>i.id===params.item),card=[...travel.state.cards,...travel.state.messages.slice().reverse().flatMap(message=>message.cards||[]),...travel.state.favorites,...libraryCards].map(currentLibraryCard).find(c=>c.id===params.card),title=item?.name||card?.title||'地点详情',photo=cardPhoto(params.card||String(item?.cardId||item?.assetId||'')),evidence=item?.evidence||card?.evidence;
  // Cards saved from earlier replies keep old copy; the catalog's current wording wins.
  const description=libraryCards.find(c=>c.id===card?.id)?.description||card?.description;
- const when=item?`第 ${item.day+1} 天 · ${itemTime(item)}`:card?.cityName;
+ const when=item?`第 ${item.day+1} 天 · ${itemTime(item, tripTimes(trip))}`:card?.cityName;
  const credit=[photo?.attribution?.author,photo?.attribution?.license].filter(Boolean).join(' · '),creditUrl=sourceUrl(photo?.attribution?.sourceUrl);
  const ask=()=>{void travel.send(`介绍一下${item?.cityName||card?.cityName||''}的${title}：开放时间、要不要预约、什么时候去合适。`).catch(()=>{});router.push(travel.chatHref());};
  const nav=item?navigationForItem(trip,item):null;

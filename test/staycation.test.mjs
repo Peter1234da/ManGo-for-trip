@@ -1,9 +1,22 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isStaycation, readStayRequest, rankHotels, hotelLines } from '../lib/mango/staycation.mjs';
+import { isStaycation, readStayRequest, rankHotels, hotelLines, matchingHotelSources, stayCardText } from '../lib/mango/staycation.mjs';
 import { staycationHotelArgs } from '../lib/mango/flyai.mjs';
 import { wantsTripEssentialsPrompt } from '../lib/mango/agent.mjs';
 import { extractSpokenBrief } from '../lib/mango/planning-brief.mjs';
+
+test('酒店设施只接受本店肯定的描述，同品牌另一分店或关闭的泳池不算', () => {
+  const hotel = { name: '江景酒店（西湖店）' };
+  const pool = { type: 'rest', name: '去泳池游泳', time: '趁着人少，我们下楼游两圈。' };
+  const rows = [
+    { title: '江景酒店（城南店）', url: 'https://example.org/south', excerpt: '这里有室内泳池。' },
+    { title: '江景酒店（西湖店）', url: 'https://example.org/west', excerpt: '泳池暂停开放。' },
+  ];
+  const facts = matchingHotelSources(hotel.name, rows);
+  assert.deepEqual(facts, [rows[1]]);
+  assert.match(stayCardText(pool, hotel, facts).time, /问问前台/);
+  assert.equal(stayCardText(pool, hotel, [{ excerpt: '室内泳池在一楼。' }]), pool);
+});
 
 const homeAsk = '想在杭州住一晚好酒店，就住「杭州富春山居度假村」，12月5日入住，2天1晚，预算每晚1500以内，围绕酒店帮我排一下这趟微度假。';
 
@@ -38,12 +51,20 @@ test('the named hotel leads, and the narrator sees its 飞猪 price as not booke
 });
 
 test('a 飞猪 package only attaches to the hotel it names, never to a neighbour in the same town', async () => {
-  const { packageFor } = await import('../lib/mango/staycation.mjs');
+  const { packageFor, parseStayChoice } = await import('../lib/mango/staycation.mjs');
   const packages = [{ title: '杭州临安湍口众安氡温泉度假酒店1晚+早餐+温泉+晚餐' }, { title: '建德云漫松间温泉美宿' }];
   const hotels = [{ name: '临安湍口众安氡温泉度假酒店' }, { name: '杭州临安湍口众安汇尊温泉度假村' }, { name: '建德云漫松间温泉美宿' }];
   assert.equal(packageFor(hotels[0], packages, hotels, '杭州')?.title, packages[0].title);
   assert.equal(packageFor(hotels[1], packages, hotels, '杭州'), null);
   assert.equal(packageFor(hotels[2], packages, hotels, '杭州')?.title, packages[1].title);
+  const hotel = { name: '上海前滩雅辰悦居酒店', city: '上海' };
+  const wrong = { title: '上海前滩雅辰酒店套餐', price: 1400 };
+  assert.equal(packageFor(hotel, [wrong], [hotel]), null);
+  assert.equal(parseStayChoice({ ...hotel, package: wrong }).package, null);
+  const branch = { name: '湖畔酒店（东湖店）' };
+  assert.equal(packageFor(branch, [{ title: '湖畔酒店西湖店住两晚' }]), null);
+  assert.ok(packageFor(branch, [{ title: '湖畔酒店 · 东湖店 一晚含早' }]));
+  assert.equal(packageFor(hotels[0], [{ title: hotels[0].name + '或' + hotels[1].name }], hotels), null);
 });
 
 test('city-centre luxury first: top brands, then international, then the rest; far from the centre drops', async () => {
@@ -96,6 +117,27 @@ test('the two reminders use only real numbers: renovated over ten years ago, Sat
   assert.deepEqual(stayWarnings({}, { fri: null, sat: 1500 }, 2026), [], 'a missing price says nothing');
   assert.deepEqual(weekendNights('2026-12-05', '2026-11-29'), { friday: '2026-12-04', saturday: '2026-12-05' });
   assert.deepEqual(weekendNights('2026-12-06', '2026-11-29'), { friday: '2026-12-04', saturday: '2026-12-05' }, 'a Sunday check-in looks at the two days before');
+});
+
+test('两晚连住要另查当周五、周六的单晚价格，用同一家酒店的编号比价', async t => {
+  const { buildStayPicks } = await import('../lib/mango/stay-picks.mjs');
+  const requests = [];
+  t.mock.method(globalThis, 'fetch', async (_, init) => {
+    const { command, args } = JSON.parse(init.body);
+    if (command === 'keyword-search') return Response.json({ ok: true, data: { data: { itemList: [] } } });
+    requests.push(args);
+    const start = args['check-in-date'], end = args['check-out-date'];
+    const prices = end === '2026-12-05' ? [400, 580, 790] : start === '2026-12-05' ? [600, 575, 805] : [720, 650, 830];
+    const rows = prices.map((price, i) => ({ shId: i + 101, name: '浦东' + i + '酒店', price, longitude: 121.5, latitude: 31.2 }));
+    return Response.json({ ok: true, data: { status: 0, data: { itemList: start === '2026-12-05' ? rows.reverse() : rows } } });
+  });
+  const { picks } = await buildStayPicks({ city: '上海', budget: 900, checkIn: '2026-12-04', checkOut: '2026-12-06' },
+    { flyai: { url: 'http://127.0.0.1:9876', secret: 'test' }, model: null, today: '2026-12-01' });
+  assert.equal(requests.length, 3);
+  assert.ok(requests.every(r => r['max-price'] === '900'));
+  assert.equal(picks.length, 3);
+  assert.match(picks.find(p => p.id === 'flyai-101').warnings[0].text, /50%（¥600 对 ¥400）/);
+  assert.equal(picks.flatMap(p => p.warnings).length, 1);
 });
 
 test('「这周六」「下周五」「周六入住」按今天换成日期，这周已过的顺延；「周六比周五贵」不算日期', () => {

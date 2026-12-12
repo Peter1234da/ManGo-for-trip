@@ -29,6 +29,13 @@ test('the 云南 5 天 draft the user complained about fails the checks it shoul
   assert.equal(verdict(checks, 'dense'), false);
 });
 
+test('错误出发地、游览城市、天数以及两地都排零天的行程不能通过', () => {
+  const expected = { kind: 'plan', expect: { origin: '广州', cities: ['大理', '丽江'], days: 5, cityDaysAtLeast: { city: '大理', than: '丽江' } } };
+  const items = [item(0, 'leave', '北京南站', '北京'), item(0, 'place', '广州塔', '广州'), item(1, 'arrive', '广州南站', '广州')];
+  const checks = checkCase(expected, { tripBrief: { origin: '广州' }, proposal: { cityName: '大理', dayCount: 2, items } });
+  for (const id of ['origin', 'destination', 'days', 'allocation']) assert.equal(verdict(checks, id), false, id);
+});
+
 test('a full, well-written draft passes', () => {
   const items = [
     item(0, 'arrive', '大理站', '大理'), item(0, 'place', '大理古城', '大理', '傍晚从南门进城，先去人民路吃晚饭'),
@@ -38,6 +45,14 @@ test('a full, well-written draft passes', () => {
   const checks = checkCase({ kind: 'plan' }, { reply: '大理三天，洱海一圈最出片。', proposal: { dayCount: 3, items } });
   for (const id of ['draft', 'dense', 'norepeat', 'howto', 'template', 'nosource']) assert.equal(verdict(checks, id), true, id);
   assert.deepEqual(cityDays(items), { 大理: 3 });
+});
+
+test('卡片地点在大理却先写已到丽江时，不能当成完整可用的行程', () => {
+  const check = text => verdict(checkCase({ kind: 'plan' }, { proposal: { dayCount: 2, items: [
+    item(0, 'place', '才村码头', '大理', text), item(1, 'place', '白沙古镇', '丽江', '走进小巷看雪山'),
+  ] } }), 'route');
+  assert.equal(check('从大理坐城际车到丽江，先到住处放行李再去洱海边。'), false);
+  assert.equal(check('先在码头看晨光，逛完再坐车去丽江。'), true);
 });
 
 test('a question answered with a form to fill fails noform', () => {
@@ -57,6 +72,14 @@ test('模式评测按最后一轮的模式和纠偏标志打分，追问也能�
   assert.equal(verdict(checkCase(sample, { ...result, tripMode: { mode: 'stay', switched: false } }), 'tripMode'), false);
   assert.equal(verdict(checkCase(sample, { ...result, tripMode: { mode: 'explore', switched: false } }), 'switched'), false);
   assert.equal(verdict(checkCase({ kind: 'plan' }, result), 'switched'), undefined);
+});
+
+test('报房价时，查询时的参考价和还没预订两件事都要说明', () => {
+  const check = reply => verdict(checkCase({ kind: 'plan', expect: { staycation: true } },
+    { proposal: { dayCount: 2, items: [item(0, 'place', '滨江酒店', '上海')] }, reply }), 'hotelprice');
+  assert.equal(check('房价 688 元，还没预订。'), false);
+  assert.equal(check('飞猪查询时每晚 ¥688。'), false);
+  assert.equal(check('飞猪查询时每晚 ¥688 起，还没预订。'), true);
 });
 
 test('Staycation 第一轮：点卡片的用例检查挑了几家、有没有定位、多快出来', () => {

@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { BotAvatar, Button, Composer, IconButton, MangoBot, MessageBubble, MoreMenuButton, NavLink, Notice, Screen, ScreenDock, TopBar } from '@/components/mango';
 import { HotelFinder, StayPicks } from '../HotelFinder';
@@ -7,7 +7,8 @@ import { DatesCard } from '../DatesCard';
 import { Icon } from '../Icon';
 import { UserAvatar } from '@/components/mango/UserAvatar';
 import { useTravel } from '../travel/TravelProvider';
-import { cardPhoto, useTravelCatalog } from '../travel/catalog';
+import { HOME_MODES, HomeModeSwitch, HomeWelcome } from '../HomeWelcome';
+import { useTravelCatalog } from '../travel/catalog';
 import type { ChatIntent, Trip } from '../travel/types';
 import { ConflictPanel } from '../travel/ConflictPanel';
 import { RecommendationShelf } from '../travel/RecommendationShelf';
@@ -37,7 +38,7 @@ function TripPreview({trip,saved,href}:{trip:Trip;saved:boolean|null;href:string
  const photos=useMemo(()=>[...new Set(trip.items.flatMap(item=>{if(typeof item.photoUrl==='string')return [item.photoUrl];try{const asset=library.resolveItem(item as never).asset;return asset?.kind==='photo'&&asset.src?[asset.src]:[];}catch{return [];}}))].slice(0,3),[trip,library]);
  const days=Math.min(3,trip.dayCount);
  return <NavLink href={href} className="mg-trip-preview mg-press" aria-label={`打开行程画布：${trip.title}`}>
-  <div className={`mg-trip-preview__photos mg-trip-preview__photos--${photos.length}`}>{photos.length?photos.map(src=><img key={src} src={src} alt="" draggable={false}/>):<Icon name="map" size={28}/>}{saved!==null&&<span className={`mg-trip-preview__badge${saved?' is-saved':''}`}>{saved?'已保存':'还没保存'}</span>}</div>
+  <div className={`mg-trip-preview__photos mg-trip-preview__photos--${photos.length}`}>{photos.length?photos.map(src=><img key={src} src={src} alt="" loading="lazy" decoding="async" draggable={false}/>):<Icon name="map" size={28}/>}{saved!==null&&<span className={`mg-trip-preview__badge${saved?' is-saved':''}`}>{saved?'已保存':'还没保存'}</span>}</div>
   <div className="mg-trip-preview__body">
    <h2>{trip.title}</h2><p className="mg-trip-preview__meta">{trip.dayCount} 天 · {trip.items.length} 站</p>
    {Array.from({length:days},(_,day)=>{const names=trip.items.filter(i=>i.day===day).map(item=>item.name),city=trip.items.find(i=>i.day===day&&i.cityName)?.cityName;return <div key={day} className="mg-trip-preview__day"><div className="mg-trip-preview__dayn">第 {day+1} 天{city&&<small>{city}</small>}</div><div className="mg-trip-preview__line">{names.length?names.map((name,i)=><span key={i}>{name}</span>):<em>留点空白</em>}</div>{names.length>0&&<span className="mg-trip-preview__count">{names.length} 站</span>}</div>;})}
@@ -45,33 +46,6 @@ function TripPreview({trip,saved,href}:{trip:Trip;saved:boolean|null;href:string
   </div>
   <p className="mg-trip-preview__open">点开在画布里看看、改改<span aria-hidden="true">›</span></p>
  </NavLink>;
-}
-
-type HomeMode='explore'|'stay';
-/** 首页两种模式：标题第二行的关键词换成芒果色（从左往右扫过去）；推荐写成团团认得出的说法（Staycation 的都带「住一晚」）。 */
-const HOME_MODES:Record<HomeMode,{label:string;lines:[string,string];mark:string;placeholder:string;examples:string[]}>={
- explore:{label:'探索旅行',lines:['想去哪儿','逛逛？'],mark:'逛逛',placeholder:'去哪、玩几天、和谁去',
-  examples:['云南 5 天不赶路路线','周末去南京看演唱会顺便逛两天','带爸妈去桂林慢慢玩 4 天']},
- stay:{label:'Staycation',lines:['这回去哪','歇着？'],mark:'歇着',placeholder:'城市、预算、想怎么歇',
-  examples:['上海周末住一晚好酒店，想看江景、泡澡','江浙沪 2 小时车程，找家安静的温泉酒店住一晚','杭州预算 1500，住一晚好酒店']},
-};
-/** The mode switch in the top bar. Until it is tapped the thumb is only outlined (自动), then it fills in. */
-function HomeModeSwitch({mode,manual,onPick}:{mode:HomeMode;manual:boolean;onPick:(mode:HomeMode)=>void}){
- return <div className={`mg-home-mode${manual?'':' is-auto'}`} data-mode={mode} role="radiogroup" aria-label="这次想怎么玩">
-  <span className="mg-home-mode__thumb" aria-hidden="true"/>
-  {(Object.keys(HOME_MODES) as HomeMode[]).map(key=><button key={key} type="button" role="radio" aria-checked={mode===key} className="mg-press" onClick={()=>onPick(key)}>{HOME_MODES[key].label}</button>)}
- </div>;
-}
-/** Welcome view shown inside the chat area while the conversation is empty: one big question and a row of examples. */
-function HomeWelcome({mode,onAsk,onFindHotels}:{mode:HomeMode;onAsk:(text:string)=>void;onFindHotels:()=>void}){
- const spec=HOME_MODES[mode],[before,after]=spec.lines[1].split(spec.mark);
- return <div className="mg-home__welcome" data-mode={mode}>
-  <h1 key={mode} className="mg-home__poster">{spec.lines[0]}<br/>{before}<mark className="mg-home__mark">{spec.mark}</mark>{after}</h1>
-  <div key={`${mode}-examples`} className="mg-home__examples" role="group" aria-label="可以这样说">
-   {mode==='stay'&&<button type="button" className="mg-home__example mg-home__example--go mg-press" style={{'--i':0} as CSSProperties} onClick={onFindHotels}>帮我挑几家好酒店</button>}
-   {spec.examples.map((text,i)=><button key={text} type="button" className="mg-home__example mg-press" style={{'--i':i+(mode==='stay'?1:0)} as CSSProperties} onClick={()=>onAsk(text)}>{text}</button>)}
-  </div>
- </div>;
 }
 
 /** "就这样吧，帮我确认保存" and the like: the user is confirming the draft on screen, which only the page can do. */
@@ -139,13 +113,29 @@ export function ChatScreen({editing=false}:{editing?:boolean}){
  useLayoutEffect(()=>{
   const top=head.current,screen=top?.closest<HTMLElement>('.mg-screen'),foot=screen?.querySelector<HTMLElement>(':scope > .mg-page__dock');
   if(!top||!screen)return;
-  const measure=()=>{screen.style.setProperty('--chat-head',`${top.offsetHeight}px`);if(foot)screen.style.setProperty('--chat-foot',`${foot.offsetHeight}px`);};
+  let frame=0;
+  const measure=()=>{
+   frame=0;
+   const headHeight=top.offsetHeight,footHeight=foot?.offsetHeight;
+   screen.style.setProperty('--chat-head',`${headHeight}px`);
+   if(footHeight!==undefined)screen.style.setProperty('--chat-foot',`${footHeight}px`);
+  };
   measure();
-  const observer=new ResizeObserver(measure);observer.observe(top);if(foot)observer.observe(foot);
-  return ()=>observer.disconnect();
+  const observer=new ResizeObserver(()=>{if(!frame)frame=requestAnimationFrame(measure);});
+  observer.observe(top);if(foot)observer.observe(foot);
+  return ()=>{observer.disconnect();cancelAnimationFrame(frame);};
  },[]);
  const activeRun=state.messages.findLast(message=>message.status==='pending')?.activity;
- useLayoutEffect(()=>{if(!isWelcome&&followReply.current)tail.current?.scrollIntoView({block:'nearest',behavior:'instant'});},[isWelcome,state.messages.length,state.busy,state.replyReveal?.visibleEnd,activeRun?.steps,state.stage]);
+ const lastMessage=state.messages.at(-1),latestReply=useRef<HTMLDivElement>(null);
+ const wasPending=useRef(false);
+ useLayoutEffect(()=>{
+  const answered=wasPending.current&&!state.busy&&lastMessage?.role==='agent';
+  wasPending.current=state.busy;
+  if(isWelcome||!followReply.current||(state.busy&&state.stage==='reply'))return;
+  // Start a long new answer at the first line. Reopening a chat still goes to its end.
+  const target=answered?latestReply.current:tail.current;
+  target?.scrollIntoView({block:answered?'start':'nearest',behavior:'instant'});
+ },[isWelcome,lastMessage?.id,lastMessage?.role,state.busy,activeRun?.steps,state.stage]);
  const act=(work:Promise<unknown>)=>{void work.catch(()=>{});};
  // A tag pick is a sentence the user would have typed: it goes to 团团, who updates the profile and the draft.
  const pickTag=(option:TagOption)=>{
@@ -178,23 +168,27 @@ export function ChatScreen({editing=false}:{editing?:boolean}){
    {!isWelcome&&<TripTags facts={tagFacts(state.tripBrief,trip,state.tripTagChoices)} today={today} hasPlan={!!trip} readOnly={state.role==='viewer'} disabled={state.busy||state.saving||!!state.loadingTrip} onPick={pickTag}/>}
    {!isWelcome&&find&&<div style={{flex:'none',padding:'8px 16px 0'}}><input className="mg-field" type="search" autoFocus aria-label="查找聊天" placeholder="输入关键词" value={query} onChange={e=>setQuery(e.target.value)}/></div>}
   </div>
-  <div ref={thread} className="mg-thread" role={isWelcome?undefined:'log'} aria-label={isWelcome?'首页':'旅行对话'} aria-live={isWelcome?undefined:'polite'} aria-relevant={isWelcome?undefined:'additions text'} aria-busy={!!state.replyReveal} onScroll={event=>{const node=event.currentTarget;followReply.current=node.scrollHeight-node.scrollTop-node.clientHeight<80;}}>
+  <div ref={thread} className="mg-thread" role={isWelcome?undefined:'log'} aria-label={isWelcome?'首页':'旅行对话'} aria-live={isWelcome?undefined:'polite'} aria-relevant={isWelcome?undefined:'additions text'} aria-busy={state.busy} onScroll={event=>{const node=event.currentTarget;followReply.current=node.scrollHeight-node.scrollTop-node.clientHeight<80;}}>
    {isWelcome?<HomeWelcome mode={homeMode.mode} onAsk={text=>send(text,[])} onFindHotels={()=>setFindingHotels(true)}/>:<>
     {!state.messages.length&&<><MangoBot static size={54}/><MessageBubble from="bot">{editing||trip?'说说想改哪里，我会保留其他安排。':'想在哪座城市住一晚好酒店？想走远一点，也可以说去哪、玩几天。'}</MessageBubble></>}
-    {state.messages.filter(m=>!query||m.text.includes(query)).map(m=><div key={m.id} style={{display:'flex',flexDirection:'column',gap:10,alignItems:m.role==='user'?'flex-end':'flex-start'}}>
+    {state.messages.filter(m=>!query||m.text.includes(query)).map(m=><div key={m.id} ref={m===lastMessage&&m.role==='agent'?latestReply:undefined} className={`mg-message mg-message--${m.role}`} style={{display:'flex',flexDirection:'column',gap:10,alignItems:m.role==='user'?'flex-end':'flex-start'}}>
      {m.role==='user'&&!!m.images?.length&&<ChatImages images={m.images}/>}
      {m.role==='agent'&&<MangoBot static size={36}/>}
-     <>{m.role==='system'?<Notice>{m.text}</Notice>:m.role==='agent'?<AssistantReply text={m.text} visibleEnd={state.replyReveal?.messageId===m.id?state.replyReveal.visibleEnd:undefined}/>:<MessageBubble from="user" style={{whiteSpace:'pre-wrap'}}>{m.text}</MessageBubble>}</>
-     {m.activity&&<ResearchActivity key={`${m.id}-${m.activity.startedAt}`} run={m.activity} active={state.busy&&!state.replyReveal&&m.status==='pending'} label={stageLabel(state.stage)} stage={state.stage} signalAt={travel.activitySignalAt} offline={state.offline} reduced={state.settings.reduced}/>}
-     {m.role==='user'&&(m.status==='failed'||m.status==='cancelled')&&<button type="button" className={`mg-send-note${m.status==='failed'?' is-failed':''}`} disabled={state.busy} onClick={()=>act(travel.retry(m.id))}>{m.status==='failed'?`${(m===state.messages.at(-1)&&state.error)||'发送失败'} · 重试`:'已停止 · 重新发送'}</button>}
+     <>{m.role==='system'?<Notice>{m.text}</Notice>:m.role==='agent'?<AssistantReply text={m.text}/>:<MessageBubble from="user" style={{whiteSpace:'pre-wrap'}}>{m.text}</MessageBubble>}</>
+     {m.activity&&<ResearchActivity key={`${m.id}-${m.activity.startedAt}`} run={m.activity} active={state.busy&&m.status==='pending'} label={stageLabel(state.stage)} stage={state.stage} signalAt={travel.activitySignalAt} offline={state.offline} reduced={state.settings.reduced}/>}
+     {m.role==='user'&&(m.status==='failed'||m.status==='cancelled')&&
+      <button type="button" className={`mg-send-note${m.status==='failed'?' is-failed':''}`} disabled={state.busy} onClick={()=>act(travel.retry(m.id))}>
+       <span>{m.status==='failed'?(m===state.messages.at(-1)&&state.error)||'发送失败':'已停止'}</span>
+       <strong>{m.status==='failed'?'重试':'重新发送'}</strong>
+      </button>}
      {m.role==='agent'&&m.status==='cancelled'&&<span className="mg-lede">回复已停止</span>}
-     {m.status!=='cancelled'&&<>{state.replyReveal?.messageId!==m.id&&<EvidenceView evidence={m.evidence}/>} {m.cards?.length?<RecommendationShelf cards={m.cards}/>:null}
-      {m.stayPicks?.length&&state.replyReveal?.messageId!==m.id?<StayPicks picks={m.stayPicks} city={m.stayPicks[0].city||state.tripBrief?.destination||''} disabled={state.busy} onPlan={hotel=>act(travel.chooseStayHotel({...hotel,city:hotel.city||state.tripBrief?.destination||''},`就住「${hotel.name}」，帮我排这趟 Staycation。`))}/>:null}
-      {m.form&&m===state.messages.at(-1)&&state.replyReveal?.messageId!==m.id?(m.form.kind==='stay-dates'
+     {m.status!=='cancelled'&&<><EvidenceView evidence={m.evidence}/> {m.cards?.length?<RecommendationShelf cards={m.cards}/>:null}
+      {m.stayPicks?.length?<StayPicks picks={m.stayPicks} city={m.stayPicks[0].city||state.tripBrief?.destination||''} disabled={state.busy} onPlan={hotel=>act(travel.chooseStayHotel({...hotel,city:hotel.city||state.tripBrief?.destination||''},`就住「${hotel.name}」，帮我排这趟 Staycation。`))}/>:null}
+      {m.form&&m===state.messages.at(-1)?(m.form.kind==='stay-dates'
         ?<DatesCard mode="stay" date={m.form.checkIn} count={m.form.nights||1} disabled={state.busy} onPick={text=>act(travel.send(text))}/>
         :<DatesCard mode="trip" date={m.form.startDate} count={m.form.dayCount||5} disabled={state.busy} onPick={text=>act(travel.send(text))}/>):null}</>}
     </div>)}
-    {state.busy&&!state.replyReveal&&!activeRun&&<PlanningActivity label={stageLabel(state.stage)} stage={state.stage} reduced={state.settings.reduced}/>}
+    {state.busy&&!activeRun&&<PlanningActivity label={stageLabel(state.stage)} stage={state.stage} reduced={state.settings.reduced}/>}
     {trip&&<TripPreview trip={trip} saved={state.role==='viewer'?null:!state.draft} href={canvasHref}/>}
     {trip&&state.draft&&state.role!=='viewer'&&!state.busy&&skippedAt!==state.messages.length&&<div className="mg-reply-options mg-trip-replies" role="group" aria-label="要不要保存这个行程"><button className="mg-chip mg-reply-option mg-press" onClick={()=>setSkippedAt(state.messages.length)}>先不保存</button><button className="mg-chip mg-reply-option mg-reply-option--main mg-press" disabled={state.saving||state.offline} onClick={()=>{void saveTrip();}}>{state.saving?'保存中…':'保存这个行程'}</button></div>}
     {trip&&state.draft&&skippedAt===state.messages.length&&<p className="mg-trip-note">好，先不存。草稿会留在这段对话里，想改点上面的卡片就行。</p>}
@@ -208,7 +202,7 @@ export function ChatScreen({editing=false}:{editing?:boolean}){
     <div ref={tail}/>
    </>}
   </div>
-  <ScreenDock>{state.role==='viewer'?<Notice>只读行程 · 可以查看，不能修改</Notice>:<Composer pet petGear={isWelcome?homeMode.mode:undefined} placeholder={isWelcome?HOME_MODES[homeMode.mode].placeholder:undefined} disabled={state.saving} onNewConversation={startNew} onSend={send}/>}</ScreenDock>
+  <ScreenDock>{state.role==='viewer'?<Notice>只读行程 · 可以查看，不能修改</Notice>:<Composer pet={!isWelcome} placeholder={isWelcome?HOME_MODES[homeMode.mode].placeholder:trip?'想改哪里，直接说':'继续和团团聊聊'} disabled={state.saving} onNewConversation={startNew} onSend={send}/>}</ScreenDock>
   {findingHotels&&<HotelFinder onAsk={(text,choice)=>choice?act(travel.chooseStayHotel(choice,text)):send(text,[])} onClose={()=>setFindingHotels(false)}/>}
  </Screen>;
 }

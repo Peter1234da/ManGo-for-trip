@@ -138,6 +138,15 @@ export const accountCredentials = sqliteTable("account_credentials", {
 export const apiLimits = sqliteTable("api_limits", {
  key: text("key").primaryKey().notNull(), count: integer("count").notNull(), expiresAt: integer("expires_at").notNull(),
 });
+export const standaloneModelUsage = sqliteTable("standalone_model_usage", {
+ userId: text("user_id").notNull().references(() => accounts.id, { onDelete: "cascade" }),
+ dayStart: integer("day_start").notNull(), stage: text("stage").notNull(), model: text("model").notNull(),
+ calls: integer("calls").notNull().default(0), unknownCalls: integer("unknown_calls").notNull().default(0),
+ promptTokens: integer("prompt_tokens").notNull().default(0), completionTokens: integer("completion_tokens").notNull().default(0),
+ cacheHitTokens: integer("cache_hit_tokens").notNull().default(0), totalTokens: integer("total_tokens").notNull().default(0),
+ updatedAt: integer("updated_at").notNull(),
+}, table => [primaryKey({ columns: [table.userId, table.dayStart, table.stage, table.model] })]);
+
 export const agentJobs = sqliteTable("agent_jobs", {
  id: text("id").primaryKey().notNull(), userId: text("user_id").notNull().references(() => accounts.id),
  requestKey: text("request_key").notNull(), inputHash: text("input_hash").notNull(), status: text("status").notNull().default("queued"),

@@ -1,6 +1,8 @@
 // 团团评测的硬检查：只看结果本身能判断对错的东西，不需要模型打分。
 // 每条检查返回 { id, label, pass, detail }；pass 为 null 表示这题不适用。
 
+import { mismatchedArrival } from '../../lib/mango/place-identity.mjs';
+
 const PERIOD = /^(?:早上|清晨|上午|中午|午后|下午|傍晚|晚上|夜里|夜间)/;
 /** 卡片上那句话去掉钟点、时段、「建议」之后还剩多少内容。 */
 export function noteBody(time) {
@@ -63,6 +65,21 @@ export function checkCase(testCase, last, turns = []) {
 
   if (wantsDraft && items.length) {
     const dayCount = Number(proposal.dayCount) || Math.max(...items.map(i => i.day)) + 1;
+    const expected = testCase.expect || {};
+    if (expected.days) add('days', '总天数符合要求', dayCount === expected.days, dayCount + ' 天');
+    if (expected.origin) {
+      const origin = last.tripBrief?.origin || turns.map(t => t.result?.tripBrief?.origin).filter(Boolean).at(-1);
+      const depart = items.find(i => i.day === 0 && i.type === 'leave')?.cityName;
+      const back = items.findLast(i => i.day === dayCount - 1 && i.type === 'arrive')?.cityName;
+      const cities = [origin, depart, back].filter(Boolean).map(value => value.replace(/市$/, ''));
+      add('origin', '从' + expected.origin + '出发且往返城市一致', !!origin && cities.every(city => city === expected.origin), cities.join('、'));
+    }
+    if (expected.cities?.length) {
+      const visited = [...new Set(items.filter(item => item.type === 'place' && item.cityName).map(item => item.cityName.replace(/市$/, '')))];
+      add('destination', '实际游览城市符合要求', visited.some(city => expected.cities.includes(city)), visited.join('、'));
+    }
+    const mismatch = mismatchedArrival(items, expected.cities);
+    add('route', '每站说明里的抵达城市和活动所在城市一致', !mismatch, mismatch);
     const thin = [];
     for (let day = 0; day < dayCount; day++) {
       // 首尾天有城际交通（飞机、高铁）时只是赶路日，可以没有景点；否则首尾天至少 1 个，中间每天至少 2 个。
@@ -90,13 +107,14 @@ export function checkCase(testCase, last, turns = []) {
     if (allocation) {
       const days = cityDays(items), a = days[allocation.city] || 0, b = days[allocation.than] || 0;
       const explained = new RegExp(`${allocation.than}[^。！？\\n]{0,40}(?:多留|多给|留了|排了).{0,20}(?:因为|是因为|出片|更)`).test(reply);
-      add('allocation', `${allocation.city}天数不少于${allocation.than}（或讲清了理由）`, a >= b || explained, `${JSON.stringify(days)}`);
+      add('allocation', `${allocation.city}天数不少于${allocation.than}（或讲清了理由）`, a > 0 && (a >= b || explained), `${JSON.stringify(days)}`);
     }
 
     if (testCase.expect?.staycation) {
       add('hotel', '围绕一家酒店排（第1天有酒店卡）', items.some(i => i.day === 0 && i.type === 'place' && /酒店|饭店|度假|宾馆|客栈|民宿|山庄|山居|庄园|丽思|Club Med/i.test(i.name)), '');
-      add('notfar', '本地住一晚不安排城际交通', !items.some(i => i.type === 'leave' || i.type === 'arrive'), '');
-      add('hotelprice', '酒店价格说明是查询时、还没预订', !/[¥￥]\s*\d/.test(reply) || /(?:没|未)(?:有)?(?:预订|订)/.test(reply), '');
+      add('notfar', '本地度假不安排城际交通', !items.some(i => i.type === 'leave' || i.type === 'arrive'), '');
+      const priced = /(?:[¥￥]\s*\d|\d+\s*元)/.test(reply);
+      add('hotelprice', '酒店价格说明是查询时、还没预订', !priced || (/(?:查询时|查到的|刚查)/.test(reply) && /(?:没|未)(?:有)?(?:预订|订)/.test(reply)), '');
     }
 
     add('template', '回复不是代码模板兜底', !(/^草稿排好了：/.test(reply) || /留出[\d.]+小时左右慢慢逛/.test(reply)), '');

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type PointerEvent } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type PointerEvent } from "react";
 import { useRouter } from "next/navigation";
 import { Button, Composer, EmptyState, Icon, IconButton, MoreMenuButton, NavLink, TopBar } from "@/components/mango";
 import type { MenuItem } from "@/components/mango/PopoverMenu";
@@ -15,7 +15,7 @@ import { reducedMotion } from "../motion";
 import { navigateTo } from "../NavLink";
 import { useAnimatedPresence } from "../useAnimatedPresence";
 import { ConflictPanel } from '../travel/ConflictPanel';
-import { buildFeasibilityReview } from "../travel/feasibility";
+import { canvasConstraints } from "../travel/feasibility";
 import { downloadOfflineTrip } from "../travel/offline";
 import { CanvasMap } from "../travel/CanvasMap";
 
@@ -134,12 +134,18 @@ function routePath(stops: CanvasNode[], top: number) {
   return `${d} C ${x - 23} ${y + 44}, ${x + 31} ${y + 77}, ${x + 4} ${y + 116}`;
 }
 
+function subscribeWidth(update: () => void) {
+  window.addEventListener("resize", update);
+  return () => window.removeEventListener("resize", update);
+}
+const screenWidth = () => document.documentElement.clientWidth;
+const serverWidth = () => 390;
+
 export function CanvasScreen() {
   const travel = useTravel();
   const source = travel.state.draft || travel.state.trip;
   const chatHref = travel.chatHref();
-  const [signIn,setSignIn]=useState('/login?return_to=/trip');
-  useEffect(()=>{setSignIn(`/login?return_to=${encodeURIComponent(location.pathname+location.search)}`);},[]);
+  const signIn=typeof window==='undefined'?'/login?return_to=/trip':`/login?return_to=${encodeURIComponent(location.pathname+location.search)}`;
   if (!source || !travel.editor) return <div className="mg mg-screen mg-live-canvas">
     <TopBar lead={<IconButton label="返回对话" icon="back" href={chatHref} />} />
     {!travel.state.ready||travel.state.loadingTrip?<EmptyState fill role="status" mascot={false} title="正在打开行程" hint="稍等一下…"/>
@@ -156,16 +162,28 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
   const [asking, setAsking] = useState(false);
   // The 怎么去 menu under a leg tag: which leg, and where on screen the tag is.
   const [legMenu, setLegMenu] = useState<{ fromId: string; toId: string; mode: TransportMode; left: number; top: number; up: boolean; sources: LegSource[]; candidate: boolean } | null>(null);
-  const changedHere = (state.draft ? JSON.stringify(state.draft) : "") !== entry.text;
+  const changedHere = useMemo(() => (state.draft ? JSON.stringify(state.draft) : "") !== entry.text, [state.draft, entry.text]);
   const router = useRouter();
-  const { library, version } = useTravelCatalog();
+  const { library } = useTravelCatalog();
   const snapshot = useSyncExternalStore(editor.subscribe, editor.snapshot, editor.snapshot);
   const legSources = useMemo(() => new Map(snapshot.connections.map(leg => [leg.id, legSourceLinks(leg.sources)])), [snapshot]);
-  const feasibility=useMemo(()=>buildFeasibilityReview(snapshot),[snapshot]);
+  const constraints = useMemo(() => canvasConstraints(snapshot.trip), [snapshot.trip]);
   const scale = state.settings.textScale;
-  const model = useMemo(() => buildCanvasModel(snapshot, { library, constraints:feasibility.constraints, geometry: { nodeWidth: 290, nodeHeight: Math.max(136, Math.round(88 * scale + 48)), nodeGap: Math.round(16 * scale + 28), columnGap: 32, padding: 24, headerHeight: Math.round(44 * scale + 22) } }), [snapshot, feasibility, scale, library, version]);
-  const modelRef = useRef(model); modelRef.current = model;
+  // Each visible day occupies one full column, including its two margins. The
+  // diagram and the drag controller consume the same geometry at every size.
+  const width = useSyncExternalStore(subscribeWidth, screenWidth, serverWidth);
+  const boardWidth = Math.min(width, snapshot.trip.dayCount * 448, 1344);
+  const columns = Math.min(snapshot.trip.dayCount, Math.max(1, Math.floor(boardWidth / 340)));
+  const nodeWidth = Math.max(280, Math.floor(boardWidth / columns) - 40);
+  const model = useMemo(() => buildCanvasModel(snapshot, {
+    library, constraints, geometry: {
+      nodeWidth, nodeHeight: Math.max(136, Math.round(108 * scale + 28)),
+      nodeGap: Math.round(20 * scale + 30), columnGap: 40, padding: 20, headerHeight: Math.round(44 * scale + 22),
+    }
+  }), [snapshot, constraints, scale, library, nodeWidth]);
+  const modelRef = useRef(model);
   const byId = useMemo(() => new Map(model.nodes.map(node => [node.id, node])), [model]);
+  const routeLines = useMemo(() => model.days.map(column => { const stops = column.nodeIds.map(id => byId.get(id)).filter((node): node is CanvasNode => !!node); return stops.length ? <path key={column.day} d={routePath(stops, column.y + model.geometry.headerHeight * .72)} /> : null; }), [model, byId]);
   const [view, setView] = useState<"flow" | "map">("flow");
   const [day, setDay] = useState<number | null>(null);
   const [zoom, setZoom] = useState(1);
@@ -196,24 +214,61 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
   const dragCursor=useRef<{id:number;x:number;y:number}|null>(null);
   const pressing = useRef<{ id: string; pointerId: number; x: number; y: number; timer: number } | null>(null);
   const canEdit = state.role !== "viewer" && !state.saving && !state.busy && !state.loadingTrip;
-  const canEditRef = useRef(canEdit); canEditRef.current = canEdit;
-  const camera = useRef({ x: 0, y: 0, zoom }); camera.current.zoom = zoom;
+  const canEditRef = useRef(canEdit);
+  const camera = useRef({ x: 0, y: 0, zoom });
+  useLayoutEffect(() => {
+    modelRef.current = model;
+    canEditRef.current = canEdit;
+    camera.current.zoom = zoom;
+  }, [model, canEdit, zoom]);
+  // The same editor can receive another drop while the previous route is loading.
+  // Only the most recent request may end the pending state or announce a result.
+  const updateRoutes = useCallback(async (source: "drop" | "mode" | "manual") => {
+    routingAbort.current?.abort();
+    const abort = new AbortController();
+    routingAbort.current = abort;
+    setRouting(true);
+    try {
+      if (source === "manual") {
+        setNotice("正在更新路上要花的时间…");
+        const result = await refreshTransport(editor, createAmapRouteResolver(), { signal: abort.signal });
+        if (!abort.signal.aborted) setNotice(result.updated.length ? `更新了 ${result.updated.length} 段路程。` : result.failed.length ? result.failed[0].message : "路上时间已是最新。");
+      } else {
+        await (source === "drop" ? completeLegs : fillTravelTimes)(editor, abort.signal);
+      }
+    } catch (error) {
+      if (!abort.signal.aborted) setNotice(error instanceof Error ? error.message : "路线暂时查不到，稍后再试。");
+    } finally {
+      if (routingAbort.current === abort) {
+        routingAbort.current = null;
+        setRouting(false);
+      }
+    }
+  }, [editor, setNotice, setRouting]);
+  const pendingStops = useMemo(() => new Set(routing ? model.edges
+    .filter(edge => edge.kind === "travel" && edge.category === "road" && edge.status !== "ready")
+    .map(edge => edge.toId) : []), [model, routing]);
   // The order before a stop was picked up, so the drop can hand clock times back to their slots.
   const dragBefore = useRef<{ id: string; model: { nodes: CanvasNode[] } } | null>(null);
-  const controller = useMemo(() => createDragController({ editor, library, getModel: () => modelRef.current,
-    getCamera: () => camera.current, canEdit: () => canEditRef.current,
-    onPreview: setPreview, onCommit: snapshot => {
-      const before = dragBefore.current; dragBefore.current = null;
-      if (before) {
-        const after = buildCanvasModel(snapshot, { library });
-        for (const command of retime(before.model, after, before.id)) { try { editor.dispatch(command); } catch { /* keep the order even if one time cannot be set */ } }
-      }
-      setSettling(true);
-      // New neighbours after a drop: give their legs a way of travelling and a time right away.
-      void completeLegs(editor);
-      setNotice("顺序调好了，时间跟着位置走。");
-    },
-  }), [editor, library, version]);
+  const controller = useRef<ReturnType<typeof createDragController> | null>(null);
+  useLayoutEffect(() => {
+    const drag = createDragController({ editor, library, getModel: () => modelRef.current,
+      getCamera: () => camera.current, canEdit: () => canEditRef.current,
+      onPreview: setPreview, onCommit: snapshot => {
+        const before = dragBefore.current; dragBefore.current = null;
+        if (before) {
+          const after = buildCanvasModel(snapshot, { library });
+          for (const command of retime(before.model, after, before.id)) { try { editor.dispatch(command); } catch { /* keep the order even if one time cannot be set */ } }
+        }
+        setSettling(true);
+        // New neighbours after a drop: give their legs a way of travelling and a time right away.
+        void updateRoutes("drop");
+        setNotice("顺序调好了，锁定的时间会保留。");
+      },
+    });
+    controller.current = drag;
+    return () => { drag.cancel(); controller.current = null; };
+  }, [editor, library, updateRoutes]);
   const isDragging=preview!==null;
   useEffect(()=>{
     if(!isDragging)return;
@@ -225,19 +280,19 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
         if(cursor.x>=box.left&&cursor.x<=box.right&&cursor.y>=box.top&&cursor.y<=box.bottom){
           const dx=cursor.x<box.left+40?-12:cursor.x>box.right-40?12:0;
           const dy=cursor.y<box.top+40?-12:cursor.y>box.bottom-40?12:0;
-          if(dx||dy){element.scrollBy(dx,dy);camera.current.x=-element.scrollLeft;camera.current.y=-element.scrollTop;controller.move({pointerId:cursor.id,point:{x:cursor.x-box.left,y:cursor.y-box.top},zone:'canvas'});}
+          if(dx||dy){element.scrollBy(dx,dy);camera.current.x=-element.scrollLeft;camera.current.y=-element.scrollTop;controller.current?.move({pointerId:cursor.id,point:{x:cursor.x-box.left,y:cursor.y-box.top},zone:'canvas'});}
         }
       }
       frame=requestAnimationFrame(tick);
     };
     frame=requestAnimationFrame(tick);
     return()=>{cancelAnimationFrame(frame);};
-  },[controller,isDragging]);
+  },[isDragging]);
   useEffect(() => { if (!notice) return; const timer = setTimeout(() => setNotice(""), 4000); return () => clearTimeout(timer); }, [notice]);
   let cameraIdentity=source.id||source.title;
   if(!source.id&&typeof window!=='undefined')try{cameraIdentity=sessionStorage.getItem('mango-active-workspace')||cameraIdentity;}catch{}
-  const navigation = useCanvasViewport(viewport, zoom, setZoom, view === "flow", controller.cancel, `mango-canvas-view:${cameraIdentity}`);
-  useEffect(() => () => { controller.cancel(); routingAbort.current?.abort(); if (pressing.current) clearTimeout(pressing.current.timer); }, [controller]);
+  const navigation = useCanvasViewport(viewport, zoom, setZoom, view === "flow", () => controller.current?.cancel(), `mango-canvas-view:${cameraIdentity}`);
+  useEffect(() => () => { routingAbort.current?.abort(); if (pressing.current) clearTimeout(pressing.current.timer); }, [editor,library]);
   const mutate = (command: EditorCommand) => {
     if (!canEdit) return;
     try { editor.dispatch(command); }
@@ -261,7 +316,7 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
     dragBefore.current = source.kind === "item" ? { id: source.id, model: modelRef.current } : null;
     if (source.kind === "item") { const picked = modelRef.current.nodes.find(node => node.id === source.id), el = viewport.current;
       if (picked && el && rect) setGrab({ id: source.id, dx: (clientX - rect.left + el.scrollLeft) / zoom - picked.x, dy: (clientY - rect.top + el.scrollTop) / zoom - picked.y }); }
-    if (!controller.start({ pointerId, source, point: { x: clientX - (rect?.left || 0), y: clientY - (rect?.top || 0) } })) { dragBefore.current = null; return false; }
+    if (!controller.current?.start({ pointerId, source, point: { x: clientX - (rect?.left || 0), y: clientY - (rect?.top || 0) } })) { dragBefore.current = null; return false; }
     root.current?.setPointerCapture(pointerId);
     dragCursor.current={id:pointerId,x:clientX,y:clientY};
     setPointer({ x: clientX, y: clientY });
@@ -294,51 +349,46 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
     if (held?.pointerId === event.pointerId && Math.hypot(event.clientX - held.x, event.clientY - held.y) > STOP.slop) {
       release();
       // A mouse picks the stop up as soon as it moves; a finger still needs the hold, so a swipe keeps panning.
-      if (event.pointerType === "mouse" && canEditRef.current && startDrag(event.pointerId, held.x, held.y, { kind: "item", id: held.id })) { setPointer({ x: event.clientX, y: event.clientY }); controller.move({ pointerId: event.pointerId, point: pointFor(event), zone: zoneFor(event) }); return; }
+      if (event.pointerType === "mouse" && canEditRef.current && startDrag(event.pointerId, held.x, held.y, { kind: "item", id: held.id })) { setPointer({ x: event.clientX, y: event.clientY }); controller.current?.move({ pointerId: event.pointerId, point: pointFor(event), zone: zoneFor(event) }); return; }
     }
     if (!root.current?.hasPointerCapture(event.pointerId)) return;
     dragCursor.current={id:event.pointerId,x:event.clientX,y:event.clientY};
     setPointer({ x: event.clientX, y: event.clientY });
-    controller.move({ pointerId: event.pointerId, point: pointFor(event), zone: zoneFor(event) });
+    controller.current?.move({ pointerId: event.pointerId, point: pointFor(event), zone: zoneFor(event) });
   };
   const end = (event: PointerEvent) => {
     const held = pressing.current;
     if (held?.pointerId === event.pointerId) { release(); openStop(held.id); return; }
     if (!root.current?.hasPointerCapture(event.pointerId)) return;
-    try { controller.end({ pointerId: event.pointerId, point: pointFor(event), zone: zoneFor(event) }); }
+    try { controller.current?.end({ pointerId: event.pointerId, point: pointFor(event), zone: zoneFor(event) }); }
     catch (error) { setNotice(error instanceof Error ? error.message : "拖动未完成。"); }
     root.current.releasePointerCapture(event.pointerId);
     dragCursor.current=null;
   };
-  const route = async () => {
-    if (!canEdit || routing) return;
-    const activeEditor = editor;
-    const abort = new AbortController(); routingAbort.current = abort;
-    setRouting(true); setNotice("正在更新路上要花的时间…");
-    try {
-      const result = await refreshTransport(activeEditor, createAmapRouteResolver(), { signal: abort.signal });
-      if (abort.signal.aborted) return;
-      setNotice(result.updated.length ? `更新了 ${result.updated.length} 段路程。` : result.failed.length ? result.failed[0].message : "路上时间已是最新。");
-    } catch (error) { if (!abort.signal.aborted) setNotice(error instanceof Error ? error.message : "路线暂时查不到，稍后再试。"); }
-    finally { setRouting(false); }
-  };
+  const route = () => { if (canEdit && !routing) void updateRoutes("manual"); };
   // 全程 fits every day into the width; pressing it again goes back to 100%.
-  const fitZoom = () => Math.max(ZOOM_MIN, Math.min(1, ((viewport.current?.clientWidth || 360) - 8) / model.bounds.width));
+  const fitZoom = () => Math.max(ZOOM_MIN, Math.min(1, (viewport.current?.clientWidth || boardWidth) / model.bounds.width));
   const goDay = (value: number | null) => {
     setDay(value);
     if (value === null) { const fit = fitZoom(); navigation.zoomTo(day === null && Math.abs(zoom - fit) < .02 ? 1 : fit, { x: 0, y: 0 }, { x: 0, y: 0 }); return; }
     const col = model.days[value]; if (!col) return;
     // From a zoomed-out view, a day chip comes back to 100% with that day at the left edge.
-    if (zoom !== 1) { navigation.zoomTo(1, { x: 0, y: 0 }, { x: Math.max(0, col.x - 16), y: 0 }); return; }
-    viewport.current?.scrollTo({ left: Math.max(0, (col.x - 16) * zoom), top: 0, behavior: reducedMotion() ? "auto" : "smooth" });
+    if (zoom !== 1) { navigation.zoomTo(1, { x: 0, y: 0 }, { x: Math.max(0, col.x - model.geometry.padding), y: 0 }); return; }
+    viewport.current?.scrollTo({ left: Math.max(0, (col.x - model.geometry.padding) * zoom), top: 0, behavior: reducedMotion() ? "auto" : "smooth" });
   };
-  const cards = library.findCards({ query });
+  const cards = useMemo(() => panel === "cards" ? library.findCards({ query }) : [], [panel, library, query]);
   const targetDay = day ?? 0;
   // Conflicts sit on their own stop; one without a stop (rare) still shows in the status line.
   const conflictOn = new Map(model.warnings.filter(warning => conflictCodes.has(warning.code) && warning.itemId).map(warning => [warning.itemId!, warning]));
-  const loose = model.warnings.filter(warning => conflictCodes.has(warning.code) && !warning.itemId);
-  // 上午 / 下午 / 傍晚 over the first stop of each part of a day.
-  const periodStarts = model.nodes.filter((node, i, all) => { const before = all.slice(0, i).reverse().find(other => other.day === node.day); return !before || before.period !== node.period; });
+  const loose = useMemo(() => model.warnings.filter(warning => conflictCodes.has(warning.code) && !warning.itemId), [model]);
+  const periodStarts = useMemo(() => {
+    const previous = new Map<number, CanvasNode["period"]>();
+    return model.nodes.filter(node => {
+      const first = !previous.has(node.day) || previous.get(node.day) !== node.period;
+      previous.set(node.day, node.period);
+      return first;
+    });
+  }, [model]);
   // The whole saved trip as one HTML file with its pictures and routes inside; it opens in any browser, no network.
   const downloadTrip = async () => {
     const saved = state.trip;
@@ -387,14 +437,14 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
   // No save button on the canvas: going back asks once when there is unsaved work.
   const leave = () => { if (canEdit && state.draft) setAsking(true); else navigateTo(router, chatHref); };
   const discardHere = () => {
-    controller.cancel(); routingAbort.current?.abort(); setPanel(null);
+    controller.current?.cancel(); routingAbort.current?.abort(); setPanel(null);
     if (!entry.draft) discardDraft();
     else if (changedHere) setDraft(clone(entry.draft));
     navigateTo(router, chatHref);
   };
-  return <div ref={root} className="mg mg-screen mg-live-canvas" onPointerMove={move} onPointerUp={end} onPointerCancel={() => {release();controller.cancel();dragCursor.current=null;}} onKeyDown={event=>{if(event.key==="Escape"){controller.cancel();dragCursor.current=null;}}}>
+  return <div ref={root} className="mg mg-screen mg-live-canvas" style={{ "--board-width": `${boardWidth}px` } as CSSProperties} onPointerMove={move} onPointerUp={end} onPointerCancel={() => {release();controller.current?.cancel();dragCursor.current=null;}} onKeyDown={event=>{if(event.key==="Escape"){controller.current?.cancel();dragCursor.current=null;}}}>
     {/* eslint-disable-next-line react-hooks/refs -- menu items run only when picked, never during render */}
-    <TopBar lead={<IconButton label="返回对话" icon="back" onClick={leave} />} title={<div className="mg-canvas-title">{snapshot.trip.title}</div>} trail={<><IconButton label="分享" icon="share" href="/share" />{tools.length > 0 && <MoreMenuButton items={tools} />}</>} />
+    <TopBar lead={<IconButton label="返回对话" icon="back" onClick={leave} />} title={<div className="mg-canvas-title" title={snapshot.trip.title}>{snapshot.trip.title}</div>} trail={<><IconButton label="分享" icon="share" href="/share" />{tools.length > 0 && <MoreMenuButton items={tools} />}</>} />
     <nav className="mg-canvas-tabs" aria-label="选择哪一天">
       <button aria-pressed={day === null} onClick={() => goDay(null)}>全程</button>
       {model.days.map(column => <button key={column.day} aria-pressed={day === column.day} onClick={() => goDay(column.day)}><b>第 {column.day + 1} 天</b>{column.cityName && <small>{column.cityName}</small>}</button>)}
@@ -408,8 +458,8 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
       {view === "map" ? <CanvasMap snapshot={snapshot} day={day} /> : <div className="mg-canvas-scroll" ref={viewport} tabIndex={0} role="region" aria-label="行程画布，拖动空白处平移、双指缩放；键盘方向键平移，加减号缩放" {...navigation.bindings}>
         <div style={{ width: model.bounds.width * zoom, height: model.bounds.height * zoom }}>
           <div className={`mg-canvas-plane${heldId ? " is-holding" : ""}${settling ? " is-settling" : ""}`} style={{ width: model.bounds.width, height: model.bounds.height, transform: `scale(${zoom})`, "--journey-gap": `${model.geometry.nodeGap}px` } as CSSProperties}>
-            <svg className="mg-journey-route" width={model.bounds.width} height={model.bounds.height} aria-hidden="true">{model.days.map(column => { const stops = column.nodeIds.map(id => byId.get(id)).filter((node): node is CanvasNode => !!node); return stops.length ? <path key={column.day} d={routePath(stops, column.y + model.geometry.headerHeight * .72)} /> : null; })}</svg>
-            {model.days.map(column => <header className="mg-journey-day" key={column.day} style={{ left: column.x, top: column.y, width: column.width }}><strong>第 {column.day + 1} 天</strong><span>{column.cityName}</span><svg viewBox="0 0 160 10" aria-hidden="true"><path d="M2 7 Q68 1 156 4 M28 9 Q88 4 138 6" /></svg></header>)}
+            <svg className="mg-journey-route" width={model.bounds.width} height={model.bounds.height} aria-hidden="true">{routeLines}</svg>
+            {model.days.map(column => <header className="mg-journey-day" key={column.day} style={{ left: column.x, top: column.y, width: column.width }}><strong>第 {column.day + 1} 天</strong><span>{column.cityName}</span><small>{column.nodeIds.length ? `${column.nodeIds.length} 站` : "自由活动"}</small><svg viewBox="0 0 160 10" aria-hidden="true"><path d="M2 7 Q68 1 156 4 M28 9 Q88 4 138 6" /></svg></header>)}
             {model.days.filter(column => !column.nodeIds.length).map(column => <div className="mg-journey-rest" key={column.day} style={{ left: column.x, top: column.y + model.geometry.headerHeight, width: column.width }}>{rest && <span className="mg-journey-art" aria-hidden="true" style={rest.style} />}<span>留点空白</span></div>)}
             {model.edges.filter(edge => edge.kind === "travel" && (edge.category === "road" || edge.category === "scheduled") && (canEdit || edge.mode !== "unknown")).map(edge => { const to = byId.get(edge.toId); if (!to) return null;
               const timed = edge.mode !== "unknown" && edge.status === "ready" && edge.durationMinutes !== null, rough = (edge.source as unknown) === "estimate";
@@ -423,7 +473,7 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
                 <ModeIcon mode={edge.mode} /><b>{schedule?.trainNo || modes[edge.mode]}</b>{timed && <span>{schedule?.departure && schedule.arrival ? `${schedule.departure}–${schedule.arrival}` : `${rough ? "约 " : ""}${lasting(edge.durationMinutes!)}`}</span>}{!timed && edge.category === "scheduled" && edge.mode !== "unknown" && <span>班次待确认</span>}
               </button>; })}
             {periodStarts.map(node => <div key={`period-${node.id}`} className="mg-journey-period" aria-hidden="true" style={{ left: node.x + STOP.inset, top: node.y - model.geometry.nodeGap / 2, width: node.width - STOP.inset - 6 }}>{periods[node.period]}</div>)}
-            {model.nodes.map(node => { const time = node.timing.startMinute !== null ? clock(node.timing.startMinute) : periods[node.period], where = placeName(node.item), place = where !== node.item.name ? where : "", note = playNote(node.item); return <div key={node.id} role="button" tabIndex={0} data-canvas-item=""
+            {model.nodes.map(node => { const time = pendingStops.has(node.id) && !node.timing.locked ? "正在算路程" : node.timing.startMinute !== null ? clock(node.timing.startMinute) : periods[node.period], where = placeName(node.item), place = where !== node.item.name ? where : "", note = playNote(node.item); return <div key={node.id} role="button" tabIndex={0} data-canvas-item=""
               className={`mg-journey-stop${canEdit ? " is-movable" : ""}${node.id === heldId ? " is-dragging" : ""}${conflictOn.has(node.id) ? " is-late" : ""}`}
               style={{ left: node.x, top: node.y, width: node.width, height: node.height, transform: node.id === heldId && follow ? `translate(${follow.x}px, ${follow.y}px) scale(.92)` : shift.get(node.id) ? `translateY(${shift.get(node.id)}px)` : undefined }}
               aria-label={`${node.item.name}，第 ${node.day + 1} 天 ${time}。${note ? `${note}。` : ""}${canEdit ? "点按调整，长按拖动" : "点按查看详情"}`}
@@ -461,7 +511,7 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
     {preview && (!draggingItem || !preview.target) && <div className="mg-canvas-drop" style={{ left: pointer.x + 12, top: pointer.y + 14 }}>{preview.zone === "stash" ? "放入暂存" : preview.target ? `放到第 ${preview.target.day + 1} 天 · ${periods[preview.target.period]}` : "拖到两站之间"}</div>}
     {(state.offline || canEdit) && <footer className="mg-canvas-footer">
       {state.offline && <div className="mg-canvas-save"><span>离线查看中，联网后可以保存</span></div>}
-      {state.role !== "viewer" && <Composer disabled={state.saving} onSend={(text, images) => { void send(text, images).catch(e => setNotice(e.message)); }} />}
+      {state.role !== "viewer" && <Composer placeholder="想改哪一站？" disabled={state.saving} onSend={(text, images) => { void send(text, images).catch(e => setNotice(e.message)); }} />}
     </footer>}
     {legMenu && <>
       <div className="mg-leg-scrim" onClick={() => setLegMenu(null)} />
@@ -470,7 +520,7 @@ function WorkingCanvas({ source, editor, chatHref }: { source: Trip; editor: Tri
         {legMenu.sources.map(reference => <a key={reference.id} role="menuitem" className="mg-canvas-mini" href={reference.url} target="_blank" rel="noopener noreferrer" style={{ gridColumn: '1 / -1', padding: '8px' }}>{reference.title}</a>)}
         {canEdit && LEG_CHOICES.map(mode => <button key={mode} type="button" role="menuitemradio" aria-checked={legMenu.mode === mode}
           aria-label={`${modes[mode]}${(() => { const minutes = estimateMinutes(mode, legKm(snapshot.trip.items, legMenu.fromId, legMenu.toId)); return minutes === null ? "" : `，约 ${lasting(minutes)}`; })()}`}
-          onClick={() => { setLegMenu(null); mutate({ type: "setTransport", fromId: legMenu.fromId, toId: legMenu.toId, mode }); void fillTravelTimes(editor); }}>
+          onClick={() => { setLegMenu(null); mutate({ type: "setTransport", fromId: legMenu.fromId, toId: legMenu.toId, mode }); void updateRoutes("mode"); }}>
           <ModeIcon mode={mode} /><span>{modes[mode]}</span>
         </button>)}
       </div>

@@ -106,6 +106,13 @@
       "when": 1794931200000,
       "tag": "0014_place_geo_planning",
       "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1797080400000,
+      "tag": "0015_standalone_model_usage",
+      "breakpoints": true
     }
   ]
 }

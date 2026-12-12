@@ -6,8 +6,7 @@ export function createAmapRouteResolver({ fetchImpl = globalThis.fetch, endpoint
     const mode = { walk: 'walking', car: 'driving', taxi: 'driving' }[connection.mode];
     const fromItem = trip.items.find(item => item.id === connection.fromId), toItem = trip.items.find(item => item.id === connection.toId);
     if (!mode || !fromItem || !toItem || routeCategory(fromItem, toItem, connection.mode) !== 'road') return null;
-    const from = trip.items.find(item => item.id === connection.fromId)?.location;
-    const to = trip.items.find(item => item.id === connection.toId)?.location;
+    const from = fromItem.location, to = toItem.location;
     // 高德只给国内地点算路线；国外的点留给直线距离估算。
     if (!isAmapLocation(from) || !isAmapLocation(to)) return null;
     const response = await fetchImpl(endpoint, { method: 'POST', signal,
@@ -32,7 +31,7 @@ export async function refreshTransport(editor, resolver, { signal } = {}) {
   for (const leg of pending) {
     if (signal?.aborted) break;
     const now = editor.snapshot();
-    if (!now.connections.some(current => current.id === leg.id && current.signature === leg.signature)) {
+    if (!now.connections.some(current => current.id === leg.id && current.signature === leg.signature && current.status !== 'ready')) {
       report.skipped.push(leg.id); continue;
     }
     try {

@@ -1,11 +1,14 @@
 // 新流水线（接待→补齐→备料→排程→定稿→讲述）的端到端检查：模型调用全部用假的返回，
 // 按请求里带的工具和内容分辨是哪一道工序在调用。
-import { test } from 'node:test';
+import { beforeEach, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { runAgent } from '../lib/mango/agent.mjs';
-import { SCHEDULE_INSTRUCTIONS, finalSheet } from '../lib/mango/trip-pipeline.mjs';
-import { replyConflicts } from '../lib/mango/reply-check.mjs';
+import { SCHEDULE_INSTRUCTIONS, finalSheet, transportChoices } from '../lib/mango/trip-pipeline.mjs';
+import { replyConflicts, stripMetaReferencePhrasing } from '../lib/mango/reply-check.mjs';
 import { compileItineraryCreation, creationRequirements } from '../lib/mango/itinerary-creation.mjs';
+
+// 用例里的 12 月 5 日和 12 月 12 日都是未来的周六。
+beforeEach(t => t.mock.timers.enable({ apis: ['Date'], now: Date.UTC(2026, 11, 3, 4) }));
 
 const json = value => new Response(JSON.stringify(value), { status: 200 });
 const toolCall = (name, args, id = `call-${name}`) => json({ id: `r-${name}`, choices: [{ message: { role: 'assistant', content: null, tool_calls: [{ id, type: 'function', function: { name, arguments: JSON.stringify(args) } }] }, finish_reason: 'tool_calls' }], usage: { prompt_tokens: 100, completion_tokens: 40, total_tokens: 140, prompt_cache_hit_tokens: 64 } });
@@ -28,6 +31,7 @@ function mockModel(t, handlers) {
   t.after(() => { globalThis.fetch = original; });
   const calls = [];
   globalThis.fetch = async (url, init = {}) => {
+    if (handlers.search && String(url).endsWith('/responses')) return handlers.search(JSON.parse(init.body));
     if (!String(url).includes('/chat/completions')) return new Response('unavailable', { status: 503 });
     const body = JSON.parse(init.body);
     const stage = stageOf(body);
@@ -80,6 +84,7 @@ test('complete trip request skips the intake call, schedules from the code-fetch
   assert.equal(pack.brief.startDate.slice(5), '12-05');
   assert.equal(pack.brief.dayCount, 2);
   assert.equal(pack.brief.origin, '广州');
+  assert.deepEqual(pack.brief.weekdays, ['周六', '周日']);
   assert.ok(pack.pack, 'the code-built pack goes to the scheduler');
   assert.ok(res.proposal, 'a draft is delivered');
   assert.equal(res.proposal.dayCount, 2);
@@ -195,6 +200,22 @@ test('questions stay in the chat loop with the small tool set, and the chat can 
   }
 });
 
+test('景区步行说明保留范围和来源含义，不念内部资料标签', () => {
+  assert.equal(stripMetaReferencePhrasing('资料里给的整体游玩参考是约2.5–5小时。'), '整个景区逛下来约2.5–5小时。');
+  assert.equal(stripMetaReferencePhrasing('资料里给出的步行距离是4公里。'), '步行距离是4公里。');
+  assert.equal(stripMetaReferencePhrasing('你上传的资料里有没有行程表？'), '你上传的资料里有没有行程表？');
+});
+
+test('行程介绍不能把晚餐或已挪到下午的餐饮说成每天都排了午饭', () => {
+  const lunch = day => ({ day, type: 'food', name: '附近吃午饭', timing: { startMinute: 720 } });
+  const claims = '中间穿插胡同和夜景，节奏紧但每天中午都留了吃饭的地方。';
+  const check = items => replyConflicts(claims, { dayCount: 2, items }, {}).some(reason => /午餐/.test(reason));
+  assert.equal(check([lunch(0)]), true);
+  assert.equal(check([lunch(0), { ...lunch(1), name: '吃晚饭' }]), true);
+  assert.equal(check([lunch(0), { ...lunch(1), timing: { startMinute: 990 } }]), true);
+  assert.equal(check([lunch(0), lunch(1)]), false);
+});
+
 test('schedule rules and the narrator sheet keep the conclusions only', () => {
   assert.match(SCHEDULE_INSTRUCTIONS, /feasibility/);
   assert.match(SCHEDULE_INSTRUCTIONS, /不爱早起/);
@@ -207,6 +228,16 @@ test('schedule rules and the narrator sheet keep the conclusions only', () => {
   assert.match(sheet, /三天预报之外.*不要说成出行那几天的天气/, 'a forecast that misses the trip days is labelled as reference only');
 });
 
+test('只用实际到访城市和当天的天气，不带路过的城市和异地同日预报', () => {
+  const days = [{ date: '2026-12-05', minC: 1, maxC: 10 }, { date: '2026-12-06', minC: 2, maxC: 15 }];
+  const sheet = finalSheet({ dayCount: 2, startDate: '2026-12-05', items: [
+    { id: 'a', name: '大理古城', type: 'place', day: 0, period: 1, cityName: '大理', time: '顺着主街逛一圈' },
+    { id: 'b', name: '白沙古镇', type: 'place', day: 1, period: 1, cityName: '丽江', time: '到巷子里转转' },
+  ] }, {}, { brief: {}, weather: ['大理', '丽江', '昆明'].map(city => ({ city, status: 'ok', days })) });
+  assert.match(sheet, /大理 12-05.*丽江 12-06/);
+  assert.doesNotMatch(sheet, /昆明|大理 12-06|丽江 12-05|看点：\s*\n/);
+});
+
 test('in the day-block layout only the stop titles are checked: a lake named inside another stop sentence is scenery, a stop title on the wrong day is still caught', () => {
   const { proposal, creationSummary } = compileItineraryCreation({ title: '大理', city: '大理', cityName: '大理', dayCount: 2, startDate: '2026-12-01', items: [
     { id: 'a', name: '才村码头', type: 'place', day: 0, period: 1, time: '下午沿湖走', cityName: '大理' },
@@ -214,6 +245,9 @@ test('in the day-block layout only the stop titles are checked: a lake named ins
   ] }, creationRequirements('大理两天'));
   const ok = '第1天 · 12月1日\n下午\n· 才村码头｜三点沿洱海生态廊道往北走，芦苇很出片。\n\n第2天 · 12月2日\n傍晚\n· 洱海｜挑处开阔湖岸等日落。';
   assert.deepEqual(replyConflicts(ok, proposal, creationSummary), []);
+  const rested = { ...proposal, items: [...proposal.items, { id: 'c', day: 0, type: 'rest', name: '洱海', cityName: '大理' }] };
+  assert.deepEqual(replyConflicts('第1天\n· 洱海｜回住处歇一会儿。', rested, creationSummary), []);
+  assert.ok(replyConflicts('第1天\n· 洱海｜逛一圈再休息。', rested, creationSummary).length);
   const wrong = '第1天 · 12月1日\n下午\n· 洱海｜先去湖边。\n· 才村码头｜沿湖走。\n\n第2天 · 12月2日\n傍晚\n· 洱海｜等日落。';
   assert.ok(replyConflicts(wrong, proposal, creationSummary).some(item => item.includes('洱海')));
   // 标题以别的事开头、洱海只是景色（「窗边看洱海暮色」），不算第1天去了洱海。
@@ -231,6 +265,40 @@ test('an origin said for this trip replaces the remembered one', async t => {
   assert.equal(pack.brief.origin, '上海');
   assert.equal(res.tripBrief.origin, '上海');
   assert.equal((await profileStore.get()).entries.find(entry => entry.key === 'trip.origin').value, '上海');
+});
+
+test('定位回复覆盖旧出发地，不会把出发地当成目的地，只缺日期时不再问模型', async t => {
+  const calls = mockModel(t, {});
+  for (const input of ['我从广州出发', '这次从广州出发', '出发地改成广州', '我在广州市，广州出发']) {
+    const store = memoryProfile([{ key: 'trip.origin', value: '北京', quote: '北京出发', category: 'transport' }]);
+    const result = await runAgent({ input, messages: [{ role: 'user', text: '云南5天，我跟我女朋友去，轻松一些，要能出片' }], context: {} }, config, undefined, { profileStore: store });
+    assert.equal(result.tripBrief.origin, '广州', input);
+    assert.equal(result.tripBrief.destination, '云南', input);
+    assert.equal(result.tripBrief.dayCount, 5);
+    assert.equal(result.form.kind, 'trip-dates');
+    assert.equal(result.usage.total_tokens, 0);
+  }
+  assert.equal(calls.length, 0);
+});
+
+test('用户前一轮说的天数和实际游览城市都要核对，再错不能交付草稿', async t => {
+  for (const wrong of [
+    { ...lijiangPlan, dayCount: 1, items: lijiangItems.slice(0, 2) },
+    { ...lijiangPlan, items: lijiangItems.map(item => item.type === 'place' ? { ...item, name: '丽江古城' } : item) },
+    { ...lijiangPlan, items: lijiangItems.map(item => ({ ...item, cityName: '上海' })) },
+  ]) {
+    const calls = mockModel(t, { schedule: () => toolCall('submit_itinerary', wrong) });
+    await assert.rejects(runAgent(structuredClone(lijiangRequest), config), { code: 'AGENT_INVALID_RESULT' });
+    assert.deepEqual(calls.map(c => c.stage), ['schedule', 'schedule']);
+  }
+});
+
+test('两种交通工具都有结果时各自保留，按偏好排序、总数仍不超过五个', () => {
+  const rail = { options: Array.from({ length: 6 }, (_, i) => ({ mode: 'train', transportNo: 'G' + i })) };
+  const air = { options: Array.from({ length: 3 }, (_, i) => ({ mode: 'flight', transportNo: 'MU' + i })) };
+  assert.deepEqual(transportChoices(rail, air).map(i => i.transportNo), ['G0','MU0','G1','MU1','G2']);
+  assert.deepEqual(transportChoices(rail, air, true).map(i => i.transportNo), ['MU0','G0','MU1','G1','MU2']);
+  assert.equal(transportChoices(rail, null).length, 5);
 });
 
 test('a retry of the same message resumes after the schedule step; a finished trip or a new message schedules afresh', async t => {
@@ -369,20 +437,33 @@ test('上一轮自动判成 Staycation，这轮只补日期，模型猜成探索
   assert.deepEqual(next.tripMode, { mode: 'stay', manual: false, switched: false });
 });
 
-test('Staycation 第二轮：说了万豪白金、选了丽思卡尔顿，排程和讲述都拿到官网写明的权益和套餐比价', async t => {
+test('Staycation 第二轮：说了万豪白金、选了丽思卡尔顿，会员信息进入排程，房价与套餐单独核对', async t => {
   const calls = mockModel(t, {
     schedule: () => toolCall('submit_itinerary', hotelPlan('上海', 2)),
     narrate: () => textReply('这趟就住丽思卡尔顿。'),
   });
-  const stayChoice = { id: 'flyai-9', name: '上海浦东丽思卡尔顿酒店', city: '上海', lng: 121.5, lat: 31.24, priceLabel: '¥2800起', cost: 2800, photos: [], link: '', category: '豪华型', district: '陆家嘴', rating: 4.8, review: '', package: { title: '丽思卡尔顿 一晚+双早+下午茶', price: 3200, link: '' } };
-  await runAgent({ input: '上海，12月12日入住，住1晚，每晚3000以内，我是万豪白金', messages: [], context: { tripMode: { mode: 'stay', manual: true }, stayChoice } }, config);
+  const stayChoice = { id: 'flyai-9', name: '上海浦东丽思卡尔顿酒店', city: '上海', lng: 121.5, lat: 31.24, priceLabel: '¥2800起', cost: 2800, photos: [], link: '', category: '豪华型', district: '陆家嘴', rating: 4.8, review: '', package: { title: '上海浦东丽思卡尔顿酒店 一晚+双早+下午茶', price: 3200, link: '' } };
+  const result = await runAgent({ input: '上海，12月12日入住，住1晚，每晚3000以内，我是万豪白金', messages: [], context: { tripMode: { mode: 'stay', manual: true }, stayChoice } }, config);
   const schedule = JSON.parse(calls.find(call => call.stage === 'schedule').body.messages.at(-1).content);
   assert.equal(schedule.perks.benefits[0].tier, '尊贵白金卡会员');
   assert.ok(schedule.perks.benefits[0].perks.some(perk => /16:00 延迟退房/.test(perk.text)));
-  assert.deepEqual(schedule.perks.value, { packageTitle: '丽思卡尔顿 一晚+双早+下午茶', packagePrice: 3200, roomPerNight: 2800, nights: 1, roomTotal: 2800 });
+  assert.equal(schedule.perks.value, undefined);
+  assert.match(result.reply, /飞猪查询时单订房每晚 ¥2800 起，还没预订。套餐「上海浦东丽思卡尔顿酒店 一晚\+双早\+下午茶」标价 ¥3200/);
   const sheet = calls.find(call => call.stage === 'narrate').body.messages.at(-1).content;
   assert.match(sheet, /会员权益（万豪旅享家 Marriott Bonvoy 官网写明的，用户是尊贵白金卡会员）/);
-  assert.match(sheet, /怎么订更划算/);
+  assert.doesNotMatch(sheet, /3200|怎么订更划算/);
+});
+
+test('酒店微度假按用户选的两晚算起价，不把单晚套餐当成两晚的成交价', async t => {
+  mockModel(t, { schedule: () => toolCall('submit_itinerary', hotelPlan('上海', 3)), narrate: () => textReply('两晚都在酒店，慢慢歇。') });
+  const stayChoice = { id: 'flyai-92', name: '上海滨江酒店', city: '上海', priceLabel: '¥684起', cost: 684, photos: [],
+    package: { title: '上海滨江酒店1晚含早', price: 743, link: '' } };
+  const result = await runAgent({ input: '想在上海找家好酒店，就住「上海滨江酒店」，12月12日入住，3天2晚，预算每晚800以内，围绕酒店帮我排一下这趟微度假。',
+    messages: [], context: { tripMode: { mode: 'stay', manual: true }, stayChoice } }, config);
+  assert.equal(result.proposal?.dayCount, 3);
+  assert.match(result.reply, /每晚 ¥684 起.*2 晚约 ¥1368，还没预订/);
+  assert.match(result.reply, /1晚含早」标价 ¥743，先确认能用的日期、晚数和房型/);
+  assert.doesNotMatch(result.reply, /套餐更划算|已预订/);
 });
 
 test('Staycation 第二轮：说了结婚纪念日，讲述拿到行前备忘和能直接发给酒店的话', async t => {
@@ -391,10 +472,32 @@ test('Staycation 第二轮：说了结婚纪念日，讲述拿到行前备忘和
     narrate: () => textReply('这趟就住四季。'),
   });
   const stayChoice = { id: 'flyai-8', name: '杭州西子湖四季酒店', city: '杭州', lng: 120.14, lat: 30.24, priceLabel: '¥3000起', cost: 3000, photos: [], link: '', category: '豪华型', district: '西湖', rating: 4.9, review: '' };
-  await runAgent({ input: '杭州，12月12日入住，住1晚，不设上限，结婚纪念日', messages: [], context: { tripMode: { mode: 'stay', manual: true }, stayChoice } }, config);
+  const result = await runAgent({ input: '杭州，12月12日入住，住1晚，不设上限，结婚纪念日', messages: [], context: { tripMode: { mode: 'stay', manual: true }, stayChoice } }, config);
+  assert.match(result.reply, /飞猪查询时每晚 ¥3000起，还没预订/);
   const sheet = calls.find(call => call.stage === 'narrate').body.messages.at(-1).content;
   assert.match(sheet, /行前备忘（/);
-  assert.match(sheet, /可以直接发给酒店的话（原样放在回复末尾，单独一段）：您好，我预订了12月12日入住杭州西子湖四季酒店，住1晚。这次是结婚纪念日/);
+  assert.match(sheet, /可以直接发给酒店的话（原样放在回复末尾，单独一段）：您好，我计划12月12日入住杭州西子湖四季酒店，住1晚。这次是结婚纪念日/);
+});
+
+test('微度假挑酒店的调用也核对预算，并在选卡后写入任务总用量', async t => {
+  const hotels = Array.from({ length: 3 }, (_, i) => ({ name: '测试' + i + '酒店', shId: 100 + i,
+    longitude: 120.2, latitude: 30.2, score: 4.8, star: '五星', price: '1100', brandName: '四季' }));
+  const events = [];
+  t.mock.method(globalThis, 'fetch', async (_, init) => {
+    const body = JSON.parse(init.body);
+    if (body.command) return Response.json({ ok: true, data: { status: 0, data: { itemList: hotels } } });
+    const name = body.tools?.[0]?.function.name;
+    events.push(name);
+    return toolCall(name, { picks: ['景观出片', '睡眠回血性价比', '馆内玩乐'].map((slot, i) => ({ id: 'flyai-' + (100 + i), slot })) });
+  });
+  const result = await runAgent({ input: '杭州，12月25日入住，住1晚，每晚1500以内', messages: [],
+    context: { tripMode: { mode: 'stay', manual: true } } },
+    { ...config, flyai: { url: 'http://127.0.0.1:9876', secret: 'test' } }, undefined,
+    { beforeModel: () => events.push('check'), onMetrics: (_, usage) => events.push(usage.total_tokens) });
+  assert.deepEqual(events, ['check', 'pick_hotels', 140]);
+  assert.equal(result.usage.total_tokens, 140);
+  assert.equal(result.metrics.modelCalls, 1);
+  assert.equal(result.stayPicks.length, 3);
 });
 
 test('Staycation 第一轮飞猪没连上：回一句过会儿再试，不报错', async t => {
@@ -449,4 +552,180 @@ test('tool arguments with an empty or bare value (qwen3.8-flash wrote `"origin":
   assert.equal(parseToolArguments('{"a": 1, "b": }').b, null);
   assert.equal(parseToolArguments('{"destination": "杭州", "origin": 杭州, "startDate": {"value": "2026-12-05", "quote": "这周六入住"}}').origin, '杭州', 'a bare word gets its quotes back');
   assert.equal(parseToolArguments('not json'), null);
+});
+
+test('简单单城游在说明到达前开始定位，一处只查一次，完成后才按原序交卡片', async t => {
+  const config = { provider: 'bailian', fastModel: 'flash', key: 'test-key' };
+  const input = '从杭州出发，在杭州玩两天，日子还没定，轻松一点，想打卡经典景点，帮我排个行程。';
+  const items = [
+    { name: '西湖', dayNumber: 1, period: 0, type: 'place' },
+    { name: '湖滨午饭', dayNumber: 1, period: 1, type: 'food' },
+    { name: '龙井村', dayNumber: 2, period: 0, type: 'place' },
+    { name: '村里吃饭', dayNumber: 2, period: 1, type: 'food' },
+  ];
+  const notes = ['先沿着白堤走走，看看湖边的柳树。', '走累了就到湖滨找间小馆子尝尝杭帮菜。', '在茶园的小路上散散步，找个地方歇歇脚。', '在村里尝尝龙井虾仁，吃完就慢慢往回走。'];
+  const draft = { items, notes, title: '在杭州慢慢逛', cityName: '杭州', dayCount: 2, intro: '两天各玩一片，想歇脚就停下来喝杯茶。', profileChanges: [] };
+  const query = [], early = [];
+  const calls = mockModel(t, { schedule: body => {
+    if (!body.stream) return toolCall('submit_itinerary', draft);
+    const source = JSON.stringify(draft);
+    const split = source.indexOf(',"notes"');
+    const chunk = args => 'data: ' + JSON.stringify({ choices: [{ delta: { tool_calls: [args] } }] }) + '\n\n';
+    const start = chunk({ id: 'id', index: 0, function: { name: 'submit_itinerary', arguments: source.slice(0, split) } });
+    const end = chunk({ index: 0, function: { arguments: source.slice(split) } }) +
+      'data: {"choices":[{"finish_reason":"tool_calls","delta":{}}]}\n\ndata: {"choices":[],"usage":{"total_tokens":42}}\n\ndata: [DONE]\n';
+    return new Response(new ReadableStream({ async start(c) {
+      const enc = new TextEncoder();
+      c.enqueue(enc.encode(start));
+      await new Promise(resolve => setImmediate(resolve));
+      early.push(...query);
+      c.enqueue(enc.encode(end));
+      c.close();
+    } }), { headers: { 'Content-Type': 'text/event-stream' } });
+  } });
+  const runner = () => runAgent({ input, messages: [], context: { proposalContractVersion: 1 } }, config, undefined, {
+    searchPlaces: async (name, city) => { query.push(city + name); return []; },
+  });
+  const result = await runner();
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].body.stream, true);
+  assert.deepEqual(early, ['杭州西湖', '杭州龙井村']);
+  assert.deepEqual(query, early);
+  assert.deepEqual(result.proposal.items.map(item => item.time), notes);
+  assert.equal(result.usage.total_tokens, 42);
+  draft.notes = notes.slice(1);
+  await assert.rejects(runner(), { code: 'AGENT_INVALID_RESULT' });
+});
+
+test('团团不能把一趟的同行人换个名字存为长期习惯，同行人仍在这次的原话中', async t => {
+  const profileStore = memoryProfile([
+    { key: 'interests.parents_trip', category: 'interests', value: '常带爸妈出行', quote: '带爸妈去北京玩3天' },
+  ]);
+  const input = '从杭州出发，在杭州玩两天，日子还没定，轻松一点，想打卡经典景点，和朋友去，我平时不吃辣，帮我排个行程。';
+  const draft = { ...hotelPlan('杭州', 2), profileChanges: [
+    { action: 'set', key: 'interests.friends', value: '和朋友去', category: 'interests', quote: '和朋友去' },
+    { action: 'set', key: 'food.spice', value: '不吃辣', category: 'food', quote: '我平时不吃辣' },
+  ] };
+  const calls = mockModel(t, { schedule: () => toolCall('submit_itinerary', draft), narrate: () => textReply('杭州这两天咱们慢慢逛。') });
+  await runAgent({ input, messages: [], context: {} }, config, undefined, { profileStore });
+  const request = JSON.parse(calls.find(call => call.stage === 'schedule').body.messages.at(-1).content);
+  assert.match(request.userWords, /和朋友去/);
+  assert.doesNotMatch(JSON.stringify(request), /爸妈/);
+  assert.doesNotMatch(calls.find(call => call.stage === 'narrate').body.messages.at(-1).content, /爸妈/);
+  const keys = (await profileStore.get()).entries.map(e => e.key);
+  assert.ok(!keys.includes('interests.friends'));
+  assert.ok(keys.includes('food.spice'));
+  assert.ok(keys.includes('interests.parents_trip'));
+});
+
+test('普通行程和时间紧张的跨城行程按同城菜名配图，猜错的插画编号不影响生成草稿', async t => {
+  const items = structuredClone(lijiangItems);
+  items[1].name = '来一碗鸡豆凉粉';
+  items[1].foodAssetId = 'food-dali-main';
+  items[3].name = '大理酸辣鱼';
+  items[3].foodAssetId = 'food-dali-main';
+  const calls = mockModel(t, {
+    schedule: () => toolCall('submit_itinerary', { ...lijiangPlan, items, intro: '两天分着逛，饿了就坐下来吃点东西。' }),
+    narrate: () => textReply(goodNarration),
+  });
+  const result = await runAgent({ input: '从丽江出发，在丽江玩两天，日子还没定，轻松一点，想打卡两个古镇，帮我排个行程。', messages: [], context: {} },
+    { ...config, fastModel: 'flash' });
+  const [local, other] = result.proposal.items.filter(item => item.type === 'food');
+  assert.equal(local.foodAssetId, 'food-lijiang-snack');
+  assert.equal(other.foodAssetId, undefined);
+  assert.equal(calls.filter(call => call.stage === 'schedule').length, 1);
+  const tight = await runAgent({ ...lijiangRequest, input: '12月5号出发，轻松一点，想打卡两个古镇' }, { ...config, fastModel: 'flash' });
+  assert.deepEqual(tight.proposal.items.filter(item => item.type === 'food').map(item => item.foodAssetId), ['food-lijiang-snack', undefined]);
+  const schedules = calls.filter(call => call.stage === 'schedule');
+  assert.equal(schedules.length, 2);
+  assert.equal(schedules[0].body.tools.length, 1);
+  assert.ok(schedules[1].body.tools.length > 1);
+  for (const { body } of schedules) {
+    assert.equal(body.tools[0].function.parameters.properties.items.items.properties.foodAssetId, undefined);
+    assert.doesNotMatch(body.messages.at(-1).content, /foodAssetId/);
+  }
+});
+
+test('查不到酒店设施时不承诺泳池或浴缸，不把其他酒店的会员待遇带到这家', async t => {
+  const stayChoice = { name: '杭州湖畔酒店', city: '杭州', photos: [] };
+  const profileStore = memoryProfile([{ key: 'loyalty.marriott', category: 'loyalty', value: '尊贵白金卡会员', quote: '我是万豪白金' }]);
+  const plan = hotelPlan('杭州', 2);
+  plan.items[0].name = stayChoice.name;
+  plan.items.push(
+    { dayNumber: 1, period: 2, type: 'rest', name: '泳池放空', time: '下楼去酒店泳池泡一会儿。' },
+    { dayNumber: 1, period: 2, type: 'rest', name: '泡澡', time: '回房间用浴缸泡个热水澡。' },
+    { dayNumber: 2, period: 0, type: 'rest', name: '会员延迟退房', time: '可以凭白金卡延迟退房。' },
+  );
+  const calls = mockModel(t, { schedule: () => toolCall('submit_itinerary', plan) });
+  const result = await runAgent({ input: '在杭州，12月12日入住，住1晚，每晚1500以内，想泡澡看夜景，就住「杭州湖畔酒店」', messages: [],
+    context: { tripMode: { mode: 'stay', manual: true }, stayChoice } }, { ...config, fastModel: 'test-fast' }, undefined, { profileStore });
+  assert.equal(calls.length, 1);
+  assert.doesNotMatch(calls[0].body.messages.at(-1).content, /尊贵白金|loyalty\.marriott/);
+  assert.match(result.reply, /泳池.{0,10}问问/);
+  assert.match(result.reply, /问清楚.{0,16}有没有浴缸/);
+  assert.doesNotMatch(result.reply, /白金卡|会员|泳池放空|用浴缸泡/);
+  assert.doesNotMatch(JSON.stringify(result.proposal.items), /白金卡|泳池放空/);
+});
+
+function publicResults(rows) {
+  return json({ output: [
+    { type: 'web_search_call', action: { sources: rows.map(({ url }) => ({ url })) } },
+    { type: 'message', content: [{ text: JSON.stringify(rows) }] },
+  ], usage: { input_tokens: 32, output_tokens: 28, total_tokens: 60 } });
+}
+
+test('选酒店后只给排程本店设施，交付同名酒店出处，不能让模型把别家写进入住卡', async t => {
+  const name = '杭州湖畔酒店';
+  const stayChoice = { id: 'flyai-hotel', name, city: '杭州', priceLabel: '¥1200起', cost: 1200, photos: ['https://example.org/test.webp'] };
+  const sources = [
+    { title: '杭州湖畔酒店官网', url: 'https://example.org/hotel', snippet: '杭州湖畔酒店的设施与服务包含餐饮和室内泳池。' },
+    { title: '杭州城中酒店官网', url: 'https://example.org/other', snippet: '杭州城中酒店的设施与服务包含餐饮和桑拿。' },
+  ];
+  const calls = mockModel(t, {
+    search: () => publicResults(sources),
+    schedule: (_body, count) => {
+      const draft = hotelPlan('杭州', 2);
+      draft.items[0].name = count === 1 ? '杭州城中酒店' : '入住' + name;
+      return toolCall('submit_itinerary', draft);
+    },
+    narrate: () => textReply('第一天下午入住，第二天早餐后退房。'),
+  });
+  const result = await runAgent({ input: '在杭州，12月12日入住，住1晚，每晚1500以内，就住「杭州湖畔酒店」', messages: [],
+    context: { tripMode: { mode: 'stay', manual: true }, stayChoice } }, { ...config, fastModel: 'test-fast', web: { key: 'test-hotel' } });
+  const schedules = calls.filter(call => call.stage === 'schedule');
+  assert.equal(schedules.length, 2);
+  const { pack } = JSON.parse(schedules[0].body.messages.at(-1).content);
+  assert.equal(pack.hotels.length, 1);
+  assert.equal(pack.hotels[0].photo, undefined);
+  assert.deepEqual(pack.hotelFacts, [{ title: sources[0].title, excerpt: sources[0].snippet }]);
+  assert.equal(result.proposal.items[0].name, name);
+  assert.deepEqual(result.evidence.sources.map(row => row.url), [sources[0].url]);
+  assert.equal(result.usage.total_tokens, 60 + 2 * 140);
+  assert.equal(result.metrics.replyCheck.source, 'cards');
+  assert.match(result.reply, /飞猪查询时每晚 ¥1200起，还没预订/);
+});
+
+test('按口味排行程只生成一次，食物资料有出处，询问营业时间仍保留查证步骤', async t => {
+  const source = { title: '杭州本地人推荐的美食老字号小吃', url: 'https://example.org/food', snippet: '杭州的当地美食有片儿川、龙井虾仁，老字号里能尝到。' };
+  const draft = { items: [
+    { name: '西湖', dayNumber: 1, period: 0, type: 'place', time: '先沿着白堤走走，看看湖边的柳树。' },
+    { name: '片儿川', dayNumber: 1, period: 1, type: 'food', time: '走累了就找间小馆子吃碗片儿川。' },
+    { name: '龙井村', dayNumber: 2, period: 0, type: 'place', time: '在茶园的小路上散散步，找个地方歇歇脚。' },
+    { name: '村里吃饭', dayNumber: 2, period: 1, type: 'food', time: '尝尝龙井虾仁，吃完就慢慢往回走。' },
+  ], title: '在杭州慢慢逛', cityName: '杭州', dayCount: 2, intro: '两天各玩一片，留够吃饭的时间。', profileChanges: [] };
+  const calls = mockModel(t, {
+    search: () => publicResults([source]),
+    schedule: () => toolCall('submit_itinerary', draft),
+    narrate: () => textReply('这两天可以慢慢逛。'),
+  });
+  const run = extra => runAgent({ input: '从杭州出发，在杭州玩两天，日子还没定，轻松一点，想吃美食和小吃，帮我排个行程。' + extra, messages: [],
+    context: { proposalContractVersion: 1 } }, { ...config, fastModel: 'test-fast', web: { key: 'test-food' } });
+  const meal = await run('');
+  assert.deepEqual(calls.map(call => call.stage), ['schedule']);
+  const body = calls[0].body;
+  assert.equal(body.tools[0].function.parameters.properties.intercity, undefined);
+  assert.equal(JSON.parse(body.messages.at(-1).content).pack.foodGuides[0].excerpt, source.snippet);
+  assert.equal(meal.evidence.sources[0].url, source.url);
+  await run('核对营业时间。');
+  assert.ok(calls.filter(call => call.stage === 'schedule').at(-1).body.tools.some(tool => tool.function.name === 'search_web'));
 });

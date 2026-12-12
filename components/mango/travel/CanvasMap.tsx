@@ -46,7 +46,7 @@ async function loadMap(): Promise<SDK> {
       const script = document.createElement("script");
       const timer = setTimeout(() => { script.remove(); reject(new Error("地图加载超时，请重试。")); }, 20000);
       script.src = `https://webapi.amap.com/maps?v=2.0&key=${encodeURIComponent(jsKey)}`;
-      script.onload = () => { clearTimeout(timer); host.AMap ? resolve(host.AMap) : reject(new Error("地图未能加载，请检查配置。")); };
+      script.onload = () => { clearTimeout(timer); if (host.AMap) resolve(host.AMap); else reject(new Error("地图未能加载，请检查配置。")); };
       script.onerror = () => { clearTimeout(timer); script.remove(); reject(new Error("地图加载失败，请检查网络后重试。")); };
       document.head.appendChild(script);
     });
@@ -73,6 +73,7 @@ export function CanvasMap({ snapshot, day }: { snapshot: EditorSnapshot; day: nu
   const ready = runtime !== null;
   const visible = snapshot.trip.items.filter(item => day === null || item.day === day);
   const located = visible.filter(isLocated);
+  if (focusedId && !located.some(item => item.id === focusedId)) setFocusedId(null);
   // 高德底图在国外放大后没有街道，只剩一片灰；行程里有国外地点时，叠一层 OpenStreetMap 的公开底图。
   const abroad = snapshot.trip.items.some(item => item.location?.source === "osm");
   const detailAction = useRef<(() => void) | null>(null);
@@ -87,7 +88,6 @@ export function CanvasMap({ snapshot, day }: { snapshot: EditorSnapshot; day: nu
   useEffect(() => {
     let active = true;
     let view: MapView | null = null;
-    setError(""); setRuntime(null);
     loadMap().then(engine => {
       if (!active || !surface.current) return;
       view = new engine.Map(surface.current, { zoom: 11, viewMode: "2D", resizeEnable: true });
@@ -103,9 +103,7 @@ export function CanvasMap({ snapshot, day }: { snapshot: EditorSnapshot; day: nu
     runtime.view.add([layer]);
     return () => runtime.view.remove([layer]);
   }, [runtime, abroad]);
-  useEffect(() => {
-    if (focusedId && !snapshot.trip.items.some(item => item.id === focusedId && (day === null || item.day === day))) setFocusedId(null);
-  }, [snapshot, day, focusedId]);
+
   useEffect(() => {
     if (!runtime) return;
     const { engine, view } = runtime;
@@ -147,7 +145,7 @@ export function CanvasMap({ snapshot, day }: { snapshot: EditorSnapshot; day: nu
       <button className="mg-canvas-mini" aria-label="放大地图" disabled={!ready} onClick={() => zoom(1)}>＋</button>
     </div>
     {abroad && <a className="mg-canvas-map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap</a>}
-    {status && <div className="mg-canvas-map-status" role="status">{status}{error && <button className="mg-canvas-mini" onClick={() => setRetry(x => x + 1)}>重试</button>}</div>}
+    {status && <div className="mg-canvas-map-status" role="status">{status}{error && <button className="mg-canvas-mini" onClick={() => { setError(""); setRuntime(null); setRetry(x => x + 1); }}>重试</button>}</div>}
     {runtime && <MapPlacePopup runtime={runtime} item={located.find(item => item.id === focusedId) ?? null} snapshot={snapshot} onClose={closeDetail} onExit={() => {
       const action = detailAction.current; detailAction.current = null; action?.();
     }} onDetails={id => {

@@ -1,4 +1,4 @@
-import { buildPosterModel, type PosterAsset, type TripDocument } from "./CanvasKit";
+import { buildPosterModel, formatMinute, type PosterAsset, type TripDocument } from "./CanvasKit";
 import { ensureTravelCatalog, getTravelLibrary } from "./catalog";
 import { getIdentitySnapshot, subscribeIdentity } from "./identity";
 import type { Trip, TripItem } from "./types";
@@ -14,8 +14,7 @@ export function requirePosterOwner(ownerId?: string | null): string {
 }
 export function waitForPosterOwner(ownerId: string, signal?: AbortSignal): Promise<void> {
   return new Promise((resolve, reject) => {
-    let unsubscribe = () => {}; let timer: ReturnType<typeof setTimeout> | undefined;
-    const finish = (error?: Error) => { unsubscribe(); if (timer) clearTimeout(timer); signal?.removeEventListener("abort", abort); error ? reject(error) : resolve(); };
+    const finish = (error?: Error) => { unsubscribe(); clearTimeout(timer); signal?.removeEventListener("abort", abort); if (error) reject(error); else resolve(); };
     const abort = () => finish(signal?.reason instanceof Error ? signal.reason : new Error("海报操作已取消。"));
     const inspect = () => {
       if (signal?.aborted) { abort(); return; }
@@ -23,8 +22,8 @@ export function waitForPosterOwner(ownerId: string, signal?: AbortSignal): Promi
       if (identity.userId !== ownerId || identity.status === "signed-out") { finish(new Error("登录账户已变化，旧海报已取消。")); return; }
       if (identity.ready && identity.status === "authenticated") finish();
     };
-    unsubscribe = subscribeIdentity(inspect); signal?.addEventListener("abort", abort, { once: true });
-    timer = setTimeout(() => finish(new Error("账户确认尚未完成，请确认登录后重试。")), 15000); inspect();
+    const unsubscribe = subscribeIdentity(inspect); signal?.addEventListener("abort", abort, { once: true });
+    const timer = setTimeout(() => finish(new Error("账户确认尚未完成，请确认登录后重试。")), 15000); inspect();
   });
 }
 function awaitPosterOperation<T>(promise: PromiseLike<T>, signal: AbortSignal): Promise<T> {
@@ -88,11 +87,11 @@ async function image(asset: PosterAsset | null, signal: AbortSignal): Promise<HT
   const url = new URL(asset.src, location.href);
   if (url.origin !== location.origin && !/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(asset.src)) return null;
   return new Promise((resolve, reject) => {
-    const img = new Image(); let timer: ReturnType<typeof setTimeout>;
+    if (signal.aborted) { reject(signal.reason instanceof Error ? signal.reason : new Error("海报制作已取消。")); return; }
+    const img = new Image();
     const clean = () => { clearTimeout(timer); img.onload = null; img.onerror = null; signal.removeEventListener("abort", abort); };
     const abort = () => { clean(); img.src = ""; reject(signal.reason instanceof Error ? signal.reason : new Error("海报制作已取消。")); };
-    if (signal.aborted) { abort(); return; }
-    timer = setTimeout(() => { clean(); img.src = ""; resolve(null); }, 8000);
+    const timer = setTimeout(() => { clean(); img.src = ""; resolve(null); }, 8000);
     img.onload = () => { clean(); resolve(img); }; img.onerror = () => { clean(); resolve(null); };
     signal.addEventListener("abort", abort, { once: true }); img.src = url.href;
   });
@@ -256,7 +255,7 @@ export async function renderPosterPages(trip: Trip, options: { includeAccommodat
         const evidence = collectEvidence(trip.items.filter(item => visibleIds.has(item.id)));
         const text = [`${model.title} · 第 ${day.day + 1} 天${chunks > 1 ? `（${chunk + 1}/${chunks}）` : ""}`,
           ...(model.demoNotice ? [model.demoNotice] : []),
-          ...stops.map(stop => `${stop.periodLabel}${stop.startMinute === undefined ? "" : ` · ${String(Math.floor(stop.startMinute / 60)).padStart(2, "0")}:${String(stop.startMinute % 60).padStart(2, "0")}`} · ${stop.name}`),
+          ...stops.map(stop => `${stop.periodLabel}${stop.startMinute === undefined ? "" : ` · ${formatMinute(stop.startMinute)}`} · ${stop.name}`),
           ...(!stops.length ? ["这一天没有可分享的安排。"] : [])].join("\n");
         const estimatedCards = stops.reduce((height, stop) => height + Math.max(118, 69 + Math.ceil(stop.name.length / 20) * 36) + 54, 0);
         const estimatedCredits = stops.reduce((height, stop) => height + (stop.asset?.attribution ? (Math.ceil(JSON.stringify(stop.asset.attribution).length / 100) + 1) * 18 : 0), 0);
@@ -294,7 +293,7 @@ export async function renderPosterPages(trip: Trip, options: { includeAccommodat
           }
           ctx.fillStyle = "#302b20"; title.forEach((line, j) => ctx.fillText(line, textX, y + 48 + j * 36));
           ctx.font = "22px sans-serif"; ctx.fillStyle = "#8c8371";
-          const clock = stop.startMinute === undefined ? "" : ` · ${String(Math.floor(stop.startMinute / 60)).padStart(2, "0")}:${String(stop.startMinute % 60).padStart(2, "0")}`;
+          const clock = stop.startMinute === undefined ? "" : ` · ${formatMinute(stop.startMinute)}`;
           ctx.fillText(`${stop.periodLabel}${clock}`, textX, y + cardHeight - 21);
           y += cardHeight;
           const next = stops[i + 1];
